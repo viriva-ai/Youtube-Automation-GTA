@@ -1,0 +1,45 @@
+# virtualenvs and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# secrets and env
+secrets/
+.env
+.env.*
+*.pem
+*token*.json
+*token*.txt
+ig_token.txt
+client_secret*.json
+
+# media and scratch (never commit clips)
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.ts
+*.m4a
+*.wav
+*.mp3
+*.aac
+*.part
+*.ytdl
+*.jpg
+*.jpeg
+*.png
+*.webp
+work/
+data/
+tmp/
+/survivors.json
+prefilter-work/
+
+# keep committed models
+!models/**/*.onnx
+!models/**/*.csv

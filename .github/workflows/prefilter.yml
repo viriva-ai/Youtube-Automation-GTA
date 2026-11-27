@@ -1,0 +1,95 @@
+name: prefilter
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: "Lookback hours"
+        required: false
+        default: "24"
+      dry_run:
+        description: "Skip webhook and do not update seen slugs"
+        required: false
+        default: "false"
+
+jobs:
+  prefilter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Cache models and pip extras
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache
+            ~/.NudeNet
+          key: prefilter-models-${{ hashFiles('requirements.txt') }}
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run pre-filter
+        id: run
+        env:
+          HYPECUTS_WEBHOOK_URL: ${{ secrets.HYPECUTS_WEBHOOK_URL }}
+          HYPECUTS_WEBHOOK_SECRET: ${{ secrets.HYPECUTS_WEBHOOK_SECRET }}
+        run: |
+          set -euo pipefail
+          HOURS="${{ github.event.inputs.hours || '24' }}"
+          DRY="${{ github.event.inputs.dry_run || 'false' }}"
+          EXTRA=()
+          if [ "$DRY" = "true" ]; then
+            EXTRA+=(--dry-run --no-webhook)
+          fi
+          python -m prefilter run --hours "$HOURS" --out survivors.json --work-dir work "${EXTRA[@]+"${EXTRA[@]}"}"
+          # never leave media on the runner workspace
+          rm -rf work
+          find . -type f \( -name '*.mp4' -o -name '*.mkv' -o -name '*.webm' -o -name '*.part' \) -delete
+          python - <<'PY'
+          import json, os
+          p = "survivors.json"
+          n = 0
+          if os.path.exists(p):
+              n = len((json.load(open(p)).get("clips") or []))
+          print(f"survivors={n}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"survivors={n}\n")
+          PY
+
+      - name: Commit seen-slug state
+        if: always() && (github.event.inputs.dry_run || 'false') != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/seen_slugs.json
+          if git diff --cached --quiet; then
+            echo "No seen-slug changes"
+          else
+            git commit -m "chore: update seen clip slugs"
+            git pull --rebase --autostash origin main || true
+            git push
+          fi
+
+      - name: Upload survivors artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: survivors
+          path: survivors.json
+          if-no-files-found: ignore

@@ -1,0 +1,2150 @@
+allow_tolerated: true
+blocked_channels:
+- lysium
+channels:
+- name: lacy
+  display_name: Lacy
+  platform: twitch
+  url: https://twitch.tv/lacy
+  enabled: true
+  game: '#GTA6'
+  permission:
+    status: verified
+    allowed_platforms: &id001
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://reachclipping.com/Lacy
+    terms: 'Reach campaign: TikTok/Reels/Shorts/X; audience >=50% US/CA/UK/AU/NZ,
+      account in a relevant niche; caption/overlay must name Lacy + #Lacy; Lacy must
+      be the main focus; no negative portrayal or hate-farming; no logos; no botting/reposts/collab
+      posts; AI content allowed on main pool, not on GTA pool; paid by view pool via
+      Content Rewards (submit within 30 min); FTC ad disclosure if paid. Own program:
+      Lacy''s Twitch title announced it 2026-10-20; also GTA pool https://reachclipping.com/LACYGTA
+      (marathon only).'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - Lacy
+    - '#Lacy'
+- name: lysium
+  display_name: Lysium
+  platform: twitch
+  url: https://twitch.tv/lysium
+  enabled: true
+  game: '#GTARP #NoPixel'
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://contentrewards.com/c/campaigns/6d896f33-152f-42a9-92f4-662199228349
+    terms: '"Lysium/Benji Ramos Clips" (run by Lysium, Content Rewards): clips of
+      Lysium as Benji Ramos in NoPixel V or GTA VI, or reactions to RP moments; use
+      NoPixel V streams for GTA RP clips; give context; high-energy/funny/unexpected/story
+      moments; NO drama bait; MUST include Lysium''s stream handle in the clip; you
+      must APPLY with a video sample and ALL DRAFTS REQUIRE PRE-APPROVAL before posting.
+      Paid clips need an FTC ad disclosure.'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - Lysium
+- name: ishowspeed_yt
+  display_name: IShowSpeed
+  platform: youtube
+  url: https://www.youtube.com/@IShowSpeed
+  enabled: true
+  game: Grand Theft Auto VI
+  youtube_channel_id: UCWsDFcIhY2DBi3GB5uykGXA
+  chat_mirror:
+    platform: twitch
+    channel: ishowspeed
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    source_url: verified by user (Vivek), 21 Nov 2026
+    terms: 'Permission confirmed personally by the user (Vivek) on 2026-11-21; no
+      public program page of his own found. Terms: credit ''IShowSpeed'' / @IShowSpeed
+      in the caption. Public reference (sponsor-run, not the permission): ''$8,000
+      Expedia x IShowSpeed'' Reach campaign, https://www.clyper.io/clipping-programs/ishowspeed.'
+    checked_on: '2026-11-21'
+    kind: user_verified
+    verified_by: Vivek (owner)
+    required_caption:
+    - IShowSpeed
+    - '@IShowSpeed'
+- name: ishowspeed
+  display_name: IShowSpeed
+  platform: twitch
+  url: https://twitch.tv/ishowspeed
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    source_url: verified by user (Vivek), 21 Nov 2026
+    terms: 'Permission confirmed personally by the user (Vivek) on 2026-11-21; no
+      public program page of his own found. Terms: credit ''IShowSpeed'' / @IShowSpeed
+      in the caption. Public reference (sponsor-run, not the permission): ''$8,000
+      Expedia x IShowSpeed'' Reach campaign, https://www.clyper.io/clipping-programs/ishowspeed.'
+    checked_on: '2026-11-21'
+    kind: user_verified
+    verified_by: Vivek (owner)
+    required_caption:
+    - IShowSpeed
+    - '@IShowSpeed'
+- name: clix
+  display_name: Clix
+  platform: twitch
+  url: https://twitch.tv/clix
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms: &id002
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    source_url: https://reachclipping.com/Clix
+    terms: 'Reach campaign: TikTok/Reels/Shorts; audience >=50% US/CA/UK/AU/NZ, account
+      in a relevant niche; caption/overlay must name Clix + #Clix; Clix must be the
+      main focus; no negative portrayal or hate-farming; no logos; no botting/reposts/collab
+      posts; no AI-generated videos; paid by view pool via Content Rewards (submit
+      within 30 min); FTC ad disclosure if paid. Also GTA pool https://reachclipping.com/ClixGTA
+      (marathon, X allowed). Nov pool: clips need 500k views to pay.'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - Clix
+    - '#Clix'
+- name: jasontheween
+  display_name: JasonTheWeen
+  platform: twitch
+  url: https://twitch.tv/jasontheween
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms: *id001
+    source_url: https://reachclipping.com/JasonTheWeen
+    terms: 'Reach campaign: TikTok/Reels/Shorts/X; audience >=50% US/CA/UK/AU/NZ,
+      account in a relevant niche; caption/overlay must name JasonTheWeen + #JasonTheWeen;
+      JasonTheWeen must be the main focus; no negative portrayal or hate-farming;
+      no logos; no botting/reposts/collab posts; AI content allowed; paid by view
+      pool via Content Rewards (submit within 30 min); FTC ad disclosure if paid.
+      700k approved-view minimum.'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - JasonTheWeen
+    - '#JasonTheWeen'
+- name: jshock9nine
+  display_name: JShock
+  platform: twitch
+  url: https://twitch.tv/jshock9nine
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms: *id002
+    source_url: https://reachclipping.com/JShock
+    terms: 'Reach campaign: TikTok/Reels/Shorts; audience >=50% US/CA/UK/AU/NZ, account
+      in a relevant niche; caption/overlay must name JShock + #JShock; JShock must
+      be the main focus; no negative portrayal or hate-farming; no logos; no botting/reposts/collab
+      posts; no AI-generated videos; paid by view pool via Content Rewards (submit
+      within 30 min); FTC ad disclosure if paid. Recent content only; must include
+      the JShock Twitch watermark from the campaign''s Drive link.'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - '#JShock'
+- name: sypherpk
+  display_name: SypherPK
+  platform: twitch
+  url: https://twitch.tv/sypherpk
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms: *id001
+    source_url: https://reachclipping.com/SypherPK
+    terms: 'Reach ''Powered by SypherPK'': ONLY the Nov 15 2026 Sypher/Replays/Maddynf
+      broadcasts; caption must name Sypher, Maddynf or Replays + #fortnitecreative
+      #uefn; English only; no logos/AI/negativity; TikTok/Reels/Shorts/X.'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - '#fortnitecreative'
+    - '#uefn'
+- name: threadguy
+  display_name: ThreadGuy
+  platform: twitch
+  url: https://twitch.tv/threadguy
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms: *id002
+    source_url: https://reachclipping.com/ThreadGuy
+    terms: 'Reach campaign: TikTok/Reels/Shorts; audience >=50% US/CA/UK/AU/NZ, account
+      in a relevant niche; caption/overlay must name ThreadGuy + #ThreadGuy; ThreadGuy
+      must be the main focus; no negative portrayal or hate-farming; no logos; no
+      botting/reposts/collab posts; no AI-generated videos; paid by view pool via
+      Content Rewards (submit within 30 min); FTC ad disclosure if paid.'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - '#ThreadGuy'
+- name: marlon
+  display_name: Marlon
+  platform: twitch
+  url: https://twitch.tv/marlon
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms: *id001
+    source_url: https://reachclipping.com/CORE
+    terms: 'ONLY via CORE pool: Marlon must appear together with >=1 other CORE member
+      in the same shot; #CORE + #Marlon; TikTok/Reels/Shorts/X; ends 2026-11-30. Marlon
+      also has a private Reach campaign (Botswana diamond footage, access code).'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - '#CORE'
+- name: silky
+  display_name: Silky
+  platform: twitch
+  url: https://twitch.tv/silky
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms: *id001
+    source_url: https://reachclipping.com/CORE
+    terms: 'ONLY via CORE pool: Silky must appear together with >=1 other CORE member
+      in the same shot; #CORE + #Silky; TikTok/Reels/Shorts/X; ends 2026-11-30.'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - '#CORE'
+- name: stableronaldo
+  display_name: Stable Ronaldo
+  platform: twitch
+  url: https://twitch.tv/stableronaldo
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms: *id001
+    source_url: https://reachclipping.com/CORE
+    terms: 'ONLY via CORE pool: Stable Ronaldo must appear together with >=1 other
+      CORE member in the same shot; #CORE + #StableRonaldo; TikTok/Reels/Shorts/X;
+      ends 2026-11-30.'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - '#CORE'
+- name: adapt
+  display_name: Adapt
+  platform: twitch
+  url: https://twitch.tv/adapt
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms: *id001
+    source_url: https://reachclipping.com/CORE
+    terms: 'ONLY via CORE pool: Adapt must appear together with >=1 other CORE member
+      in the same shot; #CORE + #Adapt; TikTok/Reels/Shorts/X; ends 2026-11-30.'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - '#CORE'
+- name: clavicular
+  display_name: Clavicular
+  platform: kick
+  url: https://kick.com/clavicular
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms: []
+    source_url: https://clavicular.org
+    terms: 'His own site recruits clippers (''Become a Clav clipper'', Clipmaxer Discord);
+      rates/rules only inside Discord: join and read before posting. (allowed platforms
+      not public: uploads blocked until you fill allowed_platforms)'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - Clavicular
+- name: juliano_massarelli
+  display_name: Juliano Massarelli
+  platform: youtube
+  url: https://www.youtube.com/@Julianomass
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms: *id002
+    source_url: https://reachclipping.com/Juliano
+    terms: 'Reach campaign: TikTok/Reels/Shorts; audience >=50% US/CA/UK/AU/NZ, account
+      in a relevant niche; caption/overlay must name Juliano Massarelli + #JulianoMassarelli;
+      Juliano Massarelli must be the main focus; no negative portrayal or hate-farming;
+      no logos; no botting/reposts/collab posts; no AI-generated videos; paid by view
+      pool via Content Rewards (submit within 30 min); FTC ad disclosure if paid.
+      Must post from a DEDICATED Juliano-themed account.'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - '#JulianoMassarelli'
+- name: dhar_mann
+  display_name: Dhar Mann
+  platform: youtube
+  url: https://www.youtube.com/@DharMann
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms: []
+    source_url: https://whop.com/dharmann
+    terms: 'Official Dhar Mann clipping community on Whop (linked to Dhar Mann Studios
+      accounts); rates/rules members-only; payouts may be inactive. (allowed platforms
+      not public: uploads blocked until you fill allowed_platforms)'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - Dhar Mann
+- name: nelk_boys
+  display_name: Nelk Boys
+  platform: youtube
+  url: https://www.youtube.com/@nelkfilmz
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms: []
+    source_url: https://whop.com/nelk-clipping
+    terms: 'Nelk Clipping on Whop, run by verified ''Nelk Boys'' account: clip latest
+      Nelk episode, $0.35/1k; rules members-only; may be inactive. (allowed platforms
+      not public: uploads blocked until you fill allowed_platforms)'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - Nelk
+- name: yomi_denzel
+  display_name: Yomi Denzel
+  platform: youtube
+  url: https://www.youtube.com/@YomiDenzel
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    source_url: https://whop.com/yomidenzel
+    terms: 'Verified org ''Yomi Denzel Clipping'' (Content Rewards): French content;
+      application reviewed in 48h; $0.70/1k, pays from ~28.6k views; TikTok/IG/YT/FB.'
+    checked_on: '2026-11-21'
+    kind: streamer_program
+    required_caption:
+    - Yomi Denzel
+- name: achichi_mela
+  display_name: Achichi Mela
+  platform: youtube
+  url: https://www.youtube.com/@AchichiMela
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: airani_iofifteen
+  display_name: Airani Iofifteen
+  platform: youtube
+  url: https://www.youtube.com/channel/UCAoy6rzhSf4ydcYjJw3WoVg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: akai_haato
+  display_name: Akai Haato
+  platform: youtube
+  url: https://www.youtube.com/channel/UC1CfXB_kRs3C-zaeTG3oGyg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: aki_rosenthal
+  display_name: Aki Rosenthal
+  platform: youtube
+  url: https://www.youtube.com/channel/UCFTLzh12_nrtzqBPsTCqenA
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: anya_melfissa
+  display_name: Anya Melfissa
+  platform: youtube
+  url: https://www.youtube.com/channel/UC727SQYUvx5pDDGQpTICNWg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: ayunda_risu
+  display_name: Ayunda Risu
+  platform: youtube
+  url: https://www.youtube.com/channel/UCOyYb1c43VlX9rc_lT6NKQw
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: azki
+  display_name: AZKi
+  platform: youtube
+  url: https://www.youtube.com/channel/UC0TXe_LYZ4scaW2XMyi5_kw
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: cecilia_immergreen
+  display_name: Cecilia Immergreen
+  platform: youtube
+  url: https://www.youtube.com/channel/UCvN5h1ShZtc7nly3pezRayg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: elizabeth_rose_bloodflame
+  display_name: Elizabeth Rose Bloodflame
+  platform: youtube
+  url: https://www.youtube.com/channel/UCW5uhrG1eCBYditmhL0Ykjw
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: fuwawa_abyssgard
+  display_name: Fuwawa Abyssgard & Mococo Abyssgard
+  platform: youtube
+  url: https://www.youtube.com/channel/UCt9H_RpQzhxzlyBxFqrdHqA
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: gigi_murin
+  display_name: Gigi Murin
+  platform: youtube
+  url: https://www.youtube.com/channel/UCDHABijvPBnJm7F-KlNME3w
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: hakos_baelz
+  display_name: Hakos Baelz
+  platform: youtube
+  url: https://www.youtube.com/channel/UCgmPnx-EEeOrZSg5Tiw7ZRQ
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: hakui_koyori
+  display_name: Hakui Koyori
+  platform: youtube
+  url: https://www.youtube.com/channel/UC6eWCld0KwmyHFbAqK3V-Rw
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: hanazono_sayaka
+  display_name: Hanazono Sayaka & Izuki Michiru & Kazeshiro Yuki
+  platform: youtube
+  url: https://www.youtube.com/@holoANroom
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: himemori_luna
+  display_name: Himemori Luna
+  platform: youtube
+  url: https://www.youtube.com/channel/UCa9Y57gfeY0Zro_noHRVrnw
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: hoshimachi_suisei
+  display_name: Hoshimachi Suisei
+  platform: youtube
+  url: https://www.youtube.com/channel/UC5CwaMl1eIgY8h02uZw7u8A
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: houshou_marine
+  display_name: Houshou Marine
+  platform: youtube
+  url: https://www.youtube.com/channel/UCCzUftO8KOVkV4wQG1vkUvg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: hyakuto_kyoko
+  display_name: Hyakuto Kyoko
+  platform: youtube
+  url: https://www.youtube.com/@HyakutoKyoko
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: ichijou_ririka
+  display_name: Ichijou Ririka
+  platform: youtube
+  url: https://www.youtube.com/@IchijouRirika
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: inugami_korone
+  display_name: Inugami Korone
+  platform: youtube
+  url: https://www.youtube.com/channel/UChAnqc_AY5_I3Px5dig3X1Q
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: irys
+  display_name: IRyS
+  platform: youtube
+  url: https://www.youtube.com/channel/UC8rcEBzJSleTkf_-agPM20g
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: isaki_riona
+  display_name: Isaki Riona
+  platform: youtube
+  url: https://www.youtube.com/channel/UC9LSiN9hXI55svYEBrrK-tw
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: juufuutei_raden
+  display_name: Juufuutei Raden
+  platform: youtube
+  url: https://www.youtube.com/@JuufuuteiRaden
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: kaela_kovalskia
+  display_name: Kaela Kovalskia
+  platform: youtube
+  url: https://www.youtube.com/channel/UCZLZ8Jjx_RN2CXloOmgTHVg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: kazama_iroha
+  display_name: Kazama Iroha
+  platform: youtube
+  url: https://www.youtube.com/channel/UC_vMYWcDjmfdpH6r4TTn1MQ
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: kikirara_vivi
+  display_name: Kikirara Vivi
+  platform: youtube
+  url: https://www.youtube.com/channel/UCGzTVXqMQHa4AgJVJIVvtDQ
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: kobo_kanaeru
+  display_name: Kobo Kanaeru
+  platform: youtube
+  url: https://www.youtube.com/channel/UCjLEmnpCNeisMxy134KPwWw
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: koganei_niko
+  display_name: Koganei Niko
+  platform: youtube
+  url: https://www.youtube.com/channel/UCuI_opAVX6qbxZY-a-AxFuQ
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: koseki_bijou
+  display_name: Koseki Bijou
+  platform: youtube
+  url: https://www.youtube.com/channel/UC9p_lqQ0FEDz327Vgf5JwqA
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: kureiji_ollie
+  display_name: Kureiji Ollie
+  platform: youtube
+  url: https://www.youtube.com/channel/UCYz_5n-uDuChHtLo7My1HnQ
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: la_darknesss
+  display_name: La+ Darknesss
+  platform: youtube
+  url: https://www.youtube.com/channel/UCENwRMx5Yh42zWpzURebzTw
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: mizumiya_su
+  display_name: Mizumiya Su
+  platform: youtube
+  url: https://www.youtube.com/channel/UCjk2nKmHzgH5Xy-C5qYRd5A
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: momosuzu_nene
+  display_name: Momosuzu Nene
+  platform: youtube
+  url: https://www.youtube.com/channel/UCAWSyEs_Io8MtpY3m-zqILA
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: moona_hoshinova
+  display_name: Moona Hoshinova
+  platform: youtube
+  url: https://www.youtube.com/channel/UCP0BspO_AMEe3aQqqpo89Dg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: mori_calliope
+  display_name: Mori Calliope
+  platform: youtube
+  url: https://www.youtube.com/channel/UCL_qhgtOy0dy1Agp8vkySQg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: nakiri_ayame
+  display_name: Nakiri Ayame
+  platform: youtube
+  url: https://www.youtube.com/channel/UC7fk0CB07ly8oSl0aqKkqFg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: natsuiro_matsuri
+  display_name: Natsuiro Matsuri
+  platform: youtube
+  url: https://www.youtube.com/channel/UCQ0UDLQCjY0rmuxCDE38FGg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: nekomata_okayu
+  display_name: Nekomata Okayu
+  platform: youtube
+  url: https://www.youtube.com/channel/UCvaTdHTWBGv3MKj3KVqJVCw
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: nerissa_ravencroft
+  display_name: Nerissa Ravencroft
+  platform: youtube
+  url: https://www.youtube.com/channel/UC_sFNM0z0MWm9A6WlKPuMMg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: ninomae_ina_nis
+  display_name: Ninomae Ina’nis
+  platform: youtube
+  url: https://www.youtube.com/channel/UCMwGHR0BTZuLsmjY_NT5Pwg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: omaru_polka
+  display_name: Omaru Polka
+  platform: youtube
+  url: https://www.youtube.com/channel/UCK9V2B22uJYu3N7eR_BT9QA
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: ookami_mio
+  display_name: Ookami Mio
+  platform: youtube
+  url: https://www.youtube.com/channel/UCp-5t9SrOQwXMU7iIjQfARg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: oozora_subaru
+  display_name: Oozora Subaru
+  platform: youtube
+  url: https://www.youtube.com/channel/UCvzGlP9oQwU--Y0r9id_jnA
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: otonose_kanade
+  display_name: Otonose Kanade
+  platform: youtube
+  url: https://www.youtube.com/@OtonoseKanade
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: ouro_kronii
+  display_name: Ouro Kronii
+  platform: youtube
+  url: https://www.youtube.com/channel/UCmbs8T6MWqUHP1tIQvSgKrg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: pavolia_reine
+  display_name: Pavolia Reine
+  platform: youtube
+  url: https://www.youtube.com/channel/UChgTyjG-pdNvxxhdsXfHQ5Q
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: raora_panthera
+  display_name: Raora Panthera
+  platform: youtube
+  url: https://www.youtube.com/channel/UCl69AEx4MdqMZH7Jtsm7Tig
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: rindo_chihaya
+  display_name: Rindo Chihaya
+  platform: youtube
+  url: https://www.youtube.com/channel/UCKMWFR6lAstLa7Vbf5dH7ig
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: robocosan
+  display_name: Robocosan
+  platform: youtube
+  url: https://www.youtube.com/channel/UCDqI2jOz0weumE8s7paEk6g
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: sakura_miko
+  display_name: Sakura Miko
+  platform: youtube
+  url: https://www.youtube.com/channel/UC-hM6YJuNYVAmUWxeIr9FeA
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: shiori_novella
+  display_name: Shiori Novella
+  platform: youtube
+  url: https://www.youtube.com/channel/UCgnfPPb9JI3e9A4cXHnWbyg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: shirakami_fubuki
+  display_name: Shirakami Fubuki
+  platform: youtube
+  url: https://www.youtube.com/channel/UCdn5BQ06XqgXoAxIhbqw5Rg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: shiranui_flare
+  display_name: Shiranui Flare
+  platform: youtube
+  url: https://www.youtube.com/channel/UCvInZx9h3jC2JzsIzoOebWg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: shirogane_noel
+  display_name: Shirogane Noel
+  platform: youtube
+  url: https://www.youtube.com/channel/UCdyqAaZDKHXg4Ahi7VENThQ
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: shishiro_botan
+  display_name: Shishiro Botan
+  platform: youtube
+  url: https://www.youtube.com/channel/UCUKD-uaobj9jiqB-VXt71mA
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: sorashina_sopia
+  display_name: Sorashina Sopia
+  platform: youtube
+  url: https://www.youtube.com/@SorashinaSopia
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: suzuna_tsuzuri
+  display_name: Suzuna Tsuzuri
+  platform: youtube
+  url: https://www.youtube.com/@SuzunaTsuzuri
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: takanashi_kiara
+  display_name: Takanashi Kiara
+  platform: youtube
+  url: https://www.youtube.com/channel/UCHsx4Hqa-1ORjQTh9TYDhww
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: takane_lui
+  display_name: Takane Lui
+  platform: youtube
+  url: https://www.youtube.com/channel/UCs9_O1tRPMQTHQ-N_L6FU2g
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: todoroki_hajime
+  display_name: Todoroki Hajime
+  platform: youtube
+  url: https://www.youtube.com/@TodorokiHajime
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: tokino_sora
+  display_name: Tokino Sora
+  platform: youtube
+  url: https://www.youtube.com/channel/UCp6993wxpyDPHUpavwDFqgg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: tokoyami_towa
+  display_name: Tokoyami Towa
+  platform: youtube
+  url: https://www.youtube.com/channel/UC1uv2Oq6kNxgATlCiez59hw
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: tsunomaki_watame
+  display_name: Tsunomaki Watame
+  platform: youtube
+  url: https://www.youtube.com/channel/UCqm3BQLlJfvkTsX_hvm0UmA
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: usada_pekora
+  display_name: Usada Pekora
+  platform: youtube
+  url: https://www.youtube.com/channel/UC1DCedRgGHBdm81E1llLhOQ
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: vestia_zeta
+  display_name: Vestia Zeta
+  platform: youtube
+  url: https://www.youtube.com/channel/UCTvHWSfBZgtxE4sILOaurIQ
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: yukihana_lamy
+  display_name: Yukihana Lamy
+  platform: youtube
+  url: https://www.youtube.com/channel/UCFKOVgVbGmX65RxO3EtH3iw
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: yuzuki_choco
+  display_name: Yuzuki Choco
+  platform: youtube
+  url: https://www.youtube.com/channel/UC1suqwovbL1kzsoaZgFZLKg
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://hololivepro.com/en/terms/
+    terms: 'COVER Corp. Clip Guidelines (no permission request needed if followed):
+      fan/hobby activity only (no business/corporate entity); description must START
+      with source stream URL + source title; upload only AFTER the source stream ends
+      and the VOD is public; no members-only/paid/concert content; platform partner-program
+      monetization allowed; never register clips in Content ID; excluded songs list;
+      clips must add creative input (as-is reuploads not covered); no content damaging
+      talents; optional clip-channel registration.'
+    checked_on: '2026-11-21'
+    kind: official_guidelines
+    required_caption: []
+- name: ibai
+  display_name: Ibai
+  platform: twitch
+  url: https://twitch.tv/ibai
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: tolerated
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    source_url: https://www.twitch.tv/ibai/clips
+    terms: 'TOLERATED, not granted: native Twitch clips open and fan clip channels
+      widespread, but no explicit permission found. HIGHER strike risk. Caveats: no
+      copyrighted music, no official sports/Riot/event broadcast feeds, no full VOD
+      reuploads; credit the streamer. Skip Kings League / La Velada official feeds.'
+    checked_on: '2026-11-21'
+    kind: tolerated_fan_clips
+    required_caption:
+    - Ibai
+- name: caedrel
+  display_name: Caedrel
+  platform: twitch
+  url: https://twitch.tv/caedrel
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: tolerated
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    source_url: https://www.twitch.tv/caedrel/clips
+    terms: 'TOLERATED, not granted: native Twitch clips open and fan clip channels
+      widespread, but no explicit permission found. HIGHER strike risk. Caveats: no
+      copyrighted music, no official sports/Riot/event broadcast feeds, no full VOD
+      reuploads; credit the streamer. Co-streams Riot esports (LEC/LCK/Worlds): never
+      clip the official broadcast feed.'
+    checked_on: '2026-11-21'
+    kind: tolerated_fan_clips
+    required_caption:
+    - Caedrel
+- name: caseoh_
+  display_name: CaseOh
+  platform: twitch
+  url: https://twitch.tv/caseoh_
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: tolerated
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    source_url: https://www.twitch.tv/caseoh_/clips
+    terms: 'TOLERATED, not granted: native Twitch clips open and fan clip channels
+      widespread, but no explicit permission found. HIGHER strike risk. Caveats: no
+      copyrighted music, no official sports/Riot/event broadcast feeds, no full VOD
+      reuploads; credit the streamer.'
+    checked_on: '2026-11-21'
+    kind: tolerated_fan_clips
+    required_caption:
+    - CaseOh
+- name: ninja
+  display_name: Ninja
+  platform: twitch
+  url: https://twitch.tv/ninja
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: tolerated
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    source_url: https://www.twitch.tv/ninja/clips
+    terms: 'TOLERATED, not granted: native Twitch clips open and fan clip channels
+      widespread, but no explicit permission found. HIGHER strike risk. Caveats: no
+      copyrighted music, no official sports/Riot/event broadcast feeds, no full VOD
+      reuploads; credit the streamer.'
+    checked_on: '2026-11-21'
+    kind: tolerated_fan_clips
+    required_caption:
+    - Ninja
+- name: auronplay
+  display_name: Auronplay
+  platform: twitch
+  url: https://twitch.tv/auronplay
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: tolerated
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    source_url: https://www.twitch.tv/auronplay/clips
+    terms: 'TOLERATED, not granted: native Twitch clips open and fan clip channels
+      widespread, but no explicit permission found. HIGHER strike risk. Caveats: no
+      copyrighted music, no official sports/Riot/event broadcast feeds, no full VOD
+      reuploads; credit the streamer.'
+    checked_on: '2026-11-21'
+    kind: tolerated_fan_clips
+    required_caption:
+    - Auronplay
+- name: rubius
+  display_name: Rubius
+  platform: twitch
+  url: https://twitch.tv/rubius
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: tolerated
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    source_url: https://www.twitch.tv/rubius/clips
+    terms: 'TOLERATED, not granted: native Twitch clips open and fan clip channels
+      widespread, but no explicit permission found. HIGHER strike risk. Caveats: no
+      copyrighted music, no official sports/Riot/event broadcast feeds, no full VOD
+      reuploads; credit the streamer.'
+    checked_on: '2026-11-21'
+    kind: tolerated_fan_clips
+    required_caption:
+    - Rubius
+- name: kreekcraft
+  display_name: KreekCraft
+  platform: twitch
+  url: https://twitch.tv/kreekcraft
+  enabled: false
+  game: '#GTA6'
+  permission:
+    status: unconfirmed
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    source_url: https://www.clyper.io/clipping-programs/kreekcraft
+    terms: '"KreekCraft GTA 6 Clipping" by ClipLaunch (verified org on Content Rewards;
+      not stated to be run by KreekCraft): GTA 6 livestream moments only; every clip
+      must include KreekCraft''s stream overlay and drive viewers back to his livestream;
+      TikTok/Reels/Shorts; ad disclosure.'
+    checked_on: '2026-11-21'
+    kind: agency_campaign
+    required_caption:
+    - KreekCraft
+    - twitch.tv/kreekcraft
+- name: diegoloveless
+  display_name: DiegoLoveless
+  platform: twitch
+  url: https://twitch.tv/diegoloveless
+  enabled: false
+  game: '#GTA6'
+  permission:
+    status: unconfirmed
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    source_url: https://www.clyper.io/clipping-programs/diegoloveless
+    terms: '"DiegoLoveless GTA 6 Clipping" by ClipLaunch: all clips MUST feature Diego
+      playing GTA 6 and include a clear CTA to his Twitch; TikTok/Reels/Shorts; ad
+      disclosure.'
+    checked_on: '2026-11-21'
+    kind: agency_campaign
+    required_caption:
+    - twitch.tv/diegoloveless
+- name: realparkerr
+  display_name: Parkerr
+  platform: twitch
+  url: https://twitch.tv/realparkerr
+  enabled: false
+  game: '#GTA6'
+  permission:
+    status: unconfirmed
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    source_url: https://www.clyper.io/clipping-programs/parkerr
+    terms: '"GTA VI | PARKERRYT STREAM" by ClipHaus: funniest moments from Parkerr''s
+      live streams; TikTok/Reels/Shorts; ad disclosure.'
+    checked_on: '2026-11-21'
+    kind: agency_campaign
+    required_caption:
+    - Parkerr

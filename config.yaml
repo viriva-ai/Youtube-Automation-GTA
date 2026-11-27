@@ -1,0 +1,34 @@
+# HypeCuts cheap pre-filter settings. No tokens, no upload credentials.
+allow_tolerated: true
+blocked_channels:
+  - lysium
+channels_file: channels.yaml
+streamers_csv: streamers.csv
+deepsearch:
+  hours: 24
+  clip_playlist_end: 24
+  media_top: 8
+  min_duration: 10
+  max_duration: 60
+  min_views: 3
+  boost_keywords: [jason, mandy]
+  boost_weight: 0.6
+  gta_game_names:
+    - Grand Theft Auto VI
+    - Grand Theft Auto 6
+    - GTA 6
+    - GTA VI
+    - GTA6
+filters:
+  music_ratio_reject: 0.35
+  dark_ratio_reject: 0.60
+  cutscene_ratio_reject: 0.60
+  menu_ratio_reject: 0.75
+  silent_rms: 0.008
+  silent_window_ratio: 0.90
+  nsfw_exposed_reject: 0.50
+  nsfw_score: 0.45
+  nsfw_fps: 0.5
+models:
+  yamnet: models/yamnet/yamnet.onnx
+state_file: state/seen_slugs.json
