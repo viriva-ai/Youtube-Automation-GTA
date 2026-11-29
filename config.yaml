@@ -7,7 +7,7 @@ streamers_csv: streamers.csv
 deepsearch:
   hours: 24
   clip_playlist_end: 24
-  media_top: 8
+  media_top: 20
   min_duration: 10
   max_duration: 60
   min_views: 3

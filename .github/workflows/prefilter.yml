@@ -2,7 +2,7 @@ name: prefilter
 
 on:
   schedule:
-    - cron: "0 */2 * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
     inputs:
       hours:
@@ -13,6 +13,10 @@ on:
         description: "Skip webhook and do not update seen slugs"
         required: false
         default: "false"
+
+concurrency:
+  group: prefilter
+  cancel-in-progress: false
 
 jobs:
   prefilter:
