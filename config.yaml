@@ -21,7 +21,7 @@ deepsearch:
     - GTA6
 filters:
   music_ratio_reject: 0.35
-  dark_ratio_reject: 0.60
+  dark_ratio_reject: 0.85
   cutscene_ratio_reject: 0.60
   menu_ratio_reject: 0.75
   silent_rms: 0.008
