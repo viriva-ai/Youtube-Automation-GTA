@@ -2,13 +2,17 @@ name: prefilter
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/20 * * * *"
   workflow_dispatch:
     inputs:
       hours:
         description: "Lookback hours"
         required: false
-        default: "24"
+        default: "48"
+      loop_minutes:
+        description: "How long to keep looping (minutes)"
+        required: false
+        default: "330"
       dry_run:
         description: "Skip webhook and do not update seen slugs"
         required: false
@@ -21,7 +25,7 @@ concurrency:
 jobs:
   prefilter:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 355
     permissions:
       contents: write
     steps:
@@ -48,52 +52,44 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r requirements.txt
 
-      - name: Run pre-filter
+      - name: Run pre-filter loop (repeats for ~5.5h, every ~8 min)
         id: run
         env:
           HYPECUTS_WEBHOOK_URL: ${{ secrets.HYPECUTS_WEBHOOK_URL }}
           HYPECUTS_WEBHOOK_SECRET: ${{ secrets.HYPECUTS_WEBHOOK_SECRET }}
         run: |
-          set -euo pipefail
-          HOURS="${{ github.event.inputs.hours || '24' }}"
+          set -uo pipefail
+          HOURS="${{ github.event.inputs.hours || '48' }}"
           DRY="${{ github.event.inputs.dry_run || 'false' }}"
+          LOOP_MIN="${{ github.event.inputs.loop_minutes || '330' }}"
           EXTRA=()
-          if [ "$DRY" = "true" ]; then
-            EXTRA+=(--dry-run --no-webhook)
-          fi
-          python -m prefilter run --hours "$HOURS" --out survivors.json --work-dir work "${EXTRA[@]+"${EXTRA[@]}"}"
-          # never leave media on the runner workspace
-          rm -rf work
-          find . -type f \( -name '*.mp4' -o -name '*.mkv' -o -name '*.webm' -o -name '*.part' \) -delete
-          python - <<'PY'
-          import json, os
-          p = "survivors.json"
-          n = 0
-          if os.path.exists(p):
-              n = len((json.load(open(p)).get("clips") or []))
-          print(f"survivors={n}")
-          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-              f.write(f"survivors={n}\n")
-          PY
-
-      - name: Commit seen-slug state
-        if: always() && (github.event.inputs.dry_run || 'false') != 'true'
-        run: |
+          if [ "$DRY" = "true" ]; then EXTRA+=(--dry-run --no-webhook); LOOP_MIN=0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/seen_slugs.json
-          if git diff --cached --quiet; then
-            echo "No seen-slug changes"
-          else
-            git commit -m "chore: update seen clip slugs"
-            git pull --rebase --autostash origin main || true
-            git push
-          fi
+          END=$(( $(date +%s) + LOOP_MIN*60 ))
+          i=0
+          while :; do
+            i=$((i+1)); echo "::group::pass $i $(date -u +%H:%MZ)"
+            python -m prefilter run --hours "$HOURS" --out survivors.json --work-dir work "${EXTRA[@]+"${EXTRA[@]}"}" || echo "pass $i failed (continuing)"
+            rm -rf work
+            find . -type f \( -name '*.mp4' -o -name '*.mkv' -o -name '*.webm' -o -name '*.part' \) -delete
+            [ -f survivors.json ] && cp survivors.json "survivors_pass_${i}.json"
+            if [ "$DRY" != "true" ]; then
+              git add state/seen_slugs.json
+              if ! git diff --cached --quiet; then
+                git commit -qm "chore: update seen clip slugs" && { git pull -q --rebase --autostash origin main || true; git push -q || echo "push failed"; }
+              fi
+            fi
+            echo "::endgroup::"
+            [ $(( $(date +%s) + 600 )) -lt "$END" ] || break
+            sleep 480
+          done
+          echo "passes=$i" >> "$GITHUB_OUTPUT"
 
       - name: Upload survivors artifact
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: survivors
-          path: survivors.json
+          path: survivors_pass_*.json
           if-no-files-found: ignore

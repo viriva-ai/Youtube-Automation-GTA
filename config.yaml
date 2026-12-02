@@ -5,9 +5,9 @@ blocked_channels:
 channels_file: channels.yaml
 streamers_csv: streamers.csv
 deepsearch:
-  hours: 24
-  clip_playlist_end: 24
-  media_top: 20
+  hours: 48
+  clip_playlist_end: 50
+  media_top: 30
   min_duration: 10
   max_duration: 60
   min_views: 3
