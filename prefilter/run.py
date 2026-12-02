@@ -193,6 +193,17 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
         save_seen(state_path, seen | newly_seen)
         notes["new_seen"] = len(newly_seen)
 
+    # dedupe by URL, twitch.tv only, then keep only the best few so the judging side stays cheap
+    _seen_urls, _uniq = set(), []
+    for c in sorted(survivors, key=lambda x: float(x.get("score") or 0), reverse=True):
+        u = (c.get("url") or "").split("?")[0].rstrip("/").lower()
+        if not u or "twitch.tv/" not in u or u in _seen_urls:
+            continue
+        _seen_urls.add(u)
+        _uniq.append(c)
+    _cap = int((cfg.get("deepsearch") or {}).get("max_survivors") or 4)
+    notes["survivors_before_cap"] = len(_uniq)
+    survivors = _uniq[:_cap]
     payload = {"clips": [payload_clip(c) for c in survivors if D.clip_slug(c) or c.get("url")]}
     if out_path:
         Path(out_path).write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
