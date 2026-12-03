@@ -8,7 +8,7 @@ deepsearch:
   hours: 48
   clip_playlist_end: 50
   media_top: 30
-  max_survivors: 4   # best few per pass go to the AI judge
+  max_survivors: 6   # best few per pass go to the AI judge
   min_duration: 10
   max_duration: 60
   min_views: 3
@@ -23,8 +23,8 @@ deepsearch:
 filters:
   music_ratio_reject: 0.35
   dark_ratio_reject: 0.85
-  cutscene_ratio_reject: 0.60
-  menu_ratio_reject: 0.75
+  cutscene_ratio_reject: 0.90
+  menu_ratio_reject: 0.85
   silent_rms: 0.008
   silent_window_ratio: 0.90
   nsfw_exposed_reject: 0.50
