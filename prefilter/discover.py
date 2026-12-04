@@ -234,6 +234,28 @@ def rank_score(c: dict, s: dict, now: float | None = None) -> float:
     return round(base + float(s.get("boost_weight", 0.6)) * boost_score(c, kws), 4)
 
 
+def clip_vod_info(slug: str) -> dict | None:
+    """VOD id + offset for a Twitch clip (public GQL via yt-dlp's own client). Best-effort -> None on any failure."""
+    import re as _re
+    slug = _re.sub(r"[^A-Za-z0-9_-]", "", slug or "")
+    if not slug:
+        return None
+    try:
+        import yt_dlp
+        from yt_dlp.extractor.twitch import TwitchClipsIE
+        ie = TwitchClipsIE(yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True}))
+        q = 'query{clip(slug:"%s"){durationSeconds videoOffsetSeconds video{id}}}' % slug
+        clip = (((ie._download_base_gql(slug, {"query": q}, "vod offset") or {}).get("data") or {}).get("clip")) or {}
+        vid = (clip.get("video") or {}).get("id")
+        off = clip.get("videoOffsetSeconds")
+        if not vid or off is None:
+            return None
+        return {"vod_id": str(vid), "vod_offset": float(off)}
+    except Exception as e:
+        log.info("no VOD info for %s: %s", slug, str(e)[:120])
+        return None
+
+
 def fetch_twitch_clips_ytdlp(ch: dict, hours: float, playlist_end: int) -> list[dict]:
     login = twitch_login(ch)
     if not login:

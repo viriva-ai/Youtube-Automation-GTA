@@ -31,7 +31,12 @@ def settings(cfg: dict) -> dict:
     return s
 
 
-def payload_clip(c: dict) -> dict:
+def payload_clip(c: dict, vod_lookup=None) -> dict:
+    """Survivor entry for the webhook. vod_id/vod_offset (when known) let the editor pull pre-roll context."""
+    vod_id, vod_offset = c.get("vod_id"), c.get("vod_offset")
+    if (vod_id is None or vod_offset is None) and vod_lookup is not None and "twitch.tv/" in (c.get("url") or ""):
+        info = vod_lookup(D.clip_slug(c) or "") or {}
+        vod_id, vod_offset = info.get("vod_id"), info.get("vod_offset")
     return {
         "slug": D.clip_slug(c),
         "channel": c.get("channel") or "",
@@ -41,6 +46,8 @@ def payload_clip(c: dict) -> dict:
         "game": c.get("game") or "",
         "score": c.get("rank_score") if c.get("rank_score") is not None else c.get("hype_score"),
         "flags": list(c.get("flags") or []),
+        "vod_id": vod_id or None,
+        "vod_offset": vod_offset,
     }
 
 
@@ -204,7 +211,7 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
     _cap = int((cfg.get("deepsearch") or {}).get("max_survivors") or 4)
     notes["survivors_before_cap"] = len(_uniq)
     survivors = _uniq[:_cap]
-    payload = {"clips": [payload_clip(c) for c in survivors if D.clip_slug(c) or c.get("url")]}
+    payload = {"clips": [payload_clip(c, vod_lookup=D.clip_vod_info) for c in survivors if D.clip_slug(c) or c.get("url")]}
     if out_path:
         Path(out_path).write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
