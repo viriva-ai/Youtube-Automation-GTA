@@ -14,7 +14,7 @@ deepsearch:
   hours: 48
   clip_playlist_end: 50
   media_top: 30
-  max_survivors: 6   # best few per pass go to the AI judge
+  max_survivors: 3   # best few per pass go to the AI judge (cut from 6 on 4 Dec to save usage)
   min_duration: 10
   max_duration: 60
   min_views: 3
@@ -27,7 +27,7 @@ deepsearch:
     - GTA VI
     - GTA6
 filters:
-  music_ratio_reject: 0.35
+  music_ratio_reject: 0.25
   dark_ratio_reject: 0.85
   cutscene_ratio_reject: 0.90
   menu_ratio_reject: 0.85
