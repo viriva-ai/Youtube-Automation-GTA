@@ -1,0 +1,555 @@
+{
+  "version": 1,
+  "generated_at_utc": "2026-12-05T05:55:31Z",
+  "generated_at_ist": "2026-12-05 11:25 IST",
+  "sources": {
+    "search_rows": 122,
+    "own_channel_ok": true,
+    "youtube_api": {
+      "used": false,
+      "note": "YT_API_KEY not set"
+    },
+    "our_posts_known": 12
+  },
+  "channel": {
+    "handle": "@HypeCuts-j4v",
+    "channel_id": "UCxyOp8a98AXE8jC_5HeCiOQ",
+    "subscribers": null,
+    "subscribers_source": null,
+    "shorts_public": 23,
+    "total_shorts_views": 4489,
+    "shorts_views_last_90d": 3805,
+    "median_views_per_short": 22.0,
+    "mean_views_per_short": 195.2,
+    "days_active": 10,
+    "first_upload": "2026-11-26",
+    "recent_shorts": [
+      {
+        "id": "aQOadcXwb_I",
+        "title": "Rubius found out the GTA 6 fire truck hose can shove cars… 💀",
+        "views": 573,
+        "upload_date": "20261204"
+      },
+      {
+        "id": "nx8jJgeDRVc",
+        "title": "Speed was roasting his GTA 6 cellmates… then the guard called for him 💀",
+        "views": 1200,
+        "upload_date": "20261204"
+      },
+      {
+        "id": "6feuT82dAtg",
+        "title": "Speed found caged tigers in GTA 6… 😳",
+        "views": 740,
+        "upload_date": "20261204"
+      },
+      {
+        "id": "q6HvvGISdGA",
+        "title": "Speed thought this guy was robbing him in GTA 6… so he threw hands 💀",
+        "views": 1000,
+        "upload_date": "20261203"
+      },
+      {
+        "id": "PdKdNf72Qto",
+        "title": "Cops told Rubius to stop… so he took off in a seaplane in GTA 6 💀",
+        "views": 149,
+        "upload_date": "20261203"
+      },
+      {
+        "id": "aXU8pq6OPoM",
+        "title": "Rubius apologised to the delivery guy… then took his scooter in GTA 6 💀",
+        "views": 40,
+        "upload_date": "20261201"
+      },
+      {
+        "id": "MJMBmgt65xg",
+        "title": "Rubius got ambushed by a gator mid-swim in GTA 6… 💀",
+        "views": 6,
+        "upload_date": "20261130"
+      },
+      {
+        "id": "IBVlvZKuYiY",
+        "title": "IShowSpeed walked right up to a gator in GTA 6… 💀",
+        "views": 69,
+        "upload_date": "20261129"
+      },
+      {
+        "id": "32Osd-wkSSM",
+        "title": "CaseOh's motorbike ride across the bridge in GTA 6 ended like this 💀",
+        "views": 8,
+        "upload_date": "20261126"
+      },
+      {
+        "id": "rbULszvvFw4",
+        "title": "CaseOh said 'keep it pristine' then flipped the buggy in GTA 6… 💀",
+        "views": 5,
+        "upload_date": "20261126"
+      },
+      {
+        "id": "wIF2d8ZDL-w",
+        "title": "Rubius tried to outrun security on a motorbike in GTA 6… 💀",
+        "views": 5,
+        "upload_date": "20261126"
+      },
+      {
+        "id": "ZBPt4GcHC3M",
+        "title": "Rubius stopped in traffic to grab cash in GTA 6… 💀",
+        "views": 10,
+        "upload_date": "20261126"
+      }
+    ],
+    "ypp": {
+      "tiers": [
+        {
+          "tier": "expanded (fan funding)",
+          "unlocks": "memberships, Super Chat/Thanks, Shopping (no ad revenue yet)",
+          "subs_target": 500,
+          "subs_now": null,
+          "subs_pct": 0.0,
+          "subs_missing": 500,
+          "shorts_views_target_90d": 3000000,
+          "shorts_views_now_90d": 3805,
+          "views_pct": 0.127,
+          "views_per_day_needed": 33333,
+          "views_per_day_now": 380.5,
+          "rate_multiple_needed": 87.6,
+          "avg_views_per_short_needed": 27778,
+          "public_uploads_90d_needed": 3
+        },
+        {
+          "tier": "full (ad revenue share)",
+          "unlocks": "Shorts feed ads revenue share, watch-page ads, Premium",
+          "subs_target": 1000,
+          "subs_now": null,
+          "subs_pct": 0.0,
+          "subs_missing": 1000,
+          "shorts_views_target_90d": 10000000,
+          "shorts_views_now_90d": 3805,
+          "views_pct": 0.038,
+          "views_per_day_needed": 111111,
+          "views_per_day_now": 380.5,
+          "rate_multiple_needed": 292.0,
+          "avg_views_per_short_needed": 92593,
+          "public_uploads_90d_needed": 0
+        }
+      ],
+      "notes": [
+        "Counts only engaged public Shorts views (loops and private/unlisted/ad views excluded), so public view counts overstate it a little.",
+        "YouTube announced updated YPP terms from 1 Feb 2027; third-party coverage reports new ad-revenue applicants then need about 20M Shorts views in 90 days. Re-check YouTube Help before applying."
+      ],
+      "shorts_per_day_now": 1.2
+    }
+  },
+  "ours": {
+    "n_shorts": 23,
+    "median_views": 22.0,
+    "mean_views": 195.2,
+    "best": [
+      {
+        "id": "nx8jJgeDRVc",
+        "title": "Speed was roasting his GTA 6 cellmates… then the guard called for him 💀",
+        "views": 1200,
+        "streamer": "ishowspeed"
+      },
+      {
+        "id": "q6HvvGISdGA",
+        "title": "Speed thought this guy was robbing him in GTA 6… so he threw hands 💀",
+        "views": 1000,
+        "streamer": "ishowspeed"
+      },
+      {
+        "id": "6feuT82dAtg",
+        "title": "Speed found caged tigers in GTA 6… 😳",
+        "views": 740,
+        "streamer": "ishowspeed"
+      }
+    ],
+    "by_streamer": {
+      "rubius": {
+        "n": 6,
+        "median_views": 25.0,
+        "mean_views": 130.5
+      },
+      "ishowspeed": {
+        "n": 4,
+        "median_views": 870.0,
+        "mean_views": 752.2
+      },
+      "caseoh": {
+        "n": 2,
+        "median_views": 6.5,
+        "mean_views": 6.5
+      },
+      "jasontheween": {
+        "n": 2,
+        "median_views": 27.0,
+        "mean_views": 27.0
+      },
+      "clix": {
+        "n": 1,
+        "median_views": 4.0,
+        "mean_views": 4.0
+      },
+      "lacy": {
+        "n": 1,
+        "median_views": 224.0,
+        "mean_views": 224.0
+      },
+      "unknown": {
+        "n": 7,
+        "median_views": 14.0,
+        "mean_views": 57.4
+      }
+    },
+    "by_title_style": {
+      "action_then_twist": {
+        "n": 12,
+        "median_views": 54.5,
+        "mean_views": 316.8
+      },
+      "found_discovered": {
+        "n": 2,
+        "median_views": 656.5,
+        "mean_views": 656.5
+      },
+      "emoji": {
+        "n": 16,
+        "median_views": 42.0,
+        "mean_views": 255.4
+      },
+      "first_time": {
+        "n": 2,
+        "median_views": 13.0,
+        "mean_views": 13.0
+      },
+      "all_caps_shout": {
+        "n": 4,
+        "median_views": 13.0,
+        "mean_views": 14.8
+      },
+      "question": {
+        "n": 4,
+        "median_views": 16.5,
+        "mean_views": 50.5
+      },
+      "plain": {
+        "n": 1,
+        "median_views": 174.0,
+        "mean_views": 174.0
+      }
+    },
+    "by_length": {},
+    "by_hour_ist": {
+      "22h IST": {
+        "n": 2,
+        "median_views": 289.0,
+        "mean_views": 289.0
+      },
+      "11h IST": {
+        "n": 1,
+        "median_views": 1200.0,
+        "mean_views": 1200.0
+      },
+      "06h IST": {
+        "n": 3,
+        "median_views": 40.0,
+        "mean_views": 262.0
+      },
+      "03h IST": {
+        "n": 1,
+        "median_views": 1000.0,
+        "mean_views": 1000.0
+      },
+      "18h IST": {
+        "n": 1,
+        "median_views": 149.0,
+        "mean_views": 149.0
+      },
+      "00h IST": {
+        "n": 1,
+        "median_views": 69.0,
+        "mean_views": 69.0
+      },
+      "01h IST": {
+        "n": 1,
+        "median_views": 8.0,
+        "mean_views": 8.0
+      },
+      "23h IST": {
+        "n": 1,
+        "median_views": 5.0,
+        "mean_views": 5.0
+      },
+      "21h IST": {
+        "n": 1,
+        "median_views": 10.0,
+        "mean_views": 10.0
+      }
+    },
+    "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
+  },
+  "trends": {
+    "sample_shorts": 40,
+    "sample_fresh_7d": 36,
+    "history_hour_sample": 14,
+    "top_recent_shorts": [
+      {
+        "id": "JqEs28eA45U",
+        "title": "ACTIVATE THIS in GTA 6 if you LIKE COLLECTING everything",
+        "channel": "Cortes do Davy Jones [OFICIAL]",
+        "views": 7477,
+        "duration_s": 64,
+        "age_hours": 19.0
+      },
+      {
+        "id": "sio8NOeBpWM",
+        "title": "GTA 6 | Just a shower? | Watch out for the setup | from",
+        "channel": "Yosy de Galicia",
+        "views": 7973,
+        "duration_s": 31,
+        "age_hours": 24.0
+      },
+      {
+        "id": "kNXaqr_Ui6c",
+        "title": "I FOUND A NEW EASIER FIRST PERSON GLITCH | GTA 6 | GTA VI",
+        "channel": "Bestassio",
+        "views": 31028,
+        "duration_s": 32,
+        "age_hours": 96.0
+      },
+      {
+        "id": "y_vdcETBdVA",
+        "title": "GTA 6 PLATINUM just got EASY AFTER THIS",
+        "channel": "Cortes do Davy Jones [OFICIAL]",
+        "views": 2450,
+        "duration_s": 70,
+        "age_hours": 8.0
+      },
+      {
+        "id": "rFbhlvX3_6Q",
+        "title": "GTA 6 is the GREATEST GAME OF ALL TIME and DAVY explains",
+        "channel": "Cortes do Davy Jones [OFICIAL]",
+        "views": 1609,
+        "duration_s": 65,
+        "age_hours": 14.0
+      },
+      {
+        "id": "-ulnUJ3i6AM",
+        "title": "THIS GTA 6 NPC IS UNBEARABLE!",
+        "channel": "LegacyOfKaiser",
+        "views": 1832,
+        "duration_s": 70,
+        "age_hours": 24.0
+      },
+      {
+        "id": "HmFW1F0QpDY",
+        "title": "GTA 6 – She Slapped Me… So I Threw Her Into the Water! 💀",
+        "channel": "CurioFlash Lab | GTA VI",
+        "views": 878,
+        "duration_s": 15,
+        "age_hours": 14.0
+      },
+      {
+        "id": "-2JSg8cWNXg",
+        "title": "I FOUND an EASTER EGG in a NEST on top of GTA 6",
+        "channel": "Cortes do Davy Jones [OFICIAL]",
+        "views": 873,
+        "duration_s": 76,
+        "age_hours": 17.0
+      }
+    ],
+    "trending_this_week": [
+      {
+        "keyword": "found",
+        "score": 4.23,
+        "videos": 2
+      },
+      {
+        "keyword": "glitch",
+        "score": 3.42,
+        "videos": 3
+      },
+      {
+        "keyword": "first",
+        "score": 3.23,
+        "videos": 2
+      },
+      {
+        "keyword": "jason",
+        "score": 1.49,
+        "videos": 2
+      },
+      {
+        "keyword": "reaction",
+        "score": 0.29,
+        "videos": 4
+      }
+    ],
+    "title_patterns_observed": {
+      "sample": 40,
+      "styles": [
+        {
+          "style": "first_time",
+          "share_top": 0.21,
+          "share_all": 0.12,
+          "lift": 1.71,
+          "example": "GTA 6 | Just a shower? | Watch out for the setup | from"
+        },
+        {
+          "style": "how_to",
+          "share_top": 0.14,
+          "share_all": 0.1,
+          "lift": 1.43,
+          "example": "I FOUND A NEW EASIER FIRST PERSON GLITCH | GTA 6 | GTA VI"
+        },
+        {
+          "style": "all_caps_shout",
+          "share_top": 0.5,
+          "share_all": 0.35,
+          "lift": 1.43,
+          "example": "LAST GOODBYE TO GTA 5 GAMEPLAY VIDEOS | TIME FOR GTA 6 || TECHNO GAMERZ || UJJWAL GAMER"
+        },
+        {
+          "style": "question",
+          "share_top": 0.07,
+          "share_all": 0.12,
+          "lift": 0.57,
+          "example": "GTA 6 | Just a shower? | Watch out for the setup | from"
+        },
+        {
+          "style": "emoji",
+          "share_top": 0.07,
+          "share_all": 0.4,
+          "lift": 0.18,
+          "example": "GTA 6 – She Slapped Me… So I Threw Her Into the Water! 💀"
+        },
+        {
+          "style": "reaction",
+          "share_top": 0.0,
+          "share_all": 0.12,
+          "lift": 0.0,
+          "example": null
+        }
+      ],
+      "stats": {
+        "top_median_hook_chars": 55.5,
+        "top_median_hashtags": 0.0,
+        "top_emoji_share": 0.07,
+        "top_n": 14
+      }
+    },
+    "hour_score_ist": {
+      "00": 0.682,
+      "01": 0.712,
+      "02": 0.782,
+      "03": 0.696,
+      "04": 0.41,
+      "05": 0.28,
+      "06": 0.28,
+      "07": 0.28,
+      "08": 0.284,
+      "09": 0.284,
+      "10": 0.361,
+      "11": 0.352,
+      "12": 0.352,
+      "13": 0.275,
+      "14": 0.284,
+      "15": 0.342,
+      "16": 0.342,
+      "17": 0.587,
+      "18": 0.516,
+      "19": 0.516,
+      "20": 0.525,
+      "21": 0.659,
+      "22": 0.705,
+      "23": 0.607
+    }
+  },
+  "recommendations": {
+    "best_post_hours_ist": [
+      {
+        "start_hour": 1,
+        "end_hour": 3,
+        "score": 0.747,
+        "label": "01:00-03:00 IST"
+      },
+      {
+        "start_hour": 21,
+        "end_hour": 23,
+        "score": 0.682,
+        "label": "21:00-23:00 IST"
+      },
+      {
+        "start_hour": 23,
+        "end_hour": 1,
+        "score": 0.644,
+        "label": "23:00-01:00 IST"
+      }
+    ],
+    "best_post_hours_meta": {
+      "weights": {
+        "market": 0.14,
+        "ours": 0.14,
+        "prior": 0.72
+      },
+      "market_sample": 14,
+      "ours_sample": 12,
+      "confidence": "low"
+    },
+    "trending_keywords": [
+      "found",
+      "glitch",
+      "first",
+      "jason",
+      "reaction"
+    ],
+    "recommended_hashtags": [
+      "#GTA6",
+      "#Shorts",
+      "#GTAVI",
+      "#Gaming"
+    ],
+    "title_patterns": [
+      {
+        "name": "first_time_moment",
+        "template": "<Streamer>'s first <thing> in GTA 6",
+        "example": "CaseOh's first motorbike ride in GTA 6",
+        "market_lift": 1.71,
+        "rule": "only when it truly is a first for the streamer in this stream"
+      },
+      {
+        "name": "streamer_action_twist",
+        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
+        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
+        "market_lift": null,
+        "rule": "front-load the streamer name, hook <= 55 chars"
+      },
+      {
+        "name": "streamer_found_discovery",
+        "template": "<Streamer> found <thing> in GTA 6… <reaction>",
+        "example": "Rubius found the GTA 6 fire truck hose can shove cars",
+        "market_lift": null,
+        "rule": "only when the clip really shows the discovery"
+      },
+      {
+        "name": "streamer_reacts",
+        "template": "<Streamer> reacts to <what> in GTA 6",
+        "example": "xQc reacts to GTA 6's jail intro",
+        "market_lift": 1.0,
+        "rule": "only when the clip is mostly the reaction"
+      }
+    ],
+    "title_hook_max_chars": 55,
+    "target_length_s": {
+      "min_s": 30,
+      "max_s": 60,
+      "median_top_s": 65.0,
+      "source": "market top performers"
+    },
+    "guardrails": [
+      "Title must truthfully describe what happens in the clip; no leak/ending/spoiler bait, no sexual wording.",
+      "Use a trending keyword or tag only when it is true for the clip.",
+      "4-8 hashtags total, no engagement-bait tags (#fyp, #viral), never exceed pacing caps.",
+      "GTA-only, permitted streamers only, existing credit lines unchanged."
+    ]
+  }
+}
