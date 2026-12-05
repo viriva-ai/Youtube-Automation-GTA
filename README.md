@@ -56,3 +56,14 @@ python -m prefilter run --hours 24 --channels rubius caseoh_ --media-top 3 --no-
 - Store or upload YouTube / Instagram credentials
 - Commit or artifact video files
 - Post a clip, write captions, or make a keep/drop quality judgment beyond the cheap screens above
+
+## Growth analytics (`growth.yml`)
+
+Twice a day (07:10 and 19:10 IST) a separate workflow reads **public** YouTube data only and writes `state/growth_params.json`:
+@HypeCuts-j4v subscribers and Shorts views vs the Shorts YPP tiers (500 subs + 3M views / 90 days, 1,000 subs + 10M), what GTA 6
+Shorts are trending (title styles, keywords, hashtags, length), the best posting hours in IST, and how our own posts perform.
+`state/growth_history.json` keeps 30 days of observations so the hour-of-day estimate sharpens over time, and `state/our_posts.json`
+is the public list of our uploads (`python -m hypeclips growth-export --push` on the box refreshes it).
+The HypeCuts box reads the JSON as suggestions only; every guardrail (truthful titles, no leak/ending bait, credits, pacing caps)
+stays enforced there. Optional repo secret `YT_API_KEY` (YouTube Data API key) gives exact subscriber counts and publish times;
+without it the job degrades gracefully. No OAuth tokens or other secrets are used here.
