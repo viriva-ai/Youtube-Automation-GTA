@@ -1,0 +1,52 @@
+name: growth
+
+# Twice a day: public YouTube data only -> state/growth_params.json (read by the HypeCuts box).
+# Optional repo secret YT_API_KEY (YouTube Data API key) gives exact subscriber count and exact publish times;
+# the job works without it. No OAuth tokens or other secrets are ever used or written here.
+on:
+  schedule:
+    - cron: "40 1,13 * * *"     # 07:10 and 19:10 IST
+  workflow_dispatch:
+
+concurrency:
+  group: growth
+  cancel-in-progress: false
+
+jobs:
+  growth:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install (light, no ML deps)
+        run: pip install "yt-dlp>=2024.8.0" "requests>=2.31" "pytest>=8.0"
+
+      - name: Unit tests
+        run: python -m pytest -q tests/test_growth.py
+
+      - name: Collect and analyse
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: python -m growth run
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/growth_params.json state/growth_history.json
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -qm "chore: update growth params"
+          for i in 1 2 3; do
+            git pull -q --rebase --autostash origin "${GITHUB_REF_NAME:-main}" && git push -q && exit 0
+            sleep 5
+          done
+          echo "push failed"; exit 1
