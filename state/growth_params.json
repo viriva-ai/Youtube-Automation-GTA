@@ -1,48 +1,15 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-05T05:57:58Z",
-  "generated_at_ist": "2026-12-05 11:27 IST",
+  "generated_at_utc": "2026-12-05T05:59:11Z",
+  "generated_at_ist": "2026-12-05 11:29 IST",
   "sources": {
     "search_rows": 133,
     "own_channel_ok": true,
-    "own_fallbacks": [
-      "upload_date:aQOadcXwb_I",
-      "duration_s:aQOadcXwb_I",
-      "upload_date:nx8jJgeDRVc",
-      "duration_s:nx8jJgeDRVc",
-      "upload_date:6feuT82dAtg",
-      "duration_s:6feuT82dAtg",
-      "upload_date:q6HvvGISdGA",
-      "duration_s:q6HvvGISdGA",
-      "upload_date:PdKdNf72Qto",
-      "duration_s:PdKdNf72Qto",
-      "upload_date:MJMBmgt65xg",
-      "duration_s:MJMBmgt65xg",
-      "upload_date:IBVlvZKuYiY",
-      "duration_s:IBVlvZKuYiY",
-      "upload_date:32Osd-wkSSM",
-      "duration_s:32Osd-wkSSM",
-      "upload_date:rbULszvvFw4",
-      "duration_s:rbULszvvFw4",
-      "upload_date:wIF2d8ZDL-w",
-      "duration_s:wIF2d8ZDL-w",
-      "upload_date:ZBPt4GcHC3M",
-      "duration_s:ZBPt4GcHC3M",
-      "upload_date:2ZBe6NkGaDs",
-      "duration_s:2ZBe6NkGaDs",
-      "upload_date:I9wqx4sOsWM",
-      "duration_s:I9wqx4sOsWM",
-      "upload_date:YOZKUkXVpmI",
-      "duration_s:YOZKUkXVpmI",
-      "upload_date:Xp4qyom6Wd8",
-      "duration_s:Xp4qyom6Wd8",
-      "upload_date:A-yCcOG7cy4",
-      "duration_s:A-yCcOG7cy4",
-      "upload_date:znLCITiSS6Y",
-      "duration_s:znLCITiSS6Y",
-      "upload_date:6A6MJIbBo84",
-      "duration_s:6A6MJIbBo84"
-    ],
+    "own_fallbacks": {
+      "duration_s": 18,
+      "upload_date": 18,
+      "upload_date_first_seen": 5
+    },
     "youtube_api": {
       "used": false,
       "note": "YT_API_KEY not set"
@@ -55,17 +22,17 @@
     "subscribers": 4,
     "subscribers_source": "yt-dlp public page",
     "shorts_public": 23,
-    "total_shorts_views": 4488,
-    "shorts_views_last_90d": 4237,
+    "total_shorts_views": 4491,
+    "shorts_views_last_90d": 4491,
     "median_views_per_short": 22.0,
-    "mean_views_per_short": 195.1,
+    "mean_views_per_short": 195.3,
     "days_active": 15,
     "first_upload": "2026-11-21",
     "recent_shorts": [
       {
         "id": "aQOadcXwb_I",
         "title": "Rubius found out the GTA 6 fire truck hose can shove cars… 💀",
-        "views": 573,
+        "views": 575,
         "upload_date": "20261204"
       },
       {
@@ -89,14 +56,14 @@
       {
         "id": "PdKdNf72Qto",
         "title": "Cops told Rubius to stop… so he took off in a seaplane in GTA 6 💀",
-        "views": 148,
+        "views": 149,
         "upload_date": "20261203"
       },
       {
         "id": "aXU8pq6OPoM",
         "title": "Rubius apologised to the delivery guy… then took his scooter in GTA 6 💀",
         "views": 40,
-        "upload_date": "20261201"
+        "upload_date": "20261205"
       },
       {
         "id": "MJMBmgt65xg",
@@ -145,12 +112,12 @@
           "subs_pct": 0.8,
           "subs_missing": 496,
           "shorts_views_target_90d": 3000000,
-          "shorts_views_now_90d": 4237,
-          "views_pct": 0.141,
+          "shorts_views_now_90d": 4491,
+          "views_pct": 0.15,
           "views_per_day_needed": 33333,
-          "views_per_day_now": 282.5,
-          "rate_multiple_needed": 118.0,
-          "avg_views_per_short_needed": 33333,
+          "views_per_day_now": 299.4,
+          "rate_multiple_needed": 111.3,
+          "avg_views_per_short_needed": 25926,
           "public_uploads_90d_needed": 3
         },
         {
@@ -161,12 +128,12 @@
           "subs_pct": 0.4,
           "subs_missing": 996,
           "shorts_views_target_90d": 10000000,
-          "shorts_views_now_90d": 4237,
-          "views_pct": 0.042,
+          "shorts_views_now_90d": 4491,
+          "views_pct": 0.045,
           "views_per_day_needed": 111111,
-          "views_per_day_now": 282.5,
-          "rate_multiple_needed": 393.4,
-          "avg_views_per_short_needed": 111111,
+          "views_per_day_now": 299.4,
+          "rate_multiple_needed": 371.1,
+          "avg_views_per_short_needed": 86420,
           "public_uploads_90d_needed": 0
         }
       ],
@@ -174,13 +141,13 @@
         "Counts only engaged public Shorts views (loops and private/unlisted/ad views excluded), so public view counts overstate it a little.",
         "YouTube announced updated YPP terms from 1 Feb 2027; third-party coverage reports new ad-revenue applicants then need about 20M Shorts views in 90 days. Re-check YouTube Help before applying."
       ],
-      "shorts_per_day_now": 1.0
+      "shorts_per_day_now": 1.29
     }
   },
   "ours": {
     "n_shorts": 23,
     "median_views": 22.0,
-    "mean_views": 195.1,
+    "mean_views": 195.3,
     "best": [
       {
         "id": "nx8jJgeDRVc",
@@ -205,7 +172,7 @@
       "rubius": {
         "n": 6,
         "median_views": 25.0,
-        "mean_views": 130.3
+        "mean_views": 130.8
       },
       "ishowspeed": {
         "n": 4,
@@ -242,17 +209,17 @@
       "action_then_twist": {
         "n": 12,
         "median_views": 54.5,
-        "mean_views": 316.7
+        "mean_views": 316.9
       },
       "found_discovered": {
         "n": 2,
-        "median_views": 656.5,
-        "mean_views": 656.5
+        "median_views": 657.5,
+        "mean_views": 657.5
       },
       "emoji": {
         "n": 16,
         "median_views": 42.0,
-        "mean_views": 255.4
+        "mean_views": 255.6
       },
       "first_time": {
         "n": 2,
@@ -279,19 +246,19 @@
       "21-30s": {
         "n": 7,
         "median_views": 159.0,
-        "mean_views": 424.0
+        "mean_views": 424.3
       },
       "<=20s": {
         "n": 11,
         "median_views": 10.0,
-        "mean_views": 111.7
+        "mean_views": 111.8
       }
     },
     "by_hour_ist": {
       "22h IST": {
         "n": 2,
-        "median_views": 289.0,
-        "mean_views": 289.0
+        "median_views": 290.0,
+        "mean_views": 290.0
       },
       "11h IST": {
         "n": 1,
@@ -310,8 +277,8 @@
       },
       "18h IST": {
         "n": 1,
-        "median_views": 148.0,
-        "mean_views": 148.0
+        "median_views": 149.0,
+        "mean_views": 149.0
       },
       "00h IST": {
         "n": 1,
@@ -337,15 +304,15 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 45,
-    "sample_fresh_7d": 41,
-    "history_hour_sample": 15,
+    "sample_shorts": 48,
+    "sample_fresh_7d": 44,
+    "history_hour_sample": 16,
     "top_recent_shorts": [
       {
         "id": "_0uzAOHIH3c",
         "title": "GTA 6 - Loose Juice (TV Commercial)",
         "channel": "Nassi",
-        "views": 59755,
+        "views": 59785,
         "duration_s": 31,
         "age_hours": 144.0
       },
@@ -356,14 +323,6 @@
         "views": 7481,
         "duration_s": 64,
         "age_hours": 19.0
-      },
-      {
-        "id": "fewbOETJJOw",
-        "title": "Trying To FIGHT People In GTA 6 Be Like",
-        "channel": "Nkunim",
-        "views": 52832,
-        "duration_s": 88,
-        "age_hours": 144.0
       },
       {
         "id": "sio8NOeBpWM",
@@ -377,7 +336,7 @@
         "id": "kNXaqr_Ui6c",
         "title": "I FOUND A NEW EASIER FIRST PERSON GLITCH | GTA 6 | GTA VI",
         "channel": "Bestassio",
-        "views": 31028,
+        "views": 31098,
         "duration_s": 32,
         "age_hours": 96.0
       },
@@ -390,10 +349,18 @@
         "age_hours": 8.0
       },
       {
+        "id": "21wohYOFZTY",
+        "title": "IS IT WORTH RUSHING? Have you been playing GTA 6 WRONG this WHOLE TIME?",
+        "channel": "Cortes do Davy Jones [OFICIAL]",
+        "views": 1048,
+        "duration_s": 77,
+        "age_hours": 5.0
+      },
+      {
         "id": "rFbhlvX3_6Q",
         "title": "GTA 6 is the GREATEST GAME OF ALL TIME and DAVY explains",
         "channel": "Cortes do Davy Jones [OFICIAL]",
-        "views": 1619,
+        "views": 1644,
         "duration_s": 65,
         "age_hours": 14.0
       },
@@ -401,12 +368,17 @@
         "id": "-ulnUJ3i6AM",
         "title": "THIS GTA 6 NPC IS UNBEARABLE!",
         "channel": "LegacyOfKaiser",
-        "views": 1832,
+        "views": 1871,
         "duration_s": 70,
         "age_hours": 24.0
       }
     ],
     "trending_this_week": [
+      {
+        "keyword": "found",
+        "score": 4.24,
+        "videos": 2
+      },
       {
         "keyword": "glitch",
         "score": 3.42,
@@ -414,17 +386,12 @@
       },
       {
         "keyword": "first",
-        "score": 3.18,
-        "videos": 2
-      },
-      {
-        "keyword": "fight",
-        "score": 3.14,
+        "score": 3.22,
         "videos": 2
       },
       {
         "keyword": "npc",
-        "score": 2.09,
+        "score": 2.1,
         "videos": 2
       },
       {
@@ -433,142 +400,154 @@
         "videos": 2
       },
       {
-        "keyword": "truck",
+        "keyword": "insane",
         "score": 0.59,
-        "videos": 2
+        "videos": 3
       },
       {
         "keyword": "reaction",
         "score": 0.29,
         "videos": 4
+      },
+      {
+        "keyword": "moment",
+        "score": 0.16,
+        "videos": 3
+      },
+      {
+        "keyword": "lucia",
+        "score": 0.07,
+        "videos": 2
       }
     ],
     "title_patterns_observed": {
-      "sample": 45,
+      "sample": 48,
       "styles": [
         {
           "style": "first_time",
-          "share_top": 0.19,
-          "share_all": 0.11,
+          "share_top": 0.18,
+          "share_all": 0.1,
           "lift": 1.69,
           "example": "GTA 6 | Just a shower? | Watch out for the setup | from"
         },
         {
           "style": "all_caps_shout",
-          "share_top": 0.44,
-          "share_all": 0.29,
+          "share_top": 0.47,
+          "share_all": 0.31,
           "lift": 1.51,
           "example": "LAST GOODBYE TO GTA 5 GAMEPLAY VIDEOS | TIME FOR GTA 6 || TECHNO GAMERZ || UJJWAL GAMER"
         },
         {
           "style": "how_to",
           "share_top": 0.12,
-          "share_all": 0.09,
+          "share_all": 0.08,
           "lift": 1.41,
           "example": "I FOUND A NEW EASIER FIRST PERSON GLITCH | GTA 6 | GTA VI"
         },
         {
-          "style": "question",
-          "share_top": 0.12,
-          "share_all": 0.11,
-          "lift": 1.12,
-          "example": "GTA 6 | Just a shower? | Watch out for the setup | from"
-        },
-        {
           "style": "action_then_twist",
           "share_top": 0.06,
-          "share_all": 0.07,
+          "share_all": 0.06,
           "lift": 0.94,
           "example": "GTA 6 – She Slapped Me… So I Threw Her Into the Water! 💀"
         },
         {
-          "style": "emoji",
+          "style": "question",
           "share_top": 0.12,
-          "share_all": 0.42,
-          "lift": 0.3,
+          "share_all": 0.12,
+          "lift": 0.94,
+          "example": "GTA 6 | Just a shower? | Watch out for the setup | from"
+        },
+        {
+          "style": "emoji",
+          "share_top": 0.06,
+          "share_all": 0.38,
+          "lift": 0.16,
           "example": "GTA 6 – She Slapped Me… So I Threw Her Into the Water! 💀"
         },
         {
           "style": "reaction",
           "share_top": 0.0,
-          "share_all": 0.11,
+          "share_all": 0.1,
           "lift": 0.0,
           "example": null
         }
       ],
       "stats": {
-        "top_median_hook_chars": 55.5,
+        "top_median_hook_chars": 56.0,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.12,
-        "top_n": 16
+        "top_emoji_share": 0.06,
+        "top_n": 17
       }
     },
     "hour_score_ist": {
-      "00": 0.672,
-      "01": 0.702,
-      "02": 0.782,
-      "03": 0.697,
-      "04": 0.415,
-      "05": 0.278,
-      "06": 0.278,
-      "07": 0.278,
-      "08": 0.244,
-      "09": 0.244,
-      "10": 0.321,
-      "11": 0.351,
-      "12": 0.351,
-      "13": 0.275,
-      "14": 0.282,
-      "15": 0.347,
-      "16": 0.347,
-      "17": 0.592,
-      "18": 0.516,
-      "19": 0.516,
-      "20": 0.526,
-      "21": 0.657,
-      "22": 0.701,
-      "23": 0.599
+      "00": 0.67,
+      "01": 0.7,
+      "02": 0.785,
+      "03": 0.702,
+      "04": 0.424,
+      "05": 0.342,
+      "06": 0.342,
+      "07": 0.342,
+      "08": 0.249,
+      "09": 0.249,
+      "10": 0.326,
+      "11": 0.358,
+      "12": 0.358,
+      "13": 0.281,
+      "14": 0.292,
+      "15": 0.357,
+      "16": 0.357,
+      "17": 0.597,
+      "18": 0.517,
+      "19": 0.517,
+      "20": 0.523,
+      "21": 0.65,
+      "22": 0.693,
+      "23": 0.591
     }
   },
   "recommendations": {
     "best_post_hours_ist": [
       {
-        "start_hour": 1,
-        "end_hour": 3,
-        "score": 0.742,
-        "label": "01:00-03:00 IST"
+        "start_hour": 2,
+        "end_hour": 4,
+        "score": 0.744,
+        "label": "02:00-04:00 IST"
+      },
+      {
+        "start_hour": 0,
+        "end_hour": 2,
+        "score": 0.685,
+        "label": "00:00-02:00 IST"
       },
       {
         "start_hour": 21,
         "end_hour": 23,
-        "score": 0.679,
+        "score": 0.672,
         "label": "21:00-23:00 IST"
-      },
-      {
-        "start_hour": 23,
-        "end_hour": 1,
-        "score": 0.636,
-        "label": "23:00-01:00 IST"
       }
     ],
     "best_post_hours_meta": {
       "weights": {
-        "market": 0.15,
+        "market": 0.16,
         "ours": 0.14,
-        "prior": 0.71
+        "prior": 0.7
       },
-      "market_sample": 15,
+      "market_sample": 16,
       "ours_sample": 12,
       "confidence": "low"
     },
     "trending_keywords": [
+      "found",
       "glitch",
       "first",
-      "fight",
       "npc",
       "jason",
-      "truck",
-      "reaction"
+      "insane",
+      "reaction",
+      "moment",
+      "lucia"
     ],
     "recommended_hashtags": [
       "#GTA6",
@@ -603,14 +582,14 @@
         "template": "<Streamer> <what they did>… <what happened next> <emoji>",
         "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
         "market_lift": 0.94,
-        "rule": "front-load the streamer name, hook <= 55 chars"
+        "rule": "front-load the streamer name, hook <= 56 chars"
       }
     ],
-    "title_hook_max_chars": 55,
+    "title_hook_max_chars": 56,
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 64.5,
+      "median_top_s": 65.0,
       "source": "market top performers"
     },
     "guardrails": [
