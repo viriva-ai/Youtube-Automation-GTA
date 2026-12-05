@@ -1,14 +1,15 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-05T05:59:11Z",
-  "generated_at_ist": "2026-12-05 11:29 IST",
+  "generated_at_utc": "2026-12-05T06:01:06Z",
+  "generated_at_ist": "2026-12-05 11:31 IST",
   "sources": {
-    "search_rows": 133,
+    "search_rows": 105,
     "own_channel_ok": true,
     "own_fallbacks": {
       "duration_s": 18,
       "upload_date": 18,
-      "upload_date_first_seen": 5
+      "upload_date_first_seen": 4,
+      "upload_date_from_log": 1
     },
     "youtube_api": {
       "used": false,
@@ -63,7 +64,7 @@
         "id": "aXU8pq6OPoM",
         "title": "Rubius apologised to the delivery guy… then took his scooter in GTA 6 💀",
         "views": 40,
-        "upload_date": "20261205"
+        "upload_date": "20261201"
       },
       {
         "id": "MJMBmgt65xg",
@@ -304,26 +305,10 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 48,
-    "sample_fresh_7d": 44,
-    "history_hour_sample": 16,
+    "sample_shorts": 32,
+    "sample_fresh_7d": 28,
+    "history_hour_sample": 18,
     "top_recent_shorts": [
-      {
-        "id": "_0uzAOHIH3c",
-        "title": "GTA 6 - Loose Juice (TV Commercial)",
-        "channel": "Nassi",
-        "views": 59785,
-        "duration_s": 31,
-        "age_hours": 144.0
-      },
-      {
-        "id": "JqEs28eA45U",
-        "title": "ACTIVATE THIS in GTA 6 if you LIKE COLLECTING everything",
-        "channel": "Cortes do Davy Jones [OFICIAL]",
-        "views": 7481,
-        "duration_s": 64,
-        "age_hours": 19.0
-      },
       {
         "id": "sio8NOeBpWM",
         "title": "GTA 6 | Just a shower? | Watch out for the setup | from",
@@ -333,178 +318,175 @@
         "age_hours": 24.0
       },
       {
-        "id": "kNXaqr_Ui6c",
-        "title": "I FOUND A NEW EASIER FIRST PERSON GLITCH | GTA 6 | GTA VI",
-        "channel": "Bestassio",
-        "views": 31098,
-        "duration_s": 32,
-        "age_hours": 96.0
-      },
-      {
-        "id": "y_vdcETBdVA",
-        "title": "GTA 6 PLATINUM just got EASY AFTER THIS",
-        "channel": "Cortes do Davy Jones [OFICIAL]",
-        "views": 2450,
-        "duration_s": 70,
-        "age_hours": 8.0
-      },
-      {
-        "id": "21wohYOFZTY",
-        "title": "IS IT WORTH RUSHING? Have you been playing GTA 6 WRONG this WHOLE TIME?",
-        "channel": "Cortes do Davy Jones [OFICIAL]",
-        "views": 1048,
-        "duration_s": 77,
-        "age_hours": 5.0
-      },
-      {
-        "id": "rFbhlvX3_6Q",
-        "title": "GTA 6 is the GREATEST GAME OF ALL TIME and DAVY explains",
-        "channel": "Cortes do Davy Jones [OFICIAL]",
-        "views": 1644,
-        "duration_s": 65,
+        "id": "HmFW1F0QpDY",
+        "title": "GTA 6 – She Slapped Me… So I Threw Her Into the Water! 💀",
+        "channel": "CurioFlash Lab | GTA VI",
+        "views": 869,
+        "duration_s": 15,
         "age_hours": 14.0
       },
       {
-        "id": "-ulnUJ3i6AM",
-        "title": "THIS GTA 6 NPC IS UNBEARABLE!",
-        "channel": "LegacyOfKaiser",
-        "views": 1871,
+        "id": "r1Juva_edyw",
+        "title": "Calli finally has her perfect tattoo in GTA 6【Calli /Hololive】",
+        "channel": "Lelouch",
+        "views": 1082,
+        "duration_s": 56,
+        "age_hours": 120.0
+      },
+      {
+        "id": "cr-3WzEIcvA",
+        "title": "🔥 ¿SABÍAS ESTO de RED DEAD REDEMPTION 2? 😱 [ ]",
+        "channel": "Arkay Gaming Tv ",
+        "views": 93,
         "duration_s": 70,
+        "age_hours": 17.0
+      },
+      {
+        "id": "JAvRe5XksZQ",
+        "title": "Just Another Peaceful Day in GTA 6!",
+        "channel": "Gabbar 005",
+        "views": 114,
+        "duration_s": 30,
+        "age_hours": 23.0
+      },
+      {
+        "id": "Gg6hGkfRy1I",
+        "title": "GTA 6 in FiveM Already?! 😱🔥 | GTA VI Inspired MLO",
+        "channel": "Royal Customs",
+        "views": 611,
+        "duration_s": 35,
+        "age_hours": 144.0
+      },
+      {
+        "id": "aHd7y_p84Zc",
+        "title": "VAP247 | Lucia & Jason Vice City Helicopter Chase! 🚁💥 | TAMIL Rap",
+        "channel": "Vip Ai Viral",
+        "views": 74,
+        "duration_s": 38,
         "age_hours": 24.0
+      },
+      {
+        "id": "yZ9dk-7aiRQ",
+        "title": "GTA 6 INSANE SPEED GLITCH – I Went THROUGH an Armored Truck! 😱",
+        "channel": "MTBBULLET ",
+        "views": 40,
+        "duration_s": 18,
+        "age_hours": 14.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "found",
-        "score": 4.24,
+        "keyword": "jason",
+        "score": 1.18,
         "videos": 2
       },
       {
-        "keyword": "glitch",
-        "score": 3.42,
+        "keyword": "lucia",
+        "score": 1.01,
         "videos": 3
       },
       {
-        "keyword": "first",
-        "score": 3.22,
+        "keyword": "city",
+        "score": 0.96,
         "videos": 2
       },
       {
-        "keyword": "npc",
-        "score": 2.1,
-        "videos": 2
-      },
-      {
-        "keyword": "jason",
-        "score": 1.49,
+        "keyword": "vice",
+        "score": 0.96,
         "videos": 2
       },
       {
         "keyword": "insane",
-        "score": 0.59,
-        "videos": 3
+        "score": 0.94,
+        "videos": 2
+      },
+      {
+        "keyword": "glitch",
+        "score": 0.91,
+        "videos": 2
+      },
+      {
+        "keyword": "another",
+        "score": 0.77,
+        "videos": 2
       },
       {
         "keyword": "reaction",
         "score": 0.29,
         "videos": 4
-      },
-      {
-        "keyword": "moment",
-        "score": 0.16,
-        "videos": 3
-      },
-      {
-        "keyword": "lucia",
-        "score": 0.07,
-        "videos": 2
       }
     ],
     "title_patterns_observed": {
-      "sample": 48,
+      "sample": 32,
       "styles": [
         {
-          "style": "first_time",
-          "share_top": 0.18,
-          "share_all": 0.1,
-          "lift": 1.69,
+          "style": "question",
+          "share_top": 0.25,
+          "share_all": 0.12,
+          "lift": 2.0,
           "example": "GTA 6 | Just a shower? | Watch out for the setup | from"
-        },
-        {
-          "style": "all_caps_shout",
-          "share_top": 0.47,
-          "share_all": 0.31,
-          "lift": 1.51,
-          "example": "LAST GOODBYE TO GTA 5 GAMEPLAY VIDEOS | TIME FOR GTA 6 || TECHNO GAMERZ || UJJWAL GAMER"
         },
         {
           "style": "how_to",
-          "share_top": 0.12,
-          "share_all": 0.08,
-          "lift": 1.41,
-          "example": "I FOUND A NEW EASIER FIRST PERSON GLITCH | GTA 6 | GTA VI"
+          "share_top": 0.17,
+          "share_all": 0.09,
+          "lift": 1.78,
+          "example": "GTA 6 INSANE SPEED GLITCH – I Went THROUGH an Armored Truck! 😱"
         },
         {
-          "style": "action_then_twist",
-          "share_top": 0.06,
-          "share_all": 0.06,
-          "lift": 0.94,
-          "example": "GTA 6 – She Slapped Me… So I Threw Her Into the Water! 💀"
-        },
-        {
-          "style": "question",
-          "share_top": 0.12,
-          "share_all": 0.12,
-          "lift": 0.94,
-          "example": "GTA 6 | Just a shower? | Watch out for the setup | from"
+          "style": "all_caps_shout",
+          "share_top": 0.25,
+          "share_all": 0.31,
+          "lift": 0.8,
+          "example": "LAST GOODBYE TO GTA 5 GAMEPLAY VIDEOS | TIME FOR GTA 6 || TECHNO GAMERZ || UJJWAL GAMER"
         },
         {
           "style": "emoji",
-          "share_top": 0.06,
-          "share_all": 0.38,
-          "lift": 0.16,
+          "share_top": 0.42,
+          "share_all": 0.59,
+          "lift": 0.7,
           "example": "GTA 6 – She Slapped Me… So I Threw Her Into the Water! 💀"
         },
         {
           "style": "reaction",
           "share_top": 0.0,
-          "share_all": 0.1,
+          "share_all": 0.16,
           "lift": 0.0,
           "example": null
         }
       ],
       "stats": {
-        "top_median_hook_chars": 56.0,
+        "top_median_hook_chars": 55.5,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.06,
-        "top_n": 17
+        "top_emoji_share": 0.42,
+        "top_n": 12
       }
     },
     "hour_score_ist": {
-      "00": 0.67,
-      "01": 0.7,
-      "02": 0.785,
-      "03": 0.702,
-      "04": 0.424,
-      "05": 0.342,
-      "06": 0.342,
-      "07": 0.342,
-      "08": 0.249,
-      "09": 0.249,
-      "10": 0.326,
-      "11": 0.358,
-      "12": 0.358,
-      "13": 0.281,
-      "14": 0.292,
-      "15": 0.357,
-      "16": 0.357,
-      "17": 0.597,
+      "00": 0.626,
+      "01": 0.656,
+      "02": 0.733,
+      "03": 0.705,
+      "04": 0.435,
+      "05": 0.352,
+      "06": 0.352,
+      "07": 0.352,
+      "08": 0.245,
+      "09": 0.245,
+      "10": 0.322,
+      "11": 0.359,
+      "12": 0.359,
+      "13": 0.261,
+      "14": 0.262,
+      "15": 0.33,
+      "16": 0.369,
+      "17": 0.607,
       "18": 0.517,
       "19": 0.517,
-      "20": 0.523,
-      "21": 0.65,
-      "22": 0.693,
-      "23": 0.591
+      "20": 0.525,
+      "21": 0.644,
+      "22": 0.686,
+      "23": 0.575
     }
   },
   "recommendations": {
@@ -512,42 +494,41 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.744,
+        "score": 0.719,
         "label": "02:00-04:00 IST"
-      },
-      {
-        "start_hour": 0,
-        "end_hour": 2,
-        "score": 0.685,
-        "label": "00:00-02:00 IST"
       },
       {
         "start_hour": 21,
         "end_hour": 23,
-        "score": 0.672,
+        "score": 0.665,
         "label": "21:00-23:00 IST"
+      },
+      {
+        "start_hour": 0,
+        "end_hour": 2,
+        "score": 0.641,
+        "label": "00:00-02:00 IST"
       }
     ],
     "best_post_hours_meta": {
       "weights": {
-        "market": 0.16,
+        "market": 0.18,
         "ours": 0.14,
-        "prior": 0.7
+        "prior": 0.68
       },
-      "market_sample": 16,
+      "market_sample": 18,
       "ours_sample": 12,
       "confidence": "low"
     },
     "trending_keywords": [
-      "found",
-      "glitch",
-      "first",
-      "npc",
       "jason",
+      "lucia",
+      "city",
+      "vice",
       "insane",
-      "reaction",
-      "moment",
-      "lucia"
+      "glitch",
+      "another",
+      "reaction"
     ],
     "recommended_hashtags": [
       "#GTA6",
@@ -557,11 +538,11 @@
     ],
     "title_patterns": [
       {
-        "name": "first_time_moment",
-        "template": "<Streamer>'s first <thing> in GTA 6",
-        "example": "CaseOh's first motorbike ride in GTA 6",
-        "market_lift": 1.69,
-        "rule": "only when it truly is a first for the streamer in this stream"
+        "name": "streamer_action_twist",
+        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
+        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
+        "market_lift": null,
+        "rule": "front-load the streamer name, hook <= 55 chars"
       },
       {
         "name": "streamer_found_discovery",
@@ -578,18 +559,18 @@
         "rule": "only when the clip is mostly the reaction"
       },
       {
-        "name": "streamer_action_twist",
-        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
-        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": 0.94,
-        "rule": "front-load the streamer name, hook <= 56 chars"
+        "name": "first_time_moment",
+        "template": "<Streamer>'s first <thing> in GTA 6",
+        "example": "CaseOh's first motorbike ride in GTA 6",
+        "market_lift": null,
+        "rule": "only when it truly is a first for the streamer in this stream"
       }
     ],
-    "title_hook_max_chars": 56,
+    "title_hook_max_chars": 55,
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 65.0,
+      "median_top_s": 43.5,
       "source": "market top performers"
     },
     "guardrails": [
