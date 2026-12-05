@@ -53,7 +53,7 @@ def merge_history(history: dict, market: list[dict], now: datetime) -> list[dict
     return out
 
 
-def apply_own_cache(history: dict, raw: dict, now: datetime) -> list[str]:
+def apply_own_cache(history: dict, raw: dict, now: datetime, posts: list[dict] | None = None) -> list[str]:
     """yt-dlp is sometimes blocked on GitHub runners. Remember per-video upload date/duration and the last subscriber
     count so a partial failure does not make the numbers jump (flagged in `sources`)."""
     own = history.setdefault("own", {"videos": {}, "subscribers": None})
@@ -67,7 +67,11 @@ def apply_own_cache(history: dict, raw: dict, now: datetime) -> list[str]:
                 used.append(f"{k}:{v['id']}")
             elif v.get(k) is not None:
                 c[k] = v[k]
+    posted = {p.get("youtube_id"): A.parse_iso(p.get("uploaded_at")) for p in posts or []}
     for v in raw.get("videos", []):
+        if v.get("upload_date") is None and posted.get(v["id"]):
+            v["upload_date"] = posted[v["id"]].strftime("%Y%m%d")      # our own upload log is exact
+            used.append(f"upload_date_from_log:{v['id']}")
         if v.get("upload_date") is None:                   # last resort: the day we first saw it (never later than the upload)
             v["upload_date"] = own["videos"][v["id"]]["first_seen"]
             used.append(f"upload_date_first_seen:{v['id']}")
@@ -131,13 +135,13 @@ def run(out: Path, history_path: Path, posts_path: Path, now: datetime | None = 
     raw = C.own_channel() if own is None else own
     sources["own_channel_ok"] = bool(raw.get("videos"))
     history = load_json(history_path, {"videos": {}})
-    fb = apply_own_cache(history, raw, now)
+    posts = load_json(posts_path, {"posts": []}).get("posts", [])
+    fb = apply_own_cache(history, raw, now, posts)
     sources["own_fallbacks"] = {k: sum(1 for x in fb if x.split(":")[0] == k) for k in sorted({x.split(":")[0] for x in fb})}
     key = C.env_key()
     sources["youtube_api"] = C.api_enrich(raw, market, key) if key else {"used": False, "note": "YT_API_KEY not set"}
 
     hist_videos = merge_history(history, market, now)
-    posts = load_json(posts_path, {"posts": []}).get("posts", [])
     sources["our_posts_known"] = len(posts)
 
     channel, rows = channel_block(raw, now, posts)

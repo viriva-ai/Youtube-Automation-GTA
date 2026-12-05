@@ -207,3 +207,10 @@ def test_own_cache_uses_first_seen_date_for_brand_new_videos():
     raw = {"subscribers": 4, "videos": [{"id": "n", "upload_date": None, "duration_s": None, "views": 1}]}
     used = CLI.apply_own_cache(hist, raw, NOW)
     assert raw["videos"][0]["upload_date"] == "20261205" and "upload_date_first_seen:n" in used
+
+
+def test_own_cache_prefers_upload_log_over_first_seen():
+    hist = {"videos": {}}
+    raw = {"subscribers": 4, "videos": [{"id": "n", "upload_date": None, "duration_s": None, "views": 1}]}
+    used = CLI.apply_own_cache(hist, raw, NOW, [{"youtube_id": "n", "uploaded_at": "2026-12-01T10:00:00Z"}])
+    assert raw["videos"][0]["upload_date"] == "20261201" and "upload_date_from_log:n" in used
