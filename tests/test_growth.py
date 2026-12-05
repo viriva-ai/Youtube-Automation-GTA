@@ -190,3 +190,13 @@ def test_run_refuses_to_overwrite_with_nothing(tmp_path):
     with pytest.raises(SystemExit):
         CLI.run(out, tmp_path / "h.json", tmp_path / "p.json", now=NOW, market=[], own={"videos": []})
     assert out.read_text() == "{}"
+
+
+def test_own_cache_fills_gaps_when_ytdlp_is_blocked():
+    hist = {"videos": {}}
+    ok = {"subscribers": 4, "videos": [{"id": "a", "upload_date": "20261201", "duration_s": 20, "views": 5}]}
+    assert CLI.apply_own_cache(hist, ok, NOW) == []
+    blocked = {"subscribers": None, "videos": [{"id": "a", "upload_date": None, "duration_s": None, "views": 7}]}
+    used = CLI.apply_own_cache(hist, blocked, NOW)
+    assert blocked["subscribers"] == 4 and blocked["videos"][0]["upload_date"] == "20261201"
+    assert "subscribers" in used and "upload_date:a" in used and "last known" in blocked["subscribers_source"]

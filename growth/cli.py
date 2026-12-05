@@ -53,6 +53,28 @@ def merge_history(history: dict, market: list[dict], now: datetime) -> list[dict
     return out
 
 
+def apply_own_cache(history: dict, raw: dict, now: datetime) -> list[str]:
+    """yt-dlp is sometimes blocked on GitHub runners. Remember per-video upload date/duration and the last subscriber
+    count so a partial failure does not make the numbers jump (flagged in `sources`)."""
+    own = history.setdefault("own", {"videos": {}, "subscribers": None})
+    used = []
+    for v in raw.get("videos", []):
+        c = own["videos"].setdefault(v["id"], {})
+        for k in ("upload_date", "duration_s"):
+            if v.get(k) is None and c.get(k) is not None:
+                v[k] = c[k]
+                used.append(f"{k}:{v['id']}")
+            elif v.get(k) is not None:
+                c[k] = v[k]
+    if raw.get("subscribers") is None and own.get("subscribers") is not None:
+        raw["subscribers"] = own["subscribers"]["value"]
+        raw["subscribers_source"] = f"last known ({own['subscribers']['seen']})"
+        used.append("subscribers")
+    elif raw.get("subscribers") is not None:
+        own["subscribers"] = {"value": raw["subscribers"], "seen": now.strftime("%Y-%m-%d")}
+    return used
+
+
 def channel_block(raw: dict, now: datetime, posts: list[dict] | None = None) -> tuple[dict, list[dict]]:
     vids = raw.get("videos", [])
     today = now.date()
@@ -103,10 +125,11 @@ def run(out: Path, history_path: Path, posts_path: Path, now: datetime | None = 
             v["hour_precise"] = True
     raw = C.own_channel() if own is None else own
     sources["own_channel_ok"] = bool(raw.get("videos"))
+    history = load_json(history_path, {"videos": {}})
+    sources["own_fallbacks"] = apply_own_cache(history, raw, now)
     key = C.env_key()
     sources["youtube_api"] = C.api_enrich(raw, market, key) if key else {"used": False, "note": "YT_API_KEY not set"}
 
-    history = load_json(history_path, {"videos": {}})
     hist_videos = merge_history(history, market, now)
     posts = load_json(posts_path, {"posts": []}).get("posts", [])
     sources["our_posts_known"] = len(posts)

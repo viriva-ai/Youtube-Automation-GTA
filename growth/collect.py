@@ -75,7 +75,10 @@ def ytdlp_json(url: str, flat: bool = False, timeout: int = 120) -> dict | None:
         cmd.append("--flat-playlist")
     try:
         p = subprocess.run(cmd + [url], capture_output=True, text=True, timeout=timeout)
-        return json.loads(p.stdout) if p.stdout.strip() else None
+        if not p.stdout.strip():
+            log.warning("yt-dlp returned nothing for %s: %s", url, (p.stderr or "").strip()[-160:])
+            return None
+        return json.loads(p.stdout)
     except (subprocess.TimeoutExpired, ValueError, OSError) as e:
         log.warning("yt-dlp failed for %s (%s)", url, type(e).__name__)
         return None
@@ -100,7 +103,19 @@ def own_channel(handle: str = HANDLE, max_videos: int = 60) -> dict:
     if subs:
         out["subscribers"] = max(subs)
         out["subscribers_source"] = "yt-dlp public page"
+    else:
+        n = subscribers_from_page(handle)
+        if n is not None:
+            out["subscribers"], out["subscribers_source"] = n, "public channel page"
+    out["video_fetch_failures"] = sum(1 for v in out["videos"] if v["upload_date"] is None)
     return out
+
+
+def subscribers_from_page(handle: str) -> int | None:
+    """Public channel page text such as '4 subscribers' or '1.2K subscribers'."""
+    html = http_get(f"https://www.youtube.com/@{handle}")
+    m = re.search(r'"label":"([\d.,]+\s*[KMB]?) subscribers?"', html) or re.search(r'([\d.,]+[KMB]?) subscribers?', html)
+    return parse.parse_count(m.group(1)) if m else None
 
 
 def api_get(path: str, key: str, **params) -> dict | None:
