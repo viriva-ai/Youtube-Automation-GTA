@@ -60,12 +60,17 @@ def apply_own_cache(history: dict, raw: dict, now: datetime) -> list[str]:
     used = []
     for v in raw.get("videos", []):
         c = own["videos"].setdefault(v["id"], {})
+        c.setdefault("first_seen", now.strftime("%Y%m%d"))
         for k in ("upload_date", "duration_s"):
             if v.get(k) is None and c.get(k) is not None:
                 v[k] = c[k]
                 used.append(f"{k}:{v['id']}")
             elif v.get(k) is not None:
                 c[k] = v[k]
+    for v in raw.get("videos", []):
+        if v.get("upload_date") is None:                   # last resort: the day we first saw it (never later than the upload)
+            v["upload_date"] = own["videos"][v["id"]]["first_seen"]
+            used.append(f"upload_date_first_seen:{v['id']}")
     if raw.get("subscribers") is None and own.get("subscribers") is not None:
         raw["subscribers"] = own["subscribers"]["value"]
         raw["subscribers_source"] = f"last known ({own['subscribers']['seen']})"
@@ -126,7 +131,8 @@ def run(out: Path, history_path: Path, posts_path: Path, now: datetime | None = 
     raw = C.own_channel() if own is None else own
     sources["own_channel_ok"] = bool(raw.get("videos"))
     history = load_json(history_path, {"videos": {}})
-    sources["own_fallbacks"] = apply_own_cache(history, raw, now)
+    fb = apply_own_cache(history, raw, now)
+    sources["own_fallbacks"] = {k: sum(1 for x in fb if x.split(":")[0] == k) for k in sorted({x.split(":")[0] for x in fb})}
     key = C.env_key()
     sources["youtube_api"] = C.api_enrich(raw, market, key) if key else {"used": False, "note": "YT_API_KEY not set"}
 

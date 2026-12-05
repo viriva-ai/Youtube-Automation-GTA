@@ -200,3 +200,10 @@ def test_own_cache_fills_gaps_when_ytdlp_is_blocked():
     used = CLI.apply_own_cache(hist, blocked, NOW)
     assert blocked["subscribers"] == 4 and blocked["videos"][0]["upload_date"] == "20261201"
     assert "subscribers" in used and "upload_date:a" in used and "last known" in blocked["subscribers_source"]
+
+
+def test_own_cache_uses_first_seen_date_for_brand_new_videos():
+    hist = {"videos": {}}
+    raw = {"subscribers": 4, "videos": [{"id": "n", "upload_date": None, "duration_s": None, "views": 1}]}
+    used = CLI.apply_own_cache(hist, raw, NOW)
+    assert raw["videos"][0]["upload_date"] == "20261205" and "upload_date_first_seen:n" in used
