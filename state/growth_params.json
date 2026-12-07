@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-06T21:28:53Z",
-  "generated_at_ist": "2026-12-07 02:58 IST",
+  "generated_at_utc": "2026-12-07T10:30:21Z",
+  "generated_at_ist": "2026-12-07 16:00 IST",
   "sources": {
-    "search_rows": 123,
+    "search_rows": 132,
     "own_channel_ok": true,
     "own_fallbacks": {
       "duration_s": 18,
@@ -21,19 +21,19 @@
     "handle": "@HypeCuts-j4v",
     "channel_id": "UCxyOp8a98AXE8jC_5HeCiOQ",
     "subscribers": 4,
-    "subscribers_source": "yt-dlp public page",
+    "subscribers_source": "public channel page",
     "shorts_public": 24,
-    "total_shorts_views": 6081,
-    "shorts_views_last_90d": 6081,
+    "total_shorts_views": 6605,
+    "shorts_views_last_90d": 6605,
     "median_views_per_short": 31.5,
-    "mean_views_per_short": 253.4,
-    "days_active": 16,
+    "mean_views_per_short": 275.2,
+    "days_active": 17,
     "first_upload": "2026-11-21",
     "recent_shorts": [
       {
         "id": "V10Q0nsjes4",
         "title": "Auronplay couldn't shower at the GTA 6 gym… so he raged 💀",
-        "views": 775,
+        "views": 1300,
         "upload_date": "20261206"
       },
       {
@@ -51,7 +51,7 @@
       {
         "id": "6feuT82dAtg",
         "title": "Speed found caged tigers in GTA 6… 😳",
-        "views": 949,
+        "views": 948,
         "upload_date": "20261204"
       },
       {
@@ -113,11 +113,11 @@
           "subs_pct": 0.8,
           "subs_missing": 496,
           "shorts_views_target_90d": 3000000,
-          "shorts_views_now_90d": 6081,
-          "views_pct": 0.203,
+          "shorts_views_now_90d": 6605,
+          "views_pct": 0.22,
           "views_per_day_needed": 33333,
-          "views_per_day_now": 380.1,
-          "rate_multiple_needed": 87.7,
+          "views_per_day_now": 388.5,
+          "rate_multiple_needed": 85.8,
           "avg_views_per_short_needed": 27451,
           "public_uploads_90d_needed": 3
         },
@@ -129,11 +129,11 @@
           "subs_pct": 0.4,
           "subs_missing": 996,
           "shorts_views_target_90d": 10000000,
-          "shorts_views_now_90d": 6081,
-          "views_pct": 0.061,
+          "shorts_views_now_90d": 6605,
+          "views_pct": 0.066,
           "views_per_day_needed": 111111,
-          "views_per_day_now": 380.1,
-          "rate_multiple_needed": 292.3,
+          "views_per_day_now": 388.5,
+          "rate_multiple_needed": 286.0,
           "avg_views_per_short_needed": 91503,
           "public_uploads_90d_needed": 0
         }
@@ -148,8 +148,14 @@
   "ours": {
     "n_shorts": 24,
     "median_views": 31.5,
-    "mean_views": 253.4,
+    "mean_views": 275.2,
     "best": [
+      {
+        "id": "V10Q0nsjes4",
+        "title": "Auronplay couldn't shower at the GTA 6 gym… so he raged 💀",
+        "views": 1300,
+        "streamer": "auronplay"
+      },
       {
         "id": "nx8jJgeDRVc",
         "title": "Speed was roasting his GTA 6 cellmates… then the guard called for him 💀",
@@ -161,19 +167,13 @@
         "title": "Speed thought this guy was robbing him in GTA 6… so he threw hands 💀",
         "views": 1200,
         "streamer": "ishowspeed"
-      },
-      {
-        "id": "6feuT82dAtg",
-        "title": "Speed found caged tigers in GTA 6… 😳",
-        "views": 949,
-        "streamer": "ishowspeed"
       }
     ],
     "by_streamer": {
       "auronplay": {
         "n": 1,
-        "median_views": 775.0,
-        "mean_views": 775.0
+        "median_views": 1300.0,
+        "mean_views": 1300.0
       },
       "rubius": {
         "n": 6,
@@ -182,8 +182,8 @@
       },
       "ishowspeed": {
         "n": 4,
-        "median_views": 1074.5,
-        "mean_views": 879.5
+        "median_views": 1074.0,
+        "mean_views": 879.2
       },
       "caseoh": {
         "n": 2,
@@ -215,17 +215,17 @@
       "action_then_twist": {
         "n": 13,
         "median_views": 69.0,
-        "mean_views": 414.5
+        "mean_views": 454.8
       },
       "emoji": {
         "n": 17,
         "median_views": 44.0,
-        "mean_views": 334.1
+        "mean_views": 364.9
       },
       "found_discovered": {
         "n": 2,
-        "median_views": 912.0,
-        "mean_views": 912.0
+        "median_views": 911.5,
+        "mean_views": 911.5
       },
       "first_time": {
         "n": 2,
@@ -257,7 +257,7 @@
       "<=20s": {
         "n": 11,
         "median_views": 10.0,
-        "mean_views": 131.3
+        "mean_views": 131.2
       }
     },
     "by_hour_ist": {
@@ -274,7 +274,7 @@
       "06h IST": {
         "n": 3,
         "median_views": 41.0,
-        "mean_views": 332.0
+        "mean_views": 331.7
       },
       "03h IST": {
         "n": 1,
@@ -310,33 +310,41 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 50,
-    "sample_fresh_7d": 46,
-    "history_hour_sample": 47,
+    "sample_shorts": 60,
+    "sample_fresh_7d": 55,
+    "history_hour_sample": 58,
     "top_recent_shorts": [
+      {
+        "id": "tQOBqkjl9DI",
+        "title": "Jerma985 - certified male moment",
+        "channel": "Jerma985 Shorts",
+        "views": 73613,
+        "duration_s": 57,
+        "age_hours": 144.0
+      },
       {
         "id": "kNXaqr_Ui6c",
         "title": "I FOUND A NEW EASIER FIRST PERSON GLITCH | GTA 6 | GTA VI",
         "channel": "Bestassio",
-        "views": 32967,
+        "views": 33463,
         "duration_s": 32,
         "age_hours": 144.0
-      },
-      {
-        "id": "byKlZTPV_WM",
-        "title": "Yes..Lester Was Right about Niko Bellic Back in 2013",
-        "channel": "Unbra",
-        "views": 1286,
-        "duration_s": 64,
-        "age_hours": 13.0
       },
       {
         "id": "yjiGvmQSd84",
         "title": "MY FAVORITE CAR IN GTA 6 AND ITS SO EASY TO GET!",
         "channel": "Ninjy",
-        "views": 133,
+        "views": 308,
         "duration_s": 66,
-        "age_hours": 5.0
+        "age_hours": 18.0
+      },
+      {
+        "id": "stQDW-02ksU",
+        "title": "🫣MEN WAKE UP!! GTA 6 IS FOR COUPLES!!🫣",
+        "channel": "BraveLionYT",
+        "views": 166,
+        "duration_s": 53,
+        "age_hours": 17.0
       },
       {
         "id": "32IvNjIB7Lk",
@@ -347,32 +355,44 @@
         "age_hours": 120.0
       },
       {
-        "id": "r1Juva_edyw",
-        "title": "Calli finally has her perfect tattoo in GTA 6【Calli /Hololive】",
-        "channel": "Lelouch",
-        "views": 1088,
-        "duration_s": 56,
-        "age_hours": 168.0
-      },
-      {
         "id": "D7o3cD9ncGE",
         "title": "Yhc today precape 😔",
         "channel": "Crazy_muzic",
-        "views": 155,
+        "views": 178,
         "duration_s": 35,
         "age_hours": 24.0
       }
     ],
     "trending_this_week": [
       {
+        "keyword": "moment",
+        "score": 3.11,
+        "videos": 4
+      },
+      {
         "keyword": "jason",
-        "score": 2.31,
-        "videos": 5
+        "score": 2.74,
+        "videos": 6
+      },
+      {
+        "keyword": "first",
+        "score": 2.37,
+        "videos": 2
+      },
+      {
+        "keyword": "lucia",
+        "score": 2.11,
+        "videos": 8
       },
       {
         "keyword": "car",
-        "score": 1.74,
-        "videos": 3
+        "score": 1.59,
+        "videos": 4
+      },
+      {
+        "keyword": "chase",
+        "score": 1.07,
+        "videos": 4
       },
       {
         "keyword": "lucia's",
@@ -380,29 +400,9 @@
         "videos": 2
       },
       {
-        "keyword": "chase",
-        "score": 0.9,
-        "videos": 2
-      },
-      {
-        "keyword": "lucia",
-        "score": 0.88,
-        "videos": 4
-      },
-      {
-        "keyword": "city",
-        "score": 0.81,
+        "keyword": "helicopter",
+        "score": 0.63,
         "videos": 3
-      },
-      {
-        "keyword": "vice",
-        "score": 0.81,
-        "videos": 2
-      },
-      {
-        "keyword": "reaction",
-        "score": 0.49,
-        "videos": 5
       },
       {
         "keyword": "insane",
@@ -410,135 +410,135 @@
         "videos": 2
       },
       {
-        "keyword": "seconds",
-        "score": 0.44,
-        "videos": 2
+        "keyword": "epic",
+        "score": 0.34,
+        "videos": 4
       }
     ],
     "title_patterns_observed": {
-      "sample": 50,
+      "sample": 60,
       "styles": [
         {
           "style": "all_caps_shout",
-          "share_top": 0.22,
-          "share_all": 0.16,
-          "lift": 1.39,
-          "example": "LAST GOODBYE TO GTA 5 GAMEPLAY VIDEOS | TIME FOR GTA 6 || TECHNO GAMERZ || UJJWAL GAMER"
+          "share_top": 0.29,
+          "share_all": 0.17,
+          "lift": 1.71,
+          "example": "iSHOWSPEED x GTA 6 | OFFICIAL TRAILER"
+        },
+        {
+          "style": "question",
+          "share_top": 0.14,
+          "share_all": 0.1,
+          "lift": 1.43,
+          "example": "What happens if you hurry Lucia in GTA 6?"
         },
         {
           "style": "first_time",
-          "share_top": 0.06,
-          "share_all": 0.08,
-          "lift": 0.69,
+          "share_top": 0.05,
+          "share_all": 0.05,
+          "lift": 0.95,
           "example": "I FOUND A NEW EASIER FIRST PERSON GLITCH | GTA 6 | GTA VI"
         },
         {
           "style": "emoji",
-          "share_top": 0.28,
-          "share_all": 0.52,
-          "lift": 0.53,
-          "example": "Yhc today precape 😔"
+          "share_top": 0.38,
+          "share_all": 0.55,
+          "lift": 0.69,
+          "example": "iShowSpeed THROWS A Guy Into A Spinning Boat Blade In GTA 6 💀"
         },
         {
           "style": "reaction",
           "share_top": 0.0,
-          "share_all": 0.12,
-          "lift": 0.0,
-          "example": null
-        },
-        {
-          "style": "question",
-          "share_top": 0.0,
-          "share_all": 0.06,
+          "share_all": 0.15,
           "lift": 0.0,
           "example": null
         }
       ],
       "stats": {
-        "top_median_hook_chars": 49.5,
+        "top_median_hook_chars": 45.0,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.28,
-        "top_n": 18
+        "top_emoji_share": 0.38,
+        "top_n": 21
       }
     },
     "hour_score_ist": {
-      "00": 0.428,
-      "01": 0.423,
-      "02": 0.713,
-      "03": 0.625,
-      "04": 0.602,
-      "05": 0.381,
-      "06": 0.395,
-      "07": 0.282,
-      "08": 0.147,
-      "09": 0.165,
-      "10": 0.255,
-      "11": 0.414,
-      "12": 0.674,
-      "13": 0.532,
-      "14": 0.555,
-      "15": 0.551,
-      "16": 0.58,
-      "17": 0.752,
-      "18": 0.547,
-      "19": 0.558,
-      "20": 0.593,
-      "21": 0.579,
-      "22": 0.591,
-      "23": 0.368
+      "00": 0.44,
+      "01": 0.298,
+      "02": 0.595,
+      "03": 0.521,
+      "04": 0.458,
+      "05": 0.282,
+      "06": 0.345,
+      "07": 0.284,
+      "08": 0.152,
+      "09": 0.125,
+      "10": 0.223,
+      "11": 0.394,
+      "12": 0.651,
+      "13": 0.506,
+      "14": 0.526,
+      "15": 0.574,
+      "16": 0.705,
+      "17": 0.775,
+      "18": 0.563,
+      "19": 0.503,
+      "20": 0.545,
+      "21": 0.498,
+      "22": 0.535,
+      "23": 0.371
     }
   },
   "recommendations": {
     "best_post_hours_ist": [
       {
-        "start_hour": 2,
-        "end_hour": 4,
-        "score": 0.669,
-        "label": "02:00-04:00 IST"
-      },
-      {
         "start_hour": 16,
         "end_hour": 18,
-        "score": 0.666,
+        "score": 0.74,
         "label": "16:00-18:00 IST"
       },
       {
         "start_hour": 12,
         "end_hour": 14,
-        "score": 0.603,
+        "score": 0.578,
         "label": "12:00-14:00 IST"
+      },
+      {
+        "start_hour": 2,
+        "end_hour": 4,
+        "score": 0.558,
+        "label": "02:00-04:00 IST"
       }
     ],
     "best_post_hours_meta": {
       "weights": {
-        "market": 0.47,
+        "market": 0.58,
         "ours": 0.14,
-        "prior": 0.39
+        "prior": 0.28
       },
-      "market_sample": 47,
+      "market_sample": 58,
       "ours_sample": 12,
-      "confidence": "medium"
+      "confidence": "high"
     },
     "trending_keywords": [
-      "jason",
-      "car",
-      "lucia's",
-      "chase",
-      "lucia",
-      "city",
-      "vice",
-      "reaction",
-      "insane",
-      "seconds",
       "moment",
-      "plays"
+      "jason",
+      "first",
+      "lucia",
+      "car",
+      "chase",
+      "lucia's",
+      "helicopter",
+      "insane",
+      "epic",
+      "funny",
+      "reaction"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
       "#GTAVI",
-      "#gta",
-      "#Gaming"
+      "#Gaming",
+      "#gta"
     ],
     "title_patterns": [
       {
@@ -546,7 +546,7 @@
         "template": "<Streamer> <what they did>… <what happened next> <emoji>",
         "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
         "market_lift": null,
-        "rule": "front-load the streamer name, hook <= 49 chars"
+        "rule": "front-load the streamer name, hook <= 45 chars"
       },
       {
         "name": "streamer_found_discovery",
@@ -566,15 +566,15 @@
         "name": "first_time_moment",
         "template": "<Streamer>'s first <thing> in GTA 6",
         "example": "CaseOh's first motorbike ride in GTA 6",
-        "market_lift": 0.69,
+        "market_lift": 0.95,
         "rule": "only when it truly is a first for the streamer in this stream"
       }
     ],
-    "title_hook_max_chars": 49,
+    "title_hook_max_chars": 45,
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 62.0,
+      "median_top_s": 40.0,
       "source": "market top performers"
     },
     "guardrails": [
