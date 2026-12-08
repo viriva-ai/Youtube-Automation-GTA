@@ -67,3 +67,20 @@ is the public list of our uploads (`python -m hypeclips growth-export --push` on
 The HypeCuts box reads the JSON as suggestions only; every guardrail (truthful titles, no leak/ending bait, credits, pacing caps)
 stays enforced there. Optional repo secret `YT_API_KEY` (YouTube Data API key) gives exact subscriber counts and publish times;
 without it the job degrades gracefully. No OAuth tokens or other secrets are used here.
+
+## Dedupe, pre-roll gate, reaction check and prep package
+
+Before the webhook fires, each survivor now also has to pass:
+
+- **Moment dedupe**: same VOD within +-90 s of an already-sent moment (or same slug) is skipped. History is kept in `state/sent_moments.json` and pruned after 14 days.
+- **Usable pre-roll**: >= 10 s of earlier footage must be fetchable from the VOD (direct HLS segments, audio-aligned to the clip). Clips with no VOD, at the VOD start/end, or with music in the pre-roll (a music-only start is trimmed if >= 10 s stay clean) are skipped. See `prefilter/preroll.py`.
+- **Reaction**: `filters.reaction` in `config.yaml` (loudness spike vs median, and a dead silent+static last ~6 s).
+
+Accepted clips (<= `max_survivors`) get a prep package built on the runner (`prefilter/prep.py`): stitched `source.mp4` (pre-roll + clip),
+`transcript.json` (word timestamps, faster-whisper base), `sheets/sheet_NN.jpg` (1 frame/s contact sheets with timestamps),
+`metrics.json` (loudness curve, silence spans, music, reaction) and `preroll.json`. It is uploaded as the asset of a **draft release**
+(`pkg-<slug>-<epoch>`, private to collaborators although the repo is public, pruned after 3 days) and the payload carries
+`package.url` (GitHub API asset URL), `package.sha256`, `metrics` and `preroll_seconds`.
+The box downloads it with `gh api -H "Accept: application/octet-stream" <path>` (done by `hypeclips ingest`).
+
+`python -m prefilter prep --url <twitch clip url> [--publish]` builds one package by hand; the `prep-test` workflow does the same on a runner.
