@@ -71,6 +71,7 @@ jobs:
           INTERVAL=$(( ${{ github.event.inputs.pass_interval_minutes || '6' }} * 60 ))
           EXTRA=()
           if [ "$DRY" = "true" ]; then EXTRA+=(--dry-run --no-webhook); LOOP_MIN=0; fi
+          [ -f state/sent_moments.json ] || printf '{\n "updated_at": null,\n "moments": []\n}\n' > state/sent_moments.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           END=$(( $(date +%s) + LOOP_MIN*60 ))
@@ -82,7 +83,7 @@ jobs:
             find . -type f \( -name '*.mp4' -o -name '*.mkv' -o -name '*.webm' -o -name '*.part' \) -delete
             [ -f survivors.json ] && cp survivors.json "survivors_pass_${i}.json"
             if [ "$DRY" != "true" ]; then
-              git add state/seen_slugs.json state/sent_moments.json state/ready_queue.json state/consumed.json
+              git add -A state/   # never fail on a missing state file
               if ! git diff --cached --quiet; then
                 git commit -qm "chore: update seen clip slugs" && { git pull -q --rebase --autostash origin main || true; git push -q || echo "push failed"; }
               fi
@@ -94,7 +95,7 @@ jobs:
           echo "passes=$i" >> "$GITHUB_OUTPUT"
 
       - name: Hand over to the next loop
-        if: ${{ github.event.inputs.dry_run != 'true' }}
+        if: ${{ !cancelled() && github.event.inputs.dry_run != 'true' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run prefilter.yml -R "$GITHUB_REPOSITORY" --ref main || echo "handover dispatch failed (the 20-min schedule restarts it)"
