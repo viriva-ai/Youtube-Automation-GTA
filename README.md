@@ -84,3 +84,17 @@ Accepted clips (<= `max_survivors`) get a prep package built on the runner (`pre
 The box downloads it with `gh api -H "Accept: application/octet-stream" <path>` (done by `hypeclips ingest`).
 
 `python -m prefilter prep --url <twitch clip url> [--publish]` builds one package by hand; the `prep-test` workflow does the same on a runner.
+
+## Ready queue (no webhook wakes)
+
+`deliver: queue` (default) stops the pre-filter from POSTing to the Grok Bot webhook. Accepted + prepared clips are appended to
+`state/ready_queue.json` (committed each pass) with the old payload fields plus `queued_at`. The queue keeps the 30 highest scores,
+entries expire after 48 h (their draft-release packages are deleted), and packages of queued clips are protected from age pruning
+(`prep.keep_days: 4`). Moment dedupe still applies. `deliver: webhook` restores the old POST.
+
+The box pulls with `cd /workspace/hypeclips && .venv/bin/python -m hypeclips queue-pull --max 2`: it syncs this clone, ingests the top N
+unconsumed entries (package-aware, falls back to local download), removes them from the queue and records them in `state/consumed.json`
+(plus a local copy in `data/ready_queue_consumed.json`), then pushes. Failed ingests are not marked consumed.
+
+Loop: each loop runs ~348 min with a pass every ~6 min (+ pass time) and dispatches the next loop when it ends (concurrency group
+`prefilter`, one running + one pending). The `*/20` schedule is a backup kick.
