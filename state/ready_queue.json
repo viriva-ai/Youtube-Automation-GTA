@@ -1,41 +1,4 @@
 {
- "updated_at": "2026-12-08T20:12:53Z",
- "queue": [
-  {
-   "slug": "SneakyTsundereSwordLitty-dHxpgrOesCiG95OS",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/SneakyTsundereSwordLitty-dHxpgrOesCiG95OS",
-   "title": "var",
-   "duration": 16.283333,
-   "game": "Grand Theft Auto VI",
-   "score": 0.0407,
-   "flags": [
-    "music spans 1 (ratio 9%)"
-   ],
-   "vod_id": "2952171696",
-   "vod_offset": 13232.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 30.27,
-    "preroll_seconds": 13.98,
-    "words": 11,
-    "language": "es",
-    "music_ratio": 0.048,
-    "spike_ratio": 12.48,
-    "peak_at": 2.5,
-    "tail_silent_ratio": 0.125,
-    "sheets": 2
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 14562696,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/852070339",
-    "release": "pkg-SneakyTsundereSwordLitty-dHxpgrOesCiG95OS-1796760027",
-    "name": "pkg-SneakyTsundereSwordLitty-dHxpgrOesCiG95OS.tar.gz",
-    "sha256": "a8cb8454be9051ee35dccbfa207b07ab3468c99a966addb563086faef2b035d4"
-   },
-   "queued_at": "2026-12-08T20:00:30Z"
-  }
- ]
+ "updated_at": "2026-12-08T20:17:45Z",
+ "queue": []
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T20:12:53Z",
+ "updated_at": "2026-12-08T20:17:45Z",
  "consumed": [
   {
    "slug": "SpeedyProudSpindleYouWHY-jREfb-ZwES7yCkVq",
@@ -34,6 +34,11 @@
   {
    "slug": "SlickPerfectRadicchioThisIsSparta-oQxPiOicAsv7LhAL",
    "consumed_at": "2026-12-08T18:12:27Z",
+   "by": "queue-pull"
+  },
+  {
+   "slug": "SneakyTsundereSwordLitty-dHxpgrOesCiG95OS",
+   "consumed_at": "2026-12-08T20:17:45Z",
    "by": "queue-pull"
   }
  ]
