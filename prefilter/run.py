@@ -312,6 +312,7 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
     # ---- delivery: ready queue in the repo (default) or the old webhook
     deliver = str(cfg.get("deliver") or "queue").lower()
     queue_result = None
+    notify_result = None
     if deliver == "queue":
         qcfg = RQ.settings(cfg)
         base = Path(cfg["_base_dir"])
