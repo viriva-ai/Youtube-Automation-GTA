@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T16:08:46Z",
+ "updated_at": "2026-12-08T16:15:21Z",
  "queue": [
   {
    "slug": "SavoryBoldSalsifySquadGoals-KUUTBDCPmL5Tl3pe",
@@ -34,6 +34,40 @@
     "sha256": "fe9fb1abd1be1f2607f01c065ae1e6c434c8ec1a7ab0bcabffeddf5aa8574883"
    },
    "queued_at": "2026-12-08T15:43:38Z"
+  },
+  {
+   "slug": "IntelligentBombasticLarkOMGScoots-KusSr4SO9FxX0LGP",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/IntelligentBombasticLarkOMGScoots-KusSr4SO9FxX0LGP",
+   "title": "VISITANDO A MIS HUERFANOS (VOSOTROS) 🌴 GTA VI A 60 FPS Y EN PS5 PRO 🤓 DÍA 19",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.0123,
+   "flags": [],
+   "vod_id": "2951190901",
+   "vod_offset": 4866.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 82,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.1,
+    "peak_at": 33.75,
+    "tail_silent_ratio": 0.208,
+    "sheets": 3
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 14272962,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/851228934",
+    "release": "pkg-IntelligentBombasticLarkOMGScoots-KusSr4SO9FxX0LGP-1796746518",
+    "name": "pkg-IntelligentBombasticLarkOMGScoots-KusSr4SO9FxX0LGP.tar.gz",
+    "sha256": "8345e00ea377d9c4a6adb32d10cbc99e4f63e2549523345c74ae8fa0c4282e58"
+   },
+   "queued_at": "2026-12-08T16:15:21Z"
   },
   {
    "slug": "SlickPerfectRadicchioThisIsSparta-oQxPiOicAsv7LhAL",
