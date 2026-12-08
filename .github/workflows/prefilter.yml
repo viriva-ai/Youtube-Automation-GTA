@@ -2,7 +2,7 @@ name: prefilter
 
 on:
   schedule:
-    - cron: "*/20 * * * *"
+    - cron: "*/20 * * * *"     # backup kick; while a loop runs these just queue behind it (one pending max, concurrency group)
   workflow_dispatch:
     inputs:
       hours:
@@ -12,7 +12,11 @@ on:
       loop_minutes:
         description: "How long to keep looping (minutes)"
         required: false
-        default: "330"
+        default: "348"
+      pass_interval_minutes:
+        description: "Pause between passes (minutes)"
+        required: false
+        default: "6"
       dry_run:
         description: "Skip webhook, do not update seen slugs/sent moments, do not publish packages"
         required: false
@@ -28,6 +32,7 @@ jobs:
     timeout-minutes: 355
     permissions:
       contents: write
+      actions: write   # hand over to the next loop
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -52,7 +57,7 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r requirements.txt
 
-      - name: Run pre-filter loop (repeats for ~5.5h, every ~8 min)
+      - name: Run pre-filter loop (repeats for ~5.8h, one pass every ~6 min + pass time)
         id: run
         env:
           HYPECUTS_WEBHOOK_URL: ${{ secrets.HYPECUTS_WEBHOOK_URL }}
@@ -62,7 +67,8 @@ jobs:
           set -uo pipefail
           HOURS="${{ github.event.inputs.hours || '48' }}"
           DRY="${{ github.event.inputs.dry_run || 'false' }}"
-          LOOP_MIN="${{ github.event.inputs.loop_minutes || '330' }}"
+          LOOP_MIN="${{ github.event.inputs.loop_minutes || '348' }}"
+          INTERVAL=$(( ${{ github.event.inputs.pass_interval_minutes || '6' }} * 60 ))
           EXTRA=()
           if [ "$DRY" = "true" ]; then EXTRA+=(--dry-run --no-webhook); LOOP_MIN=0; fi
           git config user.name "github-actions[bot]"
@@ -76,16 +82,22 @@ jobs:
             find . -type f \( -name '*.mp4' -o -name '*.mkv' -o -name '*.webm' -o -name '*.part' \) -delete
             [ -f survivors.json ] && cp survivors.json "survivors_pass_${i}.json"
             if [ "$DRY" != "true" ]; then
-              git add state/seen_slugs.json state/sent_moments.json
+              git add state/seen_slugs.json state/sent_moments.json state/ready_queue.json state/consumed.json
               if ! git diff --cached --quiet; then
                 git commit -qm "chore: update seen clip slugs" && { git pull -q --rebase --autostash origin main || true; git push -q || echo "push failed"; }
               fi
             fi
             echo "::endgroup::"
-            [ $(( $(date +%s) + 600 )) -lt "$END" ] || break
-            sleep 480
+            [ $(( $(date +%s) + INTERVAL + 120 )) -lt "$END" ] || break
+            sleep "$INTERVAL"
           done
           echo "passes=$i" >> "$GITHUB_OUTPUT"
+
+      - name: Hand over to the next loop
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run prefilter.yml -R "$GITHUB_REPOSITORY" --ref main || echo "handover dispatch failed (the 20-min schedule restarts it)"
 
       - name: Upload survivors artifact
         if: always()

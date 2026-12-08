@@ -183,16 +183,41 @@ def publish(tar: Path, slug: str, cfg: dict, summary: dict | None = None) -> dic
             "sha256": sha}
 
 
-def prune_releases(cfg: dict, now: float | None = None) -> int:
-    """Delete our pkg-* draft releases older than keep_days. Best effort."""
+def list_pkg_releases(cfg: dict) -> list[dict]:
+    s = settings(cfg)
+    repo = os.environ.get("GITHUB_REPOSITORY") or s["repo"]
+    return [r for r in json.loads(_gh("api", f"repos/{repo}/releases?per_page=100"))
+            if str(r.get("tag_name") or "").startswith(TAG_PREFIX)]
+
+
+def delete_releases(cfg: dict, tags) -> int:
+    """Delete the pkg-* draft releases with these tags. Best effort."""
+    tags = set(tags)
+    if not tags:
+        return 0
+    s = settings(cfg)
+    repo = os.environ.get("GITHUB_REPOSITORY") or s["repo"]
+    n = 0
+    try:
+        for r in list_pkg_releases(cfg):
+            if r.get("tag_name") in tags:
+                _gh("api", "-X", "DELETE", f"repos/{repo}/releases/{r['id']}")
+                n += 1
+    except Exception as e:
+        log.warning("delete releases failed: %s", str(e)[:160])
+    return n
+
+
+def prune_releases(cfg: dict, now: float | None = None, protect=()) -> int:
+    """Delete our pkg-* draft releases older than keep_days (never ones still waiting in the ready queue). Best effort."""
     s = settings(cfg)
     repo = os.environ.get("GITHUB_REPOSITORY") or s["repo"]
     cutoff = (now or time.time()) - float(s["keep_days"]) * 86400
+    protect = set(protect)
     n = 0
     try:
-        rels = json.loads(_gh("api", f"repos/{repo}/releases?per_page=100"))
-        for r in rels:
-            if not str(r.get("tag_name") or "").startswith(TAG_PREFIX):
+        for r in list_pkg_releases(cfg):
+            if r.get("tag_name") in protect:
                 continue
             ts = calendar.timegm(time.strptime(r["created_at"], "%Y-%m-%dT%H:%M:%SZ"))
             if ts < cutoff:

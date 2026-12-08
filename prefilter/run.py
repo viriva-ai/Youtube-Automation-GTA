@@ -14,6 +14,7 @@ from .state import load_seen, save_seen
 from . import dedupe as DD
 from . import preroll as PR
 from . import prep as PP
+from . import ready_queue as RQ
 from .webhook import post_survivors
 
 log = logging.getLogger("prefilter")
@@ -73,8 +74,6 @@ def _filter_and_prep(cands: list[dict], cfg: dict, cap: int, work: Path, rejecte
     sent = DD.prune(DD.load_sent(sent_path), float(dcfg["retention_days"])) if dcfg["enabled"] else []
     stats = {"duplicate": 0, "no_preroll": 0, "prepped": 0, "prep_failed": 0}
     out: list[dict] = []
-    if publish and kcfg["enabled"] and kcfg["publish"]:
-        notes["pruned_packages"] = PP.prune_releases(cfg)
     for c in cands:
         if len(out) >= cap:
             break
@@ -310,8 +309,28 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
     if out_path:
         Path(out_path).write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-    notify_result = None
-    if notify and payload["clips"]:
+    # ---- delivery: ready queue in the repo (default) or the old webhook
+    deliver = str(cfg.get("deliver") or "queue").lower()
+    queue_result = None
+    if deliver == "queue":
+        qcfg = RQ.settings(cfg)
+        base = Path(cfg["_base_dir"])
+        qpath, cpath = base / qcfg["queue_file"], base / qcfg["consumed_file"]
+        queue = RQ.load(qpath, "queue")
+        consumed = RQ.prune_consumed(RQ.load(cpath, "consumed"), float(qcfg["consumed_retention_days"]))
+        queue, removed, qstats = RQ.add_entries(queue, consumed, payload["clips"],
+                                                max_entries=int(qcfg["max_entries"]),
+                                                expire_hours=float(qcfg["expire_hours"]))
+        queue_result = {**qstats, "queue_size": len(queue), "dry_run": not update_state}
+        if update_state:
+            RQ.write(qpath, "queue", queue)
+            if cpath.exists():
+                RQ.write(cpath, "consumed", consumed)
+            if update_state:
+                queue_result["packages_deleted"] = PP.delete_releases(cfg, RQ.release_tags(removed))
+                queue_result["packages_pruned"] = PP.prune_releases(cfg, protect=RQ.release_tags(queue))
+        notify_result = {"skipped": "deliver=queue (no webhook)"}
+    elif notify and payload["clips"]:
         try:
             notify_result = post_survivors(payload)
         except Exception as e:
@@ -340,5 +359,6 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
         ],
         "media": media_results,
         "notify": notify_result,
+        "queue": queue_result,
     }
     return report

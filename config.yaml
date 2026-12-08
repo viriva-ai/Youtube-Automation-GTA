@@ -65,5 +65,13 @@ prep:
   enabled: true
   publish: true
   whisper_model: base
-  keep_days: 3
+  keep_days: 4             # orphan packages are deleted after 4 days; queued ones are protected until they expire
   repo: viriva-ai/Youtube-Automation-GTA
+# where accepted clips go: "queue" = state/ready_queue.json in this repo (no Grok Bot wake); "webhook" = old POST
+deliver: queue
+ready_queue:
+  queue_file: state/ready_queue.json
+  consumed_file: state/consumed.json
+  max_entries: 30
+  expire_hours: 48
+  consumed_retention_days: 14

@@ -50,7 +50,7 @@ def main(argv=None) -> int:
             notify=notify,
             out_path=args.out,
         )
-        print(json.dumps({k: report[k] for k in ("hours", "generated_at", "counts", "clips", "notify",
+        print(json.dumps({k: report[k] for k in ("hours", "generated_at", "counts", "clips", "notify", "queue",
                                                   "rejected_sample", "notes") if k in report},
                          indent=2, ensure_ascii=False, default=str))
         return 0
