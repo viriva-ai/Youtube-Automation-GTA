@@ -36,6 +36,34 @@ filters:
   nsfw_exposed_reject: 0.50
   nsfw_score: 0.45
   nsfw_fps: 0.5
+  # reaction check (permissive: only drops flat/dead clips)
+  reaction:
+    enabled: true
+    min_spike_ratio: 1.5      # loudest 0.5 s must be >= 1.5x the median non-silent loudness
+    tail_silent_rms: 0.015
+    tail_silent_ratio: 0.85   # last ~6 s: >= 85% of 0.25 s windows silent ...
+    tail_static_ratio: 0.8    # ... AND >= 80% of the last frames static -> dead ending
 models:
   yamnet: models/yamnet/yamnet.onnx
 state_file: state/seen_slugs.json
+# repeat-moment dedupe: same VOD within +-window_seconds of a sent moment (or same slug) is skipped
+dedupe:
+  enabled: true
+  window_seconds: 90
+  retention_days: 14
+  state_file: state/sent_moments.json
+# VOD pre-roll the editor needs for context (10-14 s of build-up before the clip)
+preroll:
+  enabled: true
+  require: true            # skip clips with no usable pre-roll (VOD gone, clip at VOD start/end, music in pre-roll)
+  seconds: 14
+  min_seconds: 10
+  max_total_seconds: 60
+  music_max_ratio: 0.0
+# per-survivor prep package (stitched source, word transcript, contact sheets, audio metrics) as a draft-release asset
+prep:
+  enabled: true
+  publish: true
+  whisper_model: base
+  keep_days: 3
+  repo: viriva-ai/Youtube-Automation-GTA

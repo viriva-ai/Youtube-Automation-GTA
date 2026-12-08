@@ -11,6 +11,9 @@ from . import discover as D
 from .channels import permitted_channels
 from .config import load_config
 from .state import load_seen, save_seen
+from . import dedupe as DD
+from . import preroll as PR
+from . import prep as PP
 from .webhook import post_survivors
 
 log = logging.getLogger("prefilter")
@@ -48,7 +51,86 @@ def payload_clip(c: dict, vod_lookup=None) -> dict:
         "flags": list(c.get("flags") or []),
         "vod_id": vod_id or None,
         "vod_offset": vod_offset,
+        **({"package": c["_package"]} if c.get("_package") else {}),
+        **({"metrics": c["_metrics"]} if c.get("_metrics") else {}),
+        **({"preroll_seconds": c["_preroll"].get("preroll_seconds")} if c.get("_preroll") else {}),
     }
+
+
+def _safe(slug: str) -> str:
+    return "".join(ch if ch.isalnum() or ch in "-_" else "_" for ch in slug)[:80] or "clip"
+
+
+def _filter_and_prep(cands: list[dict], cfg: dict, cap: int, work: Path, rejected: list, notes: dict, *,
+                     update_state: bool, publish: bool, vod_lookup=None) -> list[dict]:
+    """Best-first: moment dedupe -> usable VOD pre-roll -> prep package. Stops at `cap` accepted clips.
+
+    Clips without a downloaded file (no-media mode) only get the dedupe check.
+    """
+    dcfg, pcfg, kcfg = DD.settings(cfg), PR.settings(cfg), PP.settings(cfg)
+    vod_lookup = vod_lookup or D.clip_vod_info
+    sent_path = Path(cfg["_base_dir"]) / dcfg["state_file"]
+    sent = DD.prune(DD.load_sent(sent_path), float(dcfg["retention_days"])) if dcfg["enabled"] else []
+    stats = {"duplicate": 0, "no_preroll": 0, "prepped": 0, "prep_failed": 0}
+    out: list[dict] = []
+    if publish and kcfg["enabled"] and kcfg["publish"]:
+        notes["pruned_packages"] = PP.prune_releases(cfg)
+    for c in cands:
+        if len(out) >= cap:
+            break
+        slug = D.clip_slug(c) or ""
+        if (c.get("vod_id") is None or c.get("vod_offset") is None) and "twitch.tv/" in (c.get("url") or ""):
+            info = vod_lookup(slug) or {}
+            c["vod_id"], c["vod_offset"] = info.get("vod_id"), info.get("vod_offset")
+        if dcfg["enabled"]:
+            dup = DD.find_duplicate(sent, slug, c.get("vod_id"), c.get("vod_offset"), float(dcfg["window_seconds"]))
+            if dup:
+                c["_reject"] = f"duplicate moment (already sent {dup.get('slug') or dup.get('vod_id')})"
+                rejected.append(c)
+                stats["duplicate"] += 1
+                continue
+        clip_path = c.get("_clip_path")
+        if clip_path and pcfg["enabled"]:
+            pkg_dir = Path(clip_path).parent / "pkg"
+            src = PR.build_source(cfg, Path(clip_path), c.get("vod_id"), c.get("vod_offset"), pkg_dir)
+            if not src["ok"]:
+                if pcfg.get("require", True):
+                    c["_reject"] = f"no usable pre-roll: {src['reason']}"
+                    rejected.append(c)
+                    stats["no_preroll"] += 1
+                    continue
+            elif kcfg["enabled"]:
+                try:
+                    _attach_package(c, pkg_dir, src, cfg, kcfg, work, publish)
+                    stats["prepped"] += 1
+                except Exception as e:                 # the box falls back to its own download path
+                    log.warning("prep failed for %s: %s", slug, str(e)[:200])
+                    c["_prep_error"] = str(e)[:200]
+                    stats["prep_failed"] += 1
+            if src["ok"]:
+                c["_preroll"] = {k: v for k, v in src.items() if k != "ok"}
+        out.append(c)
+        if dcfg["enabled"]:
+            DD.record(sent, slug, c.get("vod_id"), c.get("vod_offset"), c.get("channel") or "")
+    if dcfg["enabled"] and update_state and out:
+        DD.save_sent(sent_path, sent, float(dcfg["retention_days"]))
+    notes["prep"] = stats
+    return out
+
+
+def _attach_package(c: dict, pkg_dir: Path, src: dict, cfg: dict, kcfg: dict, work: Path, publish: bool) -> None:
+    slug = D.clip_slug(c) or "clip"
+    tar = work / "packages" / f"pkg-{_safe(slug)}.tar.gz"
+    tar.parent.mkdir(parents=True, exist_ok=True)
+    meta = {"slug": slug, "channel": c.get("channel"), "vod_id": c.get("vod_id"), "vod_offset": c.get("vod_offset")}
+    manifest = PP.build_package(meta, pkg_dir, src, cfg, tar)
+    pkg = {"preroll_seconds": src.get("preroll_seconds"), "bytes": manifest["bytes"], "version": manifest["version"]}
+    if publish and kcfg["publish"]:
+        pkg.update(PP.publish(tar, slug, cfg, manifest["summary"]))
+    else:
+        pkg["path"] = str(tar)
+    c["_package"] = pkg
+    c["_metrics"] = manifest["summary"]
 
 
 def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: list[str] | None = None,
@@ -152,8 +234,12 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
     else:
         yamnet = (cfg.get("models") or {}).get("yamnet")
         from .media import apply_filters, media_duration
+        scanned: set[str] = set()
         for c in to_scan:
             slug = D.clip_slug(c) or "clip"
+            if slug in scanned:                    # same clip listed under two channel names
+                continue
+            scanned.add(slug)
             safe = "".join(ch if ch.isalnum() or ch in "-_" else "_" for ch in slug)[:80]
             dest_dir = work / safe
             dest = dest_dir / "source.mp4"
@@ -169,10 +255,14 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
                     c["duration"] = dur
                 result = apply_filters(dest, cfg, yamnet)
                 c["flags"] = list(result.get("flags") or [])
+                log.info("screen %s ok=%s reject=%s reaction=%s", slug, result["ok"], result["reject"],
+                         (result.get("details") or {}).get("reaction"))
                 media_results.append({"slug": slug, "ok": result["ok"], "reject": result["reject"],
-                                      "flags": result["flags"]})
+                                      "flags": result["flags"],
+                                      "reaction": (result.get("details") or {}).get("reaction")})
                 if result["ok"]:
                     survivors.append(c)
+                    c["_clip_path"] = str(dest)       # kept for pre-roll + prep; removed after that stage
                 else:
                     c["_reject"] = "; ".join(result["reject"])
                     rejected.append(c)
@@ -183,18 +273,10 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
                 media_results.append({"slug": slug, "ok": False, "reject": [f"media error: {e}"], "flags": []})
                 # do not mark seen: retry next run
             finally:
-                shutil.rmtree(dest_dir, ignore_errors=True)
+                if not c.get("_clip_path"):
+                    shutil.rmtree(dest_dir, ignore_errors=True)
         # clips ranked below the media budget stay unseen so a later run can pick them up
         notes["media_scanned"] = len(media_results)
-
-    # leftover work media must never be committed
-    if work.exists():
-        for leftover in work.glob("**/*"):
-            if leftover.is_file() and leftover.suffix.lower() in {".mp4", ".mkv", ".webm", ".ts", ".part"}:
-                try:
-                    leftover.unlink()
-                except OSError:
-                    pass
 
     if update_state and newly_seen:
         save_seen(state_path, seen | newly_seen)
@@ -210,8 +292,21 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
         _uniq.append(c)
     _cap = int((cfg.get("deepsearch") or {}).get("max_survivors") or 4)
     notes["survivors_before_cap"] = len(_uniq)
-    survivors = _uniq[:_cap]
+    survivors = _filter_and_prep(_uniq, cfg, _cap, work, rejected, notes, update_state=update_state,
+                                 publish=update_state)
+    # leftover work media must never be committed
+    if work.exists():
+        for leftover in work.glob("**/*"):
+            if leftover.is_file() and leftover.suffix.lower() in {".mp4", ".mkv", ".webm", ".ts", ".part"}:
+                try:
+                    leftover.unlink()
+                except OSError:
+                    pass
+
     payload = {"clips": [payload_clip(c, vod_lookup=D.clip_vod_info) for c in survivors if D.clip_slug(c) or c.get("url")]}
+    for c in _uniq:
+        if c.get("_clip_path"):
+            shutil.rmtree(Path(c["_clip_path"]).parent, ignore_errors=True)
     if out_path:
         Path(out_path).write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 

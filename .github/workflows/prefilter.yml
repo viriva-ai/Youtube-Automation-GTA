@@ -14,7 +14,7 @@ on:
         required: false
         default: "330"
       dry_run:
-        description: "Skip webhook and do not update seen slugs"
+        description: "Skip webhook, do not update seen slugs/sent moments, do not publish packages"
         required: false
         default: "false"
 
@@ -57,6 +57,7 @@ jobs:
         env:
           HYPECUTS_WEBHOOK_URL: ${{ secrets.HYPECUTS_WEBHOOK_URL }}
           HYPECUTS_WEBHOOK_SECRET: ${{ secrets.HYPECUTS_WEBHOOK_SECRET }}
+          GH_TOKEN: ${{ github.token }}   # prep packages are published as draft-release assets
         run: |
           set -uo pipefail
           HOURS="${{ github.event.inputs.hours || '48' }}"
@@ -75,7 +76,7 @@ jobs:
             find . -type f \( -name '*.mp4' -o -name '*.mkv' -o -name '*.webm' -o -name '*.part' \) -delete
             [ -f survivors.json ] && cp survivors.json "survivors_pass_${i}.json"
             if [ "$DRY" != "true" ]; then
-              git add state/seen_slugs.json
+              git add state/seen_slugs.json state/sent_moments.json
               if ! git diff --cached --quiet; then
                 git commit -qm "chore: update seen clip slugs" && { git pull -q --rebase --autostash origin main || true; git push -q || echo "push failed"; }
               fi

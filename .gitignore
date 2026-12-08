@@ -43,3 +43,5 @@ prefilter-work/
 # keep committed models
 !models/**/*.onnx
 !models/**/*.csv
+*.tar.gz
+*.raw

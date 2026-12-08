@@ -61,6 +61,34 @@ def silence_stats(path: Path, window_s: float = 0.5, silent_rms: float = 0.008) 
     }
 
 
+def reaction_stats(path: Path, win_s: float = 0.25, tail_s: float = 6.0, silent_rms: float = 0.015) -> dict:
+    """Loudness spike + tail energy from short-window RMS. peak is the loudest 0.5 s, median is over non-silent windows."""
+    try:
+        x = load_audio_16k(path)
+    except Exception as e:
+        return {"available": False, "error": str(e)[:200]}
+    hop = int(16000 * win_s)
+    n = len(x) // hop
+    if n < 4:
+        return {"available": False, "error": "too short"}
+    r = np.sqrt((x[: n * hop].reshape(n, hop) ** 2).mean(axis=1))
+    sm = np.convolve(r, np.ones(2) / 2, mode="valid")          # 0.5 s smoothing
+    active = r[r > silent_rms / 2]
+    median_active = float(np.median(active)) if active.size else 0.0
+    peak = float(sm.max())
+    k = max(1, int(tail_s / win_s))
+    tail = r[-k:]
+    return {
+        "available": True,
+        "peak_rms": round(peak, 4),
+        "median_active_rms": round(median_active, 4),
+        "spike_ratio": round(peak / median_active, 2) if median_active > 1e-6 else 0.0,
+        "peak_at": round((int(np.argmax(sm)) + 1) * win_s, 2),
+        "tail_silent_ratio": round(float((tail < silent_rms).mean()), 3),
+        "tail_rms": round(float(np.sqrt((tail ** 2).mean())), 4),
+    }
+
+
 def _yamnet(model_path: str | Path):
     global _sess, _sess_path
     path = str(model_path)
@@ -191,6 +219,8 @@ def frame_screens(path: Path, fps: float = 1.0) -> dict:
         static_ratio = round(sum(1 for d in diffs if d < 4.0) / max(len(diffs), 1), 3)
     else:
         static_ratio = 0.0
+    tail_n = min(len(diffs), 6) if n >= 2 else 0
+    tail_static_ratio = round(sum(1 for d in diffs[-tail_n:] if d < 4.0) / tail_n, 3) if tail_n else 0.0
     # menu: almost no motion and no GTA HUD
     no_hud = hud is None or (sum(1 for v in hud if v < 0.35) / max(len(hud), 1) >= 0.7)
     menu_ratio = static_ratio if no_hud else 0.0
@@ -200,6 +230,7 @@ def frame_screens(path: Path, fps: float = 1.0) -> dict:
         "dark_ratio": dark_ratio,
         "cutscene_ratio": cutscene_ratio,
         "static_ratio": static_ratio,
+        "tail_static_ratio": tail_static_ratio,
         "menu_ratio": round(menu_ratio, 3),
         "mean_brightness": round(float(np.mean(bright)), 1),
     }
@@ -285,6 +316,18 @@ def apply_filters(path: Path, cfg: dict, yamnet_path: str | Path | None = None) 
             reject.append(f"static menu-like frames ({vis['menu_ratio']:.0%})")
         elif vis["cutscene_ratio"] >= 0.3:
             flags.append(f"cutscene-like frames {vis['cutscene_ratio']:.0%}")
+
+    rcfg = fcfg.get("reaction") or {}
+    if rcfg.get("enabled", False):
+        rx = reaction_stats(path, silent_rms=float(rcfg.get("tail_silent_rms", 0.015)))
+        details["reaction"] = rx
+        if rx.get("available"):
+            if rx["spike_ratio"] < float(rcfg.get("min_spike_ratio", 1.5)):
+                reject.append(f"no reaction spike (peak/median {rx['spike_ratio']})")
+            tail_static = vis.get("tail_static_ratio", 0.0) if vis.get("available") else 0.0
+            if (rx["tail_silent_ratio"] >= float(rcfg.get("tail_silent_ratio", 0.85))
+                    and tail_static >= float(rcfg.get("tail_static_ratio", 0.8))):
+                reject.append(f"dead ending (last ~6s silent {rx['tail_silent_ratio']:.0%}, static {tail_static:.0%})")
 
     nsfw = nsfw_scan(path, fps=float(fcfg.get("nsfw_fps", 0.5)), score=float(fcfg.get("nsfw_score", 0.45)))
     details["nsfw"] = nsfw

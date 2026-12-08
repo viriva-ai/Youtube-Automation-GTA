@@ -28,6 +28,11 @@ def main(argv=None) -> int:
     n = sub.add_parser("notify", help="POST an existing survivors JSON payload")
     n.add_argument("payload")
 
+    pp = sub.add_parser("prep", help="build (and optionally publish) the prep package for one Twitch clip URL")
+    pp.add_argument("--url", required=True)
+    pp.add_argument("--out-dir", default="work/prep")
+    pp.add_argument("--publish", action="store_true", help="upload as a draft-release asset")
+
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
     cfg = load_config(args.config)
@@ -48,6 +53,25 @@ def main(argv=None) -> int:
         print(json.dumps({k: report[k] for k in ("hours", "generated_at", "counts", "clips", "notify",
                                                   "rejected_sample", "notes") if k in report},
                          indent=2, ensure_ascii=False, default=str))
+        return 0
+    if args.cmd == "prep":
+        from pathlib import Path
+        from . import discover as D
+        from .run import _attach_package, _safe
+        from . import preroll as PR, prep as PP
+        out = Path(args.out_dir)
+        slug = D.slug_from_url(args.url)
+        c = {"url": args.url, "slug": slug, "clip_id": slug, "channel": ""}
+        info = D.clip_vod_info(slug) or {}
+        c["vod_id"], c["vod_offset"] = info.get("vod_id"), info.get("vod_offset")
+        clip = D.download_clip(args.url, out / _safe(slug) / "source.mp4")
+        pkg_dir = out / _safe(slug) / "pkg"
+        src = PR.build_source(cfg, clip, c["vod_id"], c["vod_offset"], pkg_dir)
+        if not src["ok"]:
+            print(json.dumps({"ok": False, "reason": src["reason"], "vod": info}))
+            return 1
+        _attach_package(c, pkg_dir, src, cfg, PP.settings(cfg), out, args.publish)
+        print(json.dumps({"ok": True, "package": c["_package"], "metrics": c["_metrics"]}, indent=2))
         return 0
     if args.cmd == "notify":
         payload = json.loads(open(args.payload, encoding="utf-8").read())

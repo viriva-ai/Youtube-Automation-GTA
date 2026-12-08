@@ -1,0 +1,43 @@
+name: prep-test
+
+# Manual check of the prep package: build it for one Twitch clip URL and publish it as a draft-release asset.
+on:
+  workflow_dispatch:
+    inputs:
+      clip_url:
+        description: "Twitch clip URL"
+        required: true
+
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Cache models and pip extras
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache
+            ~/.NudeNet
+          key: prefilter-models-${{ hashFiles('requirements.txt') }}
+      - run: pip install -r requirements.txt
+      - name: Build and publish package
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CLIP_URL: ${{ github.event.inputs.clip_url }}
+        run: python -m prefilter prep --url "$CLIP_URL" --out-dir work/prep --publish | tee prep_result.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prep-result
+          path: prep_result.json
+          if-no-files-found: ignore
