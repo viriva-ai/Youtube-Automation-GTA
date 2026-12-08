@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T15:55:58Z",
+ "updated_at": "2026-12-08T16:02:37Z",
  "queue": [
   {
    "slug": "SavoryBoldSalsifySquadGoals-KUUTBDCPmL5Tl3pe",
@@ -34,6 +34,40 @@
     "sha256": "fe9fb1abd1be1f2607f01c065ae1e6c434c8ec1a7ab0bcabffeddf5aa8574883"
    },
    "queued_at": "2026-12-08T15:43:38Z"
+  },
+  {
+   "slug": "SlickPerfectRadicchioThisIsSparta-oQxPiOicAsv7LhAL",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/SlickPerfectRadicchioThisIsSparta-oQxPiOicAsv7LhAL",
+   "title": "VISITANDO A MIS HUERFANOS (VOSOTROS) 🌴 GTA VI A 60 FPS Y EN PS5 PRO 🤓 DÍA 10",
+   "duration": 30.0,
+   "game": "Just Chatting",
+   "score": 0.011,
+   "flags": [],
+   "vod_id": "2951190901",
+   "vod_offset": 903.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.97,
+    "preroll_seconds": 13.97,
+    "words": 80,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 1.82,
+    "peak_at": 21.25,
+    "tail_silent_ratio": 0.208,
+    "sheets": 3
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 17474769,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/851180136",
+    "release": "pkg-SlickPerfectRadicchioThisIsSparta-oQxPiOicAsv7LhAL-1796745754",
+    "name": "pkg-SlickPerfectRadicchioThisIsSparta-oQxPiOicAsv7LhAL.tar.gz",
+    "sha256": "6aae875d846c2fd1d5ed82069fac2823b3507a9fba44b1099eb0b9014e27fc96"
+   },
+   "queued_at": "2026-12-08T16:02:37Z"
   }
  ]
 }
