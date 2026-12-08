@@ -1,4 +1,113 @@
 {
- "updated_at": null,
- "queue": []
+ "updated_at": "2026-12-08T12:04:09Z",
+ "queue": [
+  {
+   "slug": "SpeedyProudSpindleYouWHY-jREfb-ZwES7yCkVq",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/SpeedyProudSpindleYouWHY-jREfb-ZwES7yCkVq",
+   "title": "POG VAR",
+   "duration": 15.765,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1551,
+   "flags": [
+    "cutscene-like frames 75%"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 23254.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 29.74,
+    "preroll_seconds": 13.97,
+    "words": 7,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 9.13,
+    "peak_at": 26.25,
+    "tail_silent_ratio": 0.333,
+    "sheets": 2
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 13679787,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/850271855",
+    "release": "pkg-SpeedyProudSpindleYouWHY-jREfb-ZwES7yCkVq-1796731380",
+    "name": "pkg-SpeedyProudSpindleYouWHY-jREfb-ZwES7yCkVq.tar.gz",
+    "sha256": "cd328bb6cff7203c024660fb3f81bdc73c416a0cd265b45c060a810de67d08cd"
+   },
+   "queued_at": "2026-12-08T12:04:09Z"
+  },
+  {
+   "slug": "CrepuscularCogentGoatKappaRoss-b9MS8IojLV4O_6do",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/CrepuscularCogentGoatKappaRoss-b9MS8IojLV4O_6do",
+   "title": "FLAUTISMO",
+   "duration": 28.736,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1527,
+   "flags": [
+    "cutscene-like frames 31%"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 8845.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 42.72,
+    "preroll_seconds": 13.98,
+    "words": 25,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 8.11,
+    "peak_at": 0.75,
+    "tail_silent_ratio": 0.375,
+    "sheets": 3
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 28140386,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/850273475",
+    "release": "pkg-CrepuscularCogentGoatKappaRoss-b9MS8IojLV4O_6do-1796731406",
+    "name": "pkg-CrepuscularCogentGoatKappaRoss-b9MS8IojLV4O_6do.tar.gz",
+    "sha256": "0fc651ac18205a565396460cfe1210462715112cfacdba8a3c68540115a01956"
+   },
+   "queued_at": "2026-12-08T12:04:09Z"
+  },
+  {
+   "slug": "FuriousPrettyCaterpillarDoritosChip-qtMKvo_DiD1jywEU",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/FuriousPrettyCaterpillarDoritosChip-qtMKvo_DiD1jywEU",
+   "title": "SPEED IS BACK! 🔥😂 The GTA 6 finale is getting CRAZY! 90% RIGHT NOW… CHAT IS GOING WILD! 😭",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1228,
+   "flags": [
+    "music spans 2 (ratio 13%)"
+   ],
+   "vod_id": "2934967396",
+   "vod_offset": 3220.0,
+   "preroll_seconds": 11.75,
+   "metrics": {
+    "duration": 41.77,
+    "preroll_seconds": 11.75,
+    "words": 10,
+    "language": "en",
+    "music_ratio": 0.034,
+    "spike_ratio": 1.84,
+    "peak_at": 13.75,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3
+   },
+   "package": {
+    "preroll_seconds": 11.75,
+    "bytes": 21420246,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/850276025",
+    "release": "pkg-FuriousPrettyCaterpillarDoritosChip-qtMKvo_DiD1jywEU-1796731445",
+    "name": "pkg-FuriousPrettyCaterpillarDoritosChip-qtMKvo_DiD1jywEU.tar.gz",
+    "sha256": "bcd7a80256db818d4042b351784a71edd94e766ee0421afcc6fae0cfc8c5dda0"
+   },
+   "queued_at": "2026-12-08T12:04:09Z"
+  }
+ ]
 }
