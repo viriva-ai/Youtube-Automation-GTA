@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T06:24:16Z",
+ "updated_at": "2026-12-09T18:22:18Z",
  "moments": [
   {
    "slug": "SavoryBoldSalsifySquadGoals-KUUTBDCPmL5Tl3pe",
@@ -217,6 +217,14 @@
     "stickers",
     "tengo"
    ]
+  },
+  {
+   "slug": "GentleOpenStinkbugDoubleRainbow-HUBgsFbdg4bJwgux",
+   "vod_id": "2952171696",
+   "vod_offset": 6560.0,
+   "channel": "rubius",
+   "at": 1796840538.7,
+   "title": "CERDO CERDO CERDO"
   }
  ]
 }
