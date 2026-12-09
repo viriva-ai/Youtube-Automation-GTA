@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T05:58:28Z",
+ "updated_at": "2026-12-09T06:05:27Z",
  "queue": [
   {
    "slug": "LitigiousBlazingDonutDerp-ty8QhlgFCspkRiqB",
@@ -73,6 +73,40 @@
     "sha256": "df3be2b0a0498d697508e67b0432989b7d82b76c1c419f15f57aca0fc9c1f712"
    },
    "queued_at": "2026-12-09T01:00:23Z"
+  },
+  {
+   "slug": "YawningHumbleGrasshopperGivePLZ-PTiJhfllPSW57Fo4",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/YawningHumbleGrasshopperGivePLZ-PTiJhfllPSW57Fo4",
+   "title": "ii",
+   "duration": 18.816667,
+   "game": "Grand Theft Auto VI",
+   "score": 0.0243,
+   "flags": [],
+   "vod_id": "2947662945",
+   "vod_offset": 24970.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 32.79,
+    "preroll_seconds": 13.97,
+    "words": 53,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.72,
+    "peak_at": 10.0,
+    "tail_silent_ratio": 0.417,
+    "sheets": 2
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 20466746,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/853991525",
+    "release": "pkg-YawningHumbleGrasshopperGivePLZ-PTiJhfllPSW57Fo4-1796796324",
+    "name": "pkg-YawningHumbleGrasshopperGivePLZ-PTiJhfllPSW57Fo4.tar.gz",
+    "sha256": "7b6d9f8965ecf4bdbb6807bc5af2d354ed5c68baf809043ed2b138bae8837363"
+   },
+   "queued_at": "2026-12-09T06:05:27Z"
   }
  ]
 }
