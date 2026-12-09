@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-09T00:18:40Z",
-  "generated_at_ist": "2026-12-09 05:48 IST",
+  "generated_at_utc": "2026-12-09T13:35:34Z",
+  "generated_at_ist": "2026-12-09 19:05 IST",
   "sources": {
-    "search_rows": 130,
+    "search_rows": 122,
     "own_channel_ok": true,
     "own_fallbacks": {
       "duration_s": 18,
@@ -20,20 +20,20 @@
   "channel": {
     "handle": "@HypeCuts-j4v",
     "channel_id": "UCxyOp8a98AXE8jC_5HeCiOQ",
-    "subscribers": 5,
-    "subscribers_source": "yt-dlp public page",
+    "subscribers": 4,
+    "subscribers_source": "public channel page",
     "shorts_public": 27,
-    "total_shorts_views": 9831,
-    "shorts_views_last_90d": 9831,
+    "total_shorts_views": 9861,
+    "shorts_views_last_90d": 9861,
     "median_views_per_short": 44.0,
-    "mean_views_per_short": 364.1,
+    "mean_views_per_short": 365.2,
     "days_active": 19,
     "first_upload": "2026-11-21",
     "recent_shorts": [
       {
         "id": "C5L1hweh_S4",
         "title": "Rubius sings Shakira waiting for his GTA 6 ride… wrong car 💀",
-        "views": 423,
+        "views": 453,
         "upload_date": "20261209"
       },
       {
@@ -109,15 +109,15 @@
           "tier": "expanded (fan funding)",
           "unlocks": "memberships, Super Chat/Thanks, Shopping (no ad revenue yet)",
           "subs_target": 500,
-          "subs_now": 5,
-          "subs_pct": 1.0,
-          "subs_missing": 495,
+          "subs_now": 4,
+          "subs_pct": 0.8,
+          "subs_missing": 496,
           "shorts_views_target_90d": 3000000,
-          "shorts_views_now_90d": 9831,
-          "views_pct": 0.328,
+          "shorts_views_now_90d": 9861,
+          "views_pct": 0.329,
           "views_per_day_needed": 33333,
-          "views_per_day_now": 517.4,
-          "rate_multiple_needed": 64.4,
+          "views_per_day_now": 519.0,
+          "rate_multiple_needed": 64.2,
           "avg_views_per_short_needed": 23333,
           "public_uploads_90d_needed": 3
         },
@@ -125,15 +125,15 @@
           "tier": "full (ad revenue share)",
           "unlocks": "Shorts feed ads revenue share, watch-page ads, Premium",
           "subs_target": 1000,
-          "subs_now": 5,
-          "subs_pct": 0.5,
-          "subs_missing": 995,
+          "subs_now": 4,
+          "subs_pct": 0.4,
+          "subs_missing": 996,
           "shorts_views_target_90d": 10000000,
-          "shorts_views_now_90d": 9831,
-          "views_pct": 0.098,
+          "shorts_views_now_90d": 9861,
+          "views_pct": 0.099,
           "views_per_day_needed": 111111,
-          "views_per_day_now": 517.4,
-          "rate_multiple_needed": 214.7,
+          "views_per_day_now": 519.0,
+          "rate_multiple_needed": 214.1,
           "avg_views_per_short_needed": 77778,
           "public_uploads_90d_needed": 0
         }
@@ -148,7 +148,7 @@
   "ours": {
     "n_shorts": 27,
     "median_views": 44.0,
-    "mean_views": 364.1,
+    "mean_views": 365.2,
     "best": [
       {
         "id": "V10Q0nsjes4",
@@ -173,7 +173,7 @@
       "rubius": {
         "n": 8,
         "median_views": 95.5,
-        "mean_views": 363.9
+        "mean_views": 367.6
       },
       "ishowspeed": {
         "n": 5,
@@ -215,12 +215,12 @@
       "action_then_twist": {
         "n": 15,
         "median_views": 150.0,
-        "mean_views": 529.3
+        "mean_views": 531.3
       },
       "emoji": {
         "n": 20,
         "median_views": 109.5,
-        "mean_views": 471.4
+        "mean_views": 472.9
       },
       "question": {
         "n": 5,
@@ -315,197 +315,163 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 57,
-    "sample_fresh_7d": 54,
-    "history_hour_sample": 78,
+    "sample_shorts": 38,
+    "sample_fresh_7d": 35,
+    "history_hour_sample": 85,
     "top_recent_shorts": [
       {
         "id": "UBuQjEkCajA",
         "title": "GTA 6 - Somehow, she has never been defeated like this.",
         "channel": "MOMOT",
-        "views": 536535,
+        "views": 593329,
         "duration_s": 60,
-        "age_hours": 144.0
+        "age_hours": 168.0
       },
       {
         "id": "sio8NOeBpWM",
         "title": "GTA 6 | Just a shower? | Watch out for the setup | from",
         "channel": "Yosy de Galicia",
-        "views": 27771,
+        "views": 29651,
         "duration_s": 31,
-        "age_hours": 96.0
+        "age_hours": 120.0
       },
       {
-        "id": "DsME5t5g06o",
-        "title": "Los Santos looks MICROSCOPIC compared to GTA 6...",
-        "channel": "Cortes do Davy Jones [OFICIAL]",
-        "views": 2902,
-        "duration_s": 73,
-        "age_hours": 22.0
-      },
-      {
-        "id": "5xZsnGOI8aM",
-        "title": "DAVY CLAIMS GTA 6 is the BEST CAR GAME EVER MADE, BUT...",
-        "channel": "Cortes do Davy Jones [OFICIAL]",
-        "views": 1471,
-        "duration_s": 71,
-        "age_hours": 23.0
+        "id": "VdNCKpAJhiw",
+        "title": "GTA 6’s Marketing Budget Must Be Insane — Saruei Reacts To Non-Stop Ads",
+        "channel": "Otoks Vtuber Clips",
+        "views": 567,
+        "duration_s": 35,
+        "age_hours": 24.0
       },
       {
         "id": "-ulnUJ3i6AM",
         "title": "THIS GTA 6 NPC IS UNBEARABLE!",
         "channel": "LegacyOfKaiser",
-        "views": 2484,
+        "views": 2509,
         "duration_s": 70,
-        "age_hours": 96.0
+        "age_hours": 120.0
       },
       {
-        "id": "yjiGvmQSd84",
-        "title": "MY FAVORITE CAR IN GTA 6 AND ITS SO EASY TO GET!",
-        "channel": "Ninjy",
-        "views": 397,
-        "duration_s": 66,
-        "age_hours": 48.0
+        "id": "SpZuzs1JfUs",
+        "title": "HOW GTA 6 NPCs Get Too Diabolical (SKIT)",
+        "channel": "ODD SOCIETY",
+        "views": 183,
+        "duration_s": 49,
+        "age_hours": 24.0
       },
       {
         "id": "D7o3cD9ncGE",
         "title": "Yhc today precape 😔",
         "channel": "Crazy_muzic",
-        "views": 319,
+        "views": 364,
         "duration_s": 35,
-        "age_hours": 72.0
+        "age_hours": 96.0
+      },
+      {
+        "id": "1nsvAcl4kHQ",
+        "title": "How to get the Grotti Cheetah ’95 in GTA 6?",
+        "channel": "BursztynGames",
+        "views": 71,
+        "duration_s": 81,
+        "age_hours": 22.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "car",
-        "score": 2.82,
-        "videos": 5
+        "keyword": "insane",
+        "score": 1.6,
+        "videos": 2
       },
       {
-        "keyword": "npc",
-        "score": 2.12,
+        "keyword": "funny",
+        "score": 0.66,
         "videos": 3
       },
       {
-        "keyword": "ever",
-        "score": 1.82,
+        "keyword": "moments",
+        "score": 0.45,
+        "videos": 2
+      },
+      {
+        "keyword": "jason",
+        "score": 0.41,
         "videos": 2
       },
       {
         "keyword": "lucia",
-        "score": 0.99,
-        "videos": 6
-      },
-      {
-        "keyword": "moments",
-        "score": 0.8,
-        "videos": 3
-      },
-      {
-        "keyword": "funny",
-        "score": 0.8,
-        "videos": 3
-      },
-      {
-        "keyword": "chase",
-        "score": 0.52,
-        "videos": 3
+        "score": 0.41,
+        "videos": 2
       },
       {
         "keyword": "moment",
-        "score": 0.39,
-        "videos": 2
-      },
-      {
-        "keyword": "second",
         "score": 0.38,
         "videos": 2
-      },
-      {
-        "keyword": "reaction",
-        "score": 0.29,
-        "videos": 8
       }
     ],
     "title_patterns_observed": {
-      "sample": 57,
+      "sample": 38,
       "styles": [
         {
-          "style": "action_then_twist",
-          "share_top": 0.15,
-          "share_all": 0.09,
-          "lift": 1.71,
-          "example": "Los Santos looks MICROSCOPIC compared to GTA 6..."
-        },
-        {
           "style": "question",
-          "share_top": 0.1,
-          "share_all": 0.07,
-          "lift": 1.43,
+          "share_top": 0.14,
+          "share_all": 0.13,
+          "lift": 1.09,
           "example": "GTA 6 | Just a shower? | Watch out for the setup | from"
         },
         {
           "style": "all_caps_shout",
-          "share_top": 0.2,
+          "share_top": 0.14,
           "share_all": 0.21,
-          "lift": 0.95,
+          "lift": 0.68,
           "example": "LAST GOODBYE TO GTA 5 GAMEPLAY VIDEOS | TIME FOR GTA 6 || TECHNO GAMERZ || UJJWAL GAMER"
         },
         {
           "style": "emoji",
-          "share_top": 0.45,
-          "share_all": 0.6,
-          "lift": 0.75,
+          "share_top": 0.29,
+          "share_all": 0.55,
+          "lift": 0.52,
           "example": "Yhc today precape 😔"
         },
         {
-          "style": "first_time",
-          "share_top": 0.05,
-          "share_all": 0.07,
-          "lift": 0.71,
-          "example": "GTA 6 | Just a shower? | Watch out for the setup | from"
-        },
-        {
-          "style": "reaction",
+          "style": "action_then_twist",
           "share_top": 0.0,
-          "share_all": 0.18,
+          "share_all": 0.08,
           "lift": 0.0,
           "example": null
         }
       ],
       "stats": {
-        "top_median_hook_chars": 50.5,
+        "top_median_hook_chars": 53.5,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.45,
-        "top_n": 20
+        "top_emoji_share": 0.29,
+        "top_n": 14
       }
     },
     "hour_score_ist": {
-      "00": 0.37,
+      "00": 0.358,
       "01": 0.26,
-      "02": 0.715,
-      "03": 0.531,
-      "04": 0.469,
-      "05": 0.432,
-      "06": 0.703,
-      "07": 0.672,
-      "08": 0.431,
-      "09": 0.172,
-      "10": 0.313,
-      "11": 0.436,
+      "02": 0.694,
+      "03": 0.52,
+      "04": 0.451,
+      "05": 0.397,
+      "06": 0.627,
+      "07": 0.599,
+      "08": 0.375,
+      "09": 0.129,
+      "10": 0.334,
+      "11": 0.438,
       "12": 0.795,
-      "13": 0.626,
-      "14": 0.564,
-      "15": 0.565,
-      "16": 0.6,
-      "17": 0.668,
-      "18": 0.567,
-      "19": 0.548,
-      "20": 0.714,
-      "21": 0.5,
-      "22": 0.515,
-      "23": 0.273
+      "13": 0.533,
+      "14": 0.484,
+      "15": 0.487,
+      "16": 0.551,
+      "17": 0.627,
+      "18": 0.557,
+      "19": 0.545,
+      "20": 0.715,
+      "21": 0.502,
+      "22": 0.512,
+      "23": 0.272
     }
   },
   "recommendations": {
@@ -513,20 +479,20 @@
       {
         "start_hour": 12,
         "end_hour": 14,
-        "score": 0.71,
+        "score": 0.664,
         "label": "12:00-14:00 IST"
+      },
+      {
+        "start_hour": 19,
+        "end_hour": 21,
+        "score": 0.63,
+        "label": "19:00-21:00 IST"
       },
       {
         "start_hour": 6,
         "end_hour": 8,
-        "score": 0.688,
+        "score": 0.613,
         "label": "06:00-08:00 IST"
-      },
-      {
-        "start_hour": 16,
-        "end_hour": 18,
-        "score": 0.634,
-        "label": "16:00-18:00 IST"
       }
     ],
     "best_post_hours_meta": {
@@ -535,23 +501,17 @@
         "ours": 0.14,
         "prior": 0.26
       },
-      "market_sample": 78,
+      "market_sample": 85,
       "ours_sample": 12,
       "confidence": "high"
     },
     "trending_keywords": [
-      "car",
-      "npc",
-      "ever",
-      "lucia",
-      "moments",
+      "insane",
       "funny",
-      "chase",
-      "moment",
-      "second",
-      "reaction",
-      "police",
-      "grand"
+      "moments",
+      "jason",
+      "lucia",
+      "moment"
     ],
     "recommended_hashtags": [
       "#GTA6",
@@ -564,8 +524,8 @@
         "name": "streamer_action_twist",
         "template": "<Streamer> <what they did>… <what happened next> <emoji>",
         "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": 1.71,
-        "rule": "front-load the streamer name, hook <= 50 chars"
+        "market_lift": 1.0,
+        "rule": "front-load the streamer name, hook <= 53 chars"
       },
       {
         "name": "streamer_found_discovery",
@@ -578,22 +538,22 @@
         "name": "streamer_reacts",
         "template": "<Streamer> reacts to <what> in GTA 6",
         "example": "xQc reacts to GTA 6's jail intro",
-        "market_lift": 1.0,
+        "market_lift": null,
         "rule": "only when the clip is mostly the reaction"
       },
       {
         "name": "first_time_moment",
         "template": "<Streamer>'s first <thing> in GTA 6",
         "example": "CaseOh's first motorbike ride in GTA 6",
-        "market_lift": 0.71,
+        "market_lift": null,
         "rule": "only when it truly is a first for the streamer in this stream"
       }
     ],
-    "title_hook_max_chars": 50,
+    "title_hook_max_chars": 53,
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 63.0,
+      "median_top_s": 53.5,
       "source": "market top performers"
     },
     "guardrails": [
