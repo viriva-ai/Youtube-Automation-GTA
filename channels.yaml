@@ -2148,3 +2148,29 @@ channels:
     kind: agency_campaign
     required_caption:
     - Parkerr
+- name: yourragegaming
+  display_name: YourRAGE
+  platform: twitch
+  url: https://twitch.tv/yourragegaming
+  enabled: false
+  game: Grand Theft Auto VI
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://reachclipping.com/YourRAGEPool
+    terms: 'Reach "YourRAGE $7,500 Pool Campaign" (live, 30 days from 22 Nov 2026):
+      content must only be sourced from YourRAGE''s streams, social media posts, or
+      other official content platforms; Rage must be the primary focus; TikTok/Reels/Shorts/X;
+      audience >=50% native English-speaking (USA, CA, AU, UK, NZ); caption/text overlay
+      must mention Rage''s name and use #YourRAGE; no negative portrayal or hate-farming;
+      no logos; no botting/reposts/collab posts. Note: the separate $5,000 GTA 6 campaign
+      ended 23 Nov; this pool is general stream clips.'
+    checked_on: '2026-12-09'
+    kind: streamer_program
+    required_caption:
+    - Rage
+    - '#YourRAGE'

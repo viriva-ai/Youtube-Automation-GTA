@@ -20,6 +20,16 @@ deepsearch:
   min_views: 3
   boost_keywords: [jason, mandy]
   boost_weight: 0.6
+  # wider window: besides the fresh `hours` lookback, also take each Twitch channel's top clips of the past N days
+  # (Twitch sorts that listing by views). Reserved slots are interleaved into the ranking so they reach media scan.
+  top_window:
+    enabled: true
+    days: 7
+    per_channel: 30
+    reserve: 10          # top-window clips interleaved into the ranking head (every other slot)
+    hydrate_extra: 12    # extra category lookups for top-window clips beyond the normal hydrate budget
+  # reject a clip whose OWN Twitch category is known and not GTA 6, even if the stream title says "GTA VI"
+  strict_clip_category: true
   gta_game_names:
     - Grand Theft Auto VI
     - Grand Theft Auto 6
@@ -52,6 +62,17 @@ dedupe:
   window_seconds: 90
   retention_days: 14
   state_file: state/sent_moments.json
+# smarter repeat check: same streamer + same normalized clip title (or heavy transcript keyword overlap) as a
+# sent moment or a posted moment (state/posted_moments.json, seeded from the upload log) within `days`
+repeat:
+  enabled: true
+  days: 7
+  posted_file: state/posted_moments.json
+  title_ratio: 0.85
+  title_min_chars: 3
+  transcript: true
+  transcript_jaccard: 0.35
+  transcript_min_tokens: 8
 # VOD pre-roll the editor needs for context (10-14 s of build-up before the clip)
 preroll:
   enabled: true

@@ -44,6 +44,25 @@ def is_gta(*parts) -> bool:
     return bool(GTA_RE.search(blob))
 
 
+def clip_category(c: dict) -> str:
+    """The clip's OWN Twitch category (yt-dlp `categories`), not the VOD's current game."""
+    return str(c.get("game") or "").strip()
+
+
+def non_gta_category(c: dict, s: dict | None = None) -> bool:
+    """True when the clip's own category is known and is not GTA 6.
+
+    Twitch stream titles often keep "GTA VI" while the streamer sits in Just Chatting, and a VOD's
+    `video.game` is only its latest category, so neither proves the clip shows GTA.
+    """
+    if (s or {}).get("strict_clip_category", True) is False:
+        return False
+    if c.get("kind") not in ("clip", None):
+        return False
+    game = clip_category(c)
+    return bool(game) and not is_gta(game)
+
+
 def leaked_title(*parts) -> bool:
     blob = " ".join(str(p) for p in parts if p)
     return bool(LEAKED_FOOTAGE_RE.search(blob))
@@ -176,6 +195,8 @@ def passes_meta_filters(c: dict, ch: dict, s: dict) -> tuple[bool, str]:
         return False, "nsfw title"
     if leaked_title(title, c.get("vod_title"), c.get("game")):
         return False, "leaked ending/footage title"
+    if non_gta_category(c, s):
+        return False, f"clip category is not GTA ({clip_category(c)})"
     views = c.get("views")
     if views is not None and int(views) < int(s.get("min_views") or 0):
         return False, f"views {views}"
@@ -191,6 +212,8 @@ def passes_meta_filters(c: dict, ch: dict, s: dict) -> tuple[bool, str]:
 
 
 def require_gta_after_hydrate(c: dict) -> bool:
+    if non_gta_category(c):
+        return False
     if is_gta(c.get("title"), c.get("game"), c.get("vod_title"), c.get("stream_title")):
         return True
     if c.get("kind") == "vod_spike" and is_gta(c.get("vod_title"), c.get("game")):
@@ -244,13 +267,16 @@ def clip_vod_info(slug: str) -> dict | None:
         import yt_dlp
         from yt_dlp.extractor.twitch import TwitchClipsIE
         ie = TwitchClipsIE(yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True}))
-        q = 'query{clip(slug:"%s"){durationSeconds videoOffsetSeconds video{id}}}' % slug
+        q = ('query{clip(slug:"%s"){title durationSeconds videoOffsetSeconds game{name} '
+             'video{id game{name}}}}') % slug
         clip = (((ie._download_base_gql(slug, {"query": q}, "vod offset") or {}).get("data") or {}).get("clip")) or {}
         vid = (clip.get("video") or {}).get("id")
         off = clip.get("videoOffsetSeconds")
         if not vid or off is None:
             return None
-        return {"vod_id": str(vid), "vod_offset": float(off)}
+        return {"vod_id": str(vid), "vod_offset": float(off),
+                "clip_game": ((clip.get("game") or {}).get("name") or ""),
+                "vod_game": (((clip.get("video") or {}).get("game") or {}).get("name") or "")}
     except Exception as e:
         log.info("no VOD info for %s: %s", slug, str(e)[:120])
         return None
@@ -347,13 +373,25 @@ def search_channel(ch: dict, hours: float, now: float, s: dict) -> list[dict]:
     since = now - hours * 3600
     found: list[dict] = []
     if twitch_login(ch):
-        found.extend(fetch_twitch_clips_ytdlp(ch, hours, int(s.get("clip_playlist_end") or 24)))
+        fresh = fetch_twitch_clips_ytdlp(ch, hours, int(s.get("clip_playlist_end") or 24))
+        found.extend(fresh)
+        top = s.get("top_window") or {}
+        if top.get("enabled") and float(top.get("days") or 7) * 24 > hours:
+            # Twitch's clips page is sorted by views within the range: the channel's top clips of the past N days
+            seen = {clip_slug(c) for c in fresh}
+            for c in fetch_twitch_clips_ytdlp(ch, float(top.get("days") or 7) * 24,
+                                              int(top.get("per_channel") or 30)):
+                if clip_slug(c) in seen:
+                    continue
+                c["window"] = "top"
+                found.append(c)
     if (ch.get("platform") or "") == "youtube" and ch.get("enabled"):
         found.extend(fetch_youtube_short_videos(ch, hours, int(s.get("clip_playlist_end") or 24)))
     kept = []
+    top_since = now - float((s.get("top_window") or {}).get("days") or 7) * 86400
     for c in found:
         c.setdefault("channel", ch["name"])
-        if not within_hours(c, since):
+        if not within_hours(c, top_since if c.get("window") == "top" else since):
             continue
         ok, why = passes_meta_filters(c, ch, s)
         if not ok and why != "not GTA":

@@ -125,7 +125,14 @@ def build_package(clip_meta: dict, pkg_dir: Path, source_info: dict, cfg: dict, 
     src = pkg_dir / "source.mp4"
     pre = float(source_info.get("preroll_seconds") or 0.0)
     t0 = time.time()
-    tr = transcribe(src, s["whisper_model"])
+    tr = None
+    if (pkg_dir / "transcript.json").exists():          # already transcribed for the repeat check
+        try:
+            tr = json.loads((pkg_dir / "transcript.json").read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            tr = None
+    if not isinstance(tr, dict) or "words" not in tr:
+        tr = transcribe(src, s["whisper_model"])
     (pkg_dir / "transcript.json").write_text(json.dumps(tr, ensure_ascii=False), encoding="utf-8")
     (pkg_dir / "transcript.txt").write_text(tr["text"], encoding="utf-8")
     sheets = contact_sheets(src, pkg_dir / "sheets", pre, int(s["sheet_cols"]), int(s["sheet_rows"]), int(s["sheet_width"]))

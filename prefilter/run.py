@@ -12,6 +12,7 @@ from .channels import permitted_channels
 from .config import load_config
 from .state import load_seen, save_seen
 from . import dedupe as DD
+from . import repeat as RP
 from . import preroll as PR
 from . import prep as PP
 from . import ready_queue as RQ
@@ -58,6 +59,37 @@ def payload_clip(c: dict, vod_lookup=None) -> dict:
     }
 
 
+def reserve_top_window(ranked: list[dict], s: dict) -> tuple[list[dict], int]:
+    """Interleave the most-viewed clips of the past-7-days window into the head of the ranking.
+
+    Fresh clips keep priority; every other slot (up to top_window.reserve slots) goes to a top-window clip.
+    """
+    top = s.get("top_window") or {}
+    reserve = int(top.get("reserve") or 0) if top.get("enabled") else 0
+    if reserve <= 0:
+        return ranked, 0
+    pool = sorted([c for c in ranked if c.get("window") == "top"],
+                  key=lambda c: float(c.get("views") or 0), reverse=True)[:reserve]
+    if not pool:
+        return ranked, 0
+    ids = {id(c) for c in pool}
+    rest = [c for c in ranked if id(c) not in ids]
+    out, pi, fi = [], 0, 0
+    while fi < len(rest) or pi < len(pool):
+        if fi < len(rest):
+            out.append(rest[fi]); fi += 1
+        if pi < len(pool):
+            out.append(pool[pi]); pi += 1
+    return out, len(pool)
+
+
+def top_window_extra(tail: list[dict], s: dict) -> list[dict]:
+    """Top-window clips outside the normal hydrate budget that still get a category lookup (flat lists carry none)."""
+    top = s.get("top_window") or {}
+    n = int(top.get("hydrate_extra") or 0) if top.get("enabled") else 0
+    return [c for c in tail if c.get("window") == "top"][:n] if n > 0 else []
+
+
 def _safe(slug: str) -> str:
     return "".join(ch if ch.isalnum() or ch in "-_" else "_" for ch in slug)[:80] or "clip"
 
@@ -72,7 +104,15 @@ def _filter_and_prep(cands: list[dict], cfg: dict, cap: int, work: Path, rejecte
     vod_lookup = vod_lookup or D.clip_vod_info
     sent_path = Path(cfg["_base_dir"]) / dcfg["state_file"]
     sent = DD.prune(DD.load_sent(sent_path), float(dcfg["retention_days"])) if dcfg["enabled"] else []
-    stats = {"duplicate": 0, "no_preroll": 0, "prepped": 0, "prep_failed": 0}
+    posted_rows = RP.load_rows(Path(cfg["_base_dir"]) / RP.settings(cfg)["posted_file"])
+    # posted moments (seeded from our upload log) count for the +-90 s VOD dedupe too
+    dedupe_rows = sent
+    dedupe_rows.extend(r for r in posted_rows if r.get("vod_id") or r.get("slug"))
+    stats = {"duplicate": 0, "repeat": 0, "not_gta": 0, "no_preroll": 0, "prepped": 0, "prep_failed": 0}
+    rcfg = RP.settings(cfg)
+    history: list[dict] = []
+    if rcfg["enabled"]:
+        history = RP.recent(list(sent) + posted_rows, float(rcfg["days"]))
     out: list[dict] = []
     for c in cands:
         if len(out) >= cap:
@@ -81,8 +121,24 @@ def _filter_and_prep(cands: list[dict], cfg: dict, cap: int, work: Path, rejecte
         if (c.get("vod_id") is None or c.get("vod_offset") is None) and "twitch.tv/" in (c.get("url") or ""):
             info = vod_lookup(slug) or {}
             c["vod_id"], c["vod_offset"] = info.get("vod_id"), info.get("vod_offset")
+            if info.get("clip_game") and not c.get("game"):
+                c["game"] = info["clip_game"]
+            if info.get("vod_game"):
+                c["vod_game"] = info["vod_game"]
+        if D.non_gta_category(c, settings(cfg)):
+            c["_reject"] = f"clip category is not GTA ({D.clip_category(c)})"
+            rejected.append(c)
+            stats["not_gta"] += 1
+            continue
+        if rcfg["enabled"]:
+            rep = RP.find_title_repeat(history, c, rcfg)
+            if rep:
+                c["_reject"] = f"repeat moment (same clip title as {rep.get('kind', 'sent')} {rep.get('slug')})"
+                rejected.append(c)
+                stats["repeat"] += 1
+                continue
         if dcfg["enabled"]:
-            dup = DD.find_duplicate(sent, slug, c.get("vod_id"), c.get("vod_offset"), float(dcfg["window_seconds"]))
+            dup = DD.find_duplicate(dedupe_rows, slug, c.get("vod_id"), c.get("vod_offset"), float(dcfg["window_seconds"]))
             if dup:
                 c["_reject"] = f"duplicate moment (already sent {dup.get('slug') or dup.get('vod_id')})"
                 rejected.append(c)
@@ -98,7 +154,26 @@ def _filter_and_prep(cands: list[dict], cfg: dict, cap: int, work: Path, rejecte
                     rejected.append(c)
                     stats["no_preroll"] += 1
                     continue
-            elif kcfg["enabled"]:
+            if src["ok"] and rcfg["enabled"] and rcfg.get("transcript", True):
+                try:
+                    tp = pkg_dir / "transcript.json"
+                    if not tp.exists():
+                        tr = PP.transcribe(pkg_dir / "source.mp4", kcfg["whisper_model"])
+                        tp.write_text(json.dumps(tr, ensure_ascii=False), encoding="utf-8")
+                    words = RP.keywords(RP.read_transcript(pkg_dir))
+                except Exception as e:
+                    log.warning("transcript for repeat check failed for %s: %s", slug, str(e)[:160])
+                    words = set()
+                rep, score = RP.find_transcript_repeat(history, c, words, rcfg)
+                if rep:
+                    c["_reject"] = (f"repeat moment (transcript overlap {score} with "
+                                    f"{rep.get('kind', 'sent')} {rep.get('slug')})")
+                    rejected.append(c)
+                    stats["repeat"] += 1
+                    continue
+                if words:
+                    c["_keywords"] = sorted(words)
+            if src["ok"] and kcfg["enabled"]:
                 try:
                     _attach_package(c, pkg_dir, src, cfg, kcfg, work, publish)
                     stats["prepped"] += 1
@@ -110,7 +185,11 @@ def _filter_and_prep(cands: list[dict], cfg: dict, cap: int, work: Path, rejecte
                 c["_preroll"] = {k: v for k, v in src.items() if k != "ok"}
         out.append(c)
         if dcfg["enabled"]:
-            DD.record(sent, slug, c.get("vod_id"), c.get("vod_offset"), c.get("channel") or "")
+            DD.record(sent, slug, c.get("vod_id"), c.get("vod_offset"), c.get("channel") or "",
+                      title=c.get("title") or "", keywords=c.get("_keywords"))
+        if rcfg["enabled"]:
+            history.append({"slug": slug, "channel": c.get("channel") or "", "title": c.get("title") or "",
+                            "keywords": c.get("_keywords") or [], "at": time.time(), "kind": "sent"})
     if dcfg["enabled"] and update_state and out:
         DD.save_sent(sent_path, sent, float(dcfg["retention_days"]))
     notes["prep"] = stats
@@ -176,12 +255,14 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
         c["hype_score"] = D.hype_score(c, now)
         c["rank_score"] = D.rank_score(c, s, now)
     ranked = sorted(fresh, key=lambda c: c.get("rank_score") or 0, reverse=True)
+    ranked, top_reserved = reserve_top_window(ranked, s)
+    if top_reserved:
+        notes["top_window_reserved"] = top_reserved
     by_name = {c["name"].lower(): c for c in channels}
     hydrate_budget = int(s.get("media_top") or 8) * 2
     done = 0
-    for c in ranked:
-        if done >= hydrate_budget:
-            break
+    hydrate_order = ranked[:hydrate_budget] + top_window_extra(ranked[hydrate_budget:], s)
+    for c in hydrate_order:
         if c.get("kind") != "clip" or c.get("game") or c.get("_hydrated"):
             continue
         ch = by_name.get((c.get("channel") or "").lower())
