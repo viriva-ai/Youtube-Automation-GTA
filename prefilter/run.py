@@ -106,7 +106,8 @@ def _filter_and_prep(cands: list[dict], cfg: dict, cap: int, work: Path, rejecte
     sent = DD.prune(DD.load_sent(sent_path), float(dcfg["retention_days"])) if dcfg["enabled"] else []
     posted_rows = RP.load_rows(Path(cfg["_base_dir"]) / RP.settings(cfg)["posted_file"])
     # posted moments (seeded from our upload log) count for the +-90 s VOD dedupe too
-    dedupe_rows = sent
+    # separate list: `sent` is what gets written back to sent_moments.json, posted history must not leak into it
+    dedupe_rows = list(sent)
     dedupe_rows.extend(r for r in posted_rows if r.get("vod_id") or r.get("slug"))
     stats = {"duplicate": 0, "repeat": 0, "not_gta": 0, "no_preroll": 0, "prepped": 0, "prep_failed": 0}
     rcfg = RP.settings(cfg)
@@ -185,8 +186,11 @@ def _filter_and_prep(cands: list[dict], cfg: dict, cap: int, work: Path, rejecte
                 c["_preroll"] = {k: v for k, v in src.items() if k != "ok"}
         out.append(c)
         if dcfg["enabled"]:
+            before_n = len(sent)
             DD.record(sent, slug, c.get("vod_id"), c.get("vod_offset"), c.get("channel") or "",
                       title=c.get("title") or "", keywords=c.get("_keywords"))
+            if dedupe_rows is not sent:
+                dedupe_rows.extend(sent[before_n:])
         if rcfg["enabled"]:
             history.append({"slug": slug, "channel": c.get("channel") or "", "title": c.get("title") or "",
                             "keywords": c.get("_keywords") or [], "at": time.time(), "kind": "sent"})

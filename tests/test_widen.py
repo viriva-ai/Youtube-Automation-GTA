@@ -58,3 +58,16 @@ def test_top_window_reservation_interleaves():
     assert n == 2
     assert out[1]["slug"] == "t1" and out[3]["slug"] == "t2"
     assert sorted(c["slug"] for c in out) == sorted(c["slug"] for c in ranked)
+
+
+def test_posted_history_not_written_into_sent_file(tmp_path):
+    (tmp_path / "state").mkdir()
+    (tmp_path / "state" / "posted_moments.json").write_text(json.dumps({"moments": [
+        {"slug": "P", "channel": "rubius", "title": "VAR", "kind": "posted", "at": time.time()}]}))
+    cfg = {"_base_dir": str(tmp_path), "dedupe": {"enabled": True, "state_file": "state/sent_moments.json"},
+           "preroll": {"enabled": False}, "prep": {"enabled": False}}
+    c = {"slug": "N", "url": "https://www.twitch.tv/rubius/clip/N", "channel": "rubius", "title": "FLAUTISMO",
+         "vod_id": "1", "vod_offset": 5.0}
+    R._filter_and_prep([c], cfg, 3, tmp_path, [], {}, update_state=True, publish=False)
+    saved = json.loads((tmp_path / "state" / "sent_moments.json").read_text())
+    assert [m["slug"] for m in saved["moments"]] == ["N"]
