@@ -5,7 +5,7 @@ blocked_channels:
   # permission doesn't cover GTA clips (SypherPK: 15 Nov Fortnite only) or ended 30 Nov 2026 (CORE pool)
   - sypherpk
   - marlon
-  - silky
+  # silky removed 9 Dec 2026: own Reach $7,500 Silky Pool (https://reachclipping.com/Silky) allows clips from any stream featuring Silky
   - stableronaldo
   - adapt
 channels_file: channels.yaml
@@ -13,8 +13,8 @@ streamers_csv: streamers.csv
 deepsearch:
   hours: 48
   clip_playlist_end: 50
-  media_top: 30
-  max_survivors: 3   # best few per pass go to the AI judge (cut from 6 on 4 Dec to save usage)
+  media_top: 40
+  max_survivors: 5   # best few per pass go to the ready queue (3 until 9 Dec 2026; raised to widen)
   min_duration: 10
   max_duration: 60
   min_views: 3
@@ -24,10 +24,10 @@ deepsearch:
   # (Twitch sorts that listing by views). Reserved slots are interleaved into the ranking so they reach media scan.
   top_window:
     enabled: true
-    days: 7
-    per_channel: 30
-    reserve: 10          # top-window clips interleaved into the ranking head (every other slot)
-    hydrate_extra: 12    # extra category lookups for top-window clips beyond the normal hydrate budget
+    days: 14             # widened from 7 on 9 Dec 2026 (Twitch listing uses the 30d range, filtered to 14 days by created date)
+    per_channel: 60
+    reserve: 16          # top-window clips interleaved into the ranking head (every other slot)
+    hydrate_extra: 20    # extra category lookups for top-window clips beyond the normal hydrate budget
   # reject a clip whose OWN Twitch category is known and not GTA 6, even if the stream title says "GTA VI"
   strict_clip_category: true
   gta_game_names:
