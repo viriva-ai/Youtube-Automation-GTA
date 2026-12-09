@@ -1,4 +1,78 @@
 {
- "updated_at": "2026-12-08T20:17:45Z",
- "queue": []
+ "updated_at": "2026-12-09T01:00:23Z",
+ "queue": [
+  {
+   "slug": "LitigiousBlazingDonutDerp-ty8QhlgFCspkRiqB",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/LitigiousBlazingDonutDerp-ty8QhlgFCspkRiqB",
+   "title": "var",
+   "duration": 23.808,
+   "game": "Grand Theft Auto VI",
+   "score": 0.0388,
+   "flags": [
+    "cutscene-like frames 46%"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 19544.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 37.79,
+    "preroll_seconds": 13.98,
+    "words": 37,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.03,
+    "peak_at": 2.25,
+    "tail_silent_ratio": 0.792,
+    "sheets": 2
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 11983763,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/853055286",
+    "release": "pkg-LitigiousBlazingDonutDerp-ty8QhlgFCspkRiqB-1796777992",
+    "name": "pkg-LitigiousBlazingDonutDerp-ty8QhlgFCspkRiqB.tar.gz",
+    "sha256": "15f6effe67e50af6728b4dd0bfec9dbe817b8875a8dcb560bba6c5e9b9b85be5"
+   },
+   "queued_at": "2026-12-09T01:00:23Z"
+  },
+  {
+   "slug": "JoyousStylishHippoHoneyBadger-oxaRE8kGqYWf_N0d",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/JoyousStylishHippoHoneyBadger-oxaRE8kGqYWf_N0d",
+   "title": "intentando hacer un record mundial en GTA 6 🏀 MAÑANA UNBOXING",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.0361,
+   "flags": [
+    "music spans 1 (ratio 10%)",
+    "cutscene-like frames 53%"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 9776.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 79,
+    "language": "es",
+    "music_ratio": 0.087,
+    "spike_ratio": 7.2,
+    "peak_at": 3.25,
+    "tail_silent_ratio": 0.667,
+    "sheets": 3
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 15069005,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/853056966",
+    "release": "pkg-JoyousStylishHippoHoneyBadger-oxaRE8kGqYWf_N0d-1796778021",
+    "name": "pkg-JoyousStylishHippoHoneyBadger-oxaRE8kGqYWf_N0d.tar.gz",
+    "sha256": "df3be2b0a0498d697508e67b0432989b7d82b76c1c419f15f57aca0fc9c1f712"
+   },
+   "queued_at": "2026-12-09T01:00:23Z"
+  }
+ ]
 }
