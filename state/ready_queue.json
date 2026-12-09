@@ -1,41 +1,4 @@
 {
- "updated_at": "2026-12-09T20:11:42Z",
- "queue": [
-  {
-   "slug": "GentleOpenStinkbugDoubleRainbow-HUBgsFbdg4bJwgux",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/GentleOpenStinkbugDoubleRainbow-HUBgsFbdg4bJwgux",
-   "title": "CERDO CERDO CERDO",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.026,
-   "flags": [
-    "possible nudity (exposed 7%, suggestive 0%)"
-   ],
-   "vod_id": "2952171696",
-   "vod_offset": 6560.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 33,
-    "language": "ja",
-    "music_ratio": 0.0,
-    "spike_ratio": 1.88,
-    "peak_at": 28.5,
-    "tail_silent_ratio": 0.417,
-    "sheets": 3
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 11444818,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/856651824",
-    "release": "pkg-GentleOpenStinkbugDoubleRainbow-HUBgsFbdg4bJwgux-1796840536",
-    "name": "pkg-GentleOpenStinkbugDoubleRainbow-HUBgsFbdg4bJwgux.tar.gz",
-    "sha256": "5abe4bdd4eb161e97d5a4d18dfa5e1fd2131425b805b686f4d962e5d866423b1"
-   },
-   "queued_at": "2026-12-09T18:22:18Z"
-  }
- ]
+ "updated_at": "2026-12-09T20:16:31Z",
+ "queue": []
 }

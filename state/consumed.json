@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T20:11:42Z",
+ "updated_at": "2026-12-09T20:16:31Z",
  "consumed": [
   {
    "slug": "SpeedyProudSpindleYouWHY-jREfb-ZwES7yCkVq",
@@ -79,6 +79,11 @@
   {
    "slug": "YawningHumbleGrasshopperGivePLZ-PTiJhfllPSW57Fo4",
    "consumed_at": "2026-12-09T15:21:44Z",
+   "by": "queue-pull"
+  },
+  {
+   "slug": "GentleOpenStinkbugDoubleRainbow-HUBgsFbdg4bJwgux",
+   "consumed_at": "2026-12-09T20:16:31Z",
    "by": "queue-pull"
   }
  ]
