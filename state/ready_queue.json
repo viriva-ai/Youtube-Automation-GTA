@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T21:36:42Z",
+ "updated_at": "2026-12-10T21:51:06Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -231,6 +231,23 @@
    "queued_at": "2026-12-10T21:05:34Z"
   },
   {
+   "slug": "CreativeHeadstrongAniseFunRun-_f88pOqgLQhawQRA",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/CreativeHeadstrongAniseFunRun-_f88pOqgLQhawQRA",
+   "title": "HAHAHAHH",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.484,
+   "flags": [
+    "possible nudity (exposed 13%, suggestive 0%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 3844.0,
+   "preroll_seconds": 13.98,
+   "energy": 0.628,
+   "queued_at": "2026-12-10T21:51:06Z"
+  },
+  {
    "slug": "CautiousIcyOxFrankerZ-cd7NRRWKuR_VuBJl",
    "channel": "yourragegaming",
    "url": "https://www.twitch.tv/yourragegaming/clip/CautiousIcyOxFrankerZ-cd7NRRWKuR_VuBJl",
@@ -293,6 +310,55 @@
    "preroll_seconds": 13.97,
    "energy": 0.587,
    "queued_at": "2026-12-10T21:36:42Z"
+  },
+  {
+   "slug": "VictoriousCooperativeMagpieSoBayed-hCKS9seijiZFQh23",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/VictoriousCooperativeMagpieSoBayed-hCKS9seijiZFQh23",
+   "title": "Bro😭😭",
+   "duration": 48.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4496,
+   "flags": [
+    "possible nudity (exposed 0%, suggestive 12%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 29947.0,
+   "preroll_seconds": 11.97,
+   "metrics": {
+    "duration": 59.97,
+    "preroll_seconds": 11.97,
+    "words": 119,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.73,
+    "peak_at": 12.25,
+    "tail_silent_ratio": 0.042,
+    "sheets": 3,
+    "language_probability": 0.994,
+    "avg_word_prob": 0.798,
+    "energy": 0.576,
+    "review": {
+     "frames": 14,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 10.97,
+     "payoff_start": 15.8,
+     "payoff_peak": 16.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 11.97,
+    "bytes": 24706422,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862478611",
+    "release": "pkg-VictoriousCooperativeMagpieSoBayed-hCKS9seijiZFQh23-1796939301",
+    "name": "pkg-VictoriousCooperativeMagpieSoBayed-hCKS9seijiZFQh23.tar.gz",
+    "sha256": "fda3a8e0f28d36536c40de07df005ca9fe5edda5408b0935564dca9028a08761"
+   },
+   "energy": 0.576,
+   "queued_at": "2026-12-10T21:51:06Z"
   },
   {
    "slug": "HotSecretivePenguinCoolStoryBro-2uLCu41iRSeiIdvz",
@@ -487,6 +553,36 @@
    "preroll_seconds": 13.97,
    "energy": 0.469,
    "queued_at": "2026-12-10T21:36:42Z"
+  },
+  {
+   "slug": "ObliqueProtectiveSardinePJSalt-AEA-GOY38N4ROLcJ",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/ObliqueProtectiveSardinePJSalt-AEA-GOY38N4ROLcJ",
+   "title": "what is going on in GTA 6",
+   "duration": 28.074,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3939,
+   "flags": [],
+   "vod_id": "2932194507",
+   "vod_offset": 8117.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.49,
+   "queued_at": "2026-12-10T21:51:06Z"
+  },
+  {
+   "slug": "BovineDarlingHyenaResidentSleeper-Pk_Ka157Da8NlApx",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/BovineDarlingHyenaResidentSleeper-Pk_Ka157Da8NlApx",
+   "title": "WTF JAYSEAN",
+   "duration": 30.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3865,
+   "flags": [],
+   "vod_id": "2937998841",
+   "vod_offset": 15931.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.484,
+   "queued_at": "2026-12-10T21:51:06Z"
   },
   {
    "slug": "vod2952171696-13623",
@@ -700,6 +796,39 @@
    "queued_at": "2026-12-10T21:21:49Z"
   },
   {
+   "slug": "FancyBloodyAlpacaDuDudu-UgxBuPym4L5fy6u6",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/FancyBloodyAlpacaDuDudu-UgxBuPym4L5fy6u6",
+   "title": "uhh what",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3408,
+   "flags": [
+    "music spans 1 (ratio 22%)",
+    "possible nudity (exposed 0%, suggestive 20%)"
+   ],
+   "vod_id": "2932194507",
+   "vod_offset": 33012.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.409,
+   "queued_at": "2026-12-10T21:51:06Z"
+  },
+  {
+   "slug": "FineFastPotatoOptimizePrime-inV4L6UqTN4eWTV2",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/FineFastPotatoOptimizePrime-inV4L6UqTN4eWTV2",
+   "title": "ESTAS BIEN LUCIA?",
+   "duration": 30.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3159,
+   "flags": [],
+   "vod_id": "2937333836",
+   "vod_offset": 17850.0,
+   "preroll_seconds": 13.95,
+   "energy": 0.383,
+   "queued_at": "2026-12-10T21:51:06Z"
+  },
+  {
    "slug": "CuriousBadEchidnaCoolStoryBro-g66TfyHbfF_r5vxZ",
    "channel": "caseoh_",
    "url": "https://www.twitch.tv/caseoh_/clip/CuriousBadEchidnaCoolStoryBro-g66TfyHbfF_r5vxZ",
@@ -713,6 +842,23 @@
    "preroll_seconds": 13.97,
    "energy": 0.375,
    "queued_at": "2026-12-10T21:36:42Z"
+  },
+  {
+   "slug": "BeautifulModernTermiteYouWHY-nEB5VffTKnvTR2UD",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/BeautifulModernTermiteYouWHY-nEB5VffTKnvTR2UD",
+   "title": "He called it!   the timing haha",
+   "duration": 21.845,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2972,
+   "flags": [
+    "music spans 1 (ratio 18%)"
+   ],
+   "vod_id": "2932628190",
+   "vod_offset": 28747.0,
+   "preroll_seconds": 13.98,
+   "energy": 0.368,
+   "queued_at": "2026-12-10T21:51:06Z"
   }
  ]
 }
