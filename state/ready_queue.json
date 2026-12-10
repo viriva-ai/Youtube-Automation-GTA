@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T23:33:56Z",
+ "updated_at": "2026-12-10T23:50:26Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -974,6 +974,55 @@
    "queued_at": "2026-12-10T22:48:44Z"
   },
   {
+   "slug": "SwissGloriousOstrichNotATK-LBFWly86NyZryLpm",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/SwissGloriousOstrichNotATK-LBFWly86NyZryLpm",
+   "title": "YOURRAGE GETS INTO A FIGHT OUTSIDE THE BAR IN GTA6",
+   "duration": 33.666667,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4124,
+   "flags": [
+    "cutscene-like frames 38%"
+   ],
+   "vod_id": "2933174196",
+   "vod_offset": 35424.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 47.64,
+    "preroll_seconds": 13.97,
+    "words": 66,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.34,
+    "peak_at": 46.75,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.834,
+    "avg_word_prob": 0.672,
+    "energy": 0.544,
+    "review": {
+     "frames": 9,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 35.46,
+     "payoff_start": 46.4,
+     "payoff_peak": 46.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 38106694,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862866968",
+    "release": "pkg-SwissGloriousOstrichNotATK-LBFWly86NyZryLpm-1796946429",
+    "name": "pkg-SwissGloriousOstrichNotATK-LBFWly86NyZryLpm.tar.gz",
+    "sha256": "c1ae65d002fa04d6c170194fc3fcaca1d9d864a4b456d6a8b270fc011bf9b3e6"
+   },
+   "energy": 0.544,
+   "queued_at": "2026-12-10T23:50:26Z"
+  },
+  {
    "slug": "EnthusiasticLuckyMetalRlyTho-tFUS8E0NyzpCjh9a",
    "channel": "yourragegaming",
    "url": "https://www.twitch.tv/yourragegaming/clip/EnthusiasticLuckyMetalRlyTho-tFUS8E0NyzpCjh9a",
@@ -989,24 +1038,6 @@
    "preroll_seconds": 13.97,
    "energy": 0.526,
    "queued_at": "2026-12-10T22:48:44Z"
-  },
-  {
-   "slug": "RepleteTsundereKimchiUncleNox-TYHYVAzCiK3X4ARl",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/RepleteTsundereKimchiUncleNox-TYHYVAzCiK3X4ARl",
-   "title": "😑 wtf",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4003,
-   "flags": [
-    "music spans 2 (ratio 11%)",
-    "possible nudity (exposed 0%, suggestive 13%)"
-   ],
-   "vod_id": "2943926244",
-   "vod_offset": 16963.0,
-   "preroll_seconds": 13.98,
-   "energy": 0.525,
-   "queued_at": "2026-12-10T23:03:57Z"
   }
  ]
 }
