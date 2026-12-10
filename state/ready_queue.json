@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T21:05:34Z",
+ "updated_at": "2026-12-10T21:21:49Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -19,6 +19,56 @@
    "queued_at": "2026-12-10T21:05:34Z"
   },
   {
+   "slug": "SourHumbleKaleDancingBaby-Fs3Tk_0Y6KIm9XXP",
+   "channel": "arky",
+   "url": "https://www.twitch.tv/arky/clip/SourHumbleKaleDancingBaby-Fs3Tk_0Y6KIm9XXP",
+   "title": "ark reaction to mandy",
+   "duration": 30.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.6423,
+   "flags": [
+    "cutscene-like frames 40%",
+    "possible nudity (exposed 7%, suggestive 7%)"
+   ],
+   "vod_id": "2932205358",
+   "vod_offset": 10628.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 81,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 10.7,
+    "peak_at": 33.5,
+    "tail_silent_ratio": 0.042,
+    "sheets": 3,
+    "language_probability": 0.978,
+    "avg_word_prob": 0.681,
+    "energy": 0.614,
+    "review": {
+     "frames": 12,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 25.8,
+     "payoff_start": 33.2,
+     "payoff_peak": 33.45
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 11984187,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862366898",
+    "release": "pkg-SourHumbleKaleDancingBaby-Fs3Tk_0Y6KIm9XXP-1796937406",
+    "name": "pkg-SourHumbleKaleDancingBaby-Fs3Tk_0Y6KIm9XXP.tar.gz",
+    "sha256": "368580fb80c373b5f9a0648a75b7bb6bb6383dedba4cda2b9a0d5c6983283f41"
+   },
+   "energy": 0.614,
+   "queued_at": "2026-12-10T21:21:49Z"
+  },
+  {
    "slug": "LongHeartlessWhaleMau5-B9NBfqUvbpHRrgP4",
    "channel": "ishowspeed_yt",
    "url": "https://www.twitch.tv/ishowspeed/clip/LongHeartlessWhaleMau5-B9NBfqUvbpHRrgP4",
@@ -32,6 +82,136 @@
    "preroll_seconds": 13.98,
    "energy": 0.715,
    "queued_at": "2026-12-10T21:05:34Z"
+  },
+  {
+   "slug": "BluePlausibleShrewRalpherZ-KDYfF_V_5QviqMJX",
+   "channel": "jasontheween",
+   "url": "https://www.twitch.tv/jasontheween/clip/BluePlausibleShrewRalpherZ-KDYfF_V_5QviqMJX",
+   "title": "jason's first glitch!!!!",
+   "duration": 18.65,
+   "game": "Grand Theft Auto VI",
+   "score": 0.604,
+   "flags": [],
+   "vod_id": "2932190650",
+   "vod_offset": 11943.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.559,
+   "queued_at": "2026-12-10T21:21:49Z"
+  },
+  {
+   "slug": "PoliteUgliestWaspNomNom-CgnqQiGQf-rlamZL",
+   "channel": "jasontheween",
+   "url": "https://www.twitch.tv/jasontheween/clip/PoliteUgliestWaspNomNom-CgnqQiGQf-rlamZL",
+   "title": "jason getting jumped",
+   "duration": 43.52,
+   "game": "Grand Theft Auto VI",
+   "score": 0.5926,
+   "flags": [
+    "music spans 3 (ratio 11%)"
+   ],
+   "vod_id": "2933588799",
+   "vod_offset": 1862.0,
+   "preroll_seconds": 11.77,
+   "energy": 0.544,
+   "queued_at": "2026-12-10T21:21:49Z"
+  },
+  {
+   "slug": "SoftVenomousCrowStoneLightning-8LC1wEC5aQEsuSFX",
+   "channel": "jasontheween",
+   "url": "https://www.twitch.tv/jasontheween/clip/SoftVenomousCrowStoneLightning-8LC1wEC5aQEsuSFX",
+   "title": "JasonTheWeen playing GTA VI on Lucia POV",
+   "duration": 48.019,
+   "game": "Grand Theft Auto VI",
+   "score": 0.5839,
+   "flags": [
+    "possible nudity (exposed 4%, suggestive 8%)"
+   ],
+   "vod_id": "2932190650",
+   "vod_offset": 28467.0,
+   "preroll_seconds": 11.97,
+   "metrics": {
+    "duration": 59.99,
+    "preroll_seconds": 11.97,
+    "words": 82,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.87,
+    "peak_at": 50.5,
+    "tail_silent_ratio": 0.917,
+    "sheets": 3,
+    "language_probability": 0.778,
+    "avg_word_prob": 0.697,
+    "energy": 0.53,
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 45.82,
+     "payoff_start": 50.3,
+     "payoff_peak": 50.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 11.97,
+    "bytes": 43524355,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862377660",
+    "release": "pkg-SoftVenomousCrowStoneLightning-8LC1wEC5aQEsuSFX-1796937573",
+    "name": "pkg-SoftVenomousCrowStoneLightning-8LC1wEC5aQEsuSFX.tar.gz",
+    "sha256": "58d2ec00cc8d7928fe83b86ec7bd036c91ecb4bf4d83ffeff5d0d9690a018bb0"
+   },
+   "energy": 0.53,
+   "queued_at": "2026-12-10T21:21:49Z"
+  },
+  {
+   "slug": "SilkySillyGullVoteYea-SfJSy22o-X3rwONq",
+   "channel": "jasontheween",
+   "url": "https://www.twitch.tv/jasontheween/clip/SilkySillyGullVoteYea-SfJSy22o-X3rwONq",
+   "title": "Jason the Ween doomscrolling on GTA 6",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.5806,
+   "flags": [
+    "music spans 1 (ratio 5%)"
+   ],
+   "vod_id": "2932190650",
+   "vod_offset": 6224.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 31,
+    "language": "en",
+    "music_ratio": 0.033,
+    "spike_ratio": 10.39,
+    "peak_at": 25.0,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.966,
+    "avg_word_prob": 0.603,
+    "energy": 0.525,
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 17.33,
+     "payoff_start": 24.2,
+     "payoff_peak": 24.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 13032762,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862365319",
+    "release": "pkg-SilkySillyGullVoteYea-SfJSy22o-X3rwONq-1796937377",
+    "name": "pkg-SilkySillyGullVoteYea-SfJSy22o-X3rwONq.tar.gz",
+    "sha256": "ee29a1a8583bfd1de2c192fc9022bd758a6e0ef3dd2a770007e1943da1e0fa57"
+   },
+   "energy": 0.525,
+   "queued_at": "2026-12-10T21:21:49Z"
   },
   {
    "slug": "OnerousEncouragingKeyboardOSkomodo-4rg8jTATQ5xQiW3R",
@@ -49,6 +229,23 @@
    "preroll_seconds": 13.97,
    "energy": 0.654,
    "queued_at": "2026-12-10T21:05:34Z"
+  },
+  {
+   "slug": "BlatantHelplessCheddarHoneyBadger-W-mli10LH-H_d6mA",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/BlatantHelplessCheddarHoneyBadger-W-mli10LH-H_d6mA",
+   "title": "lucia choca a jason",
+   "duration": 10.005,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4772,
+   "flags": [
+    "cutscene-like frames 30%"
+   ],
+   "vod_id": "2946312362",
+   "vod_offset": 21830.0,
+   "preroll_seconds": 13.75,
+   "energy": 0.376,
+   "queued_at": "2026-12-10T21:21:49Z"
   },
   {
    "slug": "HumbleGeniusStrawberryBleedPurple-CYhEi_LZY9mbAQxo",
@@ -131,6 +328,21 @@
    "vod_title": "intentando hacer un record mundial en GTA 6 🏀 MAÑANA UNBOXING",
    "clip_start": 13758.0,
    "queued_at": "2026-12-10T21:05:34Z"
+  },
+  {
+   "slug": "OutstandingScaryBananaSoonerLater-PaANrKmzLcEFIq3M",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/OutstandingScaryBananaSoonerLater-PaANrKmzLcEFIq3M",
+   "title": "jason got real boxing skills",
+   "duration": 15.274,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4274,
+   "flags": [],
+   "vod_id": "2933174196",
+   "vod_offset": 10238.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.307,
+   "queued_at": "2026-12-10T21:21:49Z"
   },
   {
    "slug": "vod2952171696-13908",
@@ -326,6 +538,55 @@
    "vod_title": "intentando hacer un record mundial en GTA 6 🏀 MAÑANA UNBOXING",
    "clip_start": 12663.0,
    "queued_at": "2026-12-10T21:05:34Z"
+  },
+  {
+   "slug": "SpeedyGoodPieBCWarrior-H7TL3d_s5f0OQN8H",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/SpeedyGoodPieBCWarrior-H7TL3d_s5f0OQN8H",
+   "title": "El culito de Jason",
+   "duration": 30.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3511,
+   "flags": [
+    "possible nudity (exposed 13%, suggestive 0%)"
+   ],
+   "vod_id": "2932415021",
+   "vod_offset": 5390.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 43.98,
+    "preroll_seconds": 13.98,
+    "words": 64,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.24,
+    "peak_at": 0.25,
+    "tail_silent_ratio": 0.125,
+    "sheets": 3,
+    "language_probability": 0.98,
+    "avg_word_prob": 0.757,
+    "energy": 0.198,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 18.22,
+     "payoff_start": 29.1,
+     "payoff_peak": 29.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 11984118,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862386134",
+    "release": "pkg-SpeedyGoodPieBCWarrior-H7TL3d_s5f0OQN8H-1796937707",
+    "name": "pkg-SpeedyGoodPieBCWarrior-H7TL3d_s5f0OQN8H.tar.gz",
+    "sha256": "9f194f584768ea34b91ebc66ab513dce3b741494405bdb1cddc31311f7c90eac"
+   },
+   "energy": 0.198,
+   "queued_at": "2026-12-10T21:21:49Z"
   }
  ]
 }
