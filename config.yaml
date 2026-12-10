@@ -13,8 +13,8 @@ streamers_csv: streamers.csv
 deepsearch:
   hours: 48
   clip_playlist_end: 50
-  media_top: 40
-  max_survivors: 5   # best few per pass go to the ready queue (3 until 9 Dec 2026; raised to widen)
+  media_top: 45
+  max_survivors: 8   # best few per pass go to the ready queue (3 -> 5 on 9 Dec -> 8 on 10 Dec 2026)
   min_duration: 10
   max_duration: 60
   min_views: 3
@@ -24,10 +24,21 @@ deepsearch:
   # (Twitch sorts that listing by views). Reserved slots are interleaved into the ranking so they reach media scan.
   top_window:
     enabled: true
-    days: 14             # widened from 7 on 9 Dec 2026 (Twitch listing uses the 30d range, filtered to 14 days by created date)
+    days: 30             # 7 -> 14 (9 Dec) -> 30 (10 Dec 2026): every GTA 6 clip since launch is in range
     per_channel: 60
     reserve: 16          # top-window clips interleaved into the ranking head (every other slot)
     hydrate_extra: 20    # extra category lookups for top-window clips beyond the normal hydrate budget
+  # deep clip listing over Twitch's public GraphQL (no tokens): 100 clips per page with each clip's own category,
+  # VOD id and offset, so non-GTA clips drop for free and no per-clip hydrate is needed. Falls back to yt-dlp.
+  gql:
+    enabled: true
+    fresh_pages: 2       # LAST_DAY / LAST_WEEK, newest-hours lookback
+    top_pages: 5         # LAST_MONTH most viewed (up to 500 clips per channel)
+    category_scan:       # the whole GTA 6 category, filtered to permitted channels
+      enabled: true
+      games: [Grand Theft Auto VI]
+      day_pages: 3
+      week_pages: 10
   # reject a clip whose OWN Twitch category is known and not GTA 6, even if the stream title says "GTA VI"
   strict_clip_category: true
   gta_game_names:
@@ -43,6 +54,10 @@ filters:
   menu_ratio_reject: 0.85
   silent_rms: 0.008
   silent_window_ratio: 0.90
+  silent_soft_ratio: 0.50   # 10 Dec 2026: >= 50% quiet 0.5 s windows -> "mostly silent" (Rubius 61-68% clips)
+  max_silent_span: 12       # ... or one quiet gap of 12 s+
+  static_ratio_reject: 0.75 # static screen (map / menu / AFK): >= 75% unchanged frames AND low motion
+  low_motion: 3.5
   nsfw_exposed_reject: 0.50
   nsfw_score: 0.45
   nsfw_fps: 0.5
@@ -93,6 +108,41 @@ deliver: queue
 ready_queue:
   queue_file: state/ready_queue.json
   consumed_file: state/consumed.json
-  max_entries: 30
+  max_entries: 40
   expire_hours: 48
   consumed_retention_days: 14
+# 10 Dec 2026: GitHub-side quality gates + energy ("crazy") score that orders the ready queue (box pulls top score first)
+quality:
+  enabled: true
+  default_languages: [en]   # per channel: `languages:` in channels.yaml (Spanish streamers: [es, en])
+  min_words_per_second: 0.35
+  min_avg_word_prob: 0.40
+  wrong_language_max_prob: 0.80
+  repeat_top_share: 0.40
+  repeat_min_tokens: 12
+  visual_repeat: true       # same scene/location as a moment sent in the last 7 days (64-bit dHash per frame)
+  visual_hamming: 12
+  visual_match_ratio: 0.30
+  visual_days: 7
+  min_energy: 0.12
+# 10 Dec 2026: VOD chat-spike scan, moments in permitted channels' GTA 6 VOD chapters that nobody clipped yet
+vodscan:
+  enabled: true
+  state_file: state/vod_scans.json
+  vod_days: 4
+  vods_per_channel: 4
+  max_vods_per_pass: 3
+  max_scan_seconds: 240
+  max_range_hours: 6
+  step: 15
+  workers: 8
+  min_ratio: 2.3
+  min_rate: 0.8
+  baseline_seconds: 600
+  min_gap: 120
+  peaks_per_range: 6
+  clip_seconds: 32
+  lead: 24
+  existing_clip_window: 45
+  retention_days: 10
+  max_candidates_per_pass: 8

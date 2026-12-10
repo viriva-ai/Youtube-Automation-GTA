@@ -42,14 +42,19 @@ def transcribe(path: Path, model_size: str = "base", language: str | None = None
         _MODELS[model_size] = WhisperModel(model_size, device="cpu", compute_type="int8")
     segs, info = _MODELS[model_size].transcribe(load_audio_16k(path), word_timestamps=True, vad_filter=True,
                                                 language=language, beam_size=1, condition_on_previous_text=False)
-    words, text = [], []
+    words, text, probs = [], [], []
     for s in segs:
         text.append(s.text.strip())
         for w in s.words or []:
             t = w.word.strip()
             if t:
                 words.append({"start": round(float(w.start), 2), "end": round(float(w.end), 2), "text": t})
-    return {"words": words, "text": " ".join(text), "language": getattr(info, "language", None), "model": model_size}
+                if getattr(w, "probability", None) is not None:
+                    probs.append(float(w.probability))
+    lp = getattr(info, "language_probability", None)
+    return {"words": words, "text": " ".join(text), "language": getattr(info, "language", None), "model": model_size,
+            "language_probability": round(float(lp), 3) if lp is not None else None,
+            "avg_word_prob": round(sum(probs) / len(probs), 3) if probs else None}
 
 
 # ---------------------------------------------------------------- contact sheets
@@ -145,7 +150,11 @@ def build_package(clip_meta: dict, pkg_dir: Path, source_info: dict, cfg: dict, 
         "duration": m["duration"], "preroll_seconds": pre, "words": len(tr["words"]), "language": tr["language"],
         "music_ratio": m.get("music_ratio"), "spike_ratio": rx.get("spike_ratio"), "peak_at": rx.get("peak_at"),
         "tail_silent_ratio": rx.get("tail_silent_ratio"), "sheets": len(sheets),
+        "language_probability": tr.get("language_probability"), "avg_word_prob": tr.get("avg_word_prob"),
     }
+    for k in ("energy", "kind", "chat"):
+        if clip_meta.get(k) is not None:
+            summary[k] = clip_meta[k]
     manifest = {"version": 1, "slug": clip_meta.get("slug"), "channel": clip_meta.get("channel"),
                 "vod_id": clip_meta.get("vod_id"), "vod_offset": clip_meta.get("vod_offset"),
                 "built_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "summary": summary,

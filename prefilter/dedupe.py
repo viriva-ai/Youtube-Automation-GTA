@@ -52,12 +52,14 @@ def find_duplicate(rows: list[dict], slug: str | None, vod_id: str | None, vod_o
 
 
 def record(rows: list[dict], slug: str | None, vod_id: str | None, vod_offset: float | None,
-           channel: str = "", now: float | None = None, title: str = "", keywords=None) -> list[dict]:
+           channel: str = "", now: float | None = None, title: str = "", keywords=None, vhash=None) -> list[dict]:
     row = {"slug": slug or "", "vod_id": str(vod_id) if vod_id else "", "vod_offset": vod_offset,
            "channel": channel, "at": round(now if now is not None else time.time(), 1)}
     if title:
         row["title"] = title
     if keywords:
         row["keywords"] = sorted(keywords)[:80]
+    if vhash:
+        row["vhash"] = list(vhash)[:30]
     rows.append(row)
     return rows

@@ -369,10 +369,76 @@ def hydrate_clip(c: dict, ch: dict) -> dict:
     return c
 
 
+def fetch_twitch_clips_gql(ch: dict, hours: float, s: dict) -> list[dict] | None:
+    """Deep GQL listing: fresh clips (LAST_DAY/LAST_WEEK) + the channel's most-viewed clips of the past month, each
+    with its own category, VOD id and VOD offset. None when GQL is unavailable (caller falls back to yt-dlp)."""
+    from . import gql
+    login = twitch_login(ch)
+    g = s.get("gql") or {}
+    if not login or not g.get("enabled", True):
+        return None
+    fresh_period = "LAST_DAY" if hours <= 24 else "LAST_WEEK"
+    fresh = gql.user_clips(login, fresh_period, int(g.get("fresh_pages", 2)))
+    if fresh is None:
+        return None
+    seen = {c["slug"] for c in fresh}
+    out = list(fresh)
+    top = s.get("top_window") or {}
+    if top.get("enabled"):
+        days = float(top.get("days") or 7)
+        period = "LAST_WEEK" if days <= 7 else "LAST_MONTH"
+        for c in gql.user_clips(login, period, int(g.get("top_pages", 4))) or []:
+            if c["slug"] in seen:
+                continue
+            seen.add(c["slug"])
+            c["window"] = "top"
+            out.append(c)
+    for c in out:
+        c["channel"] = ch["name"]
+    return out
+
+
+def category_scan(channels: list[dict], s: dict) -> list[dict]:
+    """GTA 6 category clip directory (all of Twitch, most viewed) filtered to permitted channels.
+
+    Catches permitted clips the per-channel listing missed. Also returns the non-permitted broadcasters it saw
+    (for the permission-research report), under the "_others" key of the first element's notes.
+    """
+    from . import gql
+    g = s.get("gql") or {}
+    cs = g.get("category_scan") or {}
+    if not g.get("enabled", True) or not cs.get("enabled", True):
+        return []
+    by_login = {}
+    for ch in channels:
+        lg = twitch_login(ch)
+        if lg:
+            by_login.setdefault(lg, ch)
+    out = []
+    for game in (cs.get("games") or ["Grand Theft Auto VI"]):
+        for period, pages in (("LAST_DAY", int(cs.get("day_pages", 3))), ("LAST_WEEK", int(cs.get("week_pages", 10)))):
+            for c in gql.game_clips(game, period, pages):
+                ch = by_login.get(c.get("broadcaster") or "")
+                if ch is None:
+                    CATEGORY_OTHERS[c.get("broadcaster") or ""] = CATEGORY_OTHERS.get(c.get("broadcaster") or "", 0) + int(c.get("views") or 0)
+                    continue
+                c["channel"] = ch["name"]
+                if period == "LAST_WEEK":
+                    c["window"] = "top"
+                out.append(c)
+    return out
+
+
+CATEGORY_OTHERS: dict = {}
+
+
 def search_channel(ch: dict, hours: float, now: float, s: dict) -> list[dict]:
     since = now - hours * 3600
     found: list[dict] = []
-    if twitch_login(ch):
+    gql_clips = fetch_twitch_clips_gql(ch, hours, s) if twitch_login(ch) else None
+    if gql_clips is not None:
+        found.extend(gql_clips)
+    elif twitch_login(ch):
         fresh = fetch_twitch_clips_ytdlp(ch, hours, int(s.get("clip_playlist_end") or 24))
         found.extend(fresh)
         top = s.get("top_window") or {}

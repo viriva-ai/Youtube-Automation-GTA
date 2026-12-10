@@ -15,7 +15,7 @@ log = logging.getLogger("prefilter.ready_queue")
 DEFAULTS = {"queue_file": "state/ready_queue.json", "consumed_file": "state/consumed.json",
             "max_entries": 30, "expire_hours": 48, "consumed_retention_days": 14}
 PACKAGE_KEYS = ("slug", "channel", "url", "title", "duration", "game", "score", "flags", "vod_id", "vod_offset",
-                "preroll_seconds", "metrics", "package")
+                "preroll_seconds", "metrics", "package", "kind", "energy", "chat", "vod_title", "clip_start")
 
 
 def settings(cfg: dict) -> dict:

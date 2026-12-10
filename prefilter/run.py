@@ -16,6 +16,8 @@ from . import repeat as RP
 from . import preroll as PR
 from . import prep as PP
 from . import ready_queue as RQ
+from . import quality as QY
+from . import vodscan as VS
 from .webhook import post_survivors
 
 log = logging.getLogger("prefilter")
@@ -49,14 +51,31 @@ def payload_clip(c: dict, vod_lookup=None) -> dict:
         "title": c.get("title") or "",
         "duration": c.get("duration"),
         "game": c.get("game") or "",
-        "score": c.get("rank_score") if c.get("rank_score") is not None else c.get("hype_score"),
+        "score": final_score(c),
         "flags": list(c.get("flags") or []),
         "vod_id": vod_id or None,
         "vod_offset": vod_offset,
+        **({"kind": c["kind"]} if c.get("kind") == "vod_spike" else {}),
+        **({"energy": c["energy"]} if c.get("energy") is not None else {}),
+        **({"chat": c["chat"]} if c.get("chat") else {}),
+        **({"vod_title": c["vod_title"], "clip_start": c.get("clip_start")} if c.get("kind") == "vod_spike" else {}),
         **({"package": c["_package"]} if c.get("_package") else {}),
         **({"metrics": c["_metrics"]} if c.get("_metrics") else {}),
         **({"preroll_seconds": c["_preroll"].get("preroll_seconds")} if c.get("_preroll") else {}),
     }
+
+
+def final_score(c: dict):
+    """Queue order (the box pulls the highest score first): mostly the energy/"crazy" score, plus discovery rank."""
+    base = c.get("rank_score") if c.get("rank_score") is not None else c.get("hype_score")
+    if c.get("energy") is None:
+        return base
+    return round(0.7 * float(c["energy"]) + 0.3 * min(1.0, float(base or 0)), 4)
+
+
+def _age_hours(c: dict) -> float:
+    ts = c.get("timestamp")
+    return max(0.5, (time.time() - float(ts)) / 3600.0) if ts else 24.0
 
 
 def reserve_top_window(ranked: list[dict], s: dict) -> tuple[list[dict], int]:
@@ -109,7 +128,10 @@ def _filter_and_prep(cands: list[dict], cfg: dict, cap: int, work: Path, rejecte
     # separate list: `sent` is what gets written back to sent_moments.json, posted history must not leak into it
     dedupe_rows = list(sent)
     dedupe_rows.extend(r for r in posted_rows if r.get("vod_id") or r.get("slug"))
-    stats = {"duplicate": 0, "repeat": 0, "not_gta": 0, "no_preroll": 0, "prepped": 0, "prep_failed": 0}
+    stats = {"duplicate": 0, "repeat": 0, "not_gta": 0, "no_preroll": 0, "prepped": 0, "prep_failed": 0,
+             "garbled": 0, "visual_repeat": 0, "flat": 0, "no_package": 0}
+    qcfg = QY.qsettings(cfg)
+    chan_by_name = {(ch.get("name") or "").lower(): ch for ch in _safe_channels(cfg)} if qcfg["enabled"] else {}
     rcfg = RP.settings(cfg)
     history: list[dict] = []
     if rcfg["enabled"]:
@@ -146,6 +168,20 @@ def _filter_and_prep(cands: list[dict], cfg: dict, cap: int, work: Path, rejecte
                 stats["duplicate"] += 1
                 continue
         clip_path = c.get("_clip_path")
+        if clip_path and qcfg["enabled"] and qcfg.get("visual_repeat", True):
+            try:
+                from .media import sample_frames
+                frames, _ = sample_frames(Path(clip_path), fps=1.0, width=160)
+                c["_vhash"] = QY.dhash_frames(frames)
+                vrep, vscore = QY.find_visual_repeat(QY_recent(history, qcfg), c.get("channel") or "", c["_vhash"], qcfg)
+                if vrep:
+                    c["_reject"] = (f"repeat moment (same scene as {vrep.get('kind', 'sent')} {vrep.get('slug')}, "
+                                    f"{vscore:.0%} of frames match)")
+                    rejected.append(c)
+                    stats["visual_repeat"] += 1
+                    continue
+            except Exception as e:
+                log.info("visual hash failed for %s: %s", slug, str(e)[:120])
         if clip_path and pcfg["enabled"]:
             pkg_dir = Path(clip_path).parent / "pkg"
             src = PR.build_source(cfg, Path(clip_path), c.get("vod_id"), c.get("vod_offset"), pkg_dir)
@@ -174,6 +210,28 @@ def _filter_and_prep(cands: list[dict], cfg: dict, cap: int, work: Path, rejecte
                     continue
                 if words:
                     c["_keywords"] = sorted(words)
+                if qcfg["enabled"]:
+                    try:
+                        tr = json.loads((pkg_dir / "transcript.json").read_text(encoding="utf-8"))
+                    except (OSError, json.JSONDecodeError):
+                        tr = {}
+                    total = float(src.get("preroll_seconds") or 0) + float(src.get("clip_seconds") or c.get("duration") or 30)
+                    langs = QY.channel_languages(chan_by_name.get((c.get("channel") or "").lower()), qcfg)
+                    probs = QY.transcript_problems(tr, total, langs, qcfg) if tr.get("words") is not None else []
+                    if probs:
+                        c["_reject"] = "; ".join(probs)
+                        rejected.append(c)
+                        stats["garbled"] += 1
+                        continue
+                    en = QY.energy_score(c.get("_media_details") or {}, words=len(tr.get("words") or []),
+                                         clip_seconds=total, transcript=str(tr.get("text") or ""), chat=c.get("chat"),
+                                         views=c.get("views"), age_hours=_age_hours(c))
+                    c["energy"], c["_energy_parts"] = en["energy"], en["parts"]
+                    if c.get("_media_details") and en["energy"] < float(qcfg["min_energy"]):
+                        c["_reject"] = f"flat clip (energy {en['energy']})"
+                        rejected.append(c)
+                        stats["flat"] += 1
+                        continue
             if src["ok"] and kcfg["enabled"]:
                 try:
                     _attach_package(c, pkg_dir, src, cfg, kcfg, work, publish)
@@ -184,27 +242,41 @@ def _filter_and_prep(cands: list[dict], cfg: dict, cap: int, work: Path, rejecte
                     stats["prep_failed"] += 1
             if src["ok"]:
                 c["_preroll"] = {k: v for k, v in src.items() if k != "ok"}
+            if c.get("kind") == "vod_spike" and publish and not (c.get("_package") or {}).get("url"):
+                # our own VOD cut: the box has no safe fallback download for it, so it must ship as a package
+                c["_reject"] = "vod moment without a published package"
+                rejected.append(c)
+                stats["no_package"] += 1
+                continue
         out.append(c)
         if dcfg["enabled"]:
             before_n = len(sent)
             DD.record(sent, slug, c.get("vod_id"), c.get("vod_offset"), c.get("channel") or "",
-                      title=c.get("title") or "", keywords=c.get("_keywords"))
+                      title=c.get("title") or "", keywords=c.get("_keywords"), vhash=c.get("_vhash"))
             if dedupe_rows is not sent:
                 dedupe_rows.extend(sent[before_n:])
         if rcfg["enabled"]:
             history.append({"slug": slug, "channel": c.get("channel") or "", "title": c.get("title") or "",
-                            "keywords": c.get("_keywords") or [], "at": time.time(), "kind": "sent"})
+                            "keywords": c.get("_keywords") or [], "at": time.time(), "kind": "sent",
+                            "vhash": c.get("_vhash") or []})
     if dcfg["enabled"] and update_state and out:
         DD.save_sent(sent_path, sent, float(dcfg["retention_days"]))
     notes["prep"] = stats
     return out
 
 
+def QY_recent(history: list[dict], qcfg: dict) -> list[dict]:
+    cutoff = time.time() - float(qcfg.get("visual_days", 7)) * 86400
+    return [r for r in history if r.get("vhash") and float(r.get("at") or 0) >= cutoff]
+
+
 def _attach_package(c: dict, pkg_dir: Path, src: dict, cfg: dict, kcfg: dict, work: Path, publish: bool) -> None:
     slug = D.clip_slug(c) or "clip"
     tar = work / "packages" / f"pkg-{_safe(slug)}.tar.gz"
     tar.parent.mkdir(parents=True, exist_ok=True)
-    meta = {"slug": slug, "channel": c.get("channel"), "vod_id": c.get("vod_id"), "vod_offset": c.get("vod_offset")}
+    meta = {"slug": slug, "channel": c.get("channel"), "vod_id": c.get("vod_id"), "vod_offset": c.get("vod_offset"),
+            "energy": c.get("energy"), "kind": c.get("kind") if c.get("kind") == "vod_spike" else None,
+            "chat": c.get("chat")}
     manifest = PP.build_package(meta, pkg_dir, src, cfg, tar)
     pkg = {"preroll_seconds": src.get("preroll_seconds"), "bytes": manifest["bytes"], "version": manifest["version"]}
     if publish and kcfg["publish"]:
@@ -243,6 +315,16 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
             errors.append(f"{ch.get('name')}: {e}")
     if errors:
         notes["errors"] = errors
+    # GTA 6 category directory, filtered to permitted channels (finds clips the per-channel lists missed)
+    try:
+        have = {D.clip_slug(c) for c in all_cands}
+        extra = [c for c in D.category_scan(channels, s) if D.clip_slug(c) not in have]
+        all_cands.extend(extra)
+        notes["category_scan_added"] = len(extra)
+        if D.CATEGORY_OTHERS:
+            notes["category_top_unpermitted"] = sorted(D.CATEGORY_OTHERS.items(), key=lambda x: -x[1])[:25]
+    except Exception as e:
+        log.warning("category scan failed: %s", str(e)[:160])
 
     # drop already-seen slugs (duplicate-by-clip-slug)
     fresh, skipped_seen, rejected = [], [], []
@@ -284,7 +366,8 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
         if not ok:
             c["_reject"] = why
             rejected.append(c)
-            if D.clip_slug(c):
+            # GQL rows carry their category, so metadata rejects are free to repeat: keep them out of seen_slugs
+            if D.clip_slug(c) and c.get("source") != "gql":
                 newly_seen.add(D.clip_slug(c))
             continue
         if not D.require_gta_after_hydrate(c):
@@ -341,6 +424,7 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
                 c["flags"] = list(result.get("flags") or [])
                 log.info("screen %s ok=%s reject=%s reaction=%s", slug, result["ok"], result["reject"],
                          (result.get("details") or {}).get("reaction"))
+                c["_media_details"] = result.get("details") or {}
                 media_results.append({"slug": slug, "ok": result["ok"], "reject": result["reject"],
                                       "flags": result["flags"],
                                       "reaction": (result.get("details") or {}).get("reaction")})
@@ -361,6 +445,36 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
                     shutil.rmtree(dest_dir, ignore_errors=True)
         # clips ranked below the media budget stay unseen so a later run can pick them up
         notes["media_scanned"] = len(media_results)
+        # VOD chat-spike moments nobody clipped (cut from the VOD here, then the same screens as a clip)
+        try:
+            known = [c for c in all_cands if c.get("vod_id") and int(c.get("views") or 0) >= int(s.get("min_views") or 0)]
+            spikes, vnotes = VS.scan(cfg, channels, known, update_state=update_state)
+            notes["vodscan"] = vnotes
+            for c in spikes:
+                slug = c["slug"]
+                dest_dir = work / _safe(slug)
+                dest = dest_dir / "source.mp4"
+                try:
+                    VS.cut_moment(c, dest)
+                    result = apply_filters(dest, cfg, yamnet)
+                    c["flags"] = list(result.get("flags") or [])
+                    c["_media_details"] = result.get("details") or {}
+                    media_results.append({"slug": slug, "ok": result["ok"], "reject": result["reject"],
+                                          "flags": result["flags"], "kind": "vod_spike", "chat": c.get("chat")})
+                    if result["ok"]:
+                        survivors.append(c)
+                        c["_clip_path"] = str(dest)
+                    else:
+                        c["_reject"] = "; ".join(result["reject"])
+                        rejected.append(c)
+                except Exception as e:
+                    log.warning("vod moment %s failed: %s", slug, str(e)[:160])
+                finally:
+                    if not c.get("_clip_path"):
+                        shutil.rmtree(dest_dir, ignore_errors=True)
+        except Exception as e:
+            log.exception("vod scan failed")
+            notes["vodscan"] = {"error": str(e)[:200]}
 
     if update_state and newly_seen:
         save_seen(state_path, seen | newly_seen)
@@ -368,9 +482,16 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
 
     # dedupe by URL, twitch.tv only, then keep only the best few so the judging side stays cheap
     _seen_urls, _uniq = set(), []
-    for c in sorted(survivors, key=lambda x: float(x.get("score") or 0), reverse=True):
+    for c in survivors:     # quick energy (no transcript yet) decides who gets prepped first
+        c["_energy0"] = QY.energy_score(c.get("_media_details") or {}, chat=c.get("chat"), views=c.get("views"),
+                                        age_hours=_age_hours(c))["energy"]
+    for c in sorted(survivors, key=lambda x: float(x.get("_energy0") or 0), reverse=True):
         u = (c.get("url") or "").split("?")[0].rstrip("/").lower()
-        if not u or "twitch.tv/" not in u or u in _seen_urls:
+        if c.get("kind") == "vod_spike":
+            u = "vod:" + str(c.get("slug"))
+        elif not u or "twitch.tv/" not in u:
+            continue
+        if u in _seen_urls:
             continue
         _seen_urls.add(u)
         _uniq.append(c)
@@ -448,3 +569,10 @@ def run_prefilter(cfg: dict | None = None, *, hours: float | None = None, only: 
         "queue": queue_result,
     }
     return report
+
+
+def _safe_channels(cfg: dict) -> list[dict]:
+    try:
+        return permitted_channels(cfg, None)
+    except Exception:
+        return []

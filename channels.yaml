@@ -1974,6 +1974,7 @@ channels:
   display_name: Ibai
   platform: twitch
   url: https://twitch.tv/ibai
+  languages: [es, en]
   enabled: false
   game: Grand Theft Auto VI
   permission:
@@ -2055,6 +2056,7 @@ channels:
   display_name: Auronplay
   platform: twitch
   url: https://twitch.tv/auronplay
+  languages: [es, en]
   enabled: false
   game: Grand Theft Auto VI
   permission:
@@ -2075,6 +2077,7 @@ channels:
   display_name: Rubius
   platform: twitch
   url: https://twitch.tv/rubius
+  languages: [es, en]
   enabled: false
   game: Grand Theft Auto VI
   permission:
@@ -2200,3 +2203,53 @@ channels:
     kind: streamer_program
     required_caption:
     - '#Arky'
+- name: pilat
+  display_name: Pilat
+  platform: twitch
+  url: https://twitch.tv/pilat
+  enabled: false
+  game: Grand Theft Auto VI
+  languages: [en]
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://reachclipping.com/Pilat
+    terms: '"$2,500 Pilat Clipping Campaign" (Reach, powered by Pilat): content from ANY of Pilat''s streams
+      (IRL, gambling, gaming, other live content); Pilat must be the main focus; TikTok/Reels/Shorts/X;
+      caption hashtag #Pilat; no negative portrayal, no hate farming / rage-bait / drama framing; no logos;
+      no botting/reposts/collab posts; payout via Whop Content Rewards at 10k views (submit within 30 min).
+      Gambling segments are not GTA and never pass the GTA filter.'
+    checked_on: '2026-12-10'
+    kind: streamer_program
+    required_caption:
+    - Pilat
+    - '#Pilat'
+- name: yugi2x
+  display_name: Yugi
+  platform: twitch
+  url: https://twitch.tv/yugi2x
+  enabled: false
+  game: Grand Theft Auto VI
+  languages: [en]
+  permission:
+    status: verified
+    allowed_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok
+    - x
+    source_url: https://reachclipping.com/Yugi
+    terms: '"Yugi $3,000 Pool Campaign" (Reach, powered by Yugi): content from Yugi''s livestreams and/or
+      YouTube footage (twitch.tv/yugi2x, @Yugi2x, @Yugi2xLive, @Yugi2xVods); Yugi must be the main focus;
+      TikTok/Reels/Shorts/X; caption hashtag #Yugi2x; similar-niche accounts; no negative portrayal, no hate
+      farming / rage-bait; no AI-generated videos; no logos; no botting/reposts/collab/duplicate URLs; pool
+      split by approved views, 250k-view minimum.'
+    checked_on: '2026-12-10'
+    kind: streamer_program
+    required_caption:
+    - Yugi
+    - '#Yugi2x'

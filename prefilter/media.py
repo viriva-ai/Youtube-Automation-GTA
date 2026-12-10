@@ -52,12 +52,17 @@ def silence_stats(path: Path, window_s: float = 0.5, silent_rms: float = 0.008) 
         rms_vals = [float(np.sqrt(np.mean(x * x)))]
     overall = float(np.sqrt(np.mean(x * x)))
     silent_ratio = sum(1 for v in rms_vals if v < silent_rms) / max(len(rms_vals), 1)
+    run = longest = 0
+    for v in rms_vals:
+        run = run + 1 if v < silent_rms else 0
+        longest = max(longest, run)
     return {
         "available": True,
         "silent": False,  # filled by apply_filters
         "silent_ratio": round(silent_ratio, 3),
         "rms": round(overall, 5),
         "n_windows": len(rms_vals),
+        "longest_silence": round(longest * window_s, 2),
     }
 
 
@@ -86,6 +91,8 @@ def reaction_stats(path: Path, win_s: float = 0.25, tail_s: float = 6.0, silent_
         "peak_at": round((int(np.argmax(sm)) + 1) * win_s, 2),
         "tail_silent_ratio": round(float((tail < silent_rms).mean()), 3),
         "tail_rms": round(float(np.sqrt((tail ** 2).mean())), 4),
+        # share of 0.25 s windows at >= 2x the median active loudness (shouting / bursts, not one bang)
+        "burst_ratio": round(float((r >= 2.0 * median_active).mean()), 3) if median_active > 1e-6 else 0.0,
     }
 
 
@@ -233,6 +240,7 @@ def frame_screens(path: Path, fps: float = 1.0) -> dict:
         "tail_static_ratio": tail_static_ratio,
         "menu_ratio": round(menu_ratio, 3),
         "mean_brightness": round(float(np.mean(bright)), 1),
+        "motion": round(float(np.mean(diffs)), 2) if n >= 2 and diffs else 0.0,
     }
 
 
@@ -291,6 +299,13 @@ def apply_filters(path: Path, cfg: dict, yamnet_path: str | Path | None = None) 
     ):
         reject.append(f"near-silent (ratio {sil['silent_ratio']:.0%}, rms {sil.get('rms')})")
         sil["silent"] = True
+    elif sil.get("available") and (
+        sil["silent_ratio"] >= float(fcfg.get("silent_soft_ratio", 1.01))
+        or sil.get("longest_silence", 0) >= float(fcfg.get("max_silent_span", 1e9))
+    ):
+        # mostly quiet: a reaction channel needs the streamer audible for most of the clip
+        reject.append(f"mostly silent (silent {sil['silent_ratio']:.0%}, longest gap {sil.get('longest_silence')}s)")
+        sil["silent"] = True
     elif sil.get("available"):
         sil["silent"] = False
 
@@ -314,6 +329,9 @@ def apply_filters(path: Path, cfg: dict, yamnet_path: str | Path | None = None) 
             reject.append(f"mostly cutscene/menu ({vis['cutscene_ratio']:.0%})")
         elif vis.get("menu_ratio", 0) >= float(fcfg.get("menu_ratio_reject", 0.75)):
             reject.append(f"static menu-like frames ({vis['menu_ratio']:.0%})")
+        elif (vis.get("static_ratio", 0) >= float(fcfg.get("static_ratio_reject", 1.01))
+              and vis.get("motion", 99) < float(fcfg.get("low_motion", 0))):
+            reject.append(f"static screen / map or menu (static {vis['static_ratio']:.0%}, motion {vis.get('motion')})")
         elif vis["cutscene_ratio"] >= 0.3:
             flags.append(f"cutscene-like frames {vis['cutscene_ratio']:.0%}")
 
