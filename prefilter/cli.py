@@ -61,7 +61,9 @@ def main(argv=None) -> int:
         from . import preroll as PR, prep as PP
         out = Path(args.out_dir)
         slug = D.slug_from_url(args.url)
-        c = {"url": args.url, "slug": slug, "clip_id": slug, "channel": ""}
+        import re as _re
+        _m = _re.search(r"twitch\.tv/([^/]+)/clip/", args.url)
+        c = {"url": args.url, "slug": slug, "clip_id": slug, "channel": (_m.group(1).lower() if _m else "")}
         info = D.clip_vod_info(slug) or {}
         c["vod_id"], c["vod_offset"] = info.get("vod_id"), info.get("vod_offset")
         clip = D.download_clip(args.url, out / _safe(slug) / "source.mp4")
