@@ -81,6 +81,10 @@ Accepted clips (<= `max_survivors`) get a prep package built on the runner (`pre
 `metrics.json` (loudness curve, silence spans, music, reaction) and `preroll.json`. It is uploaded as the asset of a **draft release**
 (`pkg-<slug>-<epoch>`, private to collaborators although the repo is public, pruned after 3 days) and the payload carries
 `package.url` (GitHub API asset URL), `package.sha256`, `metrics` and `preroll_seconds`.
+Packages also carry `prep.json` (`prefilter/narration.py`, deterministic, optional for old consumers): word-timed transcript and spoken
+lines, speech-free/quiet gaps (>= 0.8 s), loudness stats (LUFS/LRA/peak, speech ratio, words per minute), a suggested setup start /
+payoff / reaction end (audio energy peak + transcript, chat spike for VOD moments) and ranked intro windows for a voiceover.
+The box uses it to place the narration and to size the intro/outro word budgets; packages without it keep working.
 The box downloads it with `gh api -H "Accept: application/octet-stream" <path>` (done by `hypeclips ingest`).
 
 `python -m prefilter prep --url <twitch clip url> [--publish]` builds one package by hand; the `prep-test` workflow does the same on a runner.

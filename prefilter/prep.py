@@ -21,7 +21,7 @@ log = logging.getLogger("prefilter.prep")
 DEFAULTS = {"enabled": False, "whisper_model": "base", "sheet_cols": 4, "sheet_rows": 5, "sheet_width": 360,
             "repo": "viriva-ai/Youtube-Automation-GTA", "keep_days": 3, "publish": True}
 TAG_PREFIX = "pkg-"
-KEEP_FILES = {"source.mp4", "transcript.json", "transcript.txt", "metrics.json", "preroll.json", "manifest.json"}
+KEEP_FILES = {"source.mp4", "transcript.json", "transcript.txt", "metrics.json", "preroll.json", "manifest.json", "prep.json"}
 
 
 def settings(cfg: dict) -> dict:
@@ -145,6 +145,13 @@ def build_package(clip_meta: dict, pkg_dir: Path, source_info: dict, cfg: dict, 
     (pkg_dir / "metrics.json").write_text(json.dumps(m, ensure_ascii=False), encoding="utf-8")
     preroll = {k: v for k, v in source_info.items() if k != "ok"}
     (pkg_dir / "preroll.json").write_text(json.dumps(preroll), encoding="utf-8")
+    try:                                       # narration prep (speech gaps, setup/payoff suggestion, loudness); optional
+        from .narration import build_prep
+        prep_doc = build_prep(src, tr, m, pre, cfg, clip_meta.get("chat"), clip_meta.get("kind"))
+        (pkg_dir / "prep.json").write_text(json.dumps(prep_doc, ensure_ascii=False), encoding="utf-8")
+    except Exception as e:
+        log.warning("prep.json skipped: %s", str(e)[:160])
+        prep_doc = {}
     rx = m.get("reaction") or {}
     summary = {
         "duration": m["duration"], "preroll_seconds": pre, "words": len(tr["words"]), "language": tr["language"],
@@ -155,6 +162,8 @@ def build_package(clip_meta: dict, pkg_dir: Path, source_info: dict, cfg: dict, 
     for k in ("energy", "kind", "chat"):
         if clip_meta.get(k) is not None:
             summary[k] = clip_meta[k]
+    if prep_doc.get("suggested"):
+        summary["narration"] = {k: prep_doc["suggested"].get(k) for k in ("setup_start", "payoff_start", "payoff_peak")}
     manifest = {"version": 1, "slug": clip_meta.get("slug"), "channel": clip_meta.get("channel"),
                 "vod_id": clip_meta.get("vod_id"), "vod_offset": clip_meta.get("vod_offset"),
                 "built_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "summary": summary,
