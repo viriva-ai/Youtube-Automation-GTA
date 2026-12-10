@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T21:21:49Z",
+ "updated_at": "2026-12-10T21:36:42Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -231,6 +231,21 @@
    "queued_at": "2026-12-10T21:05:34Z"
   },
   {
+   "slug": "CautiousIcyOxFrankerZ-cd7NRRWKuR_VuBJl",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/CautiousIcyOxFrankerZ-cd7NRRWKuR_VuBJl",
+   "title": "Bro lmao",
+   "duration": 39.658,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4783,
+   "flags": [],
+   "vod_id": "2941037224",
+   "vod_offset": 11840.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.595,
+   "queued_at": "2026-12-10T21:36:42Z"
+  },
+  {
    "slug": "BlatantHelplessCheddarHoneyBadger-W-mli10LH-H_d6mA",
    "channel": "rubius",
    "url": "https://www.twitch.tv/rubius/clip/BlatantHelplessCheddarHoneyBadger-W-mli10LH-H_d6mA",
@@ -263,6 +278,38 @@
    "preroll_seconds": 13.97,
    "energy": 0.566,
    "queued_at": "2026-12-10T21:05:34Z"
+  },
+  {
+   "slug": "AbrasivePatientMageRaccAttack-buWjiUiqf-LAh40B",
+   "channel": "jasontheween",
+   "url": "https://www.twitch.tv/jasontheween/clip/AbrasivePatientMageRaccAttack-buWjiUiqf-LAh40B",
+   "title": "AYOOOO",
+   "duration": 21.034,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4638,
+   "flags": [],
+   "vod_id": "2932190650",
+   "vod_offset": 30890.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.587,
+   "queued_at": "2026-12-10T21:36:42Z"
+  },
+  {
+   "slug": "HotSecretivePenguinCoolStoryBro-2uLCu41iRSeiIdvz",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/HotSecretivePenguinCoolStoryBro-2uLCu41iRSeiIdvz",
+   "title": "9ziba dayza",
+   "duration": 12.672,
+   "game": "Grand Theft Auto VI",
+   "score": 0.442,
+   "flags": [
+    "possible nudity (exposed 0%, suggestive 17%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 36007.0,
+   "preroll_seconds": 13.98,
+   "energy": 0.554,
+   "queued_at": "2026-12-10T21:36:42Z"
   },
   {
    "slug": "vod2952171696-13758",
@@ -410,6 +457,38 @@
    "queued_at": "2026-12-10T21:05:34Z"
   },
   {
+   "slug": "FrozenWiseSushiOSsloth-Zy3Un1RbXiluR7Vm",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/FrozenWiseSushiOSsloth-Zy3Un1RbXiluR7Vm",
+   "title": "Lacy crashout",
+   "duration": 16.533,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4198,
+   "flags": [
+    "cutscene-like frames 41%"
+   ],
+   "vod_id": "2937465519",
+   "vod_offset": 5834.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.509,
+   "queued_at": "2026-12-10T21:36:42Z"
+  },
+  {
+   "slug": "DullLivelyMoonDoubleRainbow--sXmByJx7c0MX5mq",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/DullLivelyMoonDoubleRainbow--sXmByJx7c0MX5mq",
+   "title": "what is lacy doing bro tripping",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3942,
+   "flags": [],
+   "vod_id": "2935059680",
+   "vod_offset": 22141.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.469,
+   "queued_at": "2026-12-10T21:36:42Z"
+  },
+  {
    "slug": "vod2952171696-13623",
    "channel": "rubius",
    "url": "https://www.twitch.tv/videos/2952171696?t=3h47m3s",
@@ -473,6 +552,21 @@
    "vod_title": "intentando hacer un record mundial en GTA 6 🏀 MAÑANA UNBOXING",
    "clip_start": 13623.0,
    "queued_at": "2026-12-10T21:05:34Z"
+  },
+  {
+   "slug": "AmazonianTiredMonkeyBudBlast-KYYdPaodhFyCpHPY",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/AmazonianTiredMonkeyBudBlast-KYYdPaodhFyCpHPY",
+   "title": "YourRAGE loses the fight and runs to the POLICE for help 😭🚔 GTA 6",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3794,
+   "flags": [],
+   "vod_id": "2934505601",
+   "vod_offset": 19322.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.454,
+   "queued_at": "2026-12-10T21:36:42Z"
   },
   {
    "slug": "vod2952171696-12663",
@@ -540,6 +634,23 @@
    "queued_at": "2026-12-10T21:05:34Z"
   },
   {
+   "slug": "JollyObeseApeBigBrother-iLeo_6jckIEFQGGq",
+   "channel": "clix",
+   "url": "https://www.twitch.tv/clix/clip/JollyObeseApeBigBrother-iLeo_6jckIEFQGGq",
+   "title": "clix crashed plane in GTA6",
+   "duration": 30.02,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3523,
+   "flags": [
+    "cutscene-like frames 37%"
+   ],
+   "vod_id": "2932204601",
+   "vod_offset": 3894.0,
+   "preroll_seconds": 13.98,
+   "energy": 0.404,
+   "queued_at": "2026-12-10T21:36:42Z"
+  },
+  {
    "slug": "SpeedyGoodPieBCWarrior-H7TL3d_s5f0OQN8H",
    "channel": "rubius",
    "url": "https://www.twitch.tv/rubius/clip/SpeedyGoodPieBCWarrior-H7TL3d_s5f0OQN8H",
@@ -587,6 +698,21 @@
    },
    "energy": 0.198,
    "queued_at": "2026-12-10T21:21:49Z"
+  },
+  {
+   "slug": "CuriousBadEchidnaCoolStoryBro-g66TfyHbfF_r5vxZ",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/CuriousBadEchidnaCoolStoryBro-g66TfyHbfF_r5vxZ",
+   "title": "How did they survive???",
+   "duration": 35.633333,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3115,
+   "flags": [],
+   "vod_id": "2932628190",
+   "vod_offset": 25089.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.375,
+   "queued_at": "2026-12-10T21:36:42Z"
   }
  ]
 }
