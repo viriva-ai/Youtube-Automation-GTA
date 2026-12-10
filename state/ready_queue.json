@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T22:33:40Z",
+ "updated_at": "2026-12-10T22:48:44Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -229,6 +229,23 @@
    "preroll_seconds": 13.97,
    "energy": 0.654,
    "queued_at": "2026-12-10T21:05:34Z"
+  },
+  {
+   "slug": "BusyAmericanKimchiVoteYea-yX_EKUtuR0ziH92F",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/BusyAmericanKimchiVoteYea-yX_EKUtuR0ziH92F",
+   "title": "Bro down bad for the pills",
+   "duration": 11.904,
+   "game": "Grand Theft Auto VI",
+   "score": 0.5142,
+   "flags": [
+    "cutscene-like frames 33%"
+   ],
+   "vod_id": "2933767012",
+   "vod_offset": 13267.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.686,
+   "queued_at": "2026-12-10T22:48:44Z"
   },
   {
    "slug": "CreativeHeadstrongAniseFunRun-_f88pOqgLQhawQRA",
@@ -749,6 +766,23 @@
    "queued_at": "2026-12-10T22:04:12Z"
   },
   {
+   "slug": "DelightfulSecretiveDunlinJonCarnage-Rn7rx9OZ3ewHNEHV",
+   "channel": "jasontheween",
+   "url": "https://www.twitch.tv/jasontheween/clip/DelightfulSecretiveDunlinJonCarnage-Rn7rx9OZ3ewHNEHV",
+   "title": "bro be always on  the club !!!!",
+   "duration": 20.916667,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4217,
+   "flags": [
+    "possible nudity (exposed 0%, suggestive 40%)"
+   ],
+   "vod_id": "2933588799",
+   "vod_offset": 43680.0,
+   "preroll_seconds": 13.98,
+   "energy": 0.555,
+   "queued_at": "2026-12-10T22:48:44Z"
+  },
+  {
    "slug": "FrozenWiseSushiOSsloth-Zy3Un1RbXiluR7Vm",
    "channel": "lacy",
    "url": "https://www.twitch.tv/lacy/clip/FrozenWiseSushiOSsloth-Zy3Un1RbXiluR7Vm",
@@ -764,6 +798,41 @@
    "preroll_seconds": 13.97,
    "energy": 0.509,
    "queued_at": "2026-12-10T21:36:42Z"
+  },
+  {
+   "slug": "BlightedGiantLadiesFailFish-cpOmtVJoeyiB3tcn",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/BlightedGiantLadiesFailFish-cpOmtVJoeyiB3tcn",
+   "title": "begar clip",
+   "duration": 28.757,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4193,
+   "flags": [
+    "music spans 1 (ratio 5%)",
+    "cutscene-like frames 34%"
+   ],
+   "vod_id": "2935059680",
+   "vod_offset": 8010.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.56,
+   "queued_at": "2026-12-10T22:48:44Z"
+  },
+  {
+   "slug": "EnthusiasticLuckyMetalRlyTho-tFUS8E0NyzpCjh9a",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/EnthusiasticLuckyMetalRlyTho-tFUS8E0NyzpCjh9a",
+   "title": "MARVEL WTF?! 🔥OLD CONTENT VS NEW CONTNET 🔥STILL DOING TROLL TREE 🔥 FINISHING CHAPTER 4 GTA 6!",
+   "duration": 44.01,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4012,
+   "flags": [
+    "cutscene-like frames 32%"
+   ],
+   "vod_id": "2954391037",
+   "vod_offset": 18545.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.526,
+   "queued_at": "2026-12-10T22:48:44Z"
   },
   {
    "slug": "SparklyCrackyNightingaleKAPOW-D5yxNNIRqzOh4rkt",
@@ -841,6 +910,21 @@
    "preroll_seconds": 13.97,
    "energy": 0.49,
    "queued_at": "2026-12-10T21:51:06Z"
+  },
+  {
+   "slug": "PuzzledAltruisticKeyboardDendiFace-Cr8-KmLXjfi54ctI",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/PuzzledAltruisticKeyboardDendiFace-Cr8-KmLXjfi54ctI",
+   "title": "i just seen a roadkill",
+   "duration": 16.128,
+   "game": "Grand Theft Auto VI",
+   "score": 0.392,
+   "flags": [],
+   "vod_id": "2932319814",
+   "vod_offset": 4396.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.526,
+   "queued_at": "2026-12-10T22:48:44Z"
   },
   {
    "slug": "SquarePhilanthropicGarbageOSsloth-Cc0LdBQc6lRbz2B8",
@@ -998,169 +1082,6 @@
    "preroll_seconds": 13.97,
    "energy": 0.454,
    "queued_at": "2026-12-10T21:36:42Z"
-  },
-  {
-   "slug": "vod2952171696-12663",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/videos/2952171696?t=3h31m3s",
-   "title": "",
-   "duration": 32.0,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3696,
-   "flags": [],
-   "vod_id": "2952171696",
-   "vod_offset": 12695.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 45.98,
-    "preroll_seconds": 13.98,
-    "words": 21,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 10.09,
-    "peak_at": 36.75,
-    "tail_silent_ratio": 0.333,
-    "sheets": 3,
-    "language_probability": 0.945,
-    "avg_word_prob": 0.757,
-    "energy": 0.528,
-    "kind": "vod_spike",
-    "chat": {
-     "peak": 12687.0,
-     "onset": 12687.0,
-     "ratio": 2.69,
-     "rate": 2.13,
-     "hype": 0.09
-    },
-    "review": {
-     "frames": 13,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 30.5,
-     "payoff_start": 36.5,
-     "payoff_peak": 36.85
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 34499151,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862320462",
-    "release": "pkg-vod2952171696-12663-1796936606",
-    "name": "pkg-vod2952171696-12663.tar.gz",
-    "sha256": "70b6cb3568d24abef0749af27e1b7764c001bce23971c2cbe4695a449385fe55"
-   },
-   "kind": "vod_spike",
-   "energy": 0.528,
-   "chat": {
-    "peak": 12687.0,
-    "onset": 12687.0,
-    "ratio": 2.69,
-    "rate": 2.13,
-    "hype": 0.09
-   },
-   "vod_title": "intentando hacer un record mundial en GTA 6 🏀 MAÑANA UNBOXING",
-   "clip_start": 12663.0,
-   "queued_at": "2026-12-10T21:05:34Z"
-  },
-  {
-   "slug": "JollyObeseApeBigBrother-iLeo_6jckIEFQGGq",
-   "channel": "clix",
-   "url": "https://www.twitch.tv/clix/clip/JollyObeseApeBigBrother-iLeo_6jckIEFQGGq",
-   "title": "clix crashed plane in GTA6",
-   "duration": 30.02,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3523,
-   "flags": [
-    "cutscene-like frames 37%"
-   ],
-   "vod_id": "2932204601",
-   "vod_offset": 3894.0,
-   "preroll_seconds": 13.98,
-   "energy": 0.404,
-   "queued_at": "2026-12-10T21:36:42Z"
-  },
-  {
-   "slug": "SpeedyGoodPieBCWarrior-H7TL3d_s5f0OQN8H",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/SpeedyGoodPieBCWarrior-H7TL3d_s5f0OQN8H",
-   "title": "El culito de Jason",
-   "duration": 30.0,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3511,
-   "flags": [
-    "possible nudity (exposed 13%, suggestive 0%)"
-   ],
-   "vod_id": "2932415021",
-   "vod_offset": 5390.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 43.98,
-    "preroll_seconds": 13.98,
-    "words": 64,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 2.24,
-    "peak_at": 0.25,
-    "tail_silent_ratio": 0.125,
-    "sheets": 3,
-    "language_probability": 0.98,
-    "avg_word_prob": 0.757,
-    "energy": 0.198,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 18.22,
-     "payoff_start": 29.1,
-     "payoff_peak": 29.65
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 11984118,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862386134",
-    "release": "pkg-SpeedyGoodPieBCWarrior-H7TL3d_s5f0OQN8H-1796937707",
-    "name": "pkg-SpeedyGoodPieBCWarrior-H7TL3d_s5f0OQN8H.tar.gz",
-    "sha256": "9f194f584768ea34b91ebc66ab513dce3b741494405bdb1cddc31311f7c90eac"
-   },
-   "energy": 0.198,
-   "queued_at": "2026-12-10T21:21:49Z"
-  },
-  {
-   "slug": "OriginalQuaintOkapi4Head-uXjEBSfseFfZCOe4",
-   "channel": "lacy",
-   "url": "https://www.twitch.tv/lacy/clip/OriginalQuaintOkapi4Head-uXjEBSfseFfZCOe4",
-   "title": "Lacy ragebait",
-   "duration": 17.344,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3451,
-   "flags": [],
-   "vod_id": "2935059680",
-   "vod_offset": 14953.0,
-   "preroll_seconds": 13.98,
-   "energy": 0.438,
-   "queued_at": "2026-12-10T22:04:12Z"
-  },
-  {
-   "slug": "ShakingBadMonitorTriHard-11cGEkJn1t1Kynpk",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/ShakingBadMonitorTriHard-11cGEkJn1t1Kynpk",
-   "title": "bro put a fire work in his cheeks",
-   "duration": 29.994,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3433,
-   "flags": [
-    "possible nudity (exposed 7%, suggestive 0%)"
-   ],
-   "vod_id": "2944941080",
-   "vod_offset": 16647.0,
-   "preroll_seconds": 13.97,
-   "energy": 0.441,
-   "queued_at": "2026-12-10T22:33:40Z"
   }
  ]
 }
