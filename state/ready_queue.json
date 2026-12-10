@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T11:10:53Z",
+ "updated_at": "2026-12-10T11:17:49Z",
  "queue": [
   {
    "slug": "IntelligentCrackyPlumberGOWSkull-9t0_Sjqb-23zXxVD",
@@ -71,6 +71,40 @@
     "sha256": "2183fc401b9b37e50e107ee15d4081765c23bef16d6eb620ef7e11ee51ee0021"
    },
    "queued_at": "2026-12-10T08:16:52Z"
+  },
+  {
+   "slug": "SillyVainTaroDerp-ofmM9Vjc7vDBsDJb",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/SillyVainTaroDerp-ofmM9Vjc7vDBsDJb",
+   "title": "Timing",
+   "duration": 17.472,
+   "game": "Grand Theft Auto VI",
+   "score": 0.026,
+   "flags": [],
+   "vod_id": "2954391037",
+   "vod_offset": 11408.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 31.45,
+    "preroll_seconds": 13.97,
+    "words": 28,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.74,
+    "peak_at": 8.0,
+    "tail_silent_ratio": 0.5,
+    "sheets": 2
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 21004169,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/860031716",
+    "release": "pkg-SillyVainTaroDerp-ofmM9Vjc7vDBsDJb-1796901466",
+    "name": "pkg-SillyVainTaroDerp-ofmM9Vjc7vDBsDJb.tar.gz",
+    "sha256": "06780ecb2adaa581408daf2c5a8df26f0fb19870f205a3c80d360c568e5c4a41"
+   },
+   "queued_at": "2026-12-10T11:17:49Z"
   },
   {
    "slug": "TolerantKindPelicanChefFrank-OFHQmbK3gdPu8aQm",
