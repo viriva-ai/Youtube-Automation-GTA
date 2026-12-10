@@ -102,3 +102,10 @@ unconsumed entries (package-aware, falls back to local download), removes them f
 
 Loop: each loop runs ~348 min with a pass every ~6 min (+ pass time) and dispatches the next loop when it ends (concurrency group
 `prefilter`, one running + one pending). The `*/20` schedule is a backup kick.
+
+### Lean review files (`plan_draft.json`, `review_grid.jpg`, `review.txt`)
+Added to every prep package so the posting routine reads ONE image and ONE short text file per clip. `prefilter/review.py` builds them
+deterministically: suggested setup/payoff/reaction window, exclude ranges (black frames, menu/static screens), slur mute ranges (word-timed
+wordlist), caption slots, narrator word budgets, credit text from the streamer's permission, and risk flags (music %, black/menu runs,
+cutscene ratio, late-story/"final"/"ending" keywords, NudeNet hits). Everything is a suggestion: the box analysis stays authoritative, and a
+failure in this step never blocks the package.
