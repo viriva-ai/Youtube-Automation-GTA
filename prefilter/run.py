@@ -276,6 +276,7 @@ def _attach_package(c: dict, pkg_dir: Path, src: dict, cfg: dict, kcfg: dict, wo
     tar.parent.mkdir(parents=True, exist_ok=True)
     meta = {"slug": slug, "channel": c.get("channel"), "vod_id": c.get("vod_id"), "vod_offset": c.get("vod_offset"),
             "energy": c.get("energy"), "kind": c.get("kind") if c.get("kind") == "vod_spike" else None,
+            "title": c.get("title"), "vod_title": c.get("vod_title"), "game": c.get("game"),
             "chat": c.get("chat")}
     manifest = PP.build_package(meta, pkg_dir, src, cfg, tar)
     pkg = {"preroll_seconds": src.get("preroll_seconds"), "bytes": manifest["bytes"], "version": manifest["version"]}

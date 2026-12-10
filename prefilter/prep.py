@@ -21,7 +21,8 @@ log = logging.getLogger("prefilter.prep")
 DEFAULTS = {"enabled": False, "whisper_model": "base", "sheet_cols": 4, "sheet_rows": 5, "sheet_width": 360,
             "repo": "viriva-ai/Youtube-Automation-GTA", "keep_days": 3, "publish": True}
 TAG_PREFIX = "pkg-"
-KEEP_FILES = {"source.mp4", "transcript.json", "transcript.txt", "metrics.json", "preroll.json", "manifest.json", "prep.json"}
+KEEP_FILES = {"source.mp4", "transcript.json", "transcript.txt", "metrics.json", "preroll.json", "manifest.json", "prep.json",
+              "plan_draft.json", "review_grid.jpg", "review.txt"}
 
 
 def settings(cfg: dict) -> dict:
@@ -152,6 +153,12 @@ def build_package(clip_meta: dict, pkg_dir: Path, source_info: dict, cfg: dict, 
     except Exception as e:
         log.warning("prep.json skipped: %s", str(e)[:160])
         prep_doc = {}
+    try:                                       # lean review: plan_draft.json + review_grid.jpg + review.txt (optional)
+        from .review import build_review
+        rv = build_review(src, pkg_dir, tr, m, prep_doc, pre, cfg, clip_meta)
+    except Exception as e:
+        log.warning("review prep skipped: %s", str(e)[:160])
+        rv = {"ok": False}
     rx = m.get("reaction") or {}
     summary = {
         "duration": m["duration"], "preroll_seconds": pre, "words": len(tr["words"]), "language": tr["language"],
@@ -162,6 +169,8 @@ def build_package(clip_meta: dict, pkg_dir: Path, source_info: dict, cfg: dict, 
     for k in ("energy", "kind", "chat"):
         if clip_meta.get(k) is not None:
             summary[k] = clip_meta[k]
+    if rv.get("ok"):
+        summary["review"] = {"frames": rv.get("frames"), "flags": rv.get("flags")}
     if prep_doc.get("suggested"):
         summary["narration"] = {k: prep_doc["suggested"].get(k) for k in ("setup_start", "payoff_start", "payoff_peak")}
     manifest = {"version": 1, "slug": clip_meta.get("slug"), "channel": clip_meta.get("channel"),
