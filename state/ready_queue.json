@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T22:18:35Z",
+ "updated_at": "2026-12-10T22:33:40Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -1146,22 +1146,21 @@
    "queued_at": "2026-12-10T22:04:12Z"
   },
   {
-   "slug": "FancyBloodyAlpacaDuDudu-UgxBuPym4L5fy6u6",
-   "channel": "lacy",
-   "url": "https://www.twitch.tv/lacy/clip/FancyBloodyAlpacaDuDudu-UgxBuPym4L5fy6u6",
-   "title": "uhh what",
-   "duration": 30.016,
+   "slug": "ShakingBadMonitorTriHard-11cGEkJn1t1Kynpk",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/ShakingBadMonitorTriHard-11cGEkJn1t1Kynpk",
+   "title": "bro put a fire work in his cheeks",
+   "duration": 29.994,
    "game": "Grand Theft Auto VI",
-   "score": 0.3408,
+   "score": 0.3433,
    "flags": [
-    "music spans 1 (ratio 22%)",
-    "possible nudity (exposed 0%, suggestive 20%)"
+    "possible nudity (exposed 7%, suggestive 0%)"
    ],
-   "vod_id": "2932194507",
-   "vod_offset": 33012.0,
+   "vod_id": "2944941080",
+   "vod_offset": 16647.0,
    "preroll_seconds": 13.97,
-   "energy": 0.409,
-   "queued_at": "2026-12-10T21:51:06Z"
+   "energy": 0.441,
+   "queued_at": "2026-12-10T22:33:40Z"
   }
  ]
 }
