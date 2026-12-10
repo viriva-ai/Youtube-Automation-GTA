@@ -1,4 +1,331 @@
 {
- "updated_at": "2026-12-10T18:13:10Z",
- "queue": []
+ "updated_at": "2026-12-10T21:05:34Z",
+ "queue": [
+  {
+   "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
+   "title": "mandy naked gta6",
+   "duration": 15.018,
+   "game": "Grand Theft Auto VI",
+   "score": 0.8024,
+   "flags": [
+    "possible nudity (exposed 12%, suggestive 12%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 7460.0,
+   "preroll_seconds": 13.98,
+   "energy": 0.746,
+   "queued_at": "2026-12-10T21:05:34Z"
+  },
+  {
+   "slug": "LongHeartlessWhaleMau5-B9NBfqUvbpHRrgP4",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/LongHeartlessWhaleMau5-B9NBfqUvbpHRrgP4",
+   "title": "THIS STREAM GOT WILD!!",
+   "duration": 11.904,
+   "game": "Grand Theft Auto VI",
+   "score": 0.614,
+   "flags": [],
+   "vod_id": "2932319814",
+   "vod_offset": 98375.0,
+   "preroll_seconds": 13.98,
+   "energy": 0.715,
+   "queued_at": "2026-12-10T21:05:34Z"
+  },
+  {
+   "slug": "OnerousEncouragingKeyboardOSkomodo-4rg8jTATQ5xQiW3R",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/OnerousEncouragingKeyboardOSkomodo-4rg8jTATQ5xQiW3R",
+   "title": "GTAXXO",
+   "duration": 38.57,
+   "game": "Grand Theft Auto VI",
+   "score": 0.532,
+   "flags": [
+    "possible nudity (exposed 5%, suggestive 53%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 95355.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.654,
+   "queued_at": "2026-12-10T21:05:34Z"
+  },
+  {
+   "slug": "HumbleGeniusStrawberryBleedPurple-CYhEi_LZY9mbAQxo",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/HumbleGeniusStrawberryBleedPurple-CYhEi_LZY9mbAQxo",
+   "title": "bahaha",
+   "duration": 28.95,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4746,
+   "flags": [
+    "music spans 3 (ratio 15%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 30814.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.566,
+   "queued_at": "2026-12-10T21:05:34Z"
+  },
+  {
+   "slug": "vod2952171696-13758",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/videos/2952171696?t=3h49m18s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4277,
+   "flags": [],
+   "vod_id": "2952171696",
+   "vod_offset": 13790.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 45.97,
+    "preroll_seconds": 13.97,
+    "words": 52,
+    "language": "es",
+    "music_ratio": 0.031,
+    "spike_ratio": 9.51,
+    "peak_at": 16.75,
+    "tail_silent_ratio": 0.667,
+    "sheets": 3,
+    "language_probability": 0.98,
+    "avg_word_prob": 0.825,
+    "energy": 0.611,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 13782.0,
+     "onset": 13782.0,
+     "ratio": 3.37,
+     "rate": 2.87,
+     "hype": 0.49
+    },
+    "review": {
+     "frames": 11,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 36.4,
+     "payoff_start": 42.4,
+     "payoff_peak": 42.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 24331362,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862312158",
+    "release": "pkg-vod2952171696-13758-1796936465",
+    "name": "pkg-vod2952171696-13758.tar.gz",
+    "sha256": "c44795b07d23b6b5b916af116c9ee949951a2dc3b89c12f99ce556d7f5b5c518"
+   },
+   "kind": "vod_spike",
+   "energy": 0.611,
+   "chat": {
+    "peak": 13782.0,
+    "onset": 13782.0,
+    "ratio": 3.37,
+    "rate": 2.87,
+    "hype": 0.49
+   },
+   "vod_title": "intentando hacer un record mundial en GTA 6 🏀 MAÑANA UNBOXING",
+   "clip_start": 13758.0,
+   "queued_at": "2026-12-10T21:05:34Z"
+  },
+  {
+   "slug": "vod2952171696-13908",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/videos/2952171696?t=3h51m48s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4263,
+   "flags": [],
+   "vod_id": "2952171696",
+   "vod_offset": 13940.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 45.98,
+    "preroll_seconds": 13.98,
+    "words": 50,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.86,
+    "peak_at": 38.0,
+    "tail_silent_ratio": 0.208,
+    "sheets": 3,
+    "language_probability": 0.971,
+    "avg_word_prob": 0.692,
+    "energy": 0.609,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 13947.0,
+     "onset": 13932.0,
+     "ratio": 4.08,
+     "rate": 2.67,
+     "hype": 0.23
+    },
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 34.27,
+     "payoff_start": 37.6,
+     "payoff_peak": 38.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 38428996,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862314676",
+    "release": "pkg-vod2952171696-13908-1796936507",
+    "name": "pkg-vod2952171696-13908.tar.gz",
+    "sha256": "00f594eebc52763afb1075bbde92009dd7a22e0e9570823f9ee7386263e1cb35"
+   },
+   "kind": "vod_spike",
+   "energy": 0.609,
+   "chat": {
+    "peak": 13947.0,
+    "onset": 13932.0,
+    "ratio": 4.08,
+    "rate": 2.67,
+    "hype": 0.23
+   },
+   "vod_title": "intentando hacer un record mundial en GTA 6 🏀 MAÑANA UNBOXING",
+   "clip_start": 13908.0,
+   "queued_at": "2026-12-10T21:05:34Z"
+  },
+  {
+   "slug": "vod2952171696-13623",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/videos/2952171696?t=3h47m3s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3829,
+   "flags": [],
+   "vod_id": "2952171696",
+   "vod_offset": 13655.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 45.98,
+    "preroll_seconds": 13.98,
+    "words": 52,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 11.77,
+    "peak_at": 12.75,
+    "tail_silent_ratio": 0.917,
+    "sheets": 3,
+    "language_probability": 0.982,
+    "avg_word_prob": 0.634,
+    "energy": 0.547,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 13647.0,
+     "onset": 13647.0,
+     "ratio": 2.46,
+     "rate": 3.0,
+     "hype": 0.31
+    },
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 29.5,
+     "payoff_start": 35.5,
+     "payoff_peak": 35.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 34793114,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862322957",
+    "release": "pkg-vod2952171696-13623-1796936651",
+    "name": "pkg-vod2952171696-13623.tar.gz",
+    "sha256": "aa3bd8bc2e5a59ff3b640713ddc0d5d56fe843f0678ca1704ea50a09d72873c0"
+   },
+   "kind": "vod_spike",
+   "energy": 0.547,
+   "chat": {
+    "peak": 13647.0,
+    "onset": 13647.0,
+    "ratio": 2.46,
+    "rate": 3.0,
+    "hype": 0.31
+   },
+   "vod_title": "intentando hacer un record mundial en GTA 6 🏀 MAÑANA UNBOXING",
+   "clip_start": 13623.0,
+   "queued_at": "2026-12-10T21:05:34Z"
+  },
+  {
+   "slug": "vod2952171696-12663",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/videos/2952171696?t=3h31m3s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3696,
+   "flags": [],
+   "vod_id": "2952171696",
+   "vod_offset": 12695.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 45.98,
+    "preroll_seconds": 13.98,
+    "words": 21,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 10.09,
+    "peak_at": 36.75,
+    "tail_silent_ratio": 0.333,
+    "sheets": 3,
+    "language_probability": 0.945,
+    "avg_word_prob": 0.757,
+    "energy": 0.528,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 12687.0,
+     "onset": 12687.0,
+     "ratio": 2.69,
+     "rate": 2.13,
+     "hype": 0.09
+    },
+    "review": {
+     "frames": 13,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 30.5,
+     "payoff_start": 36.5,
+     "payoff_peak": 36.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 34499151,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862320462",
+    "release": "pkg-vod2952171696-12663-1796936606",
+    "name": "pkg-vod2952171696-12663.tar.gz",
+    "sha256": "70b6cb3568d24abef0749af27e1b7764c001bce23971c2cbe4695a449385fe55"
+   },
+   "kind": "vod_spike",
+   "energy": 0.528,
+   "chat": {
+    "peak": 12687.0,
+    "onset": 12687.0,
+    "ratio": 2.69,
+    "rate": 2.13,
+    "hype": 0.09
+   },
+   "vod_title": "intentando hacer un record mundial en GTA 6 🏀 MAÑANA UNBOXING",
+   "clip_start": 12663.0,
+   "queued_at": "2026-12-10T21:05:34Z"
+  }
+ ]
 }
