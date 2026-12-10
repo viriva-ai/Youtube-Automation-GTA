@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T21:51:06Z",
+ "updated_at": "2026-12-10T22:04:12Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -297,6 +297,21 @@
    "queued_at": "2026-12-10T21:05:34Z"
   },
   {
+   "slug": "GenerousNeighborlySangPermaSmug-uQBRVp8FUiFeOhjg",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/GenerousNeighborlySangPermaSmug-uQBRVp8FUiFeOhjg",
+   "title": "Yourrage gets attacked by a Gator",
+   "duration": 29.973,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4641,
+   "flags": [],
+   "vod_id": "2934505601",
+   "vod_offset": 7599.0,
+   "preroll_seconds": 13.98,
+   "energy": 0.607,
+   "queued_at": "2026-12-10T22:04:12Z"
+  },
+  {
    "slug": "AbrasivePatientMageRaccAttack-buWjiUiqf-LAh40B",
    "channel": "jasontheween",
    "url": "https://www.twitch.tv/jasontheween/clip/AbrasivePatientMageRaccAttack-buWjiUiqf-LAh40B",
@@ -310,6 +325,21 @@
    "preroll_seconds": 13.97,
    "energy": 0.587,
    "queued_at": "2026-12-10T21:36:42Z"
+  },
+  {
+   "slug": "ElegantExquisiteMilkBatChest-FsviaVfGtJtLIped",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/ElegantExquisiteMilkBatChest-FsviaVfGtJtLIped",
+   "title": "lmao",
+   "duration": 18.4,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4595,
+   "flags": [],
+   "vod_id": "2932194507",
+   "vod_offset": 14638.0,
+   "preroll_seconds": 13.98,
+   "energy": 0.595,
+   "queued_at": "2026-12-10T22:04:12Z"
   },
   {
    "slug": "VictoriousCooperativeMagpieSoBayed-hCKS9seijiZFQh23",
@@ -376,6 +406,21 @@
    "preroll_seconds": 13.98,
    "energy": 0.554,
    "queued_at": "2026-12-10T21:36:42Z"
+  },
+  {
+   "slug": "RepleteCoySagePJSugar--G1Z6mwWiTS_sPs3",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/RepleteCoySagePJSugar--G1Z6mwWiTS_sPs3",
+   "title": "NPC Reality is insane in GTA 6",
+   "duration": 25.386,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4357,
+   "flags": [],
+   "vod_id": "2933174196",
+   "vod_offset": 8742.0,
+   "preroll_seconds": 13.98,
+   "energy": 0.564,
+   "queued_at": "2026-12-10T22:04:12Z"
   },
   {
    "slug": "vod2952171696-13758",
@@ -523,6 +568,23 @@
    "queued_at": "2026-12-10T21:05:34Z"
   },
   {
+   "slug": "InnocentProudConsoleTheThing-pGgzBv0v58UMPwDo",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/InnocentProudConsoleTheThing-pGgzBv0v58UMPwDo",
+   "title": "crazy gyatt",
+   "duration": 25.866667,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4239,
+   "flags": [
+    "possible nudity (exposed 23%, suggestive 0%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 44505.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.55,
+   "queued_at": "2026-12-10T22:04:12Z"
+  },
+  {
    "slug": "FrozenWiseSushiOSsloth-Zy3Un1RbXiluR7Vm",
    "channel": "lacy",
    "url": "https://www.twitch.tv/lacy/clip/FrozenWiseSushiOSsloth-Zy3Un1RbXiluR7Vm",
@@ -538,6 +600,53 @@
    "preroll_seconds": 13.97,
    "energy": 0.509,
    "queued_at": "2026-12-10T21:36:42Z"
+  },
+  {
+   "slug": "SparklyCrackyNightingaleKAPOW-D5yxNNIRqzOh4rkt",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/SparklyCrackyNightingaleKAPOW-D5yxNNIRqzOh4rkt",
+   "title": "wtf 😆😆",
+   "duration": 29.994,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3985,
+   "flags": [],
+   "vod_id": "2939983603",
+   "vod_offset": 12435.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 43.98,
+    "preroll_seconds": 13.98,
+    "words": 71,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 8.54,
+    "peak_at": 24.5,
+    "tail_silent_ratio": 0.708,
+    "sheets": 3,
+    "language_probability": 0.992,
+    "avg_word_prob": 0.684,
+    "energy": 0.512,
+    "review": {
+     "frames": 12,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 15.71,
+     "payoff_start": 24.1,
+     "payoff_peak": 24.35
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 19264910,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862531620",
+    "release": "pkg-SparklyCrackyNightingaleKAPOW-D5yxNNIRqzOh4rkt-1796940190",
+    "name": "pkg-SparklyCrackyNightingaleKAPOW-D5yxNNIRqzOh4rkt.tar.gz",
+    "sha256": "69b53c0e13761c6a36fd59cb7e60b6eb471a86777d45a8346fb06eb0b941aa0c"
+   },
+   "energy": 0.512,
+   "queued_at": "2026-12-10T22:04:12Z"
   },
   {
    "slug": "DullLivelyMoonDoubleRainbow--sXmByJx7c0MX5mq",
@@ -568,6 +677,53 @@
    "preroll_seconds": 13.97,
    "energy": 0.49,
    "queued_at": "2026-12-10T21:51:06Z"
+  },
+  {
+   "slug": "SquarePhilanthropicGarbageOSsloth-Cc0LdBQc6lRbz2B8",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/SquarePhilanthropicGarbageOSsloth-Cc0LdBQc6lRbz2B8",
+   "title": "Era enoôorme",
+   "duration": 17.002,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3915,
+   "flags": [],
+   "vod_id": "2939504674",
+   "vod_offset": 28702.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 30.98,
+    "preroll_seconds": 13.97,
+    "words": 56,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 6.06,
+    "peak_at": 25.75,
+    "tail_silent_ratio": 0.208,
+    "sheets": 2,
+    "language_probability": 0.988,
+    "avg_word_prob": 0.702,
+    "energy": 0.501,
+    "review": {
+     "frames": 14,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 17.22,
+     "payoff_start": 25.3,
+     "payoff_peak": 25.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 9595153,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862529394",
+    "release": "pkg-SquarePhilanthropicGarbageOSsloth-Cc0LdBQc6lRbz2B8-1796940158",
+    "name": "pkg-SquarePhilanthropicGarbageOSsloth-Cc0LdBQc6lRbz2B8.tar.gz",
+    "sha256": "fc20aedbdb9230cc8a3399bfea55fb8b15f475a77f4ba92f4afa95b3dd8d0260"
+   },
+   "energy": 0.501,
+   "queued_at": "2026-12-10T22:04:12Z"
   },
   {
    "slug": "BovineDarlingHyenaResidentSleeper-Pk_Ka157Da8NlApx",
@@ -796,6 +952,21 @@
    "queued_at": "2026-12-10T21:21:49Z"
   },
   {
+   "slug": "OriginalQuaintOkapi4Head-uXjEBSfseFfZCOe4",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/OriginalQuaintOkapi4Head-uXjEBSfseFfZCOe4",
+   "title": "Lacy ragebait",
+   "duration": 17.344,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3451,
+   "flags": [],
+   "vod_id": "2935059680",
+   "vod_offset": 14953.0,
+   "preroll_seconds": 13.98,
+   "energy": 0.438,
+   "queued_at": "2026-12-10T22:04:12Z"
+  },
+  {
    "slug": "FancyBloodyAlpacaDuDudu-UgxBuPym4L5fy6u6",
    "channel": "lacy",
    "url": "https://www.twitch.tv/lacy/clip/FancyBloodyAlpacaDuDudu-UgxBuPym4L5fy6u6",
@@ -812,6 +983,24 @@
    "preroll_seconds": 13.97,
    "energy": 0.409,
    "queued_at": "2026-12-10T21:51:06Z"
+  },
+  {
+   "slug": "CarefulDullConsoleDerp-KQmD3SaKfNfAM36Y",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/CarefulDullConsoleDerp-KQmD3SaKfNfAM36Y",
+   "title": "Lacy is a freak",
+   "duration": 13.269,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3394,
+   "flags": [
+    "cutscene-like frames 31%",
+    "possible nudity (exposed 0%, suggestive 14%)"
+   ],
+   "vod_id": "2933767012",
+   "vod_offset": 7754.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.433,
+   "queued_at": "2026-12-10T22:04:12Z"
   },
   {
    "slug": "FineFastPotatoOptimizePrime-inV4L6UqTN4eWTV2",
