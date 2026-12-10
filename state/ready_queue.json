@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T08:09:46Z",
+ "updated_at": "2026-12-10T08:16:52Z",
  "queue": [
   {
    "slug": "IntelligentCrackyPlumberGOWSkull-9t0_Sjqb-23zXxVD",
@@ -37,6 +37,40 @@
     "sha256": "ac6caf1c4bd215db0819b374c6fd36a17f50026e448e9a93e939380359ba42f9"
    },
    "queued_at": "2026-12-10T07:50:28Z"
+  },
+  {
+   "slug": "ThoughtfulEvilHedgehogNotATK-CiMdpgGK6Q2bfDwN",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/ThoughtfulEvilHedgehogNotATK-CiMdpgGK6Q2bfDwN",
+   "title": "instantly fried N3ON",
+   "duration": 32.789,
+   "game": "Grand Theft Auto VI",
+   "score": 0.0794,
+   "flags": [],
+   "vod_id": "2954391037",
+   "vod_offset": 18039.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 46.76,
+    "preroll_seconds": 13.97,
+    "words": 98,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.34,
+    "peak_at": 17.75,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 26824146,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/859360220",
+    "release": "pkg-ThoughtfulEvilHedgehogNotATK-CiMdpgGK6Q2bfDwN-1796890609",
+    "name": "pkg-ThoughtfulEvilHedgehogNotATK-CiMdpgGK6Q2bfDwN.tar.gz",
+    "sha256": "2183fc401b9b37e50e107ee15d4081765c23bef16d6eb620ef7e11ee51ee0021"
+   },
+   "queued_at": "2026-12-10T08:16:52Z"
   },
   {
    "slug": "TolerantKindPelicanChefFrank-OFHQmbK3gdPu8aQm",
