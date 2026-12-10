@@ -1,6 +1,43 @@
 {
- "updated_at": "2026-12-10T07:43:38Z",
+ "updated_at": "2026-12-10T07:50:28Z",
  "queue": [
+  {
+   "slug": "IntelligentCrackyPlumberGOWSkull-9t0_Sjqb-23zXxVD",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/IntelligentCrackyPlumberGOWSkull-9t0_Sjqb-23zXxVD",
+   "title": "wtf 😆😆",
+   "duration": 30.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2243,
+   "flags": [
+    "music spans 1 (ratio 5%)",
+    "cutscene-like frames 47%"
+   ],
+   "vod_id": "2947662945",
+   "vod_offset": 19312.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 43.98,
+    "preroll_seconds": 13.98,
+    "words": 56,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 15.69,
+    "peak_at": 37.0,
+    "tail_silent_ratio": 0.542,
+    "sheets": 3
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 19895870,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/859273665",
+    "release": "pkg-IntelligentCrackyPlumberGOWSkull-9t0_Sjqb-23zXxVD-1796889025",
+    "name": "pkg-IntelligentCrackyPlumberGOWSkull-9t0_Sjqb-23zXxVD.tar.gz",
+    "sha256": "ac6caf1c4bd215db0819b374c6fd36a17f50026e448e9a93e939380359ba42f9"
+   },
+   "queued_at": "2026-12-10T07:50:28Z"
+  },
   {
    "slug": "TolerantKindPelicanChefFrank-OFHQmbK3gdPu8aQm",
    "channel": "jshock9nine",
