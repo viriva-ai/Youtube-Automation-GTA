@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T20:18:49Z",
+ "updated_at": "2026-12-11T20:26:05Z",
  "queue": [
   {
    "slug": "CautiousIcyOxFrankerZ-cd7NRRWKuR_VuBJl",
@@ -942,6 +942,53 @@
    },
    "energy": 0.612,
    "queued_at": "2026-12-11T02:14:25Z"
+  },
+  {
+   "slug": "VictoriousHonorableSrirachaCorgiDerp-VlU8GVaEd6i_kbhp",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/VictoriousHonorableSrirachaCorgiDerp-VlU8GVaEd6i_kbhp",
+   "title": "¡INNEDITO! Auron le gusta por detrás 🤣 vaya gu4rr0",
+   "duration": 16.816667,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2427,
+   "flags": [],
+   "vod_id": "2946200240",
+   "vod_offset": 3692.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 30.8,
+    "preroll_seconds": 13.98,
+    "words": 63,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.95,
+    "peak_at": 30.5,
+    "tail_silent_ratio": 0.417,
+    "sheets": 2,
+    "language_probability": 0.962,
+    "avg_word_prob": 0.723,
+    "energy": 0.343,
+    "review": {
+     "frames": 8,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 26.52,
+     "payoff_start": 30.3,
+     "payoff_peak": 30.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 11602475,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/867110017",
+    "release": "pkg-VictoriousHonorableSrirachaCorgiDerp-VlU8GVaEd6i_kbhp-1797020763",
+    "name": "pkg-VictoriousHonorableSrirachaCorgiDerp-VlU8GVaEd6i_kbhp.tar.gz",
+    "sha256": "bd3ed5f24d7a2b164b8b977118e41fb1bad6d6c3c309eeaf5dac099f798e92ab"
+   },
+   "energy": 0.343,
+   "queued_at": "2026-12-11T20:26:05Z"
   },
   {
    "slug": "BlueObliqueLemurSoonerLater-D0BKNJyJiSnql2Tg",
