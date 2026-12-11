@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T20:04:24Z",
+ "updated_at": "2026-12-11T20:12:07Z",
  "queue": [
   {
    "slug": "CautiousIcyOxFrankerZ-cd7NRRWKuR_VuBJl",
@@ -942,6 +942,53 @@
    },
    "energy": 0.612,
    "queued_at": "2026-12-11T02:14:25Z"
+  },
+  {
+   "slug": "BlueObliqueLemurSoonerLater-D0BKNJyJiSnql2Tg",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/BlueObliqueLemurSoonerLater-D0BKNJyJiSnql2Tg",
+   "title": "🫪",
+   "duration": 22.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1858,
+   "flags": [],
+   "vod_id": "2934943615",
+   "vod_offset": 7832.0,
+   "preroll_seconds": 10.32,
+   "metrics": {
+    "duration": 32.33,
+    "preroll_seconds": 10.32,
+    "words": 80,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.33,
+    "peak_at": 14.0,
+    "tail_silent_ratio": 0.333,
+    "sheets": 2,
+    "language_probability": 0.515,
+    "avg_word_prob": 0.57,
+    "energy": 0.264,
+    "review": {
+     "frames": 12,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 7.72,
+     "payoff_start": 12.5,
+     "payoff_peak": 13.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 10.32,
+    "bytes": 13926254,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/867058118",
+    "release": "pkg-BlueObliqueLemurSoonerLater-D0BKNJyJiSnql2Tg-1797019925",
+    "name": "pkg-BlueObliqueLemurSoonerLater-D0BKNJyJiSnql2Tg.tar.gz",
+    "sha256": "f373b0e8b3cf8c6257892d00e275e23cc4b4530c1a3c1dc24977bcdcdd4c750c"
+   },
+   "energy": 0.264,
+   "queued_at": "2026-12-11T20:12:07Z"
   }
  ]
 }
