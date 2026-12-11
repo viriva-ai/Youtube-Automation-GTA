@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T23:50:26Z",
+ "updated_at": "2026-12-11T00:05:04Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -1023,21 +1023,53 @@
    "queued_at": "2026-12-10T23:50:26Z"
   },
   {
-   "slug": "EnthusiasticLuckyMetalRlyTho-tFUS8E0NyzpCjh9a",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/EnthusiasticLuckyMetalRlyTho-tFUS8E0NyzpCjh9a",
-   "title": "MARVEL WTF?! 🔥OLD CONTENT VS NEW CONTNET 🔥STILL DOING TROLL TREE 🔥 FINISHING CHAPTER 4 GTA 6!",
-   "duration": 44.01,
+   "slug": "RoughTiredOkapiPhilosoraptor-hXTDCj8Dd9UNO4pS",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/RoughTiredOkapiPhilosoraptor-hXTDCj8Dd9UNO4pS",
+   "title": "a",
+   "duration": 30.016,
    "game": "Grand Theft Auto VI",
-   "score": 0.4012,
+   "score": 0.4057,
    "flags": [
-    "cutscene-like frames 32%"
+    "possible nudity (exposed 13%, suggestive 20%)"
    ],
-   "vod_id": "2954391037",
-   "vod_offset": 18545.0,
+   "vod_id": "2933767012",
+   "vod_offset": 19012.0,
    "preroll_seconds": 13.97,
-   "energy": 0.526,
-   "queued_at": "2026-12-10T22:48:44Z"
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 55,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 10.11,
+    "peak_at": 16.0,
+    "tail_silent_ratio": 0.333,
+    "sheets": 3,
+    "language_probability": 0.989,
+    "avg_word_prob": 0.739,
+    "energy": 0.557,
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 10.45,
+     "payoff_start": 15.8,
+     "payoff_peak": 16.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 24228618,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862907921",
+    "release": "pkg-RoughTiredOkapiPhilosoraptor-hXTDCj8Dd9UNO4pS-1796947249",
+    "name": "pkg-RoughTiredOkapiPhilosoraptor-hXTDCj8Dd9UNO4pS.tar.gz",
+    "sha256": "0406c65d838f5d4d6e6039cba6cd1493523f77ba38e73da64c8611f9c9a68747"
+   },
+   "energy": 0.557,
+   "queued_at": "2026-12-11T00:05:04Z"
   }
  ]
 }
