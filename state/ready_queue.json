@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T00:35:24Z",
+ "updated_at": "2026-12-11T00:50:24Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -969,6 +969,56 @@
    "queued_at": "2026-12-10T22:04:12Z"
   },
   {
+   "slug": "FineSeductiveMagpieSmoocherZ-h3Rk_00ssKPzJF1A",
+   "channel": "clix",
+   "url": "https://www.twitch.tv/clix/clip/FineSeductiveMagpieSmoocherZ-h3Rk_00ssKPzJF1A",
+   "title": "5",
+   "duration": 22.383333,
+   "game": "Grand Theft Auto VI",
+   "score": 0.422,
+   "flags": [
+    "cutscene-like frames 59%",
+    "possible nudity (exposed 0%, suggestive 18%)"
+   ],
+   "vod_id": "2932204601",
+   "vod_offset": 64481.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 36.37,
+    "preroll_seconds": 13.97,
+    "words": 43,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 10.96,
+    "peak_at": 27.0,
+    "tail_silent_ratio": 0.0,
+    "sheets": 2,
+    "language_probability": 0.993,
+    "avg_word_prob": 0.568,
+    "energy": 0.586,
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 16.04,
+     "payoff_start": 27.7,
+     "payoff_peak": 28.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 13777068,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/863048486",
+    "release": "pkg-FineSeductiveMagpieSmoocherZ-h3Rk_00ssKPzJF1A-1796949955",
+    "name": "pkg-FineSeductiveMagpieSmoocherZ-h3Rk_00ssKPzJF1A.tar.gz",
+    "sha256": "ad44fbea4adb2f350d54c260b4f29b057e700cdf4d32c549900691d257856148"
+   },
+   "energy": 0.586,
+   "queued_at": "2026-12-11T00:50:24Z"
+  },
+  {
    "slug": "DelightfulSecretiveDunlinJonCarnage-Rn7rx9OZ3ewHNEHV",
    "channel": "jasontheween",
    "url": "https://www.twitch.tv/jasontheween/clip/DelightfulSecretiveDunlinJonCarnage-Rn7rx9OZ3ewHNEHV",
@@ -1019,55 +1069,6 @@
    "preroll_seconds": 13.97,
    "energy": 0.56,
    "queued_at": "2026-12-10T22:48:44Z"
-  },
-  {
-   "slug": "SwissGloriousOstrichNotATK-LBFWly86NyZryLpm",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/SwissGloriousOstrichNotATK-LBFWly86NyZryLpm",
-   "title": "YOURRAGE GETS INTO A FIGHT OUTSIDE THE BAR IN GTA6",
-   "duration": 33.666667,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4124,
-   "flags": [
-    "cutscene-like frames 38%"
-   ],
-   "vod_id": "2933174196",
-   "vod_offset": 35424.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 47.64,
-    "preroll_seconds": 13.97,
-    "words": 66,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 4.34,
-    "peak_at": 46.75,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.834,
-    "avg_word_prob": 0.672,
-    "energy": 0.544,
-    "review": {
-     "frames": 9,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 35.46,
-     "payoff_start": 46.4,
-     "payoff_peak": 46.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 38106694,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862866968",
-    "release": "pkg-SwissGloriousOstrichNotATK-LBFWly86NyZryLpm-1796946429",
-    "name": "pkg-SwissGloriousOstrichNotATK-LBFWly86NyZryLpm.tar.gz",
-    "sha256": "c1ae65d002fa04d6c170194fc3fcaca1d9d864a4b456d6a8b270fc011bf9b3e6"
-   },
-   "energy": 0.544,
-   "queued_at": "2026-12-10T23:50:26Z"
   }
  ]
 }
