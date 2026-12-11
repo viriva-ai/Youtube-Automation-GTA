@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T20:26:05Z",
+ "updated_at": "2026-12-11T20:33:19Z",
  "queue": [
   {
    "slug": "CautiousIcyOxFrankerZ-cd7NRRWKuR_VuBJl",
@@ -989,6 +989,53 @@
    },
    "energy": 0.343,
    "queued_at": "2026-12-11T20:26:05Z"
+  },
+  {
+   "slug": "MistyBigCheesecakeCurseLit-oRzCcw1UwGRc2ioX",
+   "channel": "jshock9nine",
+   "url": "https://www.twitch.tv/jshock9nine/clip/MistyBigCheesecakeCurseLit-oRzCcw1UwGRc2ioX",
+   "title": "jshock thinks hes in GTA 6",
+   "duration": 16.966667,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2049,
+   "flags": [],
+   "vod_id": "2933229690",
+   "vod_offset": 8693.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 30.95,
+    "preroll_seconds": 13.98,
+    "words": 33,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 20.49,
+    "peak_at": 10.5,
+    "tail_silent_ratio": 0.708,
+    "sheets": 2,
+    "language_probability": 0.994,
+    "avg_word_prob": 0.862,
+    "energy": 0.292,
+    "review": {
+     "frames": 13,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 17.84,
+     "payoff_start": 25.1,
+     "payoff_peak": 26.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 6973757,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/867141079",
+    "release": "pkg-MistyBigCheesecakeCurseLit-oRzCcw1UwGRc2ioX-1797021197",
+    "name": "pkg-MistyBigCheesecakeCurseLit-oRzCcw1UwGRc2ioX.tar.gz",
+    "sha256": "33bbd877a912e955c9aa6b1a9d4db28926985e2b8fa5b2479f0f45df04e2bf2a"
+   },
+   "energy": 0.292,
+   "queued_at": "2026-12-11T20:33:19Z"
   },
   {
    "slug": "BlueObliqueLemurSoonerLater-D0BKNJyJiSnql2Tg",
