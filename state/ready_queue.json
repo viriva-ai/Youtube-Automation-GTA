@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T00:05:04Z",
+ "updated_at": "2026-12-11T00:20:30Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -402,6 +402,53 @@
    "preroll_seconds": 13.98,
    "energy": 0.595,
    "queued_at": "2026-12-10T22:04:12Z"
+  },
+  {
+   "slug": "PlayfulGleamingMoonTBTacoRight-RdjMQ5q0r2nMFWzU",
+   "channel": "jshock9nine",
+   "url": "https://www.twitch.tv/jshock9nine/clip/PlayfulGleamingMoonTBTacoRight-RdjMQ5q0r2nMFWzU",
+   "title": "road rage",
+   "duration": 17.28,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4583,
+   "flags": [],
+   "vod_id": "2933229690",
+   "vod_offset": 79501.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 31.25,
+    "preroll_seconds": 13.97,
+    "words": 80,
+    "language": "en",
+    "music_ratio": 0.046,
+    "spike_ratio": 4.94,
+    "peak_at": 19.75,
+    "tail_silent_ratio": 0.0,
+    "sheets": 2,
+    "language_probability": 0.962,
+    "avg_word_prob": 0.646,
+    "energy": 0.611,
+    "review": {
+     "frames": 16,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 11.5,
+     "payoff_start": 17.5,
+     "payoff_peak": 20.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 21205666,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862955384",
+    "release": "pkg-PlayfulGleamingMoonTBTacoRight-RdjMQ5q0r2nMFWzU-1796948142",
+    "name": "pkg-PlayfulGleamingMoonTBTacoRight-RdjMQ5q0r2nMFWzU.tar.gz",
+    "sha256": "ede7fe06048ea397c6c50ed719a74abedb1411125d14adb5c1129a9f924f8a2f"
+   },
+   "energy": 0.611,
+   "queued_at": "2026-12-11T00:20:30Z"
   },
   {
    "slug": "SincereAstuteGnatKappaRoss-2CG2X3xPSrtJ84_o",
@@ -1021,55 +1068,6 @@
    },
    "energy": 0.544,
    "queued_at": "2026-12-10T23:50:26Z"
-  },
-  {
-   "slug": "RoughTiredOkapiPhilosoraptor-hXTDCj8Dd9UNO4pS",
-   "channel": "lacy",
-   "url": "https://www.twitch.tv/lacy/clip/RoughTiredOkapiPhilosoraptor-hXTDCj8Dd9UNO4pS",
-   "title": "a",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4057,
-   "flags": [
-    "possible nudity (exposed 13%, suggestive 20%)"
-   ],
-   "vod_id": "2933767012",
-   "vod_offset": 19012.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 55,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 10.11,
-    "peak_at": 16.0,
-    "tail_silent_ratio": 0.333,
-    "sheets": 3,
-    "language_probability": 0.989,
-    "avg_word_prob": 0.739,
-    "energy": 0.557,
-    "review": {
-     "frames": 15,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 10.45,
-     "payoff_start": 15.8,
-     "payoff_peak": 16.15
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 24228618,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862907921",
-    "release": "pkg-RoughTiredOkapiPhilosoraptor-hXTDCj8Dd9UNO4pS-1796947249",
-    "name": "pkg-RoughTiredOkapiPhilosoraptor-hXTDCj8Dd9UNO4pS.tar.gz",
-    "sha256": "0406c65d838f5d4d6e6039cba6cd1493523f77ba38e73da64c8611f9c9a68747"
-   },
-   "energy": 0.557,
-   "queued_at": "2026-12-11T00:05:04Z"
   }
  ]
 }
