@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T05:29:36Z",
+ "updated_at": "2026-12-11T05:43:19Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -1127,69 +1127,51 @@
    "queued_at": "2026-12-10T21:21:49Z"
   },
   {
-   "slug": "vod2952171696-13908",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/videos/2952171696?t=3h51m48s",
-   "title": "",
+   "slug": "BlindingHappyDragonCoolStoryBro-K5x-fIcAg9_13hpv",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/BlindingHappyDragonCoolStoryBro-K5x-fIcAg9_13hpv",
+   "title": "GTA 6 Made IShowSpeed Do Squats in Real Life",
    "duration": 32.0,
    "game": "Grand Theft Auto VI",
-   "score": 0.4263,
+   "score": 0.4269,
    "flags": [],
-   "vod_id": "2952171696",
-   "vod_offset": 13940.0,
-   "preroll_seconds": 13.98,
+   "vod_id": "2932319814",
+   "vod_offset": 28446.0,
+   "preroll_seconds": 13.97,
    "metrics": {
-    "duration": 45.98,
-    "preroll_seconds": 13.98,
-    "words": 50,
-    "language": "es",
+    "duration": 45.97,
+    "preroll_seconds": 13.97,
+    "words": 58,
+    "language": "en",
     "music_ratio": 0.0,
-    "spike_ratio": 3.86,
-    "peak_at": 38.0,
-    "tail_silent_ratio": 0.208,
+    "spike_ratio": 9.96,
+    "peak_at": 34.0,
+    "tail_silent_ratio": 0.458,
     "sheets": 3,
-    "language_probability": 0.971,
-    "avg_word_prob": 0.692,
-    "energy": 0.609,
-    "kind": "vod_spike",
-    "chat": {
-     "peak": 13947.0,
-     "onset": 13932.0,
-     "ratio": 4.08,
-     "rate": 2.67,
-     "hype": 0.23
-    },
+    "language_probability": 0.986,
+    "avg_word_prob": 0.613,
+    "energy": 0.605,
     "review": {
      "frames": 15,
      "flags": 0
     },
     "narration": {
-     "setup_start": 34.27,
-     "payoff_start": 37.6,
-     "payoff_peak": 38.05
+     "setup_start": 27.81,
+     "payoff_start": 33.8,
+     "payoff_peak": 34.15
     }
    },
    "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 38428996,
+    "preroll_seconds": 13.97,
+    "bytes": 31954833,
     "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862314676",
-    "release": "pkg-vod2952171696-13908-1796936507",
-    "name": "pkg-vod2952171696-13908.tar.gz",
-    "sha256": "00f594eebc52763afb1075bbde92009dd7a22e0e9570823f9ee7386263e1cb35"
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/863907757",
+    "release": "pkg-BlindingHappyDragonCoolStoryBro-K5x-fIcAg9_13hpv-1796967597",
+    "name": "pkg-BlindingHappyDragonCoolStoryBro-K5x-fIcAg9_13hpv.tar.gz",
+    "sha256": "95d0fbf01ba3a2ec9676e84a2bc49dbf5fb203910af283af1949634d68ebe56b"
    },
-   "kind": "vod_spike",
-   "energy": 0.609,
-   "chat": {
-    "peak": 13947.0,
-    "onset": 13932.0,
-    "ratio": 4.08,
-    "rate": 2.67,
-    "hype": 0.23
-   },
-   "vod_title": "intentando hacer un record mundial en GTA 6 🏀 MAÑANA UNBOXING",
-   "clip_start": 13908.0,
-   "queued_at": "2026-12-10T21:05:34Z"
+   "energy": 0.605,
+   "queued_at": "2026-12-11T05:43:19Z"
   }
  ]
 }
