@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T04:25:27Z",
+ "updated_at": "2026-12-11T04:41:12Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -824,6 +824,53 @@
    "queued_at": "2026-12-10T21:36:42Z"
   },
   {
+   "slug": "DeterminedCrepuscularLyrebirdWOOP-1I5dnRfnfg50rM_-",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/DeterminedCrepuscularLyrebirdWOOP-1I5dnRfnfg50rM_-",
+   "title": "mooning gaterial",
+   "duration": 14.592,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4381,
+   "flags": [],
+   "vod_id": "2935059680",
+   "vod_offset": 60656.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 28.57,
+    "preroll_seconds": 13.98,
+    "words": 90,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 20.68,
+    "peak_at": 23.5,
+    "tail_silent_ratio": 0.0,
+    "sheets": 2,
+    "language_probability": 0.995,
+    "avg_word_prob": 0.82,
+    "energy": 0.62,
+    "review": {
+     "frames": 13,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 17.1,
+     "payoff_start": 23.1,
+     "payoff_peak": 23.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 7253555,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/863728041",
+    "release": "pkg-DeterminedCrepuscularLyrebirdWOOP-1I5dnRfnfg50rM_--1796963753",
+    "name": "pkg-DeterminedCrepuscularLyrebirdWOOP-1I5dnRfnfg50rM_-.tar.gz",
+    "sha256": "29d5842cabe4bb69370f4258228244c8cc9d424c0fafd514591326763a1581e6"
+   },
+   "energy": 0.62,
+   "queued_at": "2026-12-11T04:41:12Z"
+  },
+  {
    "slug": "BenevolentAwkwardPastaSmoocherZ-uPt3fddILyPs8tPE",
    "channel": "lacy",
    "url": "https://www.twitch.tv/lacy/clip/BenevolentAwkwardPastaSmoocherZ-uPt3fddILyPs8tPE",
@@ -1111,53 +1158,6 @@
    "preroll_seconds": 13.97,
    "energy": 0.55,
    "queued_at": "2026-12-10T22:04:12Z"
-  },
-  {
-   "slug": "AffluentCuriousPeachMoreCowbell-30X_md1kc4kJeQQP",
-   "channel": "lacy",
-   "url": "https://www.twitch.tv/lacy/clip/AffluentCuriousPeachMoreCowbell-30X_md1kc4kJeQQP",
-   "title": "lacy ready to turn up with Sexy Redd 😂💀",
-   "duration": 25.002,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4239,
-   "flags": [],
-   "vod_id": "2936518555",
-   "vod_offset": 22423.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 38.99,
-    "preroll_seconds": 13.98,
-    "words": 92,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 17.13,
-    "peak_at": 11.75,
-    "tail_silent_ratio": 0.333,
-    "sheets": 2,
-    "language_probability": 0.993,
-    "avg_word_prob": 0.701,
-    "energy": 0.599,
-    "review": {
-     "frames": 12,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 11.08,
-     "payoff_start": 16.4,
-     "payoff_peak": 16.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 14992262,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/863640135",
-    "release": "pkg-AffluentCuriousPeachMoreCowbell-30X_md1kc4kJeQQP-1796961964",
-    "name": "pkg-AffluentCuriousPeachMoreCowbell-30X_md1kc4kJeQQP.tar.gz",
-    "sha256": "72f5485d8572a73119d782016936cdb76af07119000141ea068ad6ecf1c5a02e"
-   },
-   "energy": 0.599,
-   "queued_at": "2026-12-11T04:09:12Z"
   }
  ]
 }
