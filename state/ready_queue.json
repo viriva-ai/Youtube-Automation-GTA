@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T10:45:23Z",
+ "updated_at": "2026-12-11T11:06:32Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -1033,6 +1033,55 @@
    "queued_at": "2026-12-10T21:36:42Z"
   },
   {
+   "slug": "NeighborlyAttractiveOilDeIlluminati-QIuwRPO8l2Ka8kWF",
+   "channel": "arky",
+   "url": "https://www.twitch.tv/arky/clip/NeighborlyAttractiveOilDeIlluminati-QIuwRPO8l2Ka8kWF",
+   "title": "🔶 GTA 6 🔶 GOT EARLY ACCESS 🔶 !comm !socials",
+   "duration": 45.013,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4417,
+   "flags": [
+    "music spans 1 (ratio 4%)"
+   ],
+   "vod_id": "2932205358",
+   "vod_offset": 1943.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 59.0,
+    "preroll_seconds": 13.98,
+    "words": 129,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 14.75,
+    "peak_at": 32.5,
+    "tail_silent_ratio": 0.458,
+    "sheets": 3,
+    "language_probability": 0.963,
+    "avg_word_prob": 0.756,
+    "energy": 0.629,
+    "review": {
+     "frames": 13,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 23.76,
+     "payoff_start": 31.9,
+     "payoff_peak": 32.45
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 24656100,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/864975771",
+    "release": "pkg-NeighborlyAttractiveOilDeIlluminati-QIuwRPO8l2Ka8kWF-1796986711",
+    "name": "pkg-NeighborlyAttractiveOilDeIlluminati-QIuwRPO8l2Ka8kWF.tar.gz",
+    "sha256": "fe0a19e28e0f37b0a6fa762d113e99fd095f755d0480dd5de5d76a0e756b5316"
+   },
+   "energy": 0.629,
+   "queued_at": "2026-12-11T11:06:32Z"
+  },
+  {
    "slug": "DeterminedCrepuscularLyrebirdWOOP-1I5dnRfnfg50rM_-",
    "channel": "lacy",
    "url": "https://www.twitch.tv/lacy/clip/DeterminedCrepuscularLyrebirdWOOP-1I5dnRfnfg50rM_-",
@@ -1189,21 +1238,6 @@
    "preroll_seconds": 13.98,
    "energy": 0.564,
    "queued_at": "2026-12-10T22:04:12Z"
-  },
-  {
-   "slug": "AntsyEvilToadVoteNay-oLg0qnCxGIje-tLc",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/AntsyEvilToadVoteNay-oLg0qnCxGIje-tLc",
-   "title": "Rage: SON · Grand Theft Auto VI",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4331,
-   "flags": [],
-   "vod_id": "2944941080",
-   "vod_offset": 27998.0,
-   "preroll_seconds": 13.98,
-   "energy": 0.573,
-   "queued_at": "2026-12-10T23:33:56Z"
   }
  ]
 }
