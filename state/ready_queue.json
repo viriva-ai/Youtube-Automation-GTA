@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T08:49:28Z",
+ "updated_at": "2026-12-11T09:09:11Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -564,6 +564,53 @@
    },
    "energy": 0.644,
    "queued_at": "2026-12-11T02:45:25Z"
+  },
+  {
+   "slug": "ThankfulTastyClintOhMyDog-wMCJUCyeD1HQAz8m",
+   "channel": "clix",
+   "url": "https://www.twitch.tv/clix/clip/ThankfulTastyClintOhMyDog-wMCJUCyeD1HQAz8m",
+   "title": "lol",
+   "duration": 30.01,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4563,
+   "flags": [],
+   "vod_id": "2932204601",
+   "vod_offset": 63659.0,
+   "preroll_seconds": 11.77,
+   "metrics": {
+    "duration": 41.78,
+    "preroll_seconds": 11.77,
+    "words": 89,
+    "language": "en",
+    "music_ratio": 0.069,
+    "spike_ratio": 9.84,
+    "peak_at": 20.75,
+    "tail_silent_ratio": 0.042,
+    "sheets": 3,
+    "language_probability": 0.989,
+    "avg_word_prob": 0.571,
+    "energy": 0.649,
+    "review": {
+     "frames": 13,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 29.46,
+     "payoff_start": 37.1,
+     "payoff_peak": 37.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 11.77,
+    "bytes": 15569970,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/864564897",
+    "release": "pkg-ThankfulTastyClintOhMyDog-wMCJUCyeD1HQAz8m-1796979737",
+    "name": "pkg-ThankfulTastyClintOhMyDog-wMCJUCyeD1HQAz8m.tar.gz",
+    "sha256": "fab0c4a2f8d8439247502d1f2a8a686a614e186214ac2ad859b9ab26180fe6db"
+   },
+   "energy": 0.649,
+   "queued_at": "2026-12-11T09:09:11Z"
   },
   {
    "slug": "SincereAstuteGnatKappaRoss-2CG2X3xPSrtJ84_o",
@@ -1157,56 +1204,6 @@
    "preroll_seconds": 13.98,
    "energy": 0.573,
    "queued_at": "2026-12-10T23:33:56Z"
-  },
-  {
-   "slug": "WanderingColdAxeOpieOP-7tmMsHGmRH7kbV1J",
-   "channel": "lacy",
-   "url": "https://www.twitch.tv/lacy/clip/WanderingColdAxeOpieOP-7tmMsHGmRH7kbV1J",
-   "title": "Bro’s already trying to cheat on Lucia",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4291,
-   "flags": [
-    "cutscene-like frames 53%",
-    "possible nudity (exposed 7%, suggestive 47%)"
-   ],
-   "vod_id": "2932194507",
-   "vod_offset": 12860.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 120,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 13.1,
-    "peak_at": 35.25,
-    "tail_silent_ratio": 0.667,
-    "sheets": 3,
-    "language_probability": 0.994,
-    "avg_word_prob": 0.817,
-    "energy": 0.561,
-    "review": {
-     "frames": 12,
-     "flags": 3
-    },
-    "narration": {
-     "setup_start": 22.6,
-     "payoff_start": 34.0,
-     "payoff_peak": 34.45
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 9698321,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862582899",
-    "release": "pkg-WanderingColdAxeOpieOP-7tmMsHGmRH7kbV1J-1796941051",
-    "name": "pkg-WanderingColdAxeOpieOP-7tmMsHGmRH7kbV1J.tar.gz",
-    "sha256": "a75f109d416df855ee930ed31383f5419ef00c46633e956ef7cb07f7f15f7a32"
-   },
-   "energy": 0.561,
-   "queued_at": "2026-12-10T22:18:35Z"
   }
  ]
 }
