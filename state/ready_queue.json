@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T03:54:14Z",
+ "updated_at": "2026-12-11T04:09:12Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -1113,54 +1113,51 @@
    "queued_at": "2026-12-10T22:04:12Z"
   },
   {
-   "slug": "FineSeductiveMagpieSmoocherZ-h3Rk_00ssKPzJF1A",
-   "channel": "clix",
-   "url": "https://www.twitch.tv/clix/clip/FineSeductiveMagpieSmoocherZ-h3Rk_00ssKPzJF1A",
-   "title": "5",
-   "duration": 22.383333,
+   "slug": "AffluentCuriousPeachMoreCowbell-30X_md1kc4kJeQQP",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/AffluentCuriousPeachMoreCowbell-30X_md1kc4kJeQQP",
+   "title": "lacy ready to turn up with Sexy Redd 😂💀",
+   "duration": 25.002,
    "game": "Grand Theft Auto VI",
-   "score": 0.422,
-   "flags": [
-    "cutscene-like frames 59%",
-    "possible nudity (exposed 0%, suggestive 18%)"
-   ],
-   "vod_id": "2932204601",
-   "vod_offset": 64481.0,
-   "preroll_seconds": 13.97,
+   "score": 0.4239,
+   "flags": [],
+   "vod_id": "2936518555",
+   "vod_offset": 22423.0,
+   "preroll_seconds": 13.98,
    "metrics": {
-    "duration": 36.37,
-    "preroll_seconds": 13.97,
-    "words": 43,
+    "duration": 38.99,
+    "preroll_seconds": 13.98,
+    "words": 92,
     "language": "en",
     "music_ratio": 0.0,
-    "spike_ratio": 10.96,
-    "peak_at": 27.0,
-    "tail_silent_ratio": 0.0,
+    "spike_ratio": 17.13,
+    "peak_at": 11.75,
+    "tail_silent_ratio": 0.333,
     "sheets": 2,
     "language_probability": 0.993,
-    "avg_word_prob": 0.568,
-    "energy": 0.586,
+    "avg_word_prob": 0.701,
+    "energy": 0.599,
     "review": {
-     "frames": 15,
-     "flags": 2
+     "frames": 12,
+     "flags": 1
     },
     "narration": {
-     "setup_start": 16.04,
-     "payoff_start": 27.7,
-     "payoff_peak": 28.05
+     "setup_start": 11.08,
+     "payoff_start": 16.4,
+     "payoff_peak": 16.75
     }
    },
    "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 13777068,
+    "preroll_seconds": 13.98,
+    "bytes": 14992262,
     "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/863048486",
-    "release": "pkg-FineSeductiveMagpieSmoocherZ-h3Rk_00ssKPzJF1A-1796949955",
-    "name": "pkg-FineSeductiveMagpieSmoocherZ-h3Rk_00ssKPzJF1A.tar.gz",
-    "sha256": "ad44fbea4adb2f350d54c260b4f29b057e700cdf4d32c549900691d257856148"
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/863640135",
+    "release": "pkg-AffluentCuriousPeachMoreCowbell-30X_md1kc4kJeQQP-1796961964",
+    "name": "pkg-AffluentCuriousPeachMoreCowbell-30X_md1kc4kJeQQP.tar.gz",
+    "sha256": "72f5485d8572a73119d782016936cdb76af07119000141ea068ad6ecf1c5a02e"
    },
-   "energy": 0.586,
-   "queued_at": "2026-12-11T00:50:24Z"
+   "energy": 0.599,
+   "queued_at": "2026-12-11T04:09:12Z"
   }
  ]
 }
