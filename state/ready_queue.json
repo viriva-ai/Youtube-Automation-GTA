@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T21:41:13Z",
+ "updated_at": "2026-12-11T21:49:21Z",
  "queue": [
   {
    "slug": "CautiousIcyOxFrankerZ-cd7NRRWKuR_VuBJl",
@@ -944,6 +944,53 @@
    "queued_at": "2026-12-11T02:14:25Z"
   },
   {
+   "slug": "SparklingLuckyAsteriskStinkyCheese-uMqeScbri4gNFiKU",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/SparklingLuckyAsteriskStinkyCheese-uMqeScbri4gNFiKU",
+   "title": "en 2 horas lo juego yo ya quiero jugarlo",
+   "duration": 29.033333,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3636,
+   "flags": [],
+   "vod_id": "2932698524",
+   "vod_offset": 20686.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 43.05,
+    "preroll_seconds": 13.98,
+    "words": 84,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 8.0,
+    "peak_at": 29.75,
+    "tail_silent_ratio": 0.25,
+    "sheets": 3,
+    "language_probability": 0.277,
+    "avg_word_prob": 0.738,
+    "energy": 0.518,
+    "review": {
+     "frames": 13,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 22.6,
+     "payoff_start": 28.6,
+     "payoff_peak": 29.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 16558886,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/867402111",
+    "release": "pkg-SparklingLuckyAsteriskStinkyCheese-uMqeScbri4gNFiKU-1797025723",
+    "name": "pkg-SparklingLuckyAsteriskStinkyCheese-uMqeScbri4gNFiKU.tar.gz",
+    "sha256": "8f89194bc6d3e2a6e50faf61232ec9c1f6b1cdf60029789beafc59eb2fa26b4e"
+   },
+   "energy": 0.518,
+   "queued_at": "2026-12-11T21:49:21Z"
+  },
+  {
    "slug": "VictoriousHonorableSrirachaCorgiDerp-VlU8GVaEd6i_kbhp",
    "channel": "auronplay",
    "url": "https://www.twitch.tv/auronplay/clip/VictoriousHonorableSrirachaCorgiDerp-VlU8GVaEd6i_kbhp",
@@ -989,6 +1036,53 @@
    },
    "energy": 0.343,
    "queued_at": "2026-12-11T20:26:05Z"
+  },
+  {
+   "slug": "CourageousSavageAnacondaWutFace-_AXCoq2D625WSN46",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/CourageousSavageAnacondaWutFace-_AXCoq2D625WSN46",
+   "title": "contenedor",
+   "duration": 30.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2159,
+   "flags": [],
+   "vod_id": "2933675245",
+   "vod_offset": 10084.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 43.98,
+    "preroll_seconds": 13.98,
+    "words": 60,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.87,
+    "peak_at": 13.5,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.913,
+    "avg_word_prob": 0.843,
+    "energy": 0.307,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 10.1,
+     "payoff_start": 16.1,
+     "payoff_peak": 16.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 20994140,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/867403933",
+    "release": "pkg-CourageousSavageAnacondaWutFace-_AXCoq2D625WSN46-1797025758",
+    "name": "pkg-CourageousSavageAnacondaWutFace-_AXCoq2D625WSN46.tar.gz",
+    "sha256": "4501a9fa579f8029904a8e0302047f5f90a1981376afa132917bb6543dc1ba9f"
+   },
+   "energy": 0.307,
+   "queued_at": "2026-12-11T21:49:21Z"
   },
   {
    "slug": "MistyBigCheesecakeCurseLit-oRzCcw1UwGRc2ioX",
