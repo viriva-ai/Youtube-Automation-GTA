@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T02:29:37Z",
+ "updated_at": "2026-12-11T02:45:25Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -449,6 +449,53 @@
    },
    "energy": 0.611,
    "queued_at": "2026-12-11T00:20:30Z"
+  },
+  {
+   "slug": "TallSuavePresidentHoneyBadger-M5OQpAXyILYyY3iw",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/TallSuavePresidentHoneyBadger-M5OQpAXyILYyY3iw",
+   "title": "gta ass",
+   "duration": 41.856,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4575,
+   "flags": [],
+   "vod_id": "2932319814",
+   "vod_offset": 13087.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 55.83,
+    "preroll_seconds": 13.97,
+    "words": 87,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 10.57,
+    "peak_at": 43.25,
+    "tail_silent_ratio": 0.333,
+    "sheets": 3,
+    "language_probability": 0.99,
+    "avg_word_prob": 0.757,
+    "energy": 0.644,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 36.9,
+     "payoff_start": 42.9,
+     "payoff_peak": 43.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 39438253,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/863381722",
+    "release": "pkg-TallSuavePresidentHoneyBadger-M5OQpAXyILYyY3iw-1796956805",
+    "name": "pkg-TallSuavePresidentHoneyBadger-M5OQpAXyILYyY3iw.tar.gz",
+    "sha256": "83bc9fb49833ee3f6ca57bb5f19fb3a55b25e4736a8aaffd4be9fda209bba452"
+   },
+   "energy": 0.644,
+   "queued_at": "2026-12-11T02:45:25Z"
   },
   {
    "slug": "SincereAstuteGnatKappaRoss-2CG2X3xPSrtJ84_o",
@@ -1081,55 +1128,6 @@
    "preroll_seconds": 13.98,
    "energy": 0.555,
    "queued_at": "2026-12-10T22:48:44Z"
-  },
-  {
-   "slug": "InnocentQuaintBisonRiPepperonis-Gjk2niy7ceuF3AVD",
-   "channel": "lacy",
-   "url": "https://www.twitch.tv/lacy/clip/InnocentQuaintBisonRiPepperonis-Gjk2niy7ceuF3AVD",
-   "title": "lacy falls",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.42,
-   "flags": [
-    "possible nudity (exposed 0%, suggestive 13%)"
-   ],
-   "vod_id": "2932194507",
-   "vod_offset": 23390.0,
-   "preroll_seconds": 11.77,
-   "metrics": {
-    "duration": 41.78,
-    "preroll_seconds": 11.77,
-    "words": 60,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 9.07,
-    "peak_at": 16.0,
-    "tail_silent_ratio": 0.083,
-    "sheets": 3,
-    "language_probability": 0.988,
-    "avg_word_prob": 0.681,
-    "energy": 0.587,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 10.64,
-     "payoff_start": 15.8,
-     "payoff_peak": 16.05
-    }
-   },
-   "package": {
-    "preroll_seconds": 11.77,
-    "bytes": 16197481,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/863165200",
-    "release": "pkg-InnocentQuaintBisonRiPepperonis-Gjk2niy7ceuF3AVD-1796952410",
-    "name": "pkg-InnocentQuaintBisonRiPepperonis-Gjk2niy7ceuF3AVD.tar.gz",
-    "sha256": "7c430d68c1773b3e7ee9484d62cfd641e718f06e427b3e275588ecca08cd5d04"
-   },
-   "energy": 0.587,
-   "queued_at": "2026-12-11T01:31:14Z"
   }
  ]
 }
