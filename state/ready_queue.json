@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T11:26:53Z",
+ "updated_at": "2026-12-11T11:46:21Z",
  "queue": [
   {
    "slug": "FrozenWiseJalapenoPhilosoraptor-b3V_R42uxr3LXJNr",
@@ -855,6 +855,56 @@
    "queued_at": "2026-12-10T22:18:35Z"
   },
   {
+   "slug": "BigCautiousCheeseSeemsGood-KSNUlLjIld33Y0mU",
+   "channel": "silky",
+   "url": "https://www.twitch.tv/silky/clip/BigCautiousCheeseSeemsGood-KSNUlLjIld33Y0mU",
+   "title": "rent money",
+   "duration": 33.002,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4451,
+   "flags": [
+    "cutscene-like frames 48%",
+    "possible nudity (exposed 0%, suggestive 12%)"
+   ],
+   "vod_id": "2934535359",
+   "vod_offset": 12128.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 46.98,
+    "preroll_seconds": 13.97,
+    "words": 113,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 12.66,
+    "peak_at": 37.75,
+    "tail_silent_ratio": 0.208,
+    "sheets": 3,
+    "language_probability": 0.996,
+    "avg_word_prob": 0.817,
+    "energy": 0.634,
+    "review": {
+     "frames": 13,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 31.4,
+     "payoff_start": 37.4,
+     "payoff_peak": 37.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 20058985,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/865130496",
+    "release": "pkg-BigCautiousCheeseSeemsGood-KSNUlLjIld33Y0mU-1796989199",
+    "name": "pkg-BigCautiousCheeseSeemsGood-KSNUlLjIld33Y0mU.tar.gz",
+    "sha256": "8b494e93d05f6550c271707d0a3dc0db1d2d9a4219da348fa1a881c3f0a3ff36"
+   },
+   "energy": 0.634,
+   "queued_at": "2026-12-11T11:46:21Z"
+  },
+  {
    "slug": "ManlySpoopyApeBuddhaBar-8CQyw8FB5bpzmmRb",
    "channel": "lacy",
    "url": "https://www.twitch.tv/lacy/clip/ManlySpoopyApeBuddhaBar-8CQyw8FB5bpzmmRb",
@@ -1223,21 +1273,6 @@
    },
    "energy": 0.612,
    "queued_at": "2026-12-11T02:14:25Z"
-  },
-  {
-   "slug": "RepleteCoySagePJSugar--G1Z6mwWiTS_sPs3",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/RepleteCoySagePJSugar--G1Z6mwWiTS_sPs3",
-   "title": "NPC Reality is insane in GTA 6",
-   "duration": 25.386,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4357,
-   "flags": [],
-   "vod_id": "2933174196",
-   "vod_offset": 8742.0,
-   "preroll_seconds": 13.98,
-   "energy": 0.564,
-   "queued_at": "2026-12-10T22:04:12Z"
   }
  ]
 }
