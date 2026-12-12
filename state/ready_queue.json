@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T00:58:22Z",
+ "updated_at": "2026-12-12T01:06:04Z",
  "queue": [
   {
    "slug": "CautiousIcyOxFrankerZ-cd7NRRWKuR_VuBJl",
@@ -799,6 +799,73 @@
    },
    "energy": 0.629,
    "queued_at": "2026-12-11T11:06:32Z"
+  },
+  {
+   "slug": "vod2956009351-11058",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2956009351?t=3h4m18s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4403,
+   "flags": [
+    "cutscene-like frames 56%"
+   ],
+   "vod_id": "2956009351",
+   "vod_offset": 11090.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 45.97,
+    "preroll_seconds": 13.97,
+    "words": 115,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.5,
+    "peak_at": 41.0,
+    "tail_silent_ratio": 0.083,
+    "sheets": 3,
+    "language_probability": 0.965,
+    "avg_word_prob": 0.737,
+    "energy": 0.629,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 11082.0,
+     "onset": 11082.0,
+     "ratio": 2.59,
+     "rate": 2.93,
+     "hype": 0.3
+    },
+    "review": {
+     "frames": 14,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 34.1,
+     "payoff_start": 40.1,
+     "payoff_peak": 41.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 26507819,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/868024708",
+    "release": "pkg-vod2956009351-11058-1797037562",
+    "name": "pkg-vod2956009351-11058.tar.gz",
+    "sha256": "709b6517aedf02f5e7518e86f2fa84f8f0aedf122346465ce5f854b8082baace"
+   },
+   "kind": "vod_spike",
+   "energy": 0.629,
+   "chat": {
+    "peak": 11082.0,
+    "onset": 11082.0,
+    "ratio": 2.59,
+    "rate": 2.93,
+    "hype": 0.3
+   },
+   "vod_title": "Rivals Season 11.5 UPDATE!! #MarvelRivalsSeasonUpdate #Dracula",
+   "clip_start": 11058.0,
+   "queued_at": "2026-12-12T01:06:04Z"
   },
   {
    "slug": "DeterminedCrepuscularLyrebirdWOOP-1I5dnRfnfg50rM_-",
