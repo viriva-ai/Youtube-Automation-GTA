@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T21:32:50Z",
+ "updated_at": "2026-12-12T21:39:31Z",
  "queue": [
   {
    "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
@@ -64,21 +64,6 @@
    "preroll_seconds": 13.98,
    "energy": 0.607,
    "queued_at": "2026-12-10T22:04:12Z"
-  },
-  {
-   "slug": "AbrasivePatientMageRaccAttack-buWjiUiqf-LAh40B",
-   "channel": "jasontheween",
-   "url": "https://www.twitch.tv/jasontheween/clip/AbrasivePatientMageRaccAttack-buWjiUiqf-LAh40B",
-   "title": "AYOOOO",
-   "duration": 21.034,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4638,
-   "flags": [],
-   "vod_id": "2932190650",
-   "vod_offset": 30890.0,
-   "preroll_seconds": 13.97,
-   "energy": 0.587,
-   "queued_at": "2026-12-10T21:36:42Z"
   },
   {
    "slug": "DependableDarkStarBudStar-wjEsEsVgHKrmuWZQ",
@@ -785,23 +770,6 @@
    },
    "energy": 0.628,
    "queued_at": "2026-12-11T06:27:52Z"
-  },
-  {
-   "slug": "HotSecretivePenguinCoolStoryBro-2uLCu41iRSeiIdvz",
-   "channel": "ishowspeed_yt",
-   "url": "https://www.twitch.tv/ishowspeed/clip/HotSecretivePenguinCoolStoryBro-2uLCu41iRSeiIdvz",
-   "title": "9ziba dayza",
-   "duration": 12.672,
-   "game": "Grand Theft Auto VI",
-   "score": 0.442,
-   "flags": [
-    "possible nudity (exposed 0%, suggestive 17%)"
-   ],
-   "vod_id": "2932319814",
-   "vod_offset": 36007.0,
-   "preroll_seconds": 13.98,
-   "energy": 0.554,
-   "queued_at": "2026-12-10T21:36:42Z"
   },
   {
    "slug": "NeighborlyAttractiveOilDeIlluminati-QIuwRPO8l2Ka8kWF",
