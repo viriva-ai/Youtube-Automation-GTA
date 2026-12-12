@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T19:15:04Z",
+ "updated_at": "2026-12-12T19:23:06Z",
  "queue": [
   {
    "slug": "HumbleGeniusStrawberryBleedPurple-CYhEi_LZY9mbAQxo",
@@ -1583,6 +1583,53 @@
    },
    "energy": 0.382,
    "queued_at": "2026-12-12T19:06:55Z"
+  },
+  {
+   "slug": "BitterAssiduousClipsmomStoneLightning-_9aZOYgG6VRtZmbx",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/BitterAssiduousClipsmomStoneLightning-_9aZOYgG6VRtZmbx",
+   "title": "un dia tranquilo en el trabajo",
+   "duration": 30.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2524,
+   "flags": [],
+   "vod_id": "2933884560",
+   "vod_offset": 23870.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 43.98,
+    "preroll_seconds": 13.98,
+    "words": 43,
+    "language": "es",
+    "music_ratio": 0.033,
+    "spike_ratio": 3.14,
+    "peak_at": 40.0,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.98,
+    "avg_word_prob": 0.585,
+    "energy": 0.356,
+    "review": {
+     "frames": 11,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 35.46,
+     "payoff_start": 41.0,
+     "payoff_peak": 42.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 30004893,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/871459071",
+    "release": "pkg-BitterAssiduousClipsmomStoneLightning-_9aZOYgG6VRtZmbx-1797103383",
+    "name": "pkg-BitterAssiduousClipsmomStoneLightning-_9aZOYgG6VRtZmbx.tar.gz",
+    "sha256": "30b325c02810ccb248b554fc26694f88f455e946496eca2c25c62674fd507f84"
+   },
+   "energy": 0.356,
+   "queued_at": "2026-12-12T19:23:06Z"
   }
  ]
 }
