@@ -1,23 +1,6 @@
 {
- "updated_at": "2026-12-12T21:04:55Z",
+ "updated_at": "2026-12-12T21:11:34Z",
  "queue": [
-  {
-   "slug": "HumbleGeniusStrawberryBleedPurple-CYhEi_LZY9mbAQxo",
-   "channel": "ishowspeed_yt",
-   "url": "https://www.twitch.tv/ishowspeed/clip/HumbleGeniusStrawberryBleedPurple-CYhEi_LZY9mbAQxo",
-   "title": "bahaha",
-   "duration": 28.95,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4746,
-   "flags": [
-    "music spans 3 (ratio 15%)"
-   ],
-   "vod_id": "2932319814",
-   "vod_offset": 30814.0,
-   "preroll_seconds": 13.97,
-   "energy": 0.566,
-   "queued_at": "2026-12-10T21:05:34Z"
-  },
   {
    "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
    "channel": "rubius",
