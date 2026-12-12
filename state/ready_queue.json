@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T10:24:44Z",
+ "updated_at": "2026-12-12T10:32:27Z",
  "queue": [
   {
    "slug": "vod2956009351-17433",
@@ -1143,6 +1143,53 @@
    "queued_at": "2026-12-11T02:14:25Z"
   },
   {
+   "slug": "IncredulousAbnegateTardigradeNerfRedBlaster-J_RXPTk8ilQBp8lq",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/IncredulousAbnegateTardigradeNerfRedBlaster-J_RXPTk8ilQBp8lq",
+   "title": "Jumped",
+   "duration": 35.5,
+   "game": "Grand Theft Auto VI",
+   "score": 0.425,
+   "flags": [],
+   "vod_id": "2956009351",
+   "vod_offset": 22773.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 49.48,
+    "preroll_seconds": 13.98,
+    "words": 110,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 8.96,
+    "peak_at": 43.25,
+    "tail_silent_ratio": 0.708,
+    "sheets": 3,
+    "language_probability": 0.974,
+    "avg_word_prob": 0.516,
+    "energy": 0.599,
+    "review": {
+     "frames": 12,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 38.12,
+     "payoff_start": 42.8,
+     "payoff_peak": 43.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 25766803,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/869634197",
+    "release": "pkg-IncredulousAbnegateTardigradeNerfRedBlaster-J_RXPTk8ilQBp8lq-1797071545",
+    "name": "pkg-IncredulousAbnegateTardigradeNerfRedBlaster-J_RXPTk8ilQBp8lq.tar.gz",
+    "sha256": "b3544c833679af2c146b31da13d4cf5a04745385a08bdbeb217cd5acb3a536d3"
+   },
+   "energy": 0.599,
+   "queued_at": "2026-12-12T10:32:27Z"
+  },
+  {
    "slug": "HandsomeAgileGrouseBibleThump-1a1NT7ZlEDa_cJ7x",
    "channel": "silky",
    "url": "https://www.twitch.tv/silky/clip/HandsomeAgileGrouseBibleThump-1a1NT7ZlEDa_cJ7x",
@@ -1554,71 +1601,6 @@
    },
    "energy": 0.518,
    "queued_at": "2026-12-11T21:49:21Z"
-  },
-  {
-   "slug": "vod2956009351-18226",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/videos/2956009351?t=5h3m46s",
-   "title": "",
-   "duration": 32.0,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3304,
-   "flags": [],
-   "vod_id": "2956009351",
-   "vod_offset": 18258.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 45.97,
-    "preroll_seconds": 13.97,
-    "words": 94,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 6.49,
-    "peak_at": 8.0,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.978,
-    "avg_word_prob": 0.679,
-    "energy": 0.472,
-    "kind": "vod_spike",
-    "chat": {
-     "peak": 18295.0,
-     "onset": 18250.0,
-     "ratio": 2.58,
-     "rate": 2.87,
-     "hype": 0.44
-    },
-    "review": {
-     "frames": 15,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 27.3,
-     "payoff_start": 33.3,
-     "payoff_peak": 34.25
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 39358980,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/868358246",
-    "release": "pkg-vod2956009351-18226-1797044857",
-    "name": "pkg-vod2956009351-18226.tar.gz",
-    "sha256": "d3971bb4286f5aedb55f6fa8bede52cc99d2cd94e7da9ff63c0165c95e3ffa91"
-   },
-   "kind": "vod_spike",
-   "energy": 0.472,
-   "chat": {
-    "peak": 18295.0,
-    "onset": 18250.0,
-    "ratio": 2.58,
-    "rate": 2.87,
-    "hype": 0.44
-   },
-   "vod_title": "Rivals Season 11.5 UPDATE!! #MarvelRivalsSeasonUpdate #Dracula",
-   "clip_start": 18226.0,
-   "queued_at": "2026-12-12T03:07:40Z"
   }
  ]
 }
