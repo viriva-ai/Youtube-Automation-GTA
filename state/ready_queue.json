@@ -1,38 +1,6 @@
 {
- "updated_at": "2026-12-12T15:04:24Z",
+ "updated_at": "2026-12-12T18:04:35Z",
  "queue": [
-  {
-   "slug": "AbstruseBoldPassionfruitFrankerZ-6E4_SZC8peKJr4au",
-   "channel": "silky",
-   "url": "https://www.twitch.tv/silky/clip/AbstruseBoldPassionfruitFrankerZ-6E4_SZC8peKJr4au",
-   "title": "NO KILL",
-   "duration": 33.237,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4774,
-   "flags": [],
-   "vod_id": "2936828440",
-   "vod_offset": 8793.0,
-   "preroll_seconds": 13.97,
-   "energy": 0.636,
-   "queued_at": "2026-12-10T22:18:35Z"
-  },
-  {
-   "slug": "BlatantHelplessCheddarHoneyBadger-W-mli10LH-H_d6mA",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/BlatantHelplessCheddarHoneyBadger-W-mli10LH-H_d6mA",
-   "title": "lucia choca a jason",
-   "duration": 10.005,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4772,
-   "flags": [
-    "cutscene-like frames 30%"
-   ],
-   "vod_id": "2946312362",
-   "vod_offset": 21830.0,
-   "preroll_seconds": 13.75,
-   "energy": 0.376,
-   "queued_at": "2026-12-10T21:21:49Z"
-  },
   {
    "slug": "HumbleGeniusStrawberryBleedPurple-CYhEi_LZY9mbAQxo",
    "channel": "ishowspeed_yt",
