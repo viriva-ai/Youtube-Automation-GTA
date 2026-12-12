@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T21:11:34Z",
+ "updated_at": "2026-12-12T21:19:19Z",
  "queue": [
   {
    "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
@@ -1662,6 +1662,55 @@
    },
    "energy": 0.356,
    "queued_at": "2026-12-12T19:23:06Z"
+  },
+  {
+   "slug": "AuspiciousKawaiiEggOhMyDog-3VFofSc2K7oNUGiN",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/AuspiciousKawaiiEggOhMyDog-3VFofSc2K7oNUGiN",
+   "title": "las mujeres facturan",
+   "duration": 30.02,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1718,
+   "flags": [
+    "music spans 1 (ratio 6%)"
+   ],
+   "vod_id": "2936129297",
+   "vod_offset": 8420.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 44.01,
+    "preroll_seconds": 13.97,
+    "words": 70,
+    "language": "es",
+    "music_ratio": 0.055,
+    "spike_ratio": 4.17,
+    "peak_at": 33.0,
+    "tail_silent_ratio": 0.917,
+    "sheets": 3,
+    "language_probability": 0.992,
+    "avg_word_prob": 0.534,
+    "energy": 0.244,
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 25.2,
+     "payoff_start": 29.5,
+     "payoff_peak": 30.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 17071256,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/871831530",
+    "release": "pkg-AuspiciousKawaiiEggOhMyDog-3VFofSc2K7oNUGiN-1797110356",
+    "name": "pkg-AuspiciousKawaiiEggOhMyDog-3VFofSc2K7oNUGiN.tar.gz",
+    "sha256": "bb87507eaad6e4b1b8b6b093749c4780e1738980bc6a868c7eccef488b923d91"
+   },
+   "energy": 0.244,
+   "queued_at": "2026-12-12T21:19:19Z"
   }
  ]
 }
