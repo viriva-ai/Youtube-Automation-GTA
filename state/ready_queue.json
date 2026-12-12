@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T21:47:10Z",
+ "updated_at": "2026-12-12T21:53:50Z",
  "queue": [
   {
    "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
@@ -315,55 +315,6 @@
    "preroll_seconds": 13.98,
    "energy": 0.597,
    "queued_at": "2026-12-10T23:03:57Z"
-  },
-  {
-   "slug": "VictoriousCooperativeMagpieSoBayed-hCKS9seijiZFQh23",
-   "channel": "ishowspeed_yt",
-   "url": "https://www.twitch.tv/ishowspeed/clip/VictoriousCooperativeMagpieSoBayed-hCKS9seijiZFQh23",
-   "title": "Bro😭😭",
-   "duration": 48.0,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4496,
-   "flags": [
-    "possible nudity (exposed 0%, suggestive 12%)"
-   ],
-   "vod_id": "2932319814",
-   "vod_offset": 29947.0,
-   "preroll_seconds": 11.97,
-   "metrics": {
-    "duration": 59.97,
-    "preroll_seconds": 11.97,
-    "words": 119,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 5.73,
-    "peak_at": 12.25,
-    "tail_silent_ratio": 0.042,
-    "sheets": 3,
-    "language_probability": 0.994,
-    "avg_word_prob": 0.798,
-    "energy": 0.576,
-    "review": {
-     "frames": 14,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 10.97,
-     "payoff_start": 15.8,
-     "payoff_peak": 16.65
-    }
-   },
-   "package": {
-    "preroll_seconds": 11.97,
-    "bytes": 24706422,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862478611",
-    "release": "pkg-VictoriousCooperativeMagpieSoBayed-hCKS9seijiZFQh23-1796939301",
-    "name": "pkg-VictoriousCooperativeMagpieSoBayed-hCKS9seijiZFQh23.tar.gz",
-    "sha256": "fda3a8e0f28d36536c40de07df005ca9fe5edda5408b0935564dca9028a08761"
-   },
-   "energy": 0.576,
-   "queued_at": "2026-12-10T21:51:06Z"
   },
   {
    "slug": "vod2956009351-18941",
