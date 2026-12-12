@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T19:06:55Z",
+ "updated_at": "2026-12-12T19:15:04Z",
  "queue": [
   {
    "slug": "HumbleGeniusStrawberryBleedPurple-CYhEi_LZY9mbAQxo",
@@ -1489,6 +1489,53 @@
    },
    "energy": 0.518,
    "queued_at": "2026-12-11T21:49:21Z"
+  },
+  {
+   "slug": "HungryFantasticRuffGrammarKing-gYpdfbsSTPcT-FWQ",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/HungryFantasticRuffGrammarKing-gYpdfbsSTPcT-FWQ",
+   "title": "“Ban The Guy Who Just Said Stormtrooper Aim” 😆",
+   "duration": 42.304,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2888,
+   "flags": [],
+   "vod_id": "2934099165",
+   "vod_offset": 21574.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 56.28,
+    "preroll_seconds": 13.97,
+    "words": 88,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.8,
+    "peak_at": 43.5,
+    "tail_silent_ratio": 0.583,
+    "sheets": 3,
+    "language_probability": 0.996,
+    "avg_word_prob": 0.666,
+    "energy": 0.4,
+    "review": {
+     "frames": 16,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 31.01,
+     "payoff_start": 41.9,
+     "payoff_peak": 43.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 48754058,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/871432880",
+    "release": "pkg-HungryFantasticRuffGrammarKing-gYpdfbsSTPcT-FWQ-1797102900",
+    "name": "pkg-HungryFantasticRuffGrammarKing-gYpdfbsSTPcT-FWQ.tar.gz",
+    "sha256": "6e4270b8432e3a12a33b1a347063b6c6878e32514ed07385888b5ecbafd2f8d6"
+   },
+   "energy": 0.4,
+   "queued_at": "2026-12-12T19:15:04Z"
   },
   {
    "slug": "EmpathicDrabNuggetsPlanking-l780vdNkU1yTgNU_",
