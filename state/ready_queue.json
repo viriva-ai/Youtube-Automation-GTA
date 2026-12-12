@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T23:03:46Z",
+ "updated_at": "2026-12-12T23:10:29Z",
  "queue": [
   {
    "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
@@ -49,21 +49,6 @@
    },
    "energy": 0.358,
    "queued_at": "2026-12-12T20:44:58Z"
-  },
-  {
-   "slug": "DependableDarkStarBudStar-wjEsEsVgHKrmuWZQ",
-   "channel": "clix",
-   "url": "https://www.twitch.tv/clix/clip/DependableDarkStarBudStar-wjEsEsVgHKrmuWZQ",
-   "title": "Chat explodes | Grand Theft Auto VI",
-   "duration": 29.887,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4626,
-   "flags": [],
-   "vod_id": "2934996320",
-   "vod_offset": 1766.0,
-   "preroll_seconds": 13.97,
-   "energy": 0.614,
-   "queued_at": "2026-12-10T23:03:57Z"
   },
   {
    "slug": "DelightfulSillyEggplantBrokeBack-aOVighrnSenJSU25",
@@ -222,21 +207,6 @@
    "queued_at": "2026-12-11T09:09:11Z"
   },
   {
-   "slug": "FunnyCoyCocoaBrainSlug-0wMcxC8HhC4nJrHc",
-   "channel": "jasontheween",
-   "url": "https://www.twitch.tv/jasontheween/clip/FunnyCoyCocoaBrainSlug-0wMcxC8HhC4nJrHc",
-   "title": "bro jumped",
-   "duration": 18.666,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4506,
-   "flags": [],
-   "vod_id": "2933588799",
-   "vod_offset": 38950.0,
-   "preroll_seconds": 13.98,
-   "energy": 0.597,
-   "queued_at": "2026-12-10T23:03:57Z"
-  },
-  {
    "slug": "vod2956009351-18941",
    "channel": "yourragegaming",
    "url": "https://www.twitch.tv/videos/2956009351?t=5h15m41s",
@@ -302,23 +272,6 @@
    "vod_title": "Rivals Season 11.5 UPDATE!! #MarvelRivalsSeasonUpdate #Dracula",
    "clip_start": 18941.0,
    "queued_at": "2026-12-12T03:22:38Z"
-  },
-  {
-   "slug": "ImportantMildSlothSwiftRage-EoyTc45OZlf5v4VB",
-   "channel": "clix",
-   "url": "https://www.twitch.tv/clix/clip/ImportantMildSlothSwiftRage-EoyTc45OZlf5v4VB",
-   "title": "GTA 6 PHYSICS ARE CRAZY😱",
-   "duration": 30.001,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4479,
-   "flags": [
-    "cutscene-like frames 50%"
-   ],
-   "vod_id": "2934996320",
-   "vod_offset": 19421.0,
-   "preroll_seconds": 13.97,
-   "energy": 0.593,
-   "queued_at": "2026-12-10T23:03:57Z"
   },
   {
    "slug": "DeadDoubtfulLionTBTacoRight--i_iOEEfyP_vjG0k",
@@ -528,23 +481,6 @@
    },
    "energy": 0.629,
    "queued_at": "2026-12-11T06:43:32Z"
-  },
-  {
-   "slug": "JazzyRelatedPoxStrawBeary-PnTV6_GAv5gGNkci",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/JazzyRelatedPoxStrawBeary-PnTV6_GAv5gGNkci",
-   "title": "SCREE",
-   "duration": 43.157,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4427,
-   "flags": [
-    "cutscene-like frames 44%"
-   ],
-   "vod_id": "2936874294",
-   "vod_offset": 2038.0,
-   "preroll_seconds": 13.97,
-   "energy": 0.598,
-   "queued_at": "2026-12-10T23:03:57Z"
   },
   {
    "slug": "RenownedDignifiedYogurtKappaWealth-OYusX6AteWuZj_7M",
