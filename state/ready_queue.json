@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T22:15:54Z",
+ "updated_at": "2026-12-12T22:22:33Z",
  "queue": [
   {
    "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
@@ -222,56 +222,6 @@
    "queued_at": "2026-12-11T09:09:11Z"
   },
   {
-   "slug": "SincereAstuteGnatKappaRoss-2CG2X3xPSrtJ84_o",
-   "channel": "ishowspeed_yt",
-   "url": "https://www.twitch.tv/ishowspeed/clip/SincereAstuteGnatKappaRoss-2CG2X3xPSrtJ84_o",
-   "title": "Lucia be more caring than y'alls women😂",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.456,
-   "flags": [
-    "music spans 2 (ratio 18%)",
-    "possible nudity (exposed 0%, suggestive 13%)"
-   ],
-   "vod_id": "2932319814",
-   "vod_offset": 48792.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 44.0,
-    "preroll_seconds": 13.98,
-    "words": 74,
-    "language": "en",
-    "music_ratio": 0.142,
-    "spike_ratio": 8.31,
-    "peak_at": 38.0,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.986,
-    "avg_word_prob": 0.68,
-    "energy": 0.608,
-    "review": {
-     "frames": 12,
-     "flags": 3
-    },
-    "narration": {
-     "setup_start": 30.77,
-     "payoff_start": 37.6,
-     "payoff_peak": 37.95
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 16601767,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862572914",
-    "release": "pkg-SincereAstuteGnatKappaRoss-2CG2X3xPSrtJ84_o-1796940872",
-    "name": "pkg-SincereAstuteGnatKappaRoss-2CG2X3xPSrtJ84_o.tar.gz",
-    "sha256": "b710ee0a11ed032ed1bb92c630a449ca5dd9ddf6af98decaad6dff4b08f4f7a1"
-   },
-   "energy": 0.608,
-   "queued_at": "2026-12-10T22:18:35Z"
-  },
-  {
    "slug": "FunnyCoyCocoaBrainSlug-0wMcxC8HhC4nJrHc",
    "channel": "jasontheween",
    "url": "https://www.twitch.tv/jasontheween/clip/FunnyCoyCocoaBrainSlug-0wMcxC8HhC4nJrHc",
@@ -431,55 +381,6 @@
    },
    "energy": 0.592,
    "queued_at": "2026-12-10T23:33:56Z"
-  },
-  {
-   "slug": "SpoopyFrigidInternBlargNaut-ANczFQi7Qm5K2eAx",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/SpoopyFrigidInternBlargNaut-ANczFQi7Qm5K2eAx",
-   "title": "wtf 😆😆😆",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4466,
-   "flags": [
-    "cutscene-like frames 57%"
-   ],
-   "vod_id": "2941037224",
-   "vod_offset": 24054.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 98,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 9.62,
-    "peak_at": 25.75,
-    "tail_silent_ratio": 0.292,
-    "sheets": 3,
-    "language_probability": 0.967,
-    "avg_word_prob": 0.719,
-    "energy": 0.587,
-    "review": {
-     "frames": 12,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 17.96,
-     "payoff_start": 25.5,
-     "payoff_peak": 25.85
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 26510328,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862575432",
-    "release": "pkg-SpoopyFrigidInternBlargNaut-ANczFQi7Qm5K2eAx-1796940914",
-    "name": "pkg-SpoopyFrigidInternBlargNaut-ANczFQi7Qm5K2eAx.tar.gz",
-    "sha256": "0f697968fee05421391ce4d6347b5ed5b7e41048dcbec2b39a209d2a7fd23261"
-   },
-   "energy": 0.587,
-   "queued_at": "2026-12-10T22:18:35Z"
   },
   {
    "slug": "BigCautiousCheeseSeemsGood-KSNUlLjIld33Y0mU",
