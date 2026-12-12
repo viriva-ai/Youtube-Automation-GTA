@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-11T06:47:50Z",
-  "generated_at_ist": "2026-12-11 12:17 IST",
+  "generated_at_utc": "2026-12-12T06:45:44Z",
+  "generated_at_ist": "2026-12-12 12:15 IST",
   "sources": {
-    "search_rows": 143,
+    "search_rows": 123,
     "own_channel_ok": true,
     "own_fallbacks": {
       "duration_s": 18,
       "upload_date": 18,
-      "upload_date_first_seen": 11,
+      "upload_date_first_seen": 13,
       "upload_date_from_log": 1
     },
     "youtube_api": {
@@ -21,15 +21,27 @@
     "handle": "@HypeCuts-j4v",
     "channel_id": "UCxyOp8a98AXE8jC_5HeCiOQ",
     "subscribers": 5,
-    "subscribers_source": "yt-dlp public page",
-    "shorts_public": 30,
+    "subscribers_source": "public channel page",
+    "shorts_public": 32,
     "total_shorts_views": 0,
     "shorts_views_last_90d": 0,
     "median_views_per_short": null,
     "mean_views_per_short": null,
-    "days_active": 21,
+    "days_active": 22,
     "first_upload": "2026-11-21",
     "recent_shorts": [
+      {
+        "id": "oQeLGIf8jtI",
+        "title": "IShowSpeed: Speed's first GTA 6 shower goes VERY wrong 💀",
+        "views": null,
+        "upload_date": "20261212"
+      },
+      {
+        "id": "-XcMYkuc1ZY",
+        "title": "Lacy watches a GTA 6 store visit turn into a pill demand",
+        "views": null,
+        "upload_date": "20261212"
+      },
       {
         "id": "X6h3Q3sg0Tk",
         "title": "YourRAGE says he doesn't crash in GTA 6… instantly crashes 💀",
@@ -89,18 +101,6 @@
         "title": "Speed found caged tigers in GTA 6… 😳",
         "views": null,
         "upload_date": "20261204"
-      },
-      {
-        "id": "q6HvvGISdGA",
-        "title": "Speed thought this guy was robbing him in GTA 6… so he threw hands 💀",
-        "views": null,
-        "upload_date": "20261203"
-      },
-      {
-        "id": "PdKdNf72Qto",
-        "title": "Cops told Rubius to stop… so he took off in a seaplane in GTA 6 💀",
-        "views": null,
-        "upload_date": "20261203"
       }
     ],
     "ypp": {
@@ -118,7 +118,7 @@
           "views_per_day_needed": 33333,
           "views_per_day_now": 0.0,
           "rate_multiple_needed": null,
-          "avg_views_per_short_needed": 24561,
+          "avg_views_per_short_needed": 22222,
           "public_uploads_90d_needed": 3
         },
         {
@@ -134,7 +134,7 @@
           "views_per_day_needed": 111111,
           "views_per_day_now": 0.0,
           "rate_multiple_needed": null,
-          "avg_views_per_short_needed": 81871,
+          "avg_views_per_short_needed": 74074,
           "public_uploads_90d_needed": 0
         }
       ],
@@ -142,11 +142,11 @@
         "Counts only engaged public Shorts views (loops and private/unlisted/ad views excluded), so public view counts overstate it a little.",
         "YouTube announced updated YPP terms from 1 Feb 2027; third-party coverage reports new ad-revenue applicants then need about 20M Shorts views in 90 days. Re-check YouTube Help before applying."
       ],
-      "shorts_per_day_now": 1.36
+      "shorts_per_day_now": 1.5
     }
   },
   "ours": {
-    "n_shorts": 30,
+    "n_shorts": 32,
     "median_views": null,
     "mean_views": null,
     "best": [],
@@ -157,226 +157,205 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 63,
-    "sample_fresh_7d": 61,
-    "history_hour_sample": 104,
+    "sample_shorts": 45,
+    "sample_fresh_7d": 42,
+    "history_hour_sample": 122,
     "top_recent_shorts": [
       {
-        "id": "sio8NOeBpWM",
-        "title": "GTA 6 | Just a shower? | Watch out for the setup | from",
-        "channel": "Yosy de Galicia",
-        "views": 35973,
-        "duration_s": 31,
-        "age_hours": 168.0
+        "id": "4xHZL-SRJ4o",
+        "title": "GTA 6 WON ANOTHER ONE! BEST AUDIO DESIGN at THE GAME AWARDS 2026",
+        "channel": "Cortes do Davy Jones [OFICIAL]",
+        "views": 1148,
+        "duration_s": 52,
+        "age_hours": 14.0
       },
       {
-        "id": "O8fLmNPAvg4",
-        "title": "Dnt allow ur bf play.. Gta6",
-        "channel": "Oblizz Clipz",
-        "views": 324,
-        "duration_s": 87,
-        "age_hours": 10.0
+        "id": "K4iJbC7EwOA",
+        "title": "Who the hell she thinks she is?",
+        "channel": "Major Alex",
+        "views": 457,
+        "duration_s": 60,
+        "age_hours": 11.0
       },
       {
         "id": "uW4U2uFv9GQ",
         "title": "GTA 6 Bath Time Gets WILD! 😝🔥 | Funny & Crazy Moments",
         "channel": "Sachiyaps5",
-        "views": 673,
+        "views": 1727,
         "duration_s": 80,
-        "age_hours": 48.0
+        "age_hours": 72.0
+      },
+      {
+        "id": "zeQDibewrdI",
+        "title": "Gta6 x hootie fruti | |",
+        "channel": "xzy",
+        "views": 390,
+        "duration_s": 13,
+        "age_hours": 17.0
+      },
+      {
+        "id": "0NGVdEW1VT0",
+        "title": "GTA 6 - CJ reference 😮",
+        "channel": "OptiKat Gaming",
+        "views": 872,
+        "duration_s": 38,
+        "age_hours": 96.0
+      },
+      {
+        "id": "uOq4BHMWmok",
+        "title": "I MET IShowSpeed IN GTA 6",
+        "channel": "GaMe LoVeRS",
+        "views": 114,
+        "duration_s": 67,
+        "age_hours": 13.0
+      },
+      {
+        "id": "JOl9rqfDnRs",
+        "title": "GTA VI – PC PORT | LARP AMD 4.6.1 BUILD | SHORT GAMEPLAY",
+        "channel": "Abaid 9554",
+        "views": 120,
+        "duration_s": 62,
+        "age_hours": 14.0
       },
       {
         "id": "VdNCKpAJhiw",
         "title": "GTA 6’s Marketing Budget Must Be Insane — Saruei Reacts To Non-Stop Ads",
         "channel": "Otoks Vtuber Clips",
-        "views": 741,
+        "views": 758,
         "duration_s": 35,
-        "age_hours": 72.0
-      },
-      {
-        "id": "U2O6ZZocdfM",
-        "title": "🔥 DID YOU KNOW THIS about RED DEAD REDEMPTION 2? 😱 [ ]",
-        "channel": "Arkay Gaming Tv ",
-        "views": 118,
-        "duration_s": 86,
-        "age_hours": 15.0
-      },
-      {
-        "id": "SpZuzs1JfUs",
-        "title": "HOW GTA 6 NPCs Get Too Diabolical (SKIT)",
-        "channel": "ODD SOCIETY",
-        "views": 328,
-        "duration_s": 49,
-        "age_hours": 48.0
-      },
-      {
-        "id": "1uSOAmlsVdA",
-        "title": "🔥 DID YOU KNOW THIS about RED DEAD REDEMPTION 2? 😱 [ ]",
-        "channel": "Arkay Gaming Tv ",
-        "views": 134,
-        "duration_s": 86,
-        "age_hours": 24.0
-      },
-      {
-        "id": "P4BCt4cedYE",
-        "title": "rudraksha&preesha fight",
-        "channel": "b7_legend",
-        "views": 236,
-        "duration_s": 40,
-        "age_hours": 48.0
+        "age_hours": 96.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "red",
-        "score": 2.12,
-        "videos": 3
-      },
-      {
-        "keyword": "redemption",
-        "score": 2.12,
-        "videos": 3
-      },
-      {
-        "keyword": "dead",
-        "score": 2.12,
-        "videos": 3
+        "keyword": "won",
+        "score": 2.61,
+        "videos": 2
       },
       {
         "keyword": "moments",
-        "score": 1.88,
-        "videos": 4
+        "score": 1.41,
+        "videos": 2
       },
       {
         "keyword": "funny",
-        "score": 1.88,
-        "videos": 4
-      },
-      {
-        "keyword": "npcs",
-        "score": 1.32,
+        "score": 1.41,
         "videos": 2
       },
       {
-        "keyword": "non",
-        "score": 1.05,
+        "keyword": "reference",
+        "score": 1.26,
         "videos": 2
       },
       {
-        "keyword": "insane",
-        "score": 1.05,
+        "keyword": "preesha",
+        "score": 1.2,
+        "videos": 2
+      },
+      {
+        "keyword": "rudraksha",
+        "score": 1.2,
+        "videos": 2
+      },
+      {
+        "keyword": "car",
+        "score": 0.66,
+        "videos": 2
+      },
+      {
+        "keyword": "city",
+        "score": 0.36,
+        "videos": 2
+      },
+      {
+        "keyword": "vice",
+        "score": 0.36,
+        "videos": 2
+      },
+      {
+        "keyword": "lucia",
+        "score": 0.28,
         "videos": 3
-      },
-      {
-        "keyword": "lost",
-        "score": 0.78,
-        "videos": 2
-      },
-      {
-        "keyword": "jason's",
-        "score": 0.56,
-        "videos": 2
       }
     ],
     "title_patterns_observed": {
-      "sample": 63,
+      "sample": 45,
       "styles": [
         {
-          "style": "question",
-          "share_top": 0.17,
-          "share_all": 0.08,
-          "lift": 2.19,
-          "example": "GTA 6 | Just a shower? | Watch out for the setup | from"
-        },
-        {
           "style": "all_caps_shout",
-          "share_top": 0.35,
-          "share_all": 0.27,
-          "lift": 1.29,
+          "share_top": 0.25,
+          "share_all": 0.2,
+          "lift": 1.25,
           "example": "LAST GOODBYE TO GTA 5 GAMEPLAY VIDEOS | TIME FOR GTA 6 || TECHNO GAMERZ || UJJWAL GAMER"
         },
         {
           "style": "emoji",
-          "share_top": 0.48,
-          "share_all": 0.52,
-          "lift": 0.91,
+          "share_top": 0.19,
+          "share_all": 0.38,
+          "lift": 0.5,
           "example": "GTA 6 Bath Time Gets WILD! 😝🔥 | Funny & Crazy Moments"
         },
         {
-          "style": "action_then_twist",
-          "share_top": 0.04,
-          "share_all": 0.05,
-          "lift": 0.91,
-          "example": "They Continued to Mock Until Jason Lost His Mind… 😂 (GTA 6 Funny Moments)"
-        },
-        {
-          "style": "first_time",
-          "share_top": 0.04,
-          "share_all": 0.06,
-          "lift": 0.68,
-          "example": "GTA 6 | Just a shower? | Watch out for the setup | from"
-        },
-        {
-          "style": "reaction",
-          "share_top": 0.04,
-          "share_all": 0.14,
-          "lift": 0.3,
-          "example": "GTA 6’s Marketing Budget Must Be Insane — Saruei Reacts To Non-Stop Ads"
+          "style": "question",
+          "share_top": 0.06,
+          "share_all": 0.13,
+          "lift": 0.47,
+          "example": "Who the hell she thinks she is?"
         }
       ],
       "stats": {
-        "top_median_hook_chars": 46.0,
+        "top_median_hook_chars": 36.5,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.48,
-        "top_n": 23
+        "top_emoji_share": 0.19,
+        "top_n": 16
       }
     },
     "hour_score_ist": {
-      "00": 0.361,
-      "01": 0.51,
-      "02": 0.718,
-      "03": 0.608,
-      "04": 0.29,
-      "05": 0.291,
-      "06": 0.461,
-      "07": 0.469,
-      "08": 0.269,
+      "00": 0.74,
+      "01": 0.735,
+      "02": 0.884,
+      "03": 0.562,
+      "04": 0.293,
+      "05": 0.322,
+      "06": 0.491,
+      "07": 0.466,
+      "08": 0.284,
       "09": 0.08,
-      "10": 0.126,
-      "11": 0.189,
-      "12": 0.458,
-      "13": 0.396,
-      "14": 0.399,
-      "15": 0.41,
-      "16": 0.472,
-      "17": 0.564,
-      "18": 0.626,
-      "19": 0.633,
+      "10": 0.134,
+      "11": 0.186,
+      "12": 0.514,
+      "13": 0.509,
+      "14": 0.516,
+      "15": 0.525,
+      "16": 0.556,
+      "17": 0.65,
+      "18": 0.751,
+      "19": 0.725,
       "20": 0.84,
-      "21": 0.583,
-      "22": 0.604,
-      "23": 0.32
+      "21": 0.754,
+      "22": 0.836,
+      "23": 0.675
     }
   },
   "recommendations": {
     "best_post_hours_ist": [
       {
-        "start_hour": 19,
-        "end_hour": 21,
-        "score": 0.736,
-        "label": "19:00-21:00 IST"
+        "start_hour": 1,
+        "end_hour": 3,
+        "score": 0.809,
+        "label": "01:00-03:00 IST"
       },
       {
-        "start_hour": 2,
-        "end_hour": 4,
-        "score": 0.663,
-        "label": "02:00-04:00 IST"
+        "start_hour": 20,
+        "end_hour": 22,
+        "score": 0.797,
+        "label": "20:00-22:00 IST"
       },
       {
-        "start_hour": 17,
-        "end_hour": 19,
-        "score": 0.595,
-        "label": "17:00-19:00 IST"
+        "start_hour": 22,
+        "end_hour": 0,
+        "score": 0.755,
+        "label": "22:00-00:00 IST"
       }
     ],
     "best_post_hours_meta": {
@@ -385,31 +364,36 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 104,
+      "market_sample": 122,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
-      "red",
-      "redemption",
-      "dead",
+      "won",
       "moments",
       "funny",
-      "npcs",
-      "non",
-      "insane",
-      "lost",
-      "jason's",
-      "glitch",
-      "second"
+      "reference",
+      "preesha",
+      "rudraksha",
+      "car",
+      "city",
+      "vice",
+      "lucia"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
-      "#arkaygamingtv",
-      "#gta"
+      "#gta",
+      "#GTAVI"
     ],
     "title_patterns": [
+      {
+        "name": "streamer_action_twist",
+        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
+        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
+        "market_lift": null,
+        "rule": "front-load the streamer name, hook <= 40 chars"
+      },
       {
         "name": "streamer_found_discovery",
         "template": "<Streamer> found <thing> in GTA 6… <reaction>",
@@ -418,32 +402,25 @@
         "rule": "only when the clip really shows the discovery"
       },
       {
-        "name": "streamer_action_twist",
-        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
-        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": 0.91,
-        "rule": "front-load the streamer name, hook <= 46 chars"
+        "name": "streamer_reacts",
+        "template": "<Streamer> reacts to <what> in GTA 6",
+        "example": "xQc reacts to GTA 6's jail intro",
+        "market_lift": null,
+        "rule": "only when the clip is mostly the reaction"
       },
       {
         "name": "first_time_moment",
         "template": "<Streamer>'s first <thing> in GTA 6",
         "example": "CaseOh's first motorbike ride in GTA 6",
-        "market_lift": 0.68,
+        "market_lift": null,
         "rule": "only when it truly is a first for the streamer in this stream"
-      },
-      {
-        "name": "streamer_reacts",
-        "template": "<Streamer> reacts to <what> in GTA 6",
-        "example": "xQc reacts to GTA 6's jail intro",
-        "market_lift": 0.3,
-        "rule": "only when the clip is mostly the reaction"
       }
     ],
-    "title_hook_max_chars": 46,
+    "title_hook_max_chars": 40,
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 70.0,
+      "median_top_s": 55.5,
       "source": "market top performers"
     },
     "guardrails": [
