@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T01:12:44Z",
+ "updated_at": "2026-12-12T01:20:31Z",
  "queue": [
   {
    "slug": "CautiousIcyOxFrankerZ-cd7NRRWKuR_VuBJl",
@@ -1009,6 +1009,74 @@
    },
    "energy": 0.612,
    "queued_at": "2026-12-11T02:14:25Z"
+  },
+  {
+   "slug": "vod2956009351-11824",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2956009351?t=3h17m4s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4186,
+   "flags": [
+    "music spans 3 (ratio 15%)",
+    "cutscene-like frames 44%"
+   ],
+   "vod_id": "2956009351",
+   "vod_offset": 11856.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 45.97,
+    "preroll_seconds": 13.97,
+    "words": 81,
+    "language": "en",
+    "music_ratio": 0.084,
+    "spike_ratio": 6.41,
+    "peak_at": 41.75,
+    "tail_silent_ratio": 0.167,
+    "sheets": 3,
+    "language_probability": 0.981,
+    "avg_word_prob": 0.631,
+    "energy": 0.598,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 11863.0,
+     "onset": 11848.0,
+     "ratio": 2.37,
+     "rate": 2.73,
+     "hype": 0.56
+    },
+    "review": {
+     "frames": 12,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 33.73,
+     "payoff_start": 40.9,
+     "payoff_peak": 41.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 20921325,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/868065004",
+    "release": "pkg-vod2956009351-11824-1797038429",
+    "name": "pkg-vod2956009351-11824.tar.gz",
+    "sha256": "f9ee7ddde99209343c9c2b4d67c4b768d7804b14c6664b19316008db0a6fb7dc"
+   },
+   "kind": "vod_spike",
+   "energy": 0.598,
+   "chat": {
+    "peak": 11863.0,
+    "onset": 11848.0,
+    "ratio": 2.37,
+    "rate": 2.73,
+    "hype": 0.56
+   },
+   "vod_title": "Rivals Season 11.5 UPDATE!! #MarvelRivalsSeasonUpdate #Dracula",
+   "clip_start": 11824.0,
+   "queued_at": "2026-12-12T01:20:31Z"
   },
   {
    "slug": "SparklingLuckyAsteriskStinkyCheese-uMqeScbri4gNFiKU",
