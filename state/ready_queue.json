@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T22:00:30Z",
+ "updated_at": "2026-12-12T22:07:09Z",
  "queue": [
   {
    "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
@@ -51,21 +51,6 @@
    "queued_at": "2026-12-12T20:44:58Z"
   },
   {
-   "slug": "GenerousNeighborlySangPermaSmug-uQBRVp8FUiFeOhjg",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/GenerousNeighborlySangPermaSmug-uQBRVp8FUiFeOhjg",
-   "title": "Yourrage gets attacked by a Gator",
-   "duration": 29.973,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4641,
-   "flags": [],
-   "vod_id": "2934505601",
-   "vod_offset": 7599.0,
-   "preroll_seconds": 13.98,
-   "energy": 0.607,
-   "queued_at": "2026-12-10T22:04:12Z"
-  },
-  {
    "slug": "DependableDarkStarBudStar-wjEsEsVgHKrmuWZQ",
    "channel": "clix",
    "url": "https://www.twitch.tv/clix/clip/DependableDarkStarBudStar-wjEsEsVgHKrmuWZQ",
@@ -94,21 +79,6 @@
    "preroll_seconds": 13.47,
    "energy": 0.611,
    "queued_at": "2026-12-10T23:33:56Z"
-  },
-  {
-   "slug": "ElegantExquisiteMilkBatChest-FsviaVfGtJtLIped",
-   "channel": "lacy",
-   "url": "https://www.twitch.tv/lacy/clip/ElegantExquisiteMilkBatChest-FsviaVfGtJtLIped",
-   "title": "lmao",
-   "duration": 18.4,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4595,
-   "flags": [],
-   "vod_id": "2932194507",
-   "vod_offset": 14638.0,
-   "preroll_seconds": 13.98,
-   "energy": 0.595,
-   "queued_at": "2026-12-10T22:04:12Z"
   },
   {
    "slug": "PlayfulGleamingMoonTBTacoRight-RdjMQ5q0r2nMFWzU",
