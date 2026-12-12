@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T23:30:26Z",
+ "updated_at": "2026-12-12T23:37:06Z",
  "queue": [
   {
    "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
@@ -49,21 +49,6 @@
    },
    "energy": 0.358,
    "queued_at": "2026-12-12T20:44:58Z"
-  },
-  {
-   "slug": "DelightfulSillyEggplantBrokeBack-aOVighrnSenJSU25",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/DelightfulSillyEggplantBrokeBack-aOVighrnSenJSU25",
-   "title": "LMAOOO",
-   "duration": 46.506,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4596,
-   "flags": [],
-   "vod_id": "2937998841",
-   "vod_offset": 25841.0,
-   "preroll_seconds": 13.47,
-   "energy": 0.611,
-   "queued_at": "2026-12-10T23:33:56Z"
   },
   {
    "slug": "PlayfulGleamingMoonTBTacoRight-RdjMQ5q0r2nMFWzU",
@@ -272,68 +257,6 @@
    "vod_title": "Rivals Season 11.5 UPDATE!! #MarvelRivalsSeasonUpdate #Dracula",
    "clip_start": 18941.0,
    "queued_at": "2026-12-12T03:22:38Z"
-  },
-  {
-   "slug": "DeadDoubtfulLionTBTacoRight--i_iOEEfyP_vjG0k",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/DeadDoubtfulLionTBTacoRight--i_iOEEfyP_vjG0k",
-   "title": "omg",
-   "duration": 19.84,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4473,
-   "flags": [],
-   "vod_id": "2941037224",
-   "vod_offset": 24564.0,
-   "preroll_seconds": 13.97,
-   "energy": 0.593,
-   "queued_at": "2026-12-10T23:33:56Z"
-  },
-  {
-   "slug": "SuperTenaciousLocustCharlietheUnicorn-Jj_hyO_TL9vjb89C",
-   "channel": "yugi2x",
-   "url": "https://www.twitch.tv/yugi2x/clip/SuperTenaciousLocustCharlietheUnicorn-Jj_hyO_TL9vjb89C",
-   "title": "lmao",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4467,
-   "flags": [],
-   "vod_id": "2932960506",
-   "vod_offset": 10789.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 68,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 10.75,
-    "peak_at": 17.0,
-    "tail_silent_ratio": 0.375,
-    "sheets": 3,
-    "language_probability": 0.995,
-    "avg_word_prob": 0.686,
-    "energy": 0.592,
-    "review": {
-     "frames": 15,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 10.2,
-     "payoff_start": 16.2,
-     "payoff_peak": 16.95
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 34739562,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/862811567",
-    "release": "pkg-SuperTenaciousLocustCharlietheUnicorn-Jj_hyO_TL9vjb89C-1796945374",
-    "name": "pkg-SuperTenaciousLocustCharlietheUnicorn-Jj_hyO_TL9vjb89C.tar.gz",
-    "sha256": "29c6c27766cfed8aa32727659d5182032049049a1e1d8244156cef7bcda0a7ad"
-   },
-   "energy": 0.592,
-   "queued_at": "2026-12-10T23:33:56Z"
   },
   {
    "slug": "BigCautiousCheeseSeemsGood-KSNUlLjIld33Y0mU",
