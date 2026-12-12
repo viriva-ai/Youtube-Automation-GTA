@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T20:37:09Z",
+ "updated_at": "2026-12-12T20:44:58Z",
  "queue": [
   {
    "slug": "HumbleGeniusStrawberryBleedPurple-CYhEi_LZY9mbAQxo",
@@ -17,6 +17,55 @@
    "preroll_seconds": 13.97,
    "energy": 0.566,
    "queued_at": "2026-12-10T21:05:34Z"
+  },
+  {
+   "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
+   "title": "jason bautista",
+   "duration": 38.442,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4643,
+   "flags": [
+    "cutscene-like frames 42%"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 8838.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 52.42,
+    "preroll_seconds": 13.97,
+    "words": 51,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 6.33,
+    "peak_at": 18.0,
+    "tail_silent_ratio": 1.0,
+    "sheets": 3,
+    "language_probability": 0.979,
+    "avg_word_prob": 0.756,
+    "energy": 0.358,
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 11.22,
+     "payoff_start": 17.5,
+     "payoff_peak": 18.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 35134334,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/871724054",
+    "release": "pkg-SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr-1797108295",
+    "name": "pkg-SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr.tar.gz",
+    "sha256": "8d2b1c60195c06c219b116378ffbef53495df85c4c630c80b18c7e93818e29de"
+   },
+   "energy": 0.358,
+   "queued_at": "2026-12-12T20:44:58Z"
   },
   {
    "slug": "GenerousNeighborlySangPermaSmug-uQBRVp8FUiFeOhjg",
