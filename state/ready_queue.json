@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T22:23:23Z",
+ "updated_at": "2026-12-13T22:31:58Z",
  "queue": [
   {
    "slug": "HandsomeAgileGrouseBibleThump-1a1NT7ZlEDa_cJ7x",
@@ -250,6 +250,55 @@
    "vod_title": "Rivals Season 11.5 UPDATE!! #MarvelRivalsSeasonUpdate #Dracula",
    "clip_start": 19106.0,
    "queued_at": "2026-12-12T03:22:38Z"
+  },
+  {
+   "slug": "SquarePlacidGerbilArsonNoSexy-zk6t0dX3Nl8Fe4up",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/SquarePlacidGerbilArsonNoSexy-zk6t0dX3Nl8Fe4up",
+   "title": "Siiiuuuu after an hug with Lucia",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3988,
+   "flags": [
+    "possible nudity (exposed 13%, suggestive 0%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 24720.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 39,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 17.57,
+    "peak_at": 23.75,
+    "tail_silent_ratio": 0.833,
+    "sheets": 3,
+    "language_probability": 0.813,
+    "avg_word_prob": 0.745,
+    "energy": 0.561,
+    "review": {
+     "frames": 16,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 19.68,
+     "payoff_start": 22.8,
+     "payoff_peak": 23.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 27684136,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/876701229",
+    "release": "pkg-SquarePlacidGerbilArsonNoSexy-zk6t0dX3Nl8Fe4up-1797201052",
+    "name": "pkg-SquarePlacidGerbilArsonNoSexy-zk6t0dX3Nl8Fe4up.tar.gz",
+    "sha256": "6772dee3f794ba81a8c705a679c2b79c60fed047bbde4ef1a6fcc53be35de351"
+   },
+   "energy": 0.561,
+   "queued_at": "2026-12-13T22:31:58Z"
   },
   {
    "slug": "vod2956009351-20583",
