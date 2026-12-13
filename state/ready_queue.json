@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T05:10:43Z",
+ "updated_at": "2026-12-13T05:17:12Z",
  "queue": [
   {
    "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
@@ -423,55 +423,6 @@
    "vod_title": "Rivals Season 11.5 UPDATE!! #MarvelRivalsSeasonUpdate #Dracula",
    "clip_start": 11058.0,
    "queued_at": "2026-12-12T01:06:04Z"
-  },
-  {
-   "slug": "RacyPhilanthropicWombatCoolCat-eqPlKmnsCseJnVCv",
-   "channel": "clix",
-   "url": "https://www.twitch.tv/clix/clip/RacyPhilanthropicWombatCoolCat-eqPlKmnsCseJnVCv",
-   "title": "ssssssssssssss",
-   "duration": 30.01,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4371,
-   "flags": [
-    "possible nudity (exposed 0%, suggestive 13%)"
-   ],
-   "vod_id": "2934996320",
-   "vod_offset": 29917.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 103,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 7.56,
-    "peak_at": 37.5,
-    "tail_silent_ratio": 0.042,
-    "sheets": 3,
-    "language_probability": 0.993,
-    "avg_word_prob": 0.84,
-    "energy": 0.619,
-    "review": {
-     "frames": 15,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 22.68,
-     "payoff_start": 28.3,
-     "payoff_peak": 28.65
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 20917366,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/863817200",
-    "release": "pkg-RacyPhilanthropicWombatCoolCat-eqPlKmnsCseJnVCv-1796965729",
-    "name": "pkg-RacyPhilanthropicWombatCoolCat-eqPlKmnsCseJnVCv.tar.gz",
-    "sha256": "e36e37cc115257256a881c21de96916ea53332be5ba7e46b4419b42e288abf3d"
-   },
-   "energy": 0.619,
-   "queued_at": "2026-12-11T05:13:24Z"
   },
   {
    "slug": "IncredulousAbnegateTardigradeNerfRedBlaster-J_RXPTk8ilQBp8lq",
