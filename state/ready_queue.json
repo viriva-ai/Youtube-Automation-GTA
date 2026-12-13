@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T09:07:34Z",
+ "updated_at": "2026-12-13T09:14:03Z",
  "queue": [
   {
    "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
@@ -49,53 +49,6 @@
    },
    "energy": 0.358,
    "queued_at": "2026-12-12T20:44:58Z"
-  },
-  {
-   "slug": "ThankfulTastyClintOhMyDog-wMCJUCyeD1HQAz8m",
-   "channel": "clix",
-   "url": "https://www.twitch.tv/clix/clip/ThankfulTastyClintOhMyDog-wMCJUCyeD1HQAz8m",
-   "title": "lol",
-   "duration": 30.01,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4563,
-   "flags": [],
-   "vod_id": "2932204601",
-   "vod_offset": 63659.0,
-   "preroll_seconds": 11.77,
-   "metrics": {
-    "duration": 41.78,
-    "preroll_seconds": 11.77,
-    "words": 89,
-    "language": "en",
-    "music_ratio": 0.069,
-    "spike_ratio": 9.84,
-    "peak_at": 20.75,
-    "tail_silent_ratio": 0.042,
-    "sheets": 3,
-    "language_probability": 0.989,
-    "avg_word_prob": 0.571,
-    "energy": 0.649,
-    "review": {
-     "frames": 13,
-     "flags": 3
-    },
-    "narration": {
-     "setup_start": 29.46,
-     "payoff_start": 37.1,
-     "payoff_peak": 37.55
-    }
-   },
-   "package": {
-    "preroll_seconds": 11.77,
-    "bytes": 15569970,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/864564897",
-    "release": "pkg-ThankfulTastyClintOhMyDog-wMCJUCyeD1HQAz8m-1796979737",
-    "name": "pkg-ThankfulTastyClintOhMyDog-wMCJUCyeD1HQAz8m.tar.gz",
-    "sha256": "fab0c4a2f8d8439247502d1f2a8a686a614e186214ac2ad859b9ab26180fe6db"
-   },
-   "energy": 0.649,
-   "queued_at": "2026-12-11T09:09:11Z"
   },
   {
    "slug": "vod2956009351-18941",
