@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T18:35:57Z",
+ "updated_at": "2026-12-13T18:43:31Z",
  "queue": [
   {
    "slug": "HandsomeAgileGrouseBibleThump-1a1NT7ZlEDa_cJ7x",
@@ -703,6 +703,53 @@
    },
    "energy": 0.391,
    "queued_at": "2026-12-13T18:22:48Z"
+  },
+  {
+   "slug": "VastCheerfulDragonOhMyDog-QcdyialeRD8EMJ_D",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/VastCheerfulDragonOhMyDog-QcdyialeRD8EMJ_D",
+   "title": "“Well, I’m Glad I Had My Helmet On”",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2743,
+   "flags": [],
+   "vod_id": "2937666104",
+   "vod_offset": 13383.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 53,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.19,
+    "peak_at": 9.25,
+    "tail_silent_ratio": 0.458,
+    "sheets": 3,
+    "language_probability": 0.982,
+    "avg_word_prob": 0.766,
+    "energy": 0.383,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 20.7,
+     "payoff_start": 26.7,
+     "payoff_peak": 27.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 28145309,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/875894005",
+    "release": "pkg-VastCheerfulDragonOhMyDog-QcdyialeRD8EMJ_D-1797187407",
+    "name": "pkg-VastCheerfulDragonOhMyDog-QcdyialeRD8EMJ_D.tar.gz",
+    "sha256": "9a27354b87f54729bd55999266691ac25e73d062690c050fa7c0e149404e8611"
+   },
+   "energy": 0.383,
+   "queued_at": "2026-12-13T18:43:31Z"
   },
   {
    "slug": "EmpathicDrabNuggetsPlanking-l780vdNkU1yTgNU_",
