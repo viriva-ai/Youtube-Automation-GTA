@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T01:31:45Z",
+ "updated_at": "2026-12-13T01:39:00Z",
  "queue": [
   {
    "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
@@ -1027,6 +1027,53 @@
    "vod_title": "Rivals Season 11.5 UPDATE!! #MarvelRivalsSeasonUpdate #Dracula",
    "clip_start": 20583.0,
    "queued_at": "2026-12-12T03:51:39Z"
+  },
+  {
+   "slug": "CloudyOriginalWaterHeyGuys-PLezFD8L9hr99WsF",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/CloudyOriginalWaterHeyGuys-PLezFD8L9hr99WsF",
+   "title": "modo historia con auronplay",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3735,
+   "flags": [],
+   "vod_id": "2938386346",
+   "vod_offset": 2510.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 52,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 10.93,
+    "peak_at": 3.0,
+    "tail_silent_ratio": 0.375,
+    "sheets": 3,
+    "language_probability": 0.942,
+    "avg_word_prob": 0.736,
+    "energy": 0.532,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 18.42,
+     "payoff_start": 29.2,
+     "payoff_peak": 29.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 27917318,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/872559511",
+    "release": "pkg-CloudyOriginalWaterHeyGuys-PLezFD8L9hr99WsF-1797125936",
+    "name": "pkg-CloudyOriginalWaterHeyGuys-PLezFD8L9hr99WsF.tar.gz",
+    "sha256": "a0bea0c481143dbf66d7880d464cdac7bb870e8a459ab4e60c531636ab445521"
+   },
+   "energy": 0.532,
+   "queued_at": "2026-12-13T01:39:00Z"
   },
   {
    "slug": "AbnegateDrabDonutThunBeast-ixFrUToOaallQSIv",
