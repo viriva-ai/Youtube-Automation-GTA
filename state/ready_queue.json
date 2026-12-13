@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T18:04:07Z",
+ "updated_at": "2026-12-13T18:12:59Z",
  "queue": [
   {
    "slug": "HandsomeAgileGrouseBibleThump-1a1NT7ZlEDa_cJ7x",
@@ -699,6 +699,53 @@
    "queued_at": "2026-12-12T19:23:06Z"
   },
   {
+   "slug": "AuspiciousShortPepperCorgiDerp-284kaEOtSoRzIWMJ",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/AuspiciousShortPepperCorgiDerp-284kaEOtSoRzIWMJ",
+   "title": "🦎GTA VI🦎CODIGOS CADA 10 MIN🦎DROPS EXCLUSIVOS🦎SEGUIMOS SIMPEANDO A LUCIA🦎",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2306,
+   "flags": [],
+   "vod_id": "2933884560",
+   "vod_offset": 3915.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 124,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.15,
+    "peak_at": 10.5,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.898,
+    "avg_word_prob": 0.465,
+    "energy": 0.323,
+    "review": {
+     "frames": 13,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 27.2,
+     "payoff_start": 33.2,
+     "payoff_peak": 33.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 22344013,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/875778192",
+    "release": "pkg-AuspiciousShortPepperCorgiDerp-284kaEOtSoRzIWMJ-1797185495",
+    "name": "pkg-AuspiciousShortPepperCorgiDerp-284kaEOtSoRzIWMJ.tar.gz",
+    "sha256": "578494a4f1357fef79211cdebcd795ac3a5363e9970c9c98234d80ceb4ed550c"
+   },
+   "energy": 0.323,
+   "queued_at": "2026-12-13T18:12:59Z"
+  },
+  {
    "slug": "CreativeCuteFiddleheadsFeelsBadMan-kyXFPyLCBl-_LsHO",
    "channel": "auronplay",
    "url": "https://www.twitch.tv/auronplay/clip/CreativeCuteFiddleheadsFeelsBadMan-kyXFPyLCBl-_LsHO",
@@ -1081,6 +1128,55 @@
    },
    "energy": 0.215,
    "queued_at": "2026-12-13T14:56:57Z"
+  },
+  {
+   "slug": "CulturedTenuousTigerFutureMan-s2UckBJgD4lNEkUW",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/CulturedTenuousTigerFutureMan-s2UckBJgD4lNEkUW",
+   "title": "audio",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1442,
+   "flags": [
+    "possible nudity (exposed 0%, suggestive 33%)"
+   ],
+   "vod_id": "2935100343",
+   "vod_offset": 15130.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 87,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.45,
+    "peak_at": 5.0,
+    "tail_silent_ratio": 1.0,
+    "sheets": 3,
+    "language_probability": 0.697,
+    "avg_word_prob": 0.42,
+    "energy": 0.2,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 21.44,
+     "payoff_start": 24.6,
+     "payoff_peak": 24.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 14006843,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/875782810",
+    "release": "pkg-CulturedTenuousTigerFutureMan-s2UckBJgD4lNEkUW-1797185576",
+    "name": "pkg-CulturedTenuousTigerFutureMan-s2UckBJgD4lNEkUW.tar.gz",
+    "sha256": "efb01f203351b0903664f8b2484763d0a16e27b78c98e7525c5bf0bb5638c010"
+   },
+   "energy": 0.2,
+   "queued_at": "2026-12-13T18:12:59Z"
   }
  ]
 }
