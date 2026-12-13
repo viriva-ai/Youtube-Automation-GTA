@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T18:12:59Z",
+ "updated_at": "2026-12-13T18:22:48Z",
  "queue": [
   {
    "slug": "HandsomeAgileGrouseBibleThump-1a1NT7ZlEDa_cJ7x",
@@ -462,6 +462,55 @@
    "queued_at": "2026-12-11T21:49:21Z"
   },
   {
+   "slug": "LightHelplessSowAsianGlow-P-Am9xq9echJF6vX",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/LightHelplessSowAsianGlow-P-Am9xq9echJF6vX",
+   "title": "p2",
+   "duration": 38.833333,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3627,
+   "flags": [
+    "music spans 1 (ratio 4%)"
+   ],
+   "vod_id": "2954391037",
+   "vod_offset": 23543.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 52.8,
+    "preroll_seconds": 13.97,
+    "words": 107,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 6.28,
+    "peak_at": 0.25,
+    "tail_silent_ratio": 0.042,
+    "sheets": 3,
+    "language_probability": 0.988,
+    "avg_word_prob": 0.707,
+    "energy": 0.512,
+    "review": {
+     "frames": 9,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 44.8,
+     "payoff_start": 50.8,
+     "payoff_peak": 51.35
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 31488152,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/875812243",
+    "release": "pkg-LightHelplessSowAsianGlow-P-Am9xq9echJF6vX-1797186067",
+    "name": "pkg-LightHelplessSowAsianGlow-P-Am9xq9echJF6vX.tar.gz",
+    "sha256": "2b80c835db38cf563395d91c9f9c1ae240ebdbfbd925d0cd36ad282189eac5e6"
+   },
+   "energy": 0.512,
+   "queued_at": "2026-12-13T18:22:48Z"
+  },
+  {
    "slug": "VivaciousFunnyLeopardKappa-Qsm7TSfhbYU_MaF6",
    "channel": "caseoh_",
    "url": "https://www.twitch.tv/caseoh_/clip/VivaciousFunnyLeopardKappa-Qsm7TSfhbYU_MaF6",
@@ -511,6 +560,55 @@
    "queued_at": "2026-12-13T14:36:20Z"
   },
   {
+   "slug": "PopularNaiveDaikonNotLikeThis-QVQDwfmT_FDpzy_S",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/PopularNaiveDaikonNotLikeThis-QVQDwfmT_FDpzy_S",
+   "title": "finally she made it",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2903,
+   "flags": [
+    "music spans 2 (ratio 14%)"
+   ],
+   "vod_id": "2934967396",
+   "vod_offset": 760.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 102,
+    "language": "en",
+    "music_ratio": 0.142,
+    "spike_ratio": 2.71,
+    "peak_at": 43.0,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.995,
+    "avg_word_prob": 0.821,
+    "energy": 0.411,
+    "review": {
+     "frames": 10,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 35.6,
+     "payoff_start": 41.6,
+     "payoff_peak": 42.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 13702126,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/875814903",
+    "release": "pkg-PopularNaiveDaikonNotLikeThis-QVQDwfmT_FDpzy_S-1797186107",
+    "name": "pkg-PopularNaiveDaikonNotLikeThis-QVQDwfmT_FDpzy_S.tar.gz",
+    "sha256": "8938c918e9e85347ea0cf52dec0ec943f444be83fe1aa74dd75670ba5e08b124"
+   },
+   "energy": 0.411,
+   "queued_at": "2026-12-13T18:22:48Z"
+  },
+  {
    "slug": "HungryFantasticRuffGrammarKing-gYpdfbsSTPcT-FWQ",
    "channel": "caseoh_",
    "url": "https://www.twitch.tv/caseoh_/clip/HungryFantasticRuffGrammarKing-gYpdfbsSTPcT-FWQ",
@@ -556,6 +654,55 @@
    },
    "energy": 0.4,
    "queued_at": "2026-12-12T19:15:04Z"
+  },
+  {
+   "slug": "TacitVastPonyMingLee-QH83gXc6J-PGxCFF",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/TacitVastPonyMingLee-QH83gXc6J-PGxCFF",
+   "title": "p2",
+   "duration": 40.042,
+   "game": "Grand Theft Auto VI",
+   "score": 0.278,
+   "flags": [
+    "music spans 4 (ratio 18%)"
+   ],
+   "vod_id": "2954391037",
+   "vod_offset": 23879.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 54.03,
+    "preroll_seconds": 13.98,
+    "words": 122,
+    "language": "en",
+    "music_ratio": 0.089,
+    "spike_ratio": 2.9,
+    "peak_at": 16.75,
+    "tail_silent_ratio": 0.042,
+    "sheets": 3,
+    "language_probability": 0.968,
+    "avg_word_prob": 0.687,
+    "energy": 0.391,
+    "review": {
+     "frames": 16,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 9.9,
+     "payoff_start": 15.9,
+     "payoff_peak": 16.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 28375239,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/875818579",
+    "release": "pkg-TacitVastPonyMingLee-QH83gXc6J-PGxCFF-1797186164",
+    "name": "pkg-TacitVastPonyMingLee-QH83gXc6J-PGxCFF.tar.gz",
+    "sha256": "850ac1f96888e3fe94c564b6a9467d56251d5c803bcf61f6e698c2eeed3ae113"
+   },
+   "energy": 0.391,
+   "queued_at": "2026-12-13T18:22:48Z"
   },
   {
    "slug": "EmpathicDrabNuggetsPlanking-l780vdNkU1yTgNU_",
