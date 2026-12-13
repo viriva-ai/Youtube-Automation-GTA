@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T14:27:57Z",
+ "updated_at": "2026-12-13T14:36:20Z",
  "queue": [
   {
    "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
@@ -692,6 +692,55 @@
    "queued_at": "2026-12-11T21:49:21Z"
   },
   {
+   "slug": "VivaciousFunnyLeopardKappa-Qsm7TSfhbYU_MaF6",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/VivaciousFunnyLeopardKappa-Qsm7TSfhbYU_MaF6",
+   "title": "No breakes on it!! 😂",
+   "duration": 30.008,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3173,
+   "flags": [
+    "cutscene-like frames 33%"
+   ],
+   "vod_id": "2934099165",
+   "vod_offset": 28382.0,
+   "preroll_seconds": 13.95,
+   "metrics": {
+    "duration": 43.97,
+    "preroll_seconds": 13.95,
+    "words": 60,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.75,
+    "peak_at": 26.25,
+    "tail_silent_ratio": 0.333,
+    "sheets": 3,
+    "language_probability": 0.992,
+    "avg_word_prob": 0.801,
+    "energy": 0.45,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 16.28,
+     "payoff_start": 25.9,
+     "payoff_peak": 26.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.95,
+    "bytes": 33122341,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/874973486",
+    "release": "pkg-VivaciousFunnyLeopardKappa-Qsm7TSfhbYU_MaF6-1797172538",
+    "name": "pkg-VivaciousFunnyLeopardKappa-Qsm7TSfhbYU_MaF6.tar.gz",
+    "sha256": "b0715ded6a6987b326b2361a8ffbdf05205501dcdce63f23e0d5fbf9279f4b77"
+   },
+   "energy": 0.45,
+   "queued_at": "2026-12-13T14:36:20Z"
+  },
+  {
    "slug": "HungryFantasticRuffGrammarKing-gYpdfbsSTPcT-FWQ",
    "channel": "caseoh_",
    "url": "https://www.twitch.tv/caseoh_/clip/HungryFantasticRuffGrammarKing-gYpdfbsSTPcT-FWQ",
@@ -784,6 +833,53 @@
    },
    "energy": 0.382,
    "queued_at": "2026-12-12T19:06:55Z"
+  },
+  {
+   "slug": "LovelyDependableSwordCoolStoryBro-WaDuUdcGw5bSYTPA",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/LovelyDependableSwordCoolStoryBro-WaDuUdcGw5bSYTPA",
+   "title": "caseoh started singing",
+   "duration": 30.018,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2655,
+   "flags": [],
+   "vod_id": "2934099165",
+   "vod_offset": 29933.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 44.01,
+    "preroll_seconds": 13.97,
+    "words": 91,
+    "language": "en",
+    "music_ratio": 0.044,
+    "spike_ratio": 2.63,
+    "peak_at": 40.5,
+    "tail_silent_ratio": 0.542,
+    "sheets": 3,
+    "language_probability": 0.998,
+    "avg_word_prob": 0.842,
+    "energy": 0.376,
+    "review": {
+     "frames": 14,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 29.49,
+     "payoff_start": 35.6,
+     "payoff_peak": 36.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 26722496,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/874975812",
+    "release": "pkg-LovelyDependableSwordCoolStoryBro-WaDuUdcGw5bSYTPA-1797172573",
+    "name": "pkg-LovelyDependableSwordCoolStoryBro-WaDuUdcGw5bSYTPA.tar.gz",
+    "sha256": "44655d47fdebe9356a6191a0f42e8594fcf5c59cec6b80f930685243a5ff1bb0"
+   },
+   "energy": 0.376,
+   "queued_at": "2026-12-13T14:36:20Z"
   },
   {
    "slug": "BitterAssiduousClipsmomStoneLightning-_9aZOYgG6VRtZmbx",
