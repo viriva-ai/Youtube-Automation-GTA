@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T02:11:47Z",
+ "updated_at": "2026-12-13T02:18:17Z",
  "queue": [
   {
    "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
@@ -616,53 +616,6 @@
    },
    "energy": 0.619,
    "queued_at": "2026-12-11T05:13:24Z"
-  },
-  {
-   "slug": "BenevolentAwkwardPastaSmoocherZ-uPt3fddILyPs8tPE",
-   "channel": "lacy",
-   "url": "https://www.twitch.tv/lacy/clip/BenevolentAwkwardPastaSmoocherZ-uPt3fddILyPs8tPE",
-   "title": "h",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4359,
-   "flags": [],
-   "vod_id": "2936518555",
-   "vod_offset": 4852.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 65,
-    "language": "en",
-    "music_ratio": 0.033,
-    "spike_ratio": 25.98,
-    "peak_at": 35.75,
-    "tail_silent_ratio": 0.167,
-    "sheets": 3,
-    "language_probability": 0.974,
-    "avg_word_prob": 0.549,
-    "energy": 0.612,
-    "review": {
-     "frames": 13,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 30.32,
-     "payoff_start": 35.3,
-     "payoff_peak": 35.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 14575010,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/863290654",
-    "release": "pkg-BenevolentAwkwardPastaSmoocherZ-uPt3fddILyPs8tPE-1796955070",
-    "name": "pkg-BenevolentAwkwardPastaSmoocherZ-uPt3fddILyPs8tPE.tar.gz",
-    "sha256": "11c3ea0cfaeccb440e5b9d4bb187328fadf9843cda3035ac09a495ec4caf78c1"
-   },
-   "energy": 0.612,
-   "queued_at": "2026-12-11T02:14:25Z"
   },
   {
    "slug": "IncredulousAbnegateTardigradeNerfRedBlaster-J_RXPTk8ilQBp8lq",
