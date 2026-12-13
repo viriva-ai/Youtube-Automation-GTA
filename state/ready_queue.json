@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T19:16:21Z",
+ "updated_at": "2026-12-13T19:25:22Z",
  "queue": [
   {
    "slug": "HandsomeAgileGrouseBibleThump-1a1NT7ZlEDa_cJ7x",
@@ -509,6 +509,53 @@
    },
    "energy": 0.512,
    "queued_at": "2026-12-13T18:22:48Z"
+  },
+  {
+   "slug": "ImpartialPreciousSwanRaccAttack-Qjp94-XHq1xEudjq",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/ImpartialPreciousSwanRaccAttack-Qjp94-XHq1xEudjq",
+   "title": "GTA 6",
+   "duration": 45.056,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3594,
+   "flags": [],
+   "vod_id": "2932319814",
+   "vod_offset": 6140.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 59.04,
+    "preroll_seconds": 13.98,
+    "words": 80,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.43,
+    "peak_at": 29.5,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.997,
+    "avg_word_prob": 0.756,
+    "energy": 0.503,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 24.91,
+     "payoff_start": 30.3,
+     "payoff_peak": 30.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 46028697,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/876041932",
+    "release": "pkg-ImpartialPreciousSwanRaccAttack-Qjp94-XHq1xEudjq-1797189876",
+    "name": "pkg-ImpartialPreciousSwanRaccAttack-Qjp94-XHq1xEudjq.tar.gz",
+    "sha256": "7607fe3d4757a83784877ed520a317de8743e19d50bb3e595158b51488a59f6d"
+   },
+   "energy": 0.503,
+   "queued_at": "2026-12-13T19:25:22Z"
   },
   {
    "slug": "VivaciousFunnyLeopardKappa-Qsm7TSfhbYU_MaF6",
