@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T02:44:32Z",
+ "updated_at": "2026-12-13T02:52:39Z",
  "queue": [
   {
    "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
@@ -49,53 +49,6 @@
    },
    "energy": 0.358,
    "queued_at": "2026-12-12T20:44:58Z"
-  },
-  {
-   "slug": "TallSuavePresidentHoneyBadger-M5OQpAXyILYyY3iw",
-   "channel": "ishowspeed_yt",
-   "url": "https://www.twitch.tv/ishowspeed/clip/TallSuavePresidentHoneyBadger-M5OQpAXyILYyY3iw",
-   "title": "gta ass",
-   "duration": 41.856,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4575,
-   "flags": [],
-   "vod_id": "2932319814",
-   "vod_offset": 13087.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 55.83,
-    "preroll_seconds": 13.97,
-    "words": 87,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 10.57,
-    "peak_at": 43.25,
-    "tail_silent_ratio": 0.333,
-    "sheets": 3,
-    "language_probability": 0.99,
-    "avg_word_prob": 0.757,
-    "energy": 0.644,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 36.9,
-     "payoff_start": 42.9,
-     "payoff_peak": 43.25
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 39438253,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/863381722",
-    "release": "pkg-TallSuavePresidentHoneyBadger-M5OQpAXyILYyY3iw-1796956805",
-    "name": "pkg-TallSuavePresidentHoneyBadger-M5OQpAXyILYyY3iw.tar.gz",
-    "sha256": "83bc9fb49833ee3f6ca57bb5f19fb3a55b25e4736a8aaffd4be9fda209bba452"
-   },
-   "energy": 0.644,
-   "queued_at": "2026-12-11T02:45:25Z"
   },
   {
    "slug": "ThankfulTastyClintOhMyDog-wMCJUCyeD1HQAz8m",
@@ -1266,6 +1219,53 @@
    "queued_at": "2026-12-12T19:23:06Z"
   },
   {
+   "slug": "CreativeCuteFiddleheadsFeelsBadMan-kyXFPyLCBl-_LsHO",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/CreativeCuteFiddleheadsFeelsBadMan-kyXFPyLCBl-_LsHO",
+   "title": "El mejor conduciendo",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2301,
+   "flags": [],
+   "vod_id": "2941494152",
+   "vod_offset": 11700.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 22,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.44,
+    "peak_at": 38.0,
+    "tail_silent_ratio": 0.125,
+    "sheets": 3,
+    "language_probability": 0.691,
+    "avg_word_prob": 0.694,
+    "energy": 0.326,
+    "review": {
+     "frames": 13,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 33.12,
+     "payoff_start": 37.4,
+     "payoff_peak": 37.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 36555306,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/872762380",
+    "release": "pkg-CreativeCuteFiddleheadsFeelsBadMan-kyXFPyLCBl-_LsHO-1797130315",
+    "name": "pkg-CreativeCuteFiddleheadsFeelsBadMan-kyXFPyLCBl-_LsHO.tar.gz",
+    "sha256": "92f7a25920a7145e0541e51bcce3c0adb9b0f3ac1ccea8f217461c366564d0cf"
+   },
+   "energy": 0.326,
+   "queued_at": "2026-12-13T02:52:39Z"
+  },
+  {
    "slug": "ArtisticGentleYogurtCmonBruh-nSoDCi3M7rCMKiP_",
    "channel": "auronplay",
    "url": "https://www.twitch.tv/auronplay/clip/ArtisticGentleYogurtCmonBruh-nSoDCi3M7rCMKiP_",
@@ -1358,6 +1358,55 @@
    },
    "energy": 0.317,
    "queued_at": "2026-12-12T22:15:54Z"
+  },
+  {
+   "slug": "EasyCrunchyLadiesStrawBeary-EeRjjIN43vGSodAn",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/EasyCrunchyLadiesStrawBeary-EeRjjIN43vGSodAn",
+   "title": "Siempre la misma mierda",
+   "duration": 17.216667,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2189,
+   "flags": [
+    "cutscene-like frames 65%"
+   ],
+   "vod_id": "2938666621",
+   "vod_offset": 5082.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 31.2,
+    "preroll_seconds": 13.98,
+    "words": 41,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.08,
+    "peak_at": 27.75,
+    "tail_silent_ratio": 0.333,
+    "sheets": 2,
+    "language_probability": 0.925,
+    "avg_word_prob": 0.441,
+    "energy": 0.309,
+    "review": {
+     "frames": 14,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 8.12,
+     "payoff_start": 15.4,
+     "payoff_peak": 15.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 12942251,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/872764643",
+    "release": "pkg-EasyCrunchyLadiesStrawBeary-EeRjjIN43vGSodAn-1797130357",
+    "name": "pkg-EasyCrunchyLadiesStrawBeary-EeRjjIN43vGSodAn.tar.gz",
+    "sha256": "c3dc11cb0210708e34e8249c05c6d04c684902dfbe45c9e840d32b32ba391f07"
+   },
+   "energy": 0.309,
+   "queued_at": "2026-12-13T02:52:39Z"
   },
   {
    "slug": "AuspiciousKawaiiEggOhMyDog-3VFofSc2K7oNUGiN",
