@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T07:54:58Z",
+ "updated_at": "2026-12-13T08:02:35Z",
  "queue": [
   {
    "slug": "SweetGeniusKangarooHoneyBadger-mG5lK1FKRQm1penr",
@@ -1216,6 +1216,53 @@
    },
    "energy": 0.309,
    "queued_at": "2026-12-13T02:52:39Z"
+  },
+  {
+   "slug": "DiligentEnjoyableMangetoutNinjaGrumpy-SDSKuHfFyGrQFt7P",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/DiligentEnjoyableMangetoutNinjaGrumpy-SDSKuHfFyGrQFt7P",
+   "title": "🐮🐮🐮",
+   "duration": 43.008,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2168,
+   "flags": [],
+   "vod_id": "2934099165",
+   "vod_offset": 20985.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 56.98,
+    "preroll_seconds": 13.97,
+    "words": 42,
+    "language": "en",
+    "music_ratio": 0.025,
+    "spike_ratio": 2.33,
+    "peak_at": 2.0,
+    "tail_silent_ratio": 0.625,
+    "sheets": 3,
+    "language_probability": 0.987,
+    "avg_word_prob": 0.812,
+    "energy": 0.302,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 41.62,
+     "payoff_start": 48.7,
+     "payoff_peak": 49.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 36771495,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/873663181",
+    "release": "pkg-DiligentEnjoyableMangetoutNinjaGrumpy-SDSKuHfFyGrQFt7P-1797148952",
+    "name": "pkg-DiligentEnjoyableMangetoutNinjaGrumpy-SDSKuHfFyGrQFt7P.tar.gz",
+    "sha256": "12a6c7eb0b6b18eea26a7c6f8b165db2f2409b6afef7a2fd18e6404b5c0794a6"
+   },
+   "energy": 0.302,
+   "queued_at": "2026-12-13T08:02:35Z"
   },
   {
    "slug": "AuspiciousKawaiiEggOhMyDog-3VFofSc2K7oNUGiN",
