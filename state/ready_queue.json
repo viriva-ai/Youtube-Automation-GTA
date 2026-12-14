@@ -1,56 +1,6 @@
 {
- "updated_at": "2026-12-14T06:05:39Z",
+ "updated_at": "2026-12-14T06:12:16Z",
  "queue": [
-  {
-   "slug": "HandsomeAgileGrouseBibleThump-1a1NT7ZlEDa_cJ7x",
-   "channel": "silky",
-   "url": "https://www.twitch.tv/silky/clip/HandsomeAgileGrouseBibleThump-1a1NT7ZlEDa_cJ7x",
-   "title": "BEA",
-   "duration": 40.234,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4225,
-   "flags": [
-    "cutscene-like frames 40%",
-    "possible nudity (exposed 5%, suggestive 0%)"
-   ],
-   "vod_id": "2934535359",
-   "vod_offset": 22561.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 54.21,
-    "preroll_seconds": 13.97,
-    "words": 47,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 11.81,
-    "peak_at": 33.5,
-    "tail_silent_ratio": 0.167,
-    "sheets": 3,
-    "language_probability": 0.986,
-    "avg_word_prob": 0.558,
-    "energy": 0.602,
-    "review": {
-     "frames": 15,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 27.07,
-     "payoff_start": 33.2,
-     "payoff_peak": 33.55
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 27954934,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/868863280",
-    "release": "pkg-HandsomeAgileGrouseBibleThump-1a1NT7ZlEDa_cJ7x-1797055781",
-    "name": "pkg-HandsomeAgileGrouseBibleThump-1a1NT7ZlEDa_cJ7x.tar.gz",
-    "sha256": "7eba1262bda4a563aa5fc835f4eb313065bcbc54aea740d51adaf71a6b28f307"
-   },
-   "energy": 0.602,
-   "queued_at": "2026-12-12T06:10:44Z"
-  },
   {
    "slug": "SquarePlacidGerbilArsonNoSexy-zk6t0dX3Nl8Fe4up",
    "channel": "ishowspeed_yt",
@@ -146,55 +96,6 @@
    },
    "energy": 0.532,
    "queued_at": "2026-12-13T01:39:00Z"
-  },
-  {
-   "slug": "AbnegateDrabDonutThunBeast-ixFrUToOaallQSIv",
-   "channel": "silky",
-   "url": "https://www.twitch.tv/silky/clip/AbnegateDrabDonutThunBeast-ixFrUToOaallQSIv",
-   "title": "different ending",
-   "duration": 30.0,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3651,
-   "flags": [
-    "cutscene-like frames 33%"
-   ],
-   "vod_id": "2934535359",
-   "vod_offset": 5096.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 100,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 4.81,
-    "peak_at": 24.0,
-    "tail_silent_ratio": 0.5,
-    "sheets": 3,
-    "language_probability": 0.978,
-    "avg_word_prob": 0.694,
-    "energy": 0.52,
-    "review": {
-     "frames": 16,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 14.51,
-     "payoff_start": 22.9,
-     "payoff_peak": 24.35
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 15769414,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/868864598",
-    "release": "pkg-AbnegateDrabDonutThunBeast-ixFrUToOaallQSIv-1797055812",
-    "name": "pkg-AbnegateDrabDonutThunBeast-ixFrUToOaallQSIv.tar.gz",
-    "sha256": "817e393fe1b2e1b79a429586c408e735cf209dd37f83c2a1dfecde9324aa72e6"
-   },
-   "energy": 0.52,
-   "queued_at": "2026-12-12T06:10:44Z"
   },
   {
    "slug": "LightHelplessSowAsianGlow-P-Am9xq9echJF6vX",
