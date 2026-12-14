@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T07:05:53Z",
+ "updated_at": "2026-12-14T07:13:09Z",
  "queue": [
   {
    "slug": "SquarePlacidGerbilArsonNoSexy-zk6t0dX3Nl8Fe4up",
@@ -1003,6 +1003,53 @@
    },
    "energy": 0.302,
    "queued_at": "2026-12-13T08:02:35Z"
+  },
+  {
+   "slug": "BombasticRepleteBisonSoonerLater-vwKkoCxQBFc8UUvF",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/BombasticRepleteBisonSoonerLater-vwKkoCxQBFc8UUvF",
+   "title": "LMAO HTE MASTERBAITEER",
+   "duration": 12.586,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2079,
+   "flags": [],
+   "vod_id": "2932628190",
+   "vod_offset": 39958.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 26.57,
+    "preroll_seconds": 13.98,
+    "words": 65,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.13,
+    "peak_at": 6.0,
+    "tail_silent_ratio": 0.625,
+    "sheets": 2,
+    "language_probability": 0.99,
+    "avg_word_prob": 0.778,
+    "energy": 0.246,
+    "review": {
+     "frames": 14,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 3.89,
+     "payoff_start": 14.9,
+     "payoff_peak": 17.35
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 14194919,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/878346336",
+    "release": "pkg-BombasticRepleteBisonSoonerLater-vwKkoCxQBFc8UUvF-1797232387",
+    "name": "pkg-BombasticRepleteBisonSoonerLater-vwKkoCxQBFc8UUvF.tar.gz",
+    "sha256": "f325967cb5e206ef5f8521b5431de52b013b4ef65046ae411db5652428b07aab"
+   },
+   "energy": 0.246,
+   "queued_at": "2026-12-14T07:13:09Z"
   },
   {
    "slug": "AuspiciousKawaiiEggOhMyDog-3VFofSc2K7oNUGiN",
