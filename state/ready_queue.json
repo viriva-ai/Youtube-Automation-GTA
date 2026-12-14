@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T15:03:14Z",
+ "updated_at": "2026-12-14T17:05:22Z",
  "queue": [
   {
    "slug": "VivaciousFunnyLeopardKappa-Qsm7TSfhbYU_MaF6",
@@ -1005,6 +1005,53 @@
    },
    "energy": 0.2,
    "queued_at": "2026-12-13T18:12:59Z"
+  },
+  {
+   "slug": "FrailNiceWolfPraiseIt-1f7iXd4jn6YNwjdu",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/FrailNiceWolfPraiseIt-1f7iXd4jn6YNwjdu",
+   "title": "infiel",
+   "duration": 49.883333,
+   "game": "Grand Theft Auto VI",
+   "score": 0.0885,
+   "flags": [],
+   "vod_id": "2951190901",
+   "vod_offset": 12484.0,
+   "preroll_seconds": 10.1,
+   "metrics": {
+    "duration": 59.98,
+    "preroll_seconds": 10.1,
+    "words": 100,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.89,
+    "peak_at": 22.5,
+    "tail_silent_ratio": 0.208,
+    "sheets": 3,
+    "language_probability": 0.928,
+    "avg_word_prob": 0.835,
+    "energy": 0.124,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 16.82,
+     "payoff_start": 22.1,
+     "payoff_peak": 22.35
+    }
+   },
+   "package": {
+    "preroll_seconds": 10.1,
+    "bytes": 15280100,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/880761173",
+    "release": "pkg-FrailNiceWolfPraiseIt-1f7iXd4jn6YNwjdu-1797267917",
+    "name": "pkg-FrailNiceWolfPraiseIt-1f7iXd4jn6YNwjdu.tar.gz",
+    "sha256": "bddee7cd6534b4505b78ef2eda62dce1c6e547b17e47bdab0e377718ac0afa58"
+   },
+   "energy": 0.124,
+   "queued_at": "2026-12-14T17:05:22Z"
   }
  ]
 }
