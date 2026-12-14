@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T03:18:53Z",
+ "updated_at": "2026-12-14T03:25:35Z",
  "queue": [
   {
    "slug": "HandsomeAgileGrouseBibleThump-1a1NT7ZlEDa_cJ7x",
@@ -115,73 +115,6 @@
    "vod_title": "Rivals Season 11.5 UPDATE!! #MarvelRivalsSeasonUpdate #Dracula",
    "clip_start": 21043.0,
    "queued_at": "2026-12-12T04:07:36Z"
-  },
-  {
-   "slug": "vod2956009351-19106",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/videos/2956009351?t=5h18m26s",
-   "title": "",
-   "duration": 32.0,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4032,
-   "flags": [
-    "cutscene-like frames 41%"
-   ],
-   "vod_id": "2956009351",
-   "vod_offset": 19138.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 45.97,
-    "preroll_seconds": 13.97,
-    "words": 84,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 4.89,
-    "peak_at": 39.75,
-    "tail_silent_ratio": 0.083,
-    "sheets": 3,
-    "language_probability": 0.987,
-    "avg_word_prob": 0.819,
-    "energy": 0.576,
-    "kind": "vod_spike",
-    "chat": {
-     "peak": 19130.0,
-     "onset": 19130.0,
-     "ratio": 3.18,
-     "rate": 2.53,
-     "hype": 0.42
-    },
-    "review": {
-     "frames": 13,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 31.93,
-     "payoff_start": 39.5,
-     "payoff_peak": 39.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 29171380,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/868395184",
-    "release": "pkg-vod2956009351-19106-1797045719",
-    "name": "pkg-vod2956009351-19106.tar.gz",
-    "sha256": "5fc704b23e81ec3a6faaf1b903f786062af74133e3a51f3f6044865c8d516283"
-   },
-   "kind": "vod_spike",
-   "energy": 0.576,
-   "chat": {
-    "peak": 19130.0,
-    "onset": 19130.0,
-    "ratio": 3.18,
-    "rate": 2.53,
-    "hype": 0.42
-   },
-   "vod_title": "Rivals Season 11.5 UPDATE!! #MarvelRivalsSeasonUpdate #Dracula",
-   "clip_start": 19106.0,
-   "queued_at": "2026-12-12T03:22:38Z"
   },
   {
    "slug": "SquarePlacidGerbilArsonNoSexy-zk6t0dX3Nl8Fe4up",
