@@ -1,6 +1,53 @@
 {
- "updated_at": "2026-12-14T22:54:30Z",
+ "updated_at": "2026-12-14T23:03:05Z",
  "queue": [
+  {
+   "slug": "AgileRacyEyeballPeteZaroll-WHotgUFBJszH3lxK",
+   "channel": "jshock9nine",
+   "url": "https://www.twitch.tv/jshock9nine/clip/AgileRacyEyeballPeteZaroll-WHotgUFBJszH3lxK",
+   "title": "Jshock knocks out a random dude in the park and takes his stuff 👊😭 GTA 6",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4198,
+   "flags": [],
+   "vod_id": "2935528850",
+   "vod_offset": 16739.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 57,
+    "language": "en",
+    "music_ratio": 0.033,
+    "spike_ratio": 14.89,
+    "peak_at": 11.25,
+    "tail_silent_ratio": 0.833,
+    "sheets": 3,
+    "language_probability": 0.998,
+    "avg_word_prob": 0.693,
+    "energy": 0.599,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 9.72,
+     "payoff_start": 14.9,
+     "payoff_peak": 15.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 26112320,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/882194815",
+    "release": "pkg-AgileRacyEyeballPeteZaroll-WHotgUFBJszH3lxK-1797289351",
+    "name": "pkg-AgileRacyEyeballPeteZaroll-WHotgUFBJszH3lxK.tar.gz",
+    "sha256": "8d54a8f501d74072f8238b4f0603e92b69f382d79a91005f720e95444a5f9931"
+   },
+   "energy": 0.599,
+   "queued_at": "2026-12-14T23:03:05Z"
+  },
   {
    "slug": "TacitVastPonyMingLee-QH83gXc6J-PGxCFF",
    "channel": "yourragegaming",
