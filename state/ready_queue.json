@@ -1,53 +1,6 @@
 {
- "updated_at": "2026-12-14T18:00:40Z",
+ "updated_at": "2026-12-14T22:54:30Z",
  "queue": [
-  {
-   "slug": "HungryFantasticRuffGrammarKing-gYpdfbsSTPcT-FWQ",
-   "channel": "caseoh_",
-   "url": "https://www.twitch.tv/caseoh_/clip/HungryFantasticRuffGrammarKing-gYpdfbsSTPcT-FWQ",
-   "title": "“Ban The Guy Who Just Said Stormtrooper Aim” 😆",
-   "duration": 42.304,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2888,
-   "flags": [],
-   "vod_id": "2934099165",
-   "vod_offset": 21574.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 56.28,
-    "preroll_seconds": 13.97,
-    "words": 88,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 2.8,
-    "peak_at": 43.5,
-    "tail_silent_ratio": 0.583,
-    "sheets": 3,
-    "language_probability": 0.996,
-    "avg_word_prob": 0.666,
-    "energy": 0.4,
-    "review": {
-     "frames": 16,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 31.01,
-     "payoff_start": 41.9,
-     "payoff_peak": 43.65
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 48754058,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/871432880",
-    "release": "pkg-HungryFantasticRuffGrammarKing-gYpdfbsSTPcT-FWQ-1797102900",
-    "name": "pkg-HungryFantasticRuffGrammarKing-gYpdfbsSTPcT-FWQ.tar.gz",
-    "sha256": "6e4270b8432e3a12a33b1a347063b6c6878e32514ed07385888b5ecbafd2f8d6"
-   },
-   "energy": 0.4,
-   "queued_at": "2026-12-12T19:15:04Z"
-  },
   {
    "slug": "TacitVastPonyMingLee-QH83gXc6J-PGxCFF",
    "channel": "yourragegaming",
@@ -145,51 +98,53 @@
    "queued_at": "2026-12-13T18:43:31Z"
   },
   {
-   "slug": "EmpathicDrabNuggetsPlanking-l780vdNkU1yTgNU_",
-   "channel": "auronplay",
-   "url": "https://www.twitch.tv/auronplay/clip/EmpathicDrabNuggetsPlanking-l780vdNkU1yTgNU_",
-   "title": "Auron habla del mapa",
-   "duration": 30.0,
+   "slug": "TransparentHardTardigradeVoteNay-ybKtLi0n4aHNIMMM",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/TransparentHardTardigradeVoteNay-ybKtLi0n4aHNIMMM",
+   "title": "MONO NO ENCESTA LA BOLA, PERO SI CARGA",
+   "duration": 29.354,
    "game": "Grand Theft Auto VI",
-   "score": 0.2684,
-   "flags": [],
-   "vod_id": "2933675245",
-   "vod_offset": 22768.0,
-   "preroll_seconds": 13.97,
+   "score": 0.2702,
+   "flags": [
+    "cutscene-like frames 34%"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 3676.0,
+   "preroll_seconds": 13.98,
    "metrics": {
-    "duration": 43.97,
-    "preroll_seconds": 13.97,
-    "words": 45,
+    "duration": 43.34,
+    "preroll_seconds": 13.98,
+    "words": 53,
     "language": "es",
     "music_ratio": 0.0,
-    "spike_ratio": 5.11,
-    "peak_at": 18.75,
-    "tail_silent_ratio": 0.0,
+    "spike_ratio": 10.45,
+    "peak_at": 22.5,
+    "tail_silent_ratio": 0.333,
     "sheets": 3,
-    "language_probability": 0.972,
-    "avg_word_prob": 0.696,
-    "energy": 0.382,
+    "language_probability": 0.975,
+    "avg_word_prob": 0.792,
+    "energy": 0.381,
     "review": {
-     "frames": 15,
-     "flags": 0
+     "frames": 16,
+     "flags": 1
     },
     "narration": {
-     "setup_start": 7.44,
-     "payoff_start": 18.3,
-     "payoff_peak": 19.35
+     "setup_start": 21.94,
+     "payoff_start": 26.4,
+     "payoff_peak": 27.55
     }
    },
    "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 22373062,
+    "preroll_seconds": 13.98,
+    "bytes": 15285512,
     "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/871405877",
-    "release": "pkg-EmpathicDrabNuggetsPlanking-l780vdNkU1yTgNU_-1797102379",
-    "name": "pkg-EmpathicDrabNuggetsPlanking-l780vdNkU1yTgNU_.tar.gz",
-    "sha256": "8e3be15bc64dc500c432e50ff418f7ce22e52b92b06cdbe237a565bd921cafb4"
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/882156919",
+    "release": "pkg-TransparentHardTardigradeVoteNay-ybKtLi0n4aHNIMMM-1797288691",
+    "name": "pkg-TransparentHardTardigradeVoteNay-ybKtLi0n4aHNIMMM.tar.gz",
+    "sha256": "580b2b00df40cdbaba6db6aba3fbb32990ba496f8ab9095ddb3cf6b5153bb599"
    },
-   "energy": 0.382,
-   "queued_at": "2026-12-12T19:06:55Z"
+   "energy": 0.381,
+   "queued_at": "2026-12-14T22:54:30Z"
   },
   {
    "slug": "SillyRudeAdminSuperVinlin-EQe8nG-7TQ9aLmmU",
@@ -286,53 +241,6 @@
    "queued_at": "2026-12-13T14:36:20Z"
   },
   {
-   "slug": "BitterAssiduousClipsmomStoneLightning-_9aZOYgG6VRtZmbx",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/BitterAssiduousClipsmomStoneLightning-_9aZOYgG6VRtZmbx",
-   "title": "un dia tranquilo en el trabajo",
-   "duration": 30.0,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2524,
-   "flags": [],
-   "vod_id": "2933884560",
-   "vod_offset": 23870.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 43.98,
-    "preroll_seconds": 13.98,
-    "words": 43,
-    "language": "es",
-    "music_ratio": 0.033,
-    "spike_ratio": 3.14,
-    "peak_at": 40.0,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.98,
-    "avg_word_prob": 0.585,
-    "energy": 0.356,
-    "review": {
-     "frames": 11,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 35.46,
-     "payoff_start": 41.0,
-     "payoff_peak": 42.15
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 30004893,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/871459071",
-    "release": "pkg-BitterAssiduousClipsmomStoneLightning-_9aZOYgG6VRtZmbx-1797103383",
-    "name": "pkg-BitterAssiduousClipsmomStoneLightning-_9aZOYgG6VRtZmbx.tar.gz",
-    "sha256": "30b325c02810ccb248b554fc26694f88f455e946496eca2c25c62674fd507f84"
-   },
-   "energy": 0.356,
-   "queued_at": "2026-12-12T19:23:06Z"
-  },
-  {
    "slug": "CooperativeShyCamelAllenHuhu-2nXxjJLt2HyVbKil",
    "channel": "auronplay",
    "url": "https://www.twitch.tv/auronplay/clip/CooperativeShyCamelAllenHuhu-2nXxjJLt2HyVbKil",
@@ -380,6 +288,53 @@
    },
    "energy": 0.346,
    "queued_at": "2026-12-13T23:38:54Z"
+  },
+  {
+   "slug": "RelievedDepressedOilGivePLZ-9XNEVy-xHDjUiwpf",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/RelievedDepressedOilGivePLZ-9XNEVy-xHDjUiwpf",
+   "title": "hola!:D",
+   "duration": 15.36,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2312,
+   "flags": [],
+   "vod_id": "2946312362",
+   "vod_offset": 11034.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 29.33,
+    "preroll_seconds": 13.97,
+    "words": 61,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.97,
+    "peak_at": 2.25,
+    "tail_silent_ratio": 0.0,
+    "sheets": 2,
+    "language_probability": 0.961,
+    "avg_word_prob": 0.448,
+    "energy": 0.326,
+    "review": {
+     "frames": 14,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 10.44,
+     "payoff_start": 17.7,
+     "payoff_peak": 18.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 13365130,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/882163156",
+    "release": "pkg-RelievedDepressedOilGivePLZ-9XNEVy-xHDjUiwpf-1797288801",
+    "name": "pkg-RelievedDepressedOilGivePLZ-9XNEVy-xHDjUiwpf.tar.gz",
+    "sha256": "e977d6704ebac7b17fdc50764518cacec760ec0ecbc8beb518dde884ce552bd4"
+   },
+   "energy": 0.326,
+   "queued_at": "2026-12-14T22:54:30Z"
   },
   {
    "slug": "AuspiciousShortPepperCorgiDerp-284kaEOtSoRzIWMJ",
@@ -474,100 +429,6 @@
    },
    "energy": 0.326,
    "queued_at": "2026-12-13T02:52:39Z"
-  },
-  {
-   "slug": "ArtisticGentleYogurtCmonBruh-nSoDCi3M7rCMKiP_",
-   "channel": "auronplay",
-   "url": "https://www.twitch.tv/auronplay/clip/ArtisticGentleYogurtCmonBruh-nSoDCi3M7rCMKiP_",
-   "title": "la acróbata de Lucía",
-   "duration": 26.25,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2258,
-   "flags": [],
-   "vod_id": "2941494152",
-   "vod_offset": 10296.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 40.23,
-    "preroll_seconds": 13.98,
-    "words": 24,
-    "language": "es",
-    "music_ratio": 0.036,
-    "spike_ratio": 4.92,
-    "peak_at": 2.25,
-    "tail_silent_ratio": 0.25,
-    "sheets": 2,
-    "language_probability": 0.941,
-    "avg_word_prob": 0.785,
-    "energy": 0.321,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 21.65,
-     "payoff_start": 25.4,
-     "payoff_peak": 25.85
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 34996905,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/871910732",
-    "release": "pkg-ArtisticGentleYogurtCmonBruh-nSoDCi3M7rCMKiP_-1797112027",
-    "name": "pkg-ArtisticGentleYogurtCmonBruh-nSoDCi3M7rCMKiP_.tar.gz",
-    "sha256": "11a582f3e248396eefea24e3bd6cd0117c9e9058ab4ac03502cc4a3a272ae22c"
-   },
-   "energy": 0.321,
-   "queued_at": "2026-12-12T21:47:10Z"
-  },
-  {
-   "slug": "PrettiestBlightedPepperoniRalpherZ-vK24atY7iqqWb1cG",
-   "channel": "auronplay",
-   "url": "https://www.twitch.tv/auronplay/clip/PrettiestBlightedPepperoniRalpherZ-vK24atY7iqqWb1cG",
-   "title": "nacimiento",
-   "duration": 24.234,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2229,
-   "flags": [],
-   "vod_id": "2938386346",
-   "vod_offset": 13504.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 38.21,
-    "preroll_seconds": 13.97,
-    "words": 44,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 8.58,
-    "peak_at": 3.0,
-    "tail_silent_ratio": 0.25,
-    "sheets": 2,
-    "language_probability": 0.348,
-    "avg_word_prob": 0.431,
-    "energy": 0.317,
-    "review": {
-     "frames": 14,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 24.27,
-     "payoff_start": 31.4,
-     "payoff_peak": 31.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 11079799,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/871992929",
-    "release": "pkg-PrettiestBlightedPepperoniRalpherZ-vK24atY7iqqWb1cG-1797113696",
-    "name": "pkg-PrettiestBlightedPepperoniRalpherZ-vK24atY7iqqWb1cG.tar.gz",
-    "sha256": "ca9dab6f2c412d6ee371a0fbe5746874e305dcb521a88f8a1d04d19c45f39a11"
-   },
-   "energy": 0.317,
-   "queued_at": "2026-12-12T22:15:54Z"
   },
   {
    "slug": "BelovedZanyEggKevinTurtle-P9a_mb7jRC8NhvYW",
@@ -762,53 +623,51 @@
    "queued_at": "2026-12-14T07:13:09Z"
   },
   {
-   "slug": "AuspiciousKawaiiEggOhMyDog-3VFofSc2K7oNUGiN",
-   "channel": "auronplay",
-   "url": "https://www.twitch.tv/auronplay/clip/AuspiciousKawaiiEggOhMyDog-3VFofSc2K7oNUGiN",
-   "title": "las mujeres facturan",
-   "duration": 30.02,
+   "slug": "BlatantCharmingPterodactylMrDestructoid-OC15NpH1RKCY5Jfr",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/BlatantCharmingPterodactylMrDestructoid-OC15NpH1RKCY5Jfr",
+   "title": "Son explorable 🌃",
+   "duration": 36.783333,
    "game": "Grand Theft Auto VI",
-   "score": 0.1718,
-   "flags": [
-    "music spans 1 (ratio 6%)"
-   ],
-   "vod_id": "2936129297",
-   "vod_offset": 8420.0,
-   "preroll_seconds": 13.97,
+   "score": 0.1854,
+   "flags": [],
+   "vod_id": "2937487056",
+   "vod_offset": 1660.0,
+   "preroll_seconds": 13.98,
    "metrics": {
-    "duration": 44.01,
-    "preroll_seconds": 13.97,
-    "words": 70,
+    "duration": 50.77,
+    "preroll_seconds": 13.98,
+    "words": 107,
     "language": "es",
-    "music_ratio": 0.055,
-    "spike_ratio": 4.17,
-    "peak_at": 33.0,
-    "tail_silent_ratio": 0.917,
+    "music_ratio": 0.0,
+    "spike_ratio": 1.67,
+    "peak_at": 1.25,
+    "tail_silent_ratio": 0.5,
     "sheets": 3,
-    "language_probability": 0.992,
-    "avg_word_prob": 0.534,
-    "energy": 0.244,
+    "language_probability": 0.929,
+    "avg_word_prob": 0.814,
+    "energy": 0.259,
     "review": {
      "frames": 15,
-     "flags": 2
+     "flags": 1
     },
     "narration": {
-     "setup_start": 25.2,
-     "payoff_start": 29.5,
-     "payoff_peak": 30.15
+     "setup_start": 9.8,
+     "payoff_start": 15.8,
+     "payoff_peak": 16.15
     }
    },
    "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 17071256,
+    "preroll_seconds": 13.98,
+    "bytes": 21148634,
     "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/871831530",
-    "release": "pkg-AuspiciousKawaiiEggOhMyDog-3VFofSc2K7oNUGiN-1797110356",
-    "name": "pkg-AuspiciousKawaiiEggOhMyDog-3VFofSc2K7oNUGiN.tar.gz",
-    "sha256": "bb87507eaad6e4b1b8b6b093749c4780e1738980bc6a868c7eccef488b923d91"
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/882166683",
+    "release": "pkg-BlatantCharmingPterodactylMrDestructoid-OC15NpH1RKCY5Jfr-1797288865",
+    "name": "pkg-BlatantCharmingPterodactylMrDestructoid-OC15NpH1RKCY5Jfr.tar.gz",
+    "sha256": "4586dfeeda09e3e675e6ef20b7d7d5ee3d2c273a245c40bb7fece9fc576b7a3c"
    },
-   "energy": 0.244,
-   "queued_at": "2026-12-12T21:19:19Z"
+   "energy": 0.259,
+   "queued_at": "2026-12-14T22:54:30Z"
   },
   {
    "slug": "FunDignifiedChimpanzeeTBCheesePull-t9jQz7-tIxgikn8s",
