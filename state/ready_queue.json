@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T14:34:07Z",
+ "updated_at": "2026-12-15T14:40:39Z",
  "queue": [
   {
    "slug": "AgileRacyEyeballPeteZaroll-WHotgUFBJszH3lxK",
@@ -480,53 +480,6 @@
    },
    "energy": 0.334,
    "queued_at": "2026-12-14T01:53:06Z"
-  },
-  {
-   "slug": "LovelyDependableSwordCoolStoryBro-WaDuUdcGw5bSYTPA",
-   "channel": "caseoh_",
-   "url": "https://www.twitch.tv/caseoh_/clip/LovelyDependableSwordCoolStoryBro-WaDuUdcGw5bSYTPA",
-   "title": "caseoh started singing",
-   "duration": 30.018,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2655,
-   "flags": [],
-   "vod_id": "2934099165",
-   "vod_offset": 29933.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 44.01,
-    "preroll_seconds": 13.97,
-    "words": 91,
-    "language": "en",
-    "music_ratio": 0.044,
-    "spike_ratio": 2.63,
-    "peak_at": 40.5,
-    "tail_silent_ratio": 0.542,
-    "sheets": 3,
-    "language_probability": 0.998,
-    "avg_word_prob": 0.842,
-    "energy": 0.376,
-    "review": {
-     "frames": 14,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 29.49,
-     "payoff_start": 35.6,
-     "payoff_peak": 36.15
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 26722496,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/874975812",
-    "release": "pkg-LovelyDependableSwordCoolStoryBro-WaDuUdcGw5bSYTPA-1797172573",
-    "name": "pkg-LovelyDependableSwordCoolStoryBro-WaDuUdcGw5bSYTPA.tar.gz",
-    "sha256": "44655d47fdebe9356a6191a0f42e8594fcf5c59cec6b80f930685243a5ff1bb0"
-   },
-   "energy": 0.376,
-   "queued_at": "2026-12-13T14:36:20Z"
   },
   {
    "slug": "EnjoyableColdLouseDxAbomb-1H6x-rpW2yX6mDHI",
