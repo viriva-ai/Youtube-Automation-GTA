@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T15:00:49Z",
+ "updated_at": "2026-12-15T16:00:52Z",
  "queue": [
   {
    "slug": "CautiousInterestingPigPoooound-1L9jFFwfamZi-luW",
@@ -881,55 +881,6 @@
    },
    "energy": 0.259,
    "queued_at": "2026-12-14T22:54:30Z"
-  },
-  {
-   "slug": "FunDignifiedChimpanzeeTBCheesePull-t9jQz7-tIxgikn8s",
-   "channel": "caseoh_",
-   "url": "https://www.twitch.tv/caseoh_/clip/FunDignifiedChimpanzeeTBCheesePull-t9jQz7-tIxgikn8s",
-   "title": "such a fancy hotel",
-   "duration": 34.581,
-   "game": "Grand Theft Auto VI",
-   "score": 0.1544,
-   "flags": [
-    "cutscene-like frames 60%"
-   ],
-   "vod_id": "2932628190",
-   "vod_offset": 44711.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 48.56,
-    "preroll_seconds": 13.98,
-    "words": 85,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 4.09,
-    "peak_at": 25.75,
-    "tail_silent_ratio": 0.583,
-    "sheets": 3,
-    "language_probability": 0.991,
-    "avg_word_prob": 0.781,
-    "energy": 0.215,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 17.96,
-     "payoff_start": 25.1,
-     "payoff_peak": 25.85
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 16726707,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/875051456",
-    "release": "pkg-FunDignifiedChimpanzeeTBCheesePull-t9jQz7-tIxgikn8s-1797173814",
-    "name": "pkg-FunDignifiedChimpanzeeTBCheesePull-t9jQz7-tIxgikn8s.tar.gz",
-    "sha256": "18c6da451ceb38bbd688a6686acfb0b2607900aa469dd19a9fb53df5a209284a"
-   },
-   "energy": 0.215,
-   "queued_at": "2026-12-13T14:56:57Z"
   },
   {
    "slug": "CulturedTenuousTigerFutureMan-s2UckBJgD4lNEkUW",
