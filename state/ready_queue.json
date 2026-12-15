@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T14:13:39Z",
+ "updated_at": "2026-12-15T14:21:08Z",
  "queue": [
   {
    "slug": "AgileRacyEyeballPeteZaroll-WHotgUFBJszH3lxK",
@@ -47,6 +47,53 @@
    },
    "energy": 0.599,
    "queued_at": "2026-12-14T23:03:05Z"
+  },
+  {
+   "slug": "PiliableSillyLlamaYouWHY-jecoDNZnHxNKzXAm",
+   "channel": "jshock9nine",
+   "url": "https://www.twitch.tv/jshock9nine/clip/PiliableSillyLlamaYouWHY-jecoDNZnHxNKzXAm",
+   "title": "rr",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3847,
+   "flags": [],
+   "vod_id": "2933229690",
+   "vod_offset": 6649.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 35,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 8.35,
+    "peak_at": 25.25,
+    "tail_silent_ratio": 0.25,
+    "sheets": 3,
+    "language_probability": 0.994,
+    "avg_word_prob": 0.715,
+    "energy": 0.549,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 24.45,
+     "payoff_start": 32.6,
+     "payoff_peak": 33.35
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 21147391,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/885478946",
+    "release": "pkg-PiliableSillyLlamaYouWHY-jecoDNZnHxNKzXAm-1797344463",
+    "name": "pkg-PiliableSillyLlamaYouWHY-jecoDNZnHxNKzXAm.tar.gz",
+    "sha256": "5d96851eedb8d39e2de17bcf5e51a7e3d897697a75f3cf1aa62a6ecd3e700e65"
+   },
+   "energy": 0.549,
+   "queued_at": "2026-12-15T14:21:08Z"
   },
   {
    "slug": "CautiousInterestingPigPoooound-1L9jFFwfamZi-luW",
