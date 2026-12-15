@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T02:51:44Z",
+ "updated_at": "2026-12-15T02:58:33Z",
  "queue": [
   {
    "slug": "AgileRacyEyeballPeteZaroll-WHotgUFBJszH3lxK",
@@ -431,53 +431,6 @@
    "queued_at": "2026-12-13T18:12:59Z"
   },
   {
-   "slug": "CreativeCuteFiddleheadsFeelsBadMan-kyXFPyLCBl-_LsHO",
-   "channel": "auronplay",
-   "url": "https://www.twitch.tv/auronplay/clip/CreativeCuteFiddleheadsFeelsBadMan-kyXFPyLCBl-_LsHO",
-   "title": "El mejor conduciendo",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2301,
-   "flags": [],
-   "vod_id": "2941494152",
-   "vod_offset": 11700.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 22,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 4.44,
-    "peak_at": 38.0,
-    "tail_silent_ratio": 0.125,
-    "sheets": 3,
-    "language_probability": 0.691,
-    "avg_word_prob": 0.694,
-    "energy": 0.326,
-    "review": {
-     "frames": 13,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 33.12,
-     "payoff_start": 37.4,
-     "payoff_peak": 37.85
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 36555306,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/872762380",
-    "release": "pkg-CreativeCuteFiddleheadsFeelsBadMan-kyXFPyLCBl-_LsHO-1797130315",
-    "name": "pkg-CreativeCuteFiddleheadsFeelsBadMan-kyXFPyLCBl-_LsHO.tar.gz",
-    "sha256": "92f7a25920a7145e0541e51bcce3c0adb9b0f3ac1ccea8f217461c366564d0cf"
-   },
-   "energy": 0.326,
-   "queued_at": "2026-12-13T02:52:39Z"
-  },
-  {
    "slug": "BelovedZanyEggKevinTurtle-P9a_mb7jRC8NhvYW",
    "channel": "caseoh_",
    "url": "https://www.twitch.tv/caseoh_/clip/BelovedZanyEggKevinTurtle-P9a_mb7jRC8NhvYW",
@@ -525,55 +478,6 @@
    },
    "energy": 0.311,
    "queued_at": "2026-12-13T04:57:45Z"
-  },
-  {
-   "slug": "EasyCrunchyLadiesStrawBeary-EeRjjIN43vGSodAn",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/EasyCrunchyLadiesStrawBeary-EeRjjIN43vGSodAn",
-   "title": "Siempre la misma mierda",
-   "duration": 17.216667,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2189,
-   "flags": [
-    "cutscene-like frames 65%"
-   ],
-   "vod_id": "2938666621",
-   "vod_offset": 5082.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 31.2,
-    "preroll_seconds": 13.98,
-    "words": 41,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 4.08,
-    "peak_at": 27.75,
-    "tail_silent_ratio": 0.333,
-    "sheets": 2,
-    "language_probability": 0.925,
-    "avg_word_prob": 0.441,
-    "energy": 0.309,
-    "review": {
-     "frames": 14,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 8.12,
-     "payoff_start": 15.4,
-     "payoff_peak": 15.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 12942251,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/872764643",
-    "release": "pkg-EasyCrunchyLadiesStrawBeary-EeRjjIN43vGSodAn-1797130357",
-    "name": "pkg-EasyCrunchyLadiesStrawBeary-EeRjjIN43vGSodAn.tar.gz",
-    "sha256": "c3dc11cb0210708e34e8249c05c6d04c684902dfbe45c9e840d32b32ba391f07"
-   },
-   "energy": 0.309,
-   "queued_at": "2026-12-13T02:52:39Z"
   },
   {
    "slug": "DiligentEnjoyableMangetoutNinjaGrumpy-SDSKuHfFyGrQFt7P",
