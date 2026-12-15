@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T04:53:10Z",
+ "updated_at": "2026-12-15T04:59:46Z",
  "queue": [
   {
    "slug": "AgileRacyEyeballPeteZaroll-WHotgUFBJszH3lxK",
@@ -429,55 +429,6 @@
    },
    "energy": 0.323,
    "queued_at": "2026-12-13T18:12:59Z"
-  },
-  {
-   "slug": "BelovedZanyEggKevinTurtle-P9a_mb7jRC8NhvYW",
-   "channel": "caseoh_",
-   "url": "https://www.twitch.tv/caseoh_/clip/BelovedZanyEggKevinTurtle-P9a_mb7jRC8NhvYW",
-   "title": "k",
-   "duration": 30.006,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2202,
-   "flags": [
-    "cutscene-like frames 37%"
-   ],
-   "vod_id": "2937666104",
-   "vod_offset": 5938.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 84,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 2.82,
-    "peak_at": 40.5,
-    "tail_silent_ratio": 0.708,
-    "sheets": 3,
-    "language_probability": 0.993,
-    "avg_word_prob": 0.721,
-    "energy": 0.311,
-    "review": {
-     "frames": 11,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 33.73,
-     "payoff_start": 40.2,
-     "payoff_peak": 40.45
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 31828907,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/873114243",
-    "release": "pkg-BelovedZanyEggKevinTurtle-P9a_mb7jRC8NhvYW-1797137862",
-    "name": "pkg-BelovedZanyEggKevinTurtle-P9a_mb7jRC8NhvYW.tar.gz",
-    "sha256": "8bc6e79fd22b3048c96990fd4695f1f99d214aca522d50123ddb1ad85a9bc8b1"
-   },
-   "energy": 0.311,
-   "queued_at": "2026-12-13T04:57:45Z"
   },
   {
    "slug": "DiligentEnjoyableMangetoutNinjaGrumpy-SDSKuHfFyGrQFt7P",
