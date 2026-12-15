@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T06:03:34Z",
+ "updated_at": "2026-12-15T06:12:18Z",
  "queue": [
   {
    "slug": "AgileRacyEyeballPeteZaroll-WHotgUFBJszH3lxK",
@@ -335,6 +335,74 @@
    },
    "energy": 0.346,
    "queued_at": "2026-12-13T23:38:54Z"
+  },
+  {
+   "slug": "vod2959135788-12741",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2959135788?t=3h32m21s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2338,
+   "flags": [
+    "music spans 4 (ratio 22%)",
+    "cutscene-like frames 31%"
+   ],
+   "vod_id": "2959135788",
+   "vod_offset": 12773.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 45.98,
+    "preroll_seconds": 13.98,
+    "words": 28,
+    "language": "en",
+    "music_ratio": 0.188,
+    "spike_ratio": 2.21,
+    "peak_at": 37.75,
+    "tail_silent_ratio": 0.167,
+    "sheets": 3,
+    "language_probability": 0.761,
+    "avg_word_prob": 0.494,
+    "energy": 0.334,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 12765.0,
+     "onset": 12765.0,
+     "ratio": 2.38,
+     "rate": 2.8,
+     "hype": 0.36
+    },
+    "review": {
+     "frames": 15,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 29.5,
+     "payoff_start": 35.5,
+     "payoff_peak": 37.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 32094496,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/883617337",
+    "release": "pkg-vod2959135788-12741-1797315134",
+    "name": "pkg-vod2959135788-12741.tar.gz",
+    "sha256": "dcddfc424d03998be6ef78b0465a54cb8c35eb756fc4fe2c9f579314ce180658"
+   },
+   "kind": "vod_spike",
+   "energy": 0.334,
+   "chat": {
+    "peak": 12765.0,
+    "onset": 12765.0,
+    "ratio": 2.38,
+    "rate": 2.8,
+    "hype": 0.36
+   },
+   "vod_title": "HI MY LOVES + TIWTTER REACTS + GTA 6 STORYMODE!! (getting close to the end)",
+   "clip_start": 12741.0,
+   "queued_at": "2026-12-15T06:12:18Z"
   },
   {
    "slug": "RelievedDepressedOilGivePLZ-9XNEVy-xHDjUiwpf",
