@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T23:36:47Z",
+ "updated_at": "2026-12-15T23:43:25Z",
  "queue": [
   {
    "slug": "SmilingCrowdedMushroomChefFrank-4Tzk7zPJMstQipW0",
@@ -525,55 +525,6 @@
    },
    "energy": 0.368,
    "queued_at": "2026-12-15T09:03:06Z"
-  },
-  {
-   "slug": "CooperativeShyCamelAllenHuhu-2nXxjJLt2HyVbKil",
-   "channel": "auronplay",
-   "url": "https://www.twitch.tv/auronplay/clip/CooperativeShyCamelAllenHuhu-2nXxjJLt2HyVbKil",
-   "title": "😂",
-   "duration": 30.0,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2431,
-   "flags": [
-    "music spans 2 (ratio 11%)"
-   ],
-   "vod_id": "2936129297",
-   "vod_offset": 8756.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.97,
-    "preroll_seconds": 13.97,
-    "words": 27,
-    "language": "es",
-    "music_ratio": 0.033,
-    "spike_ratio": 5.44,
-    "peak_at": 33.25,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.976,
-    "avg_word_prob": 0.627,
-    "energy": 0.346,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 20.69,
-     "payoff_start": 29.8,
-     "payoff_peak": 30.15
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 35919848,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/876914577",
-    "release": "pkg-CooperativeShyCamelAllenHuhu-2nXxjJLt2HyVbKil-1797205130",
-    "name": "pkg-CooperativeShyCamelAllenHuhu-2nXxjJLt2HyVbKil.tar.gz",
-    "sha256": "c576ea23206bbee928263e6b744d907594df13307ddc0647882533278a002721"
-   },
-   "energy": 0.346,
-   "queued_at": "2026-12-13T23:38:54Z"
   },
   {
    "slug": "vod2959135788-12741",
