@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T18:05:29Z",
+ "updated_at": "2026-12-15T21:47:00Z",
  "queue": [
   {
    "slug": "VivaciousLazyYakinikuM4xHeh-LXrm6dleEGC06LSa",
@@ -49,6 +49,53 @@
    },
    "energy": 0.447,
    "queued_at": "2026-12-15T09:23:55Z"
+  },
+  {
+   "slug": "FaintRealDonkeyTTours-QeVOtVrAz3rcbHt2",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/FaintRealDonkeyTTours-QeVOtVrAz3rcbHt2",
+   "title": "111",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3083,
+   "flags": [],
+   "vod_id": "2947662945",
+   "vod_offset": 17168.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 68,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 6.46,
+    "peak_at": 5.25,
+    "tail_silent_ratio": 0.542,
+    "sheets": 3,
+    "language_probability": 0.987,
+    "avg_word_prob": 0.742,
+    "energy": 0.436,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 19.9,
+     "payoff_start": 25.6,
+     "payoff_peak": 26.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 28473302,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/887295394",
+    "release": "pkg-FaintRealDonkeyTTours-QeVOtVrAz3rcbHt2-1797371180",
+    "name": "pkg-FaintRealDonkeyTTours-QeVOtVrAz3rcbHt2.tar.gz",
+    "sha256": "d7ba9dbfcb67451877ce9a3afc962c2196b67b7125d278605115992d63d37b28"
+   },
+   "energy": 0.436,
+   "queued_at": "2026-12-15T21:47:00Z"
   },
   {
    "slug": "NaiveFlaccidDonkeyM4xHeh-Z6T8KuAIYihvseW7",
@@ -145,102 +192,6 @@
    },
    "energy": 0.407,
    "queued_at": "2026-12-15T16:21:52Z"
-  },
-  {
-   "slug": "TacitVastPonyMingLee-QH83gXc6J-PGxCFF",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/TacitVastPonyMingLee-QH83gXc6J-PGxCFF",
-   "title": "p2",
-   "duration": 40.042,
-   "game": "Grand Theft Auto VI",
-   "score": 0.278,
-   "flags": [
-    "music spans 4 (ratio 18%)"
-   ],
-   "vod_id": "2954391037",
-   "vod_offset": 23879.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 54.03,
-    "preroll_seconds": 13.98,
-    "words": 122,
-    "language": "en",
-    "music_ratio": 0.089,
-    "spike_ratio": 2.9,
-    "peak_at": 16.75,
-    "tail_silent_ratio": 0.042,
-    "sheets": 3,
-    "language_probability": 0.968,
-    "avg_word_prob": 0.687,
-    "energy": 0.391,
-    "review": {
-     "frames": 16,
-     "flags": 3
-    },
-    "narration": {
-     "setup_start": 9.9,
-     "payoff_start": 15.9,
-     "payoff_peak": 16.85
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 28375239,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/875818579",
-    "release": "pkg-TacitVastPonyMingLee-QH83gXc6J-PGxCFF-1797186164",
-    "name": "pkg-TacitVastPonyMingLee-QH83gXc6J-PGxCFF.tar.gz",
-    "sha256": "850ac1f96888e3fe94c564b6a9467d56251d5c803bcf61f6e698c2eeed3ae113"
-   },
-   "energy": 0.391,
-   "queued_at": "2026-12-13T18:22:48Z"
-  },
-  {
-   "slug": "VastCheerfulDragonOhMyDog-QcdyialeRD8EMJ_D",
-   "channel": "caseoh_",
-   "url": "https://www.twitch.tv/caseoh_/clip/VastCheerfulDragonOhMyDog-QcdyialeRD8EMJ_D",
-   "title": "“Well, I’m Glad I Had My Helmet On”",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2743,
-   "flags": [],
-   "vod_id": "2937666104",
-   "vod_offset": 13383.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 53,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 3.19,
-    "peak_at": 9.25,
-    "tail_silent_ratio": 0.458,
-    "sheets": 3,
-    "language_probability": 0.982,
-    "avg_word_prob": 0.766,
-    "energy": 0.383,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 20.7,
-     "payoff_start": 26.7,
-     "payoff_peak": 27.05
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 28145309,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/875894005",
-    "release": "pkg-VastCheerfulDragonOhMyDog-QcdyialeRD8EMJ_D-1797187407",
-    "name": "pkg-VastCheerfulDragonOhMyDog-QcdyialeRD8EMJ_D.tar.gz",
-    "sha256": "9a27354b87f54729bd55999266691ac25e73d062690c050fa7c0e149404e8611"
-   },
-   "energy": 0.383,
-   "queued_at": "2026-12-13T18:43:31Z"
   },
   {
    "slug": "TransparentHardTardigradeVoteNay-ybKtLi0n4aHNIMMM",
@@ -599,53 +550,6 @@
    "queued_at": "2026-12-14T22:54:30Z"
   },
   {
-   "slug": "AuspiciousShortPepperCorgiDerp-284kaEOtSoRzIWMJ",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/AuspiciousShortPepperCorgiDerp-284kaEOtSoRzIWMJ",
-   "title": "🦎GTA VI🦎CODIGOS CADA 10 MIN🦎DROPS EXCLUSIVOS🦎SEGUIMOS SIMPEANDO A LUCIA🦎",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2306,
-   "flags": [],
-   "vod_id": "2933884560",
-   "vod_offset": 3915.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 124,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 2.15,
-    "peak_at": 10.5,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.898,
-    "avg_word_prob": 0.465,
-    "energy": 0.323,
-    "review": {
-     "frames": 13,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 27.2,
-     "payoff_start": 33.2,
-     "payoff_peak": 33.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 22344013,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/875778192",
-    "release": "pkg-AuspiciousShortPepperCorgiDerp-284kaEOtSoRzIWMJ-1797185495",
-    "name": "pkg-AuspiciousShortPepperCorgiDerp-284kaEOtSoRzIWMJ.tar.gz",
-    "sha256": "578494a4f1357fef79211cdebcd795ac3a5363e9970c9c98234d80ceb4ed550c"
-   },
-   "energy": 0.323,
-   "queued_at": "2026-12-13T18:12:59Z"
-  },
-  {
    "slug": "ComfortableBumblingBillOMGScoots-smGYSrwUCU9OpUhs",
    "channel": "jshock9nine",
    "url": "https://www.twitch.tv/jshock9nine/clip/ComfortableBumblingBillOMGScoots-smGYSrwUCU9OpUhs",
@@ -834,53 +738,53 @@
    "queued_at": "2026-12-14T22:54:30Z"
   },
   {
-   "slug": "CulturedTenuousTigerFutureMan-s2UckBJgD4lNEkUW",
+   "slug": "AmazonianArborealBibimbapChocolateRain-N2n68aFynZzHuFD-",
    "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/CulturedTenuousTigerFutureMan-s2UckBJgD4lNEkUW",
-   "title": "audio",
-   "duration": 30.016,
+   "url": "https://www.twitch.tv/rubius/clip/AmazonianArborealBibimbapChocolateRain-N2n68aFynZzHuFD-",
+   "title": "a",
+   "duration": 28.416667,
    "game": "Grand Theft Auto VI",
-   "score": 0.1442,
+   "score": 0.1385,
    "flags": [
-    "possible nudity (exposed 0%, suggestive 33%)"
+    "music spans 1 (ratio 5%)"
    ],
-   "vod_id": "2935100343",
-   "vod_offset": 15130.0,
-   "preroll_seconds": 13.97,
+   "vod_id": "2952171696",
+   "vod_offset": 1310.0,
+   "preroll_seconds": 11.77,
    "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 87,
+    "duration": 40.18,
+    "preroll_seconds": 11.77,
+    "words": 83,
     "language": "es",
     "music_ratio": 0.0,
-    "spike_ratio": 3.45,
-    "peak_at": 5.0,
-    "tail_silent_ratio": 1.0,
-    "sheets": 3,
-    "language_probability": 0.697,
-    "avg_word_prob": 0.42,
-    "energy": 0.2,
+    "spike_ratio": 1.66,
+    "peak_at": 27.75,
+    "tail_silent_ratio": 0.5,
+    "sheets": 2,
+    "language_probability": 0.955,
+    "avg_word_prob": 0.741,
+    "energy": 0.189,
     "review": {
      "frames": 15,
-     "flags": 1
+     "flags": 0
     },
     "narration": {
-     "setup_start": 21.44,
-     "payoff_start": 24.6,
-     "payoff_peak": 24.85
+     "setup_start": 21.4,
+     "payoff_start": 27.4,
+     "payoff_peak": 27.75
     }
    },
    "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 14006843,
+    "preroll_seconds": 11.77,
+    "bytes": 12238836,
     "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/875782810",
-    "release": "pkg-CulturedTenuousTigerFutureMan-s2UckBJgD4lNEkUW-1797185576",
-    "name": "pkg-CulturedTenuousTigerFutureMan-s2UckBJgD4lNEkUW.tar.gz",
-    "sha256": "efb01f203351b0903664f8b2484763d0a16e27b78c98e7525c5bf0bb5638c010"
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/887297865",
+    "release": "pkg-AmazonianArborealBibimbapChocolateRain-N2n68aFynZzHuFD--1797371218",
+    "name": "pkg-AmazonianArborealBibimbapChocolateRain-N2n68aFynZzHuFD-.tar.gz",
+    "sha256": "f52eaf3b53011d455747bb8c5dd3dedb29b97086fd3f52da3c66cdf8a814e836"
    },
-   "energy": 0.2,
-   "queued_at": "2026-12-13T18:12:59Z"
+   "energy": 0.189,
+   "queued_at": "2026-12-15T21:47:00Z"
   },
   {
    "slug": "FrailNiceWolfPraiseIt-1f7iXd4jn6YNwjdu",
