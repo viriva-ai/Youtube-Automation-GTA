@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T23:02:25Z",
+ "updated_at": "2026-12-15T23:10:16Z",
  "queue": [
   {
    "slug": "SmilingCrowdedMushroomChefFrank-4Tzk7zPJMstQipW0",
@@ -47,6 +47,53 @@
    },
    "energy": 0.644,
    "queued_at": "2026-12-15T22:41:25Z"
+  },
+  {
+   "slug": "CourageousThankfulKeyboardKappaPride-7WLDItC1SAUu1qWa",
+   "channel": "jshock9nine",
+   "url": "https://www.twitch.tv/jshock9nine/clip/CourageousThankfulKeyboardKappaPride-7WLDItC1SAUu1qWa",
+   "title": "jshock watching gta 6 tv",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3896,
+   "flags": [],
+   "vod_id": "2933229690",
+   "vod_offset": 5447.0,
+   "preroll_seconds": 12.25,
+   "metrics": {
+    "duration": 42.27,
+    "preroll_seconds": 12.25,
+    "words": 55,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.4,
+    "peak_at": 9.0,
+    "tail_silent_ratio": 0.542,
+    "sheets": 3,
+    "language_probability": 0.998,
+    "avg_word_prob": 0.684,
+    "energy": 0.556,
+    "review": {
+     "frames": 16,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 15.41,
+     "payoff_start": 19.4,
+     "payoff_peak": 20.35
+    }
+   },
+   "package": {
+    "preroll_seconds": 12.25,
+    "bytes": 17663252,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/887598144",
+    "release": "pkg-CourageousThankfulKeyboardKappaPride-7WLDItC1SAUu1qWa-1797376213",
+    "name": "pkg-CourageousThankfulKeyboardKappaPride-7WLDItC1SAUu1qWa.tar.gz",
+    "sha256": "4b02838cd916a94950a3dfa679938d286a2dae84bae837ce954648e743eab763"
+   },
+   "energy": 0.556,
+   "queued_at": "2026-12-15T23:10:16Z"
   },
   {
    "slug": "VivaciousLazyYakinikuM4xHeh-LXrm6dleEGC06LSa",
