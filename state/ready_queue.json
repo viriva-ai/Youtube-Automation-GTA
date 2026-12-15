@@ -1,6 +1,53 @@
 {
- "updated_at": "2026-12-15T22:33:56Z",
+ "updated_at": "2026-12-15T22:41:25Z",
  "queue": [
+  {
+   "slug": "SmilingCrowdedMushroomChefFrank-4Tzk7zPJMstQipW0",
+   "channel": "jshock9nine",
+   "url": "https://www.twitch.tv/jshock9nine/clip/SmilingCrowdedMushroomChefFrank-4Tzk7zPJMstQipW0",
+   "title": "earthworm",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4512,
+   "flags": [],
+   "vod_id": "2933229690",
+   "vod_offset": 1736.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 93,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 8.26,
+    "peak_at": 30.25,
+    "tail_silent_ratio": 0.208,
+    "sheets": 3,
+    "language_probability": 0.979,
+    "avg_word_prob": 0.786,
+    "energy": 0.644,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 25.78,
+     "payoff_start": 29.9,
+     "payoff_peak": 30.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 17604136,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/887498305",
+    "release": "pkg-SmilingCrowdedMushroomChefFrank-4Tzk7zPJMstQipW0-1797374483",
+    "name": "pkg-SmilingCrowdedMushroomChefFrank-4Tzk7zPJMstQipW0.tar.gz",
+    "sha256": "4afbe1756fd3fdc1765c2162a0410557c3db48c7e23f6eb7d256a9fa7d804e4a"
+   },
+   "energy": 0.644,
+   "queued_at": "2026-12-15T22:41:25Z"
+  },
   {
    "slug": "VivaciousLazyYakinikuM4xHeh-LXrm6dleEGC06LSa",
    "channel": "jshock9nine",
