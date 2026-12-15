@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T05:20:11Z",
+ "updated_at": "2026-12-15T05:27:55Z",
  "queue": [
   {
    "slug": "AgileRacyEyeballPeteZaroll-WHotgUFBJszH3lxK",
@@ -476,6 +476,53 @@
    },
    "energy": 0.302,
    "queued_at": "2026-12-13T08:02:35Z"
+  },
+  {
+   "slug": "ComfortableBumblingBillOMGScoots-smGYSrwUCU9OpUhs",
+   "channel": "jshock9nine",
+   "url": "https://www.twitch.tv/jshock9nine/clip/ComfortableBumblingBillOMGScoots-smGYSrwUCU9OpUhs",
+   "title": "jshock loses first place 🥲",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2146,
+   "flags": [],
+   "vod_id": "2933229690",
+   "vod_offset": 58186.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 22,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.06,
+    "peak_at": 41.5,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.969,
+    "avg_word_prob": 0.745,
+    "energy": 0.306,
+    "review": {
+     "frames": 11,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 35.26,
+     "payoff_start": 41.1,
+     "payoff_peak": 41.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 37982043,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/883469441",
+    "release": "pkg-ComfortableBumblingBillOMGScoots-smGYSrwUCU9OpUhs-1797312472",
+    "name": "pkg-ComfortableBumblingBillOMGScoots-smGYSrwUCU9OpUhs.tar.gz",
+    "sha256": "1d40a0cfba694ec957b7f1d785c6d9838c66391aa85f203c995d94dbc63df13c"
+   },
+   "energy": 0.306,
+   "queued_at": "2026-12-15T05:27:55Z"
   },
   {
    "slug": "BombasticRepleteBisonSoonerLater-vwKkoCxQBFc8UUvF",
