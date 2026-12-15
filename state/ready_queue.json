@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T09:16:20Z",
+ "updated_at": "2026-12-15T09:23:55Z",
  "queue": [
   {
    "slug": "AgileRacyEyeballPeteZaroll-WHotgUFBJszH3lxK",
@@ -96,6 +96,55 @@
    },
    "energy": 0.52,
    "queued_at": "2026-12-15T06:20:48Z"
+  },
+  {
+   "slug": "VivaciousLazyYakinikuM4xHeh-LXrm6dleEGC06LSa",
+   "channel": "jshock9nine",
+   "url": "https://www.twitch.tv/jshock9nine/clip/VivaciousLazyYakinikuM4xHeh-LXrm6dleEGC06LSa",
+   "title": "drive",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3134,
+   "flags": [
+    "cutscene-like frames 43%"
+   ],
+   "vod_id": "2935528850",
+   "vod_offset": 98072.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 60,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.18,
+    "peak_at": 15.0,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.991,
+    "avg_word_prob": 0.644,
+    "energy": 0.447,
+    "review": {
+     "frames": 14,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 31.58,
+     "payoff_start": 36.6,
+     "payoff_peak": 37.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 25498463,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/884315043",
+    "release": "pkg-VivaciousLazyYakinikuM4xHeh-LXrm6dleEGC06LSa-1797326632",
+    "name": "pkg-VivaciousLazyYakinikuM4xHeh-LXrm6dleEGC06LSa.tar.gz",
+    "sha256": "ddb6cfde83a9c567f6d9329ed5a9a78dc3d9861b2b356e70f9431afbdedd4449"
+   },
+   "energy": 0.447,
+   "queued_at": "2026-12-15T09:23:55Z"
   },
   {
    "slug": "NaiveFlaccidDonkeyM4xHeh-Z6T8KuAIYihvseW7",
