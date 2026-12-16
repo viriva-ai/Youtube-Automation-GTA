@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T10:43:35Z",
+ "updated_at": "2026-12-16T10:51:00Z",
  "queue": [
   {
    "slug": "vod2959705852-37521",
@@ -132,6 +132,55 @@
    "vod_title": "Silver Palace, an open-world detective action RPG + YRG TNTL + MORE LATER",
    "clip_start": 27694.0,
    "queued_at": "2026-12-16T03:37:19Z"
+  },
+  {
+   "slug": "PunchyArbitraryRadicchioFloof-EfjopV84E399xJzj",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/PunchyArbitraryRadicchioFloof-EfjopV84E399xJzj",
+   "title": "dxhf",
+   "duration": 17.344,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4538,
+   "flags": [
+    "possible nudity (exposed 0%, suggestive 11%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 34291.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 31.32,
+    "preroll_seconds": 13.97,
+    "words": 63,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 7.61,
+    "peak_at": 30.75,
+    "tail_silent_ratio": 0.25,
+    "sheets": 2,
+    "language_probability": 0.984,
+    "avg_word_prob": 0.71,
+    "energy": 0.644,
+    "review": {
+     "frames": 9,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 25.59,
+     "payoff_start": 29.8,
+     "payoff_peak": 30.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 25535668,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/890005936",
+    "release": "pkg-PunchyArbitraryRadicchioFloof-EfjopV84E399xJzj-1797418257",
+    "name": "pkg-PunchyArbitraryRadicchioFloof-EfjopV84E399xJzj.tar.gz",
+    "sha256": "e28f80259b8ade47232335a0b20369d3e493335e9fe6f2d183c439fe3c810ba4"
+   },
+   "energy": 0.644,
+   "queued_at": "2026-12-16T10:51:00Z"
   },
   {
    "slug": "SmilingCrowdedMushroomChefFrank-4Tzk7zPJMstQipW0",
