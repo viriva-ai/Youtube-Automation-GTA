@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T20:44:24Z",
+ "updated_at": "2026-12-16T20:51:39Z",
  "queue": [
   {
    "slug": "vod2959705852-29061",
@@ -268,6 +268,55 @@
    "vod_title": "Silver Palace, an open-world detective action RPG + YRG TNTL + MORE LATER",
    "clip_start": 25649.0,
    "queued_at": "2026-12-16T03:06:32Z"
+  },
+  {
+   "slug": "RealUninterestedMagpieCorgiDerp-GMOHt0_i034ByTck",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/RealUninterestedMagpieCorgiDerp-GMOHt0_i034ByTck",
+   "title": "La pensión de la abuela 😭",
+   "duration": 16.938,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3189,
+   "flags": [
+    "music spans 2 (ratio 17%)"
+   ],
+   "vod_id": "2933675245",
+   "vod_offset": 19034.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 30.91,
+    "preroll_seconds": 13.97,
+    "words": 32,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 8.4,
+    "peak_at": 20.5,
+    "tail_silent_ratio": 0.958,
+    "sheets": 2,
+    "language_probability": 0.976,
+    "avg_word_prob": 0.622,
+    "energy": 0.453,
+    "review": {
+     "frames": 13,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 14.2,
+     "payoff_start": 20.2,
+     "payoff_peak": 22.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 14180892,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/892406833",
+    "release": "pkg-RealUninterestedMagpieCorgiDerp-GMOHt0_i034ByTck-1797454296",
+    "name": "pkg-RealUninterestedMagpieCorgiDerp-GMOHt0_i034ByTck.tar.gz",
+    "sha256": "59fd2836df8377e9357c7a1650ac4ec831d6db92a67260d0a47f04478ab4cdf3"
+   },
+   "energy": 0.453,
+   "queued_at": "2026-12-16T20:51:39Z"
   },
   {
    "slug": "VivaciousLazyYakinikuM4xHeh-LXrm6dleEGC06LSa",
