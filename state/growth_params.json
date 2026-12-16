@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-15T10:58:42Z",
-  "generated_at_ist": "2026-12-15 16:28 IST",
+  "generated_at_utc": "2026-12-16T06:47:30Z",
+  "generated_at_ist": "2026-12-16 12:17 IST",
   "sources": {
-    "search_rows": 137,
+    "search_rows": 130,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -81,198 +81,191 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 49,
-    "sample_fresh_7d": 44,
-    "history_hour_sample": 174,
+    "sample_shorts": 43,
+    "sample_fresh_7d": 39,
+    "history_hour_sample": 181,
     "top_recent_shorts": [
-      {
-        "id": "pLse9VCTwC0",
-        "title": "A Night In Vice City | GTA VI x Miami Heat",
-        "channel": "Miami HEAT",
-        "views": 427646,
-        "duration_s": 88,
-        "age_hours": 144.0
-      },
-      {
-        "id": "kR1gXnafDmU",
-        "title": "I Want A Burger Hee Hee Original vs GTA 6",
-        "channel": "DALV",
-        "views": 215092,
-        "duration_s": 56,
-        "age_hours": 96.0
-      },
-      {
-        "id": "GkYSxxGB7Vg",
-        "title": "Rockstar actually made this work in GTA 6...",
-        "channel": "TheJizzy",
-        "views": 29712,
-        "duration_s": 44,
-        "age_hours": 168.0
-      },
-      {
-        "id": "nKJ-TT1_id4",
-        "title": "Rockstar nerfed jets so bad in GTA 6 both the AI and Me are struggling 😭",
-        "channel": "IQW",
-        "views": 675,
-        "duration_s": 61,
-        "age_hours": 14.0
-      },
       {
         "id": "P4BCt4cedYE",
         "title": "rudraksha&preesha fight",
         "channel": "b7_legend",
-        "views": 2633,
+        "views": 3619,
         "duration_s": 40,
-        "age_hours": 144.0
+        "age_hours": 168.0
+      },
+      {
+        "id": "Fngu7AwUrYA",
+        "title": "🔥 DID YOU KNOW THIS about RED DEAD REDEMPTION 2? 😱 [ ]",
+        "channel": "Arkay Gaming Tv ",
+        "views": 124,
+        "duration_s": 81,
+        "age_hours": 9.0
       },
       {
         "id": "uW4U2uFv9GQ",
         "title": "GTA 6 Bath Time Gets WILD! 😝🔥 | Funny & Crazy Moments",
         "channel": "Sachiyaps5",
-        "views": 1743,
+        "views": 1746,
         "duration_s": 80,
-        "age_hours": 144.0
+        "age_hours": 168.0
       },
       {
-        "id": "K4iJbC7EwOA",
-        "title": "This Girl tried to Rob Jason Near An ATM in GTA6...",
-        "channel": "Major Alex",
-        "views": 850,
-        "duration_s": 60,
-        "age_hours": 72.0
+        "id": "r3we6TQTtN4",
+        "title": "🔥 DID YOU KNOW THIS about RED DEAD REDEMPTION 2? 😱 [ ]",
+        "channel": "Arkay Gaming Tv ",
+        "views": 97,
+        "duration_s": 83,
+        "age_hours": 13.0
       },
       {
         "id": "4DTIUgOjBm4",
         "title": "Fighting Everyone on Vice Beach in GTA 6! | Grand Theft Auto VI Ps5 Gameplay",
         "channel": "SYKNOX and Vibe Verse",
-        "views": 635,
+        "views": 682,
         "duration_s": 63,
-        "age_hours": 72.0
+        "age_hours": 96.0
+      },
+      {
+        "id": "4sTzIjsv678",
+        "title": "GTA 6 - Lucia Absolutely Roasts a Guy at the Gym!",
+        "channel": "Critical Gamer",
+        "views": 656,
+        "duration_s": 56,
+        "age_hours": 120.0
+      },
+      {
+        "id": "y0qOdHutZC0",
+        "title": "GTA 6 TWERK",
+        "channel": "MadCai",
+        "views": 130,
+        "duration_s": 38,
+        "age_hours": 24.0
+      },
+      {
+        "id": "OtxuIAta3bI",
+        "title": "GTA 6 Belpoint Island Meteorite Location",
+        "channel": "Kim Pao's Game Room",
+        "views": 455,
+        "duration_s": 30,
+        "age_hours": 96.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "vice",
-        "score": 4.46,
-        "videos": 4
+        "keyword": "dead",
+        "score": 2.55,
+        "videos": 3
       },
       {
-        "keyword": "rockstar",
-        "score": 3.94,
-        "videos": 2
+        "keyword": "red",
+        "score": 2.55,
+        "videos": 3
       },
       {
-        "keyword": "night",
-        "score": 3.49,
-        "videos": 2
+        "keyword": "redemption",
+        "score": 2.55,
+        "videos": 3
       },
       {
-        "keyword": "city",
-        "score": 3.47,
+        "keyword": "preesha",
+        "score": 2.26,
         "videos": 3
       },
       {
         "keyword": "moments",
-        "score": 1.77,
-        "videos": 2
+        "score": 2.02,
+        "videos": 5
       },
       {
         "keyword": "funny",
-        "score": 1.77,
-        "videos": 2
+        "score": 2.02,
+        "videos": 4
       },
       {
-        "keyword": "preesha",
-        "score": 1.69,
-        "videos": 2
-      },
-      {
-        "keyword": "rudraksha",
-        "score": 1.69,
-        "videos": 2
+        "keyword": "lucia",
+        "score": 1.87,
+        "videos": 6
       },
       {
         "keyword": "fight",
-        "score": 1.29,
+        "score": 1.84,
+        "videos": 3
+      },
+      {
+        "keyword": "rudraksha",
+        "score": 1.78,
         "videos": 2
       },
       {
-        "keyword": "jason",
-        "score": 1.25,
-        "videos": 4
+        "keyword": "grand",
+        "score": 1.23,
+        "videos": 2
       }
     ],
     "title_patterns_observed": {
-      "sample": 49,
+      "sample": 43,
       "styles": [
         {
-          "style": "how_to",
-          "share_top": 0.11,
-          "share_all": 0.06,
-          "lift": 1.81,
-          "example": "How to get the Grotti Cheetah ’95 in GTA 6?"
-        },
-        {
-          "style": "action_then_twist",
-          "share_top": 0.11,
-          "share_all": 0.1,
-          "lift": 1.09,
-          "example": "Rockstar actually made this work in GTA 6..."
-        },
-        {
           "style": "question",
-          "share_top": 0.06,
-          "share_all": 0.06,
-          "lift": 0.91,
-          "example": "How to get the Grotti Cheetah ’95 in GTA 6?"
+          "share_top": 0.19,
+          "share_all": 0.09,
+          "lift": 2.02,
+          "example": "🔥 DID YOU KNOW THIS about RED DEAD REDEMPTION 2? 😱 [ ]"
         },
         {
           "style": "all_caps_shout",
-          "share_top": 0.06,
-          "share_all": 0.12,
-          "lift": 0.45,
+          "share_top": 0.25,
+          "share_all": 0.19,
+          "lift": 1.34,
           "example": "LAST GOODBYE TO GTA 5 GAMEPLAY VIDEOS | TIME FOR GTA 6 || TECHNO GAMERZ || UJJWAL GAMER"
         },
         {
+          "style": "action_then_twist",
+          "share_top": 0.06,
+          "share_all": 0.07,
+          "lift": 0.9,
+          "example": "- Lucia ATE ALL Of Jason's Chocolate Chip Toaster Strudels… 😂💀Feat. @ShakeyFunnyAzz"
+        },
+        {
           "style": "emoji",
-          "share_top": 0.17,
-          "share_all": 0.47,
-          "lift": 0.36,
-          "example": "Rockstar nerfed jets so bad in GTA 6 both the AI and Me are struggling 😭"
+          "share_top": 0.44,
+          "share_all": 0.53,
+          "lift": 0.82,
+          "example": "🔥 DID YOU KNOW THIS about RED DEAD REDEMPTION 2? 😱 [ ]"
         }
       ],
       "stats": {
-        "top_median_hook_chars": 46.5,
-        "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.17,
-        "top_n": 18
+        "top_median_hook_chars": 53.5,
+        "top_median_hashtags": 1.0,
+        "top_emoji_share": 0.44,
+        "top_n": 16
       }
     },
     "hour_score_ist": {
-      "00": 0.513,
-      "01": 0.672,
+      "00": 0.55,
+      "01": 0.597,
       "02": 0.92,
-      "03": 0.748,
-      "04": 0.407,
-      "05": 0.3,
-      "06": 0.606,
-      "07": 0.529,
-      "08": 0.405,
+      "03": 0.771,
+      "04": 0.456,
+      "05": 0.261,
+      "06": 0.488,
+      "07": 0.463,
+      "08": 0.341,
       "09": 0.08,
-      "10": 0.141,
-      "11": 0.128,
-      "12": 0.244,
-      "13": 0.266,
-      "14": 0.298,
-      "15": 0.36,
-      "16": 0.347,
-      "17": 0.49,
-      "18": 0.556,
-      "19": 0.565,
-      "20": 0.676,
-      "21": 0.588,
-      "22": 0.621,
-      "23": 0.447
+      "10": 0.106,
+      "11": 0.112,
+      "12": 0.203,
+      "13": 0.251,
+      "14": 0.279,
+      "15": 0.336,
+      "16": 0.328,
+      "17": 0.472,
+      "18": 0.511,
+      "19": 0.514,
+      "20": 0.623,
+      "21": 0.567,
+      "22": 0.646,
+      "23": 0.471
     }
   },
   "recommendations": {
@@ -280,19 +273,19 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.834,
+        "score": 0.845,
         "label": "02:00-04:00 IST"
       },
       {
-        "start_hour": 20,
-        "end_hour": 22,
-        "score": 0.632,
-        "label": "20:00-22:00 IST"
+        "start_hour": 21,
+        "end_hour": 23,
+        "score": 0.607,
+        "label": "21:00-23:00 IST"
       },
       {
         "start_hour": 0,
         "end_hour": 2,
-        "score": 0.593,
+        "score": 0.574,
         "label": "00:00-02:00 IST"
       }
     ],
@@ -302,38 +295,31 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 174,
+      "market_sample": 181,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
-      "vice",
-      "rockstar",
-      "night",
-      "city",
+      "dead",
+      "red",
+      "redemption",
+      "preesha",
       "moments",
       "funny",
-      "preesha",
-      "rudraksha",
+      "lucia",
       "fight",
-      "jason",
-      "tried",
-      "lucia"
+      "rudraksha",
+      "grand",
+      "auto",
+      "theft"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
-      "#Gaming",
-      "#gta"
+      "#arkaygamingtv",
+      "#GTAVI"
     ],
     "title_patterns": [
-      {
-        "name": "streamer_action_twist",
-        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
-        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": 1.09,
-        "rule": "front-load the streamer name, hook <= 46 chars"
-      },
       {
         "name": "streamer_found_discovery",
         "template": "<Streamer> found <thing> in GTA 6… <reaction>",
@@ -354,13 +340,20 @@
         "example": "CaseOh's first motorbike ride in GTA 6",
         "market_lift": null,
         "rule": "only when it truly is a first for the streamer in this stream"
+      },
+      {
+        "name": "streamer_action_twist",
+        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
+        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
+        "market_lift": 0.9,
+        "rule": "front-load the streamer name, hook <= 53 chars"
       }
     ],
-    "title_hook_max_chars": 46,
+    "title_hook_max_chars": 53,
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 57.5,
+      "median_top_s": 58.5,
       "source": "market top performers"
     },
     "guardrails": [
