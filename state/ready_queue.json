@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T03:45:26Z",
+ "updated_at": "2026-12-16T03:53:39Z",
  "queue": [
   {
    "slug": "vod2959705852-27694",
@@ -114,6 +114,71 @@
    "queued_at": "2026-12-15T22:41:25Z"
   },
   {
+   "slug": "vod2959705852-28461",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2959705852?t=7h54m21s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.392,
+   "flags": [],
+   "vod_id": "2959705852",
+   "vod_offset": 28493.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 45.97,
+    "preroll_seconds": 13.97,
+    "words": 87,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.84,
+    "peak_at": 12.0,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.995,
+    "avg_word_prob": 0.699,
+    "energy": 0.56,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 28485.0,
+     "onset": 28485.0,
+     "ratio": 2.5,
+     "rate": 2.2,
+     "hype": 0.36
+    },
+    "review": {
+     "frames": 14,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 29.62,
+     "payoff_start": 34.1,
+     "payoff_peak": 37.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 27714795,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/888534553",
+    "release": "pkg-vod2959705852-28461-1797393215",
+    "name": "pkg-vod2959705852-28461.tar.gz",
+    "sha256": "3c7c5a6c41c5bb61eac1071e180a0686b29e3e7d9663fc0af30c271177cb2aea"
+   },
+   "kind": "vod_spike",
+   "energy": 0.56,
+   "chat": {
+    "peak": 28485.0,
+    "onset": 28485.0,
+    "ratio": 2.5,
+    "rate": 2.2,
+    "hype": 0.36
+   },
+   "vod_title": "Silver Palace, an open-world detective action RPG + YRG TNTL + MORE LATER",
+   "clip_start": 28461.0,
+   "queued_at": "2026-12-16T03:53:39Z"
+  },
+  {
    "slug": "CourageousThankfulKeyboardKappaPride-7WLDItC1SAUu1qWa",
    "channel": "jshock9nine",
    "url": "https://www.twitch.tv/jshock9nine/clip/CourageousThankfulKeyboardKappaPride-7WLDItC1SAUu1qWa",
@@ -226,6 +291,73 @@
    "vod_title": "Silver Palace, an open-world detective action RPG + YRG TNTL + MORE LATER",
    "clip_start": 27814.0,
    "queued_at": "2026-12-16T03:45:26Z"
+  },
+  {
+   "slug": "vod2959705852-28326",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2959705852?t=7h52m6s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3451,
+   "flags": [
+    "music spans 2 (ratio 21%)"
+   ],
+   "vod_id": "2959705852",
+   "vod_offset": 28358.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 45.98,
+    "preroll_seconds": 13.98,
+    "words": 55,
+    "language": "en",
+    "music_ratio": 0.146,
+    "spike_ratio": 6.16,
+    "peak_at": 30.5,
+    "tail_silent_ratio": 0.542,
+    "sheets": 3,
+    "language_probability": 0.995,
+    "avg_word_prob": 0.808,
+    "energy": 0.493,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 28350.0,
+     "onset": 28350.0,
+     "ratio": 2.47,
+     "rate": 1.67,
+     "hype": 0.68
+    },
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 26.42,
+     "payoff_start": 30.1,
+     "payoff_peak": 30.35
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 21120150,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/888532424",
+    "release": "pkg-vod2959705852-28326-1797393180",
+    "name": "pkg-vod2959705852-28326.tar.gz",
+    "sha256": "69a2a9f0c4465b707623034cf999926d4037d6f828a6c3623695e1eb5d003c5e"
+   },
+   "kind": "vod_spike",
+   "energy": 0.493,
+   "chat": {
+    "peak": 28350.0,
+    "onset": 28350.0,
+    "ratio": 2.47,
+    "rate": 1.67,
+    "hype": 0.68
+   },
+   "vod_title": "Silver Palace, an open-world detective action RPG + YRG TNTL + MORE LATER",
+   "clip_start": 28326.0,
+   "queued_at": "2026-12-16T03:53:39Z"
   },
   {
    "slug": "vod2959705852-25649",
