@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T05:33:43Z",
+ "updated_at": "2026-12-16T05:40:58Z",
  "queue": [
   {
    "slug": "vod2959705852-27694",
@@ -703,6 +703,71 @@
    },
    "energy": 0.424,
    "queued_at": "2026-12-15T07:36:08Z"
+  },
+  {
+   "slug": "vod2959705852-35161",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2959705852?t=9h46m1s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2982,
+   "flags": [],
+   "vod_id": "2959705852",
+   "vod_offset": 35193.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 45.97,
+    "preroll_seconds": 13.97,
+    "words": 165,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.5,
+    "peak_at": 8.5,
+    "tail_silent_ratio": 0.167,
+    "sheets": 3,
+    "language_probability": 0.975,
+    "avg_word_prob": 0.797,
+    "energy": 0.426,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 35185.0,
+     "onset": 35185.0,
+     "ratio": 2.38,
+     "rate": 2.73,
+     "hype": 0.22
+    },
+    "review": {
+     "frames": 11,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 34.32,
+     "payoff_start": 41.9,
+     "payoff_peak": 42.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 20619764,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/888878672",
+    "release": "pkg-vod2959705852-35161-1797399655",
+    "name": "pkg-vod2959705852-35161.tar.gz",
+    "sha256": "c9197c3082c00e723dc184a6125205683fb432e063b5669ac3be09468fd5fc54"
+   },
+   "kind": "vod_spike",
+   "energy": 0.426,
+   "chat": {
+    "peak": 35185.0,
+    "onset": 35185.0,
+    "ratio": 2.38,
+    "rate": 2.73,
+    "hype": 0.22
+   },
+   "vod_title": "Silver Palace, an open-world detective action RPG + YRG TNTL + MORE LATER",
+   "clip_start": 35161.0,
+   "queued_at": "2026-12-16T05:40:58Z"
   },
   {
    "slug": "TsundereUninterestedAnteaterPRChase-wZSIe1u6hJKZsA70",
