@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T01:30:31Z",
+ "updated_at": "2026-12-16T01:38:14Z",
  "queue": [
   {
    "slug": "SmilingCrowdedMushroomChefFrank-4Tzk7zPJMstQipW0",
@@ -640,6 +640,55 @@
    },
    "energy": 0.326,
    "queued_at": "2026-12-14T22:54:30Z"
+  },
+  {
+   "slug": "BeautifulAverageTitanHumbleLife-1PPgTFCtCLXtGLVQ",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/BeautifulAverageTitanHumbleLife-1PPgTFCtCLXtGLVQ",
+   "title": "⭐GTA VI⭐CODIGOS CADA 10 MIN⭐HOY 6 ESTRELLAS⭐JUGANDO AL GTA COMO SI FUERA UN GTA POR PRIMERA VEZ LMAO⭐RIP DOLORES",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2196,
+   "flags": [
+    "music spans 2 (ratio 10%)"
+   ],
+   "vod_id": "2935100343",
+   "vod_offset": 9778.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 70,
+    "language": "es",
+    "music_ratio": 0.033,
+    "spike_ratio": 2.25,
+    "peak_at": 0.25,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.961,
+    "avg_word_prob": 0.617,
+    "energy": 0.265,
+    "review": {
+     "frames": 16,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 18.5,
+     "payoff_start": 24.5,
+     "payoff_peak": 25.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 29458418,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/888096391",
+    "release": "pkg-BeautifulAverageTitanHumbleLife-1PPgTFCtCLXtGLVQ-1797385091",
+    "name": "pkg-BeautifulAverageTitanHumbleLife-1PPgTFCtCLXtGLVQ.tar.gz",
+    "sha256": "16953a3f7e5066d6fac6d65de4003e207e464c53880f308c68beb20334120bd0"
+   },
+   "energy": 0.265,
+   "queued_at": "2026-12-16T01:38:14Z"
   },
   {
    "slug": "ComfortableBumblingBillOMGScoots-smGYSrwUCU9OpUhs",
