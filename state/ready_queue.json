@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T01:51:35Z",
+ "updated_at": "2026-12-16T01:58:15Z",
  "queue": [
   {
    "slug": "SmilingCrowdedMushroomChefFrank-4Tzk7zPJMstQipW0",
@@ -382,53 +382,6 @@
    },
    "energy": 0.381,
    "queued_at": "2026-12-14T22:54:30Z"
-  },
-  {
-   "slug": "SillyRudeAdminSuperVinlin-EQe8nG-7TQ9aLmmU",
-   "channel": "ishowspeed_yt",
-   "url": "https://www.twitch.tv/ishowspeed/clip/SillyRudeAdminSuperVinlin-EQe8nG-7TQ9aLmmU",
-   "title": "LMAOOO",
-   "duration": 12.33,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2661,
-   "flags": [],
-   "vod_id": "2932319814",
-   "vod_offset": 151887.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 26.31,
-    "preroll_seconds": 13.98,
-    "words": 59,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 1.81,
-    "peak_at": 6.5,
-    "tail_silent_ratio": 0.0,
-    "sheets": 2,
-    "language_probability": 0.983,
-    "avg_word_prob": 0.595,
-    "energy": 0.334,
-    "review": {
-     "frames": 14,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 14.51,
-     "payoff_start": 19.7,
-     "payoff_peak": 20.95
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 18173397,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/877324526",
-    "release": "pkg-SillyRudeAdminSuperVinlin-EQe8nG-7TQ9aLmmU-1797213184",
-    "name": "pkg-SillyRudeAdminSuperVinlin-EQe8nG-7TQ9aLmmU.tar.gz",
-    "sha256": "e85e9d4f168606e00cb4347c4c3ce2d3ecdeeb59dfca04260da26a0b60590da2"
-   },
-   "energy": 0.334,
-   "queued_at": "2026-12-14T01:53:06Z"
   },
   {
    "slug": "EnjoyableColdLouseDxAbomb-1H6x-rpW2yX6mDHI",
