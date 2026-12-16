@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T23:18:35Z",
+ "updated_at": "2026-12-16T23:26:05Z",
  "queue": [
   {
    "slug": "vod2959705852-29061",
@@ -413,6 +413,53 @@
    },
    "energy": 0.436,
    "queued_at": "2026-12-15T21:47:00Z"
+  },
+  {
+   "slug": "EnthusiasticStrongLadiesBCWarrior-M6uNu_xGipArk-wa",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/EnthusiasticStrongLadiesBCWarrior-M6uNu_xGipArk-wa",
+   "title": "NO MANCHES!!!!!😹",
+   "duration": 25.514,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3082,
+   "flags": [],
+   "vod_id": "2952171696",
+   "vod_offset": 5173.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 39.5,
+    "preroll_seconds": 13.98,
+    "words": 69,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.7,
+    "peak_at": 31.25,
+    "tail_silent_ratio": 0.0,
+    "sheets": 2,
+    "language_probability": 0.983,
+    "avg_word_prob": 0.626,
+    "energy": 0.416,
+    "review": {
+     "frames": 13,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 23.0,
+     "payoff_start": 32.4,
+     "payoff_peak": 32.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 36693814,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/892967064",
+    "release": "pkg-EnthusiasticStrongLadiesBCWarrior-M6uNu_xGipArk-wa-1797463561",
+    "name": "pkg-EnthusiasticStrongLadiesBCWarrior-M6uNu_xGipArk-wa.tar.gz",
+    "sha256": "68bfa5c7e286dc107a953ae0c503ccd87c319e6f429a815b56a080d3e06cbdae"
+   },
+   "energy": 0.416,
+   "queued_at": "2026-12-16T23:26:05Z"
   },
   {
    "slug": "NaiveFlaccidDonkeyM4xHeh-Z6T8KuAIYihvseW7",
