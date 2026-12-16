@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T03:20:40Z",
+ "updated_at": "2026-12-16T03:28:37Z",
  "queue": [
   {
    "slug": "SmilingCrowdedMushroomChefFrank-4Tzk7zPJMstQipW0",
@@ -496,6 +496,71 @@
    },
    "energy": 0.326,
    "queued_at": "2026-12-15T06:20:48Z"
+  },
+  {
+   "slug": "vod2959705852-26857",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2959705852?t=7h27m37s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2583,
+   "flags": [],
+   "vod_id": "2959705852",
+   "vod_offset": 26889.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 45.97,
+    "preroll_seconds": 13.97,
+    "words": 43,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.43,
+    "peak_at": 39.25,
+    "tail_silent_ratio": 0.958,
+    "sheets": 3,
+    "language_probability": 0.515,
+    "avg_word_prob": 0.674,
+    "energy": 0.369,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 26881.0,
+     "onset": 26881.0,
+     "ratio": 2.47,
+     "rate": 2.4,
+     "hype": 0.17
+    },
+    "review": {
+     "frames": 12,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 32.9,
+     "payoff_start": 38.9,
+     "payoff_peak": 39.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 16748826,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/888451341",
+    "release": "pkg-vod2959705852-26857-1797391714",
+    "name": "pkg-vod2959705852-26857.tar.gz",
+    "sha256": "0318051aa3e0c2bc19489641c267b4ee065d097b93cd2f72b98564980c451ce1"
+   },
+   "kind": "vod_spike",
+   "energy": 0.369,
+   "chat": {
+    "peak": 26881.0,
+    "onset": 26881.0,
+    "ratio": 2.47,
+    "rate": 2.4,
+    "hype": 0.17
+   },
+   "vod_title": "Silver Palace, an open-world detective action RPG + YRG TNTL + MORE LATER",
+   "clip_start": 26857.0,
+   "queued_at": "2026-12-16T03:28:37Z"
   },
   {
    "slug": "OddPlayfulPorpoiseTooSpicy-ys117k9WSC4QTwkU",
