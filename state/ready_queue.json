@@ -1,6 +1,71 @@
 {
- "updated_at": "2026-12-16T03:30:01Z",
+ "updated_at": "2026-12-16T03:37:19Z",
  "queue": [
+  {
+   "slug": "vod2959705852-27694",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2959705852?t=7h41m34s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.462,
+   "flags": [],
+   "vod_id": "2959705852",
+   "vod_offset": 27726.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 45.98,
+    "preroll_seconds": 13.98,
+    "words": 71,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.68,
+    "peak_at": 2.75,
+    "tail_silent_ratio": 0.375,
+    "sheets": 3,
+    "language_probability": 0.996,
+    "avg_word_prob": 0.642,
+    "energy": 0.66,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 27718.0,
+     "onset": 27718.0,
+     "ratio": 3.89,
+     "rate": 2.8,
+     "hype": 0.67
+    },
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 23.14,
+     "payoff_start": 31.3,
+     "payoff_peak": 31.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 20894718,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/888480634",
+    "release": "pkg-vod2959705852-27694-1797392237",
+    "name": "pkg-vod2959705852-27694.tar.gz",
+    "sha256": "b8067fadfc3127c68cda91bdf2fb49a8ae50f8a092edb649a9e0e2525a22b017"
+   },
+   "kind": "vod_spike",
+   "energy": 0.66,
+   "chat": {
+    "peak": 27718.0,
+    "onset": 27718.0,
+    "ratio": 3.89,
+    "rate": 2.8,
+    "hype": 0.67
+   },
+   "vod_title": "Silver Palace, an open-world detective action RPG + YRG TNTL + MORE LATER",
+   "clip_start": 27694.0,
+   "queued_at": "2026-12-16T03:37:19Z"
+  },
   {
    "slug": "SmilingCrowdedMushroomChefFrank-4Tzk7zPJMstQipW0",
    "channel": "jshock9nine",
