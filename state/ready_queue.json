@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T07:33:30Z",
+ "updated_at": "2026-12-17T07:40:03Z",
  "queue": [
   {
    "slug": "vod2959705852-29061",
@@ -558,53 +558,6 @@
    },
    "energy": 0.416,
    "queued_at": "2026-12-16T23:26:05Z"
-  },
-  {
-   "slug": "NaiveFlaccidDonkeyM4xHeh-Z6T8KuAIYihvseW7",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/NaiveFlaccidDonkeyM4xHeh-Z6T8KuAIYihvseW7",
-   "title": "🦩EL FINAL DE GTA 6?🦩BEST ENDING🦩92%🦩110H+🦩ATRACOS MASIVOS🦩",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3017,
-   "flags": [],
-   "vod_id": "2946312362",
-   "vod_offset": 4292.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 23,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 7.19,
-    "peak_at": 21.75,
-    "tail_silent_ratio": 0.458,
-    "sheets": 3,
-    "language_probability": 0.942,
-    "avg_word_prob": 0.436,
-    "energy": 0.424,
-    "review": {
-     "frames": 12,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 13.12,
-     "payoff_start": 21.5,
-     "payoff_peak": 21.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 30269684,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/883912575",
-    "release": "pkg-NaiveFlaccidDonkeyM4xHeh-Z6T8KuAIYihvseW7-1797320163",
-    "name": "pkg-NaiveFlaccidDonkeyM4xHeh-Z6T8KuAIYihvseW7.tar.gz",
-    "sha256": "59cfeef5bc0ec709a2553e4f638bf78115a5c0fad8988bb29a514ef80fb27675"
-   },
-   "energy": 0.424,
-   "queued_at": "2026-12-15T07:36:08Z"
   },
   {
    "slug": "vod2959705852-35161",
