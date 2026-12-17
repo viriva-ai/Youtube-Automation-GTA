@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T11:13:06Z",
+ "updated_at": "2026-12-17T11:20:42Z",
  "queue": [
   {
    "slug": "vod2959705852-29061",
@@ -943,6 +943,55 @@
    },
    "energy": 0.33,
    "queued_at": "2026-12-16T20:44:24Z"
+  },
+  {
+   "slug": "ClumsySilkyRadishStoneLightning-X8PRahuuEa2A-zVq",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/ClumsySilkyRadishStoneLightning-X8PRahuuEa2A-zVq",
+   "title": "e",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2312,
+   "flags": [
+    "cutscene-like frames 47%"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 4210.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 80,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.92,
+    "peak_at": 11.0,
+    "tail_silent_ratio": 0.625,
+    "sheets": 3,
+    "language_probability": 0.978,
+    "avg_word_prob": 0.767,
+    "energy": 0.327,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 25.41,
+     "payoff_start": 32.1,
+     "payoff_peak": 32.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 22390907,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/895483261",
+    "release": "pkg-ClumsySilkyRadishStoneLightning-X8PRahuuEa2A-zVq-1797506439",
+    "name": "pkg-ClumsySilkyRadishStoneLightning-X8PRahuuEa2A-zVq.tar.gz",
+    "sha256": "656ea2352481d88aa20306966a9879b76e626c7668ff9d0741c2032a20bf92ea"
+   },
+   "energy": 0.327,
+   "queued_at": "2026-12-17T11:20:42Z"
   },
   {
    "slug": "BeautifulAverageTitanHumbleLife-1PPgTFCtCLXtGLVQ",
