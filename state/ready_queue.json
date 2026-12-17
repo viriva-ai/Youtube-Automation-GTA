@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T02:12:21Z",
+ "updated_at": "2026-12-17T02:19:38Z",
  "queue": [
   {
    "slug": "vod2959705852-29061",
@@ -134,6 +134,55 @@
    "vod_title": "Silver Palace, an open-world detective action RPG + YRG TNTL + MORE LATER",
    "clip_start": 27814.0,
    "queued_at": "2026-12-16T03:45:26Z"
+  },
+  {
+   "slug": "InexpensiveObedientAlmondRlyTho-FgRO8iG03GVxv0UO",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/InexpensiveObedientAlmondRlyTho-FgRO8iG03GVxv0UO",
+   "title": "jk",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3693,
+   "flags": [
+    "music spans 2 (ratio 18%)"
+   ],
+   "vod_id": "2934967396",
+   "vod_offset": 150.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 103,
+    "language": "en",
+    "music_ratio": 0.109,
+    "spike_ratio": 3.75,
+    "peak_at": 2.75,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.991,
+    "avg_word_prob": 0.757,
+    "energy": 0.512,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 15.4,
+     "payoff_start": 21.4,
+     "payoff_peak": 21.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 17657928,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/893556440",
+    "release": "pkg-InexpensiveObedientAlmondRlyTho-FgRO8iG03GVxv0UO-1797473975",
+    "name": "pkg-InexpensiveObedientAlmondRlyTho-FgRO8iG03GVxv0UO.tar.gz",
+    "sha256": "5a86f27c7d36f1c892a3c86e47ee8dc4160d3dfd652b6937b44fc9771bc660a5"
+   },
+   "energy": 0.512,
+   "queued_at": "2026-12-17T02:19:38Z"
   },
   {
    "slug": "vod2959705852-28326",
