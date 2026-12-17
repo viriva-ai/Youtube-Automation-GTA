@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T09:00:39Z",
+ "updated_at": "2026-12-17T09:07:14Z",
  "queue": [
   {
    "slug": "vod2959705852-29061",
@@ -849,55 +849,6 @@
    "vod_title": "Silver Palace, an open-world detective action RPG + YRG TNTL + MORE LATER",
    "clip_start": 26857.0,
    "queued_at": "2026-12-16T03:28:37Z"
-  },
-  {
-   "slug": "OddPlayfulPorpoiseTooSpicy-ys117k9WSC4QTwkU",
-   "channel": "jshock9nine",
-   "url": "https://www.twitch.tv/jshock9nine/clip/OddPlayfulPorpoiseTooSpicy-ys117k9WSC4QTwkU",
-   "title": "lesss gooooo",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2581,
-   "flags": [
-    "music spans 1 (ratio 6%)"
-   ],
-   "vod_id": "2941944199",
-   "vod_offset": 51103.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 105,
-    "language": "en",
-    "music_ratio": 0.044,
-    "spike_ratio": 1.94,
-    "peak_at": 19.25,
-    "tail_silent_ratio": 0.417,
-    "sheets": 3,
-    "language_probability": 0.983,
-    "avg_word_prob": 0.845,
-    "energy": 0.368,
-    "review": {
-     "frames": 16,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 9.89,
-     "payoff_start": 17.2,
-     "payoff_peak": 19.25
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 16291964,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/884238546",
-    "release": "pkg-OddPlayfulPorpoiseTooSpicy-ys117k9WSC4QTwkU-1797325383",
-    "name": "pkg-OddPlayfulPorpoiseTooSpicy-ys117k9WSC4QTwkU.tar.gz",
-    "sha256": "9ed03111ac55868a99aec2bddb7d70742c2d997c4a80311c3b4a8ee55a7863c0"
-   },
-   "energy": 0.368,
-   "queued_at": "2026-12-15T09:03:06Z"
   },
   {
    "slug": "SmallAstuteScorpionHoneyBadger-QAqKpQ33WYY2l8OA",
