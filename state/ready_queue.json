@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T06:20:46Z",
+ "updated_at": "2026-12-17T06:27:22Z",
  "queue": [
   {
    "slug": "vod2959705852-29061",
@@ -831,53 +831,6 @@
    "vod_title": "Silver Palace, an open-world detective action RPG + YRG TNTL + MORE LATER",
    "clip_start": 28159.0,
    "queued_at": "2026-12-16T03:45:26Z"
-  },
-  {
-   "slug": "EnjoyableColdLouseDxAbomb-1H6x-rpW2yX6mDHI",
-   "channel": "jshock9nine",
-   "url": "https://www.twitch.tv/jshock9nine/clip/EnjoyableColdLouseDxAbomb-1H6x-rpW2yX6mDHI",
-   "title": "biggest heist yet🔥",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2587,
-   "flags": [],
-   "vod_id": "2941944199",
-   "vod_offset": 43923.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 36,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 4.56,
-    "peak_at": 12.25,
-    "tail_silent_ratio": 0.292,
-    "sheets": 3,
-    "language_probability": 0.973,
-    "avg_word_prob": 0.66,
-    "energy": 0.326,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 30.61,
-     "payoff_start": 35.4,
-     "payoff_peak": 35.95
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 19802928,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/883647305",
-    "release": "pkg-EnjoyableColdLouseDxAbomb-1H6x-rpW2yX6mDHI-1797315646",
-    "name": "pkg-EnjoyableColdLouseDxAbomb-1H6x-rpW2yX6mDHI.tar.gz",
-    "sha256": "406602810c4619029955eed4c72a0621a377ea70d5598d404c51b693caff0b30"
-   },
-   "energy": 0.326,
-   "queued_at": "2026-12-15T06:20:48Z"
   },
   {
    "slug": "vod2959705852-26857",
