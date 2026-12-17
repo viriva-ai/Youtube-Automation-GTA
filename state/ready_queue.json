@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T01:39:01Z",
+ "updated_at": "2026-12-17T01:45:39Z",
  "queue": [
   {
    "slug": "vod2959705852-29061",
@@ -1154,53 +1154,6 @@
    },
    "energy": 0.306,
    "queued_at": "2026-12-15T05:27:55Z"
-  },
-  {
-   "slug": "SincereGeniusBillCopyThis-zdVj3M1Ck_Ojyhcs",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/SincereGeniusBillCopyThis-zdVj3M1Ck_Ojyhcs",
-   "title": "VIP? owo",
-   "duration": 28.586,
-   "game": "Grand Theft Auto VI",
-   "score": 0.206,
-   "flags": [],
-   "vod_id": "2952171696",
-   "vod_offset": 18520.0,
-   "preroll_seconds": 11.28,
-   "metrics": {
-    "duration": 39.87,
-    "preroll_seconds": 11.28,
-    "words": 81,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 3.35,
-    "peak_at": 33.0,
-    "tail_silent_ratio": 0.083,
-    "sheets": 2,
-    "language_probability": 0.945,
-    "avg_word_prob": 0.689,
-    "energy": 0.289,
-    "review": {
-     "frames": 14,
-     "flags": 3
-    },
-    "narration": {
-     "setup_start": 5.26,
-     "payoff_start": 13.5,
-     "payoff_peak": 13.85
-    }
-   },
-   "package": {
-    "preroll_seconds": 11.28,
-    "bytes": 20402289,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/882724632",
-    "release": "pkg-SincereGeniusBillCopyThis-zdVj3M1Ck_Ojyhcs-1797299103",
-    "name": "pkg-SincereGeniusBillCopyThis-zdVj3M1Ck_Ojyhcs.tar.gz",
-    "sha256": "f21836d2da1fd6d570ba4768c048c178a652d5de144c0d388d836ca9f8d205fc"
-   },
-   "energy": 0.289,
-   "queued_at": "2026-12-15T01:45:05Z"
   },
   {
    "slug": "AmazonianArborealBibimbapChocolateRain-N2n68aFynZzHuFD-",
