@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T12:26:28Z",
+ "updated_at": "2026-12-17T12:34:04Z",
  "queue": [
   {
    "slug": "vod2959705852-29061",
@@ -574,6 +574,53 @@
    "vod_title": "Silver Palace, an open-world detective action RPG + YRG TNTL + MORE LATER",
    "clip_start": 35161.0,
    "queued_at": "2026-12-16T05:40:58Z"
+  },
+  {
+   "slug": "BusyCrackyTitanKevinTurtle-gp0PbAJof_UHlIKQ",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/BusyCrackyTitanKevinTurtle-gp0PbAJof_UHlIKQ",
+   "title": "gta",
+   "duration": 45.29,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2856,
+   "flags": [],
+   "vod_id": "2934870795",
+   "vod_offset": 3440.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 59.26,
+    "preroll_seconds": 13.97,
+    "words": 107,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.72,
+    "peak_at": 6.25,
+    "tail_silent_ratio": 0.375,
+    "sheets": 3,
+    "language_probability": 0.766,
+    "avg_word_prob": 0.836,
+    "energy": 0.405,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 14.88,
+     "payoff_start": 19.8,
+     "payoff_peak": 20.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 26096398,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/895756089",
+    "release": "pkg-BusyCrackyTitanKevinTurtle-gp0PbAJof_UHlIKQ-1797510841",
+    "name": "pkg-BusyCrackyTitanKevinTurtle-gp0PbAJof_UHlIKQ.tar.gz",
+    "sha256": "5173262b1c58bbee9c5f23d045c0754e3ad131d41ebe997014338320d84a197d"
+   },
+   "energy": 0.405,
+   "queued_at": "2026-12-17T12:34:04Z"
   },
   {
    "slug": "TsundereUninterestedAnteaterPRChase-wZSIe1u6hJKZsA70",
