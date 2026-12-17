@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-17T07:44:34Z",
-  "generated_at_ist": "2026-12-17 13:14 IST",
+  "generated_at_utc": "2026-12-17T18:37:52Z",
+  "generated_at_ist": "2026-12-18 00:07 IST",
   "sources": {
-    "search_rows": 141,
+    "search_rows": 132,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -81,198 +81,184 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 53,
-    "sample_fresh_7d": 50,
-    "history_hour_sample": 198,
+    "sample_shorts": 40,
+    "sample_fresh_7d": 37,
+    "history_hour_sample": 202,
     "top_recent_shorts": [
       {
         "id": "kR1gXnafDmU",
         "title": "I Want A Burger Hee Hee Original vs GTA 6",
         "channel": "DALV",
-        "views": 253840,
+        "views": 261712,
         "duration_s": 56,
-        "age_hours": 144.0
+        "age_hours": 168.0
       },
       {
         "id": "C1Q2y78v04Y",
         "title": "Yes... you can actually do this in GTA 6",
         "channel": "The Golden Neck",
-        "views": 50675,
+        "views": 50752,
         "duration_s": 88,
-        "age_hours": 144.0
-      },
-      {
-        "id": "xVHiYwbHKXw",
-        "title": "If you retry this mission Jason knows Mattia is lying",
-        "channel": "Unbra",
-        "views": 3260,
-        "duration_s": 72,
-        "age_hours": 24.0
-      },
-      {
-        "id": "n_n1ynw4OoE",
-        "title": "This Club has a force field to keep people out | GTA 6",
-        "channel": "DarkViperAU Clips",
-        "views": 7239,
-        "duration_s": 58,
-        "age_hours": 144.0
-      },
-      {
-        "id": "gFHv74_rOuo",
-        "title": "How to tuck in your shirt GTA 6 - Grand Theft Auto VI how to wear your shirt tucked in",
-        "channel": "Release-Fire",
-        "views": 5865,
-        "duration_s": 48,
-        "age_hours": 144.0
-      },
-      {
-        "id": "382gKRPyN8c",
-        "title": "What Happens if Lucia Finds Out about Mandy?",
-        "channel": "Unbra",
-        "views": 460,
-        "duration_s": 51,
-        "age_hours": 19.0
-      },
-      {
-        "id": "-qs13HJaprg",
-        "title": "🔥 DID YOU KNOW THIS about RED DEAD REDEMPTION 2? 😱 [ ]",
-        "channel": "Arkay Gaming Tv ",
-        "views": 121,
-        "duration_s": 85,
-        "age_hours": 16.0
+        "age_hours": 168.0
       },
       {
         "id": "4DTIUgOjBm4",
         "title": "Fighting Everyone on Vice Beach in GTA 6! | Grand Theft Auto VI Ps5 Gameplay",
         "channel": "SYKNOX and Vibe Verse",
-        "views": 756,
+        "views": 804,
         "duration_s": 63,
         "age_hours": 120.0
+      },
+      {
+        "id": "OtxuIAta3bI",
+        "title": "GTA 6 Belpoint Island Meteorite Location",
+        "channel": "Kim Pao's Game Room",
+        "views": 550,
+        "duration_s": 30,
+        "age_hours": 120.0
+      },
+      {
+        "id": "4sTzIjsv678",
+        "title": "GTA 6 - Lucia Absolutely Roasts a Guy at the Gym!",
+        "channel": "Critical Gamer",
+        "views": 658,
+        "duration_s": 56,
+        "age_hours": 144.0
+      },
+      {
+        "id": "y0qOdHutZC0",
+        "title": "GTA 6 TWERK",
+        "channel": "MadCai",
+        "views": 155,
+        "duration_s": 38,
+        "age_hours": 48.0
+      },
+      {
+        "id": "aOacMBfJs5E",
+        "title": "Preesha and Balraj Khurana's fight 🤣",
+        "channel": "Crazy_muzic",
+        "views": 221,
+        "duration_s": 58,
+        "age_hours": 72.0
+      },
+      {
+        "id": "uOq4BHMWmok",
+        "title": "I MET IShowSpeed IN GTA 6",
+        "channel": "GaMe LoVeRS",
+        "views": 267,
+        "duration_s": 67,
+        "age_hours": 144.0
       }
     ],
     "trending_this_week": [
       {
         "keyword": "lucia",
-        "score": 3.09,
-        "videos": 7
-      },
-      {
-        "keyword": "jason",
-        "score": 2.5,
+        "score": 1.12,
         "videos": 5
       },
       {
+        "keyword": "theft",
+        "score": 0.96,
+        "videos": 2
+      },
+      {
         "keyword": "grand",
-        "score": 2.48,
+        "score": 0.96,
         "videos": 2
       },
       {
         "keyword": "auto",
-        "score": 2.48,
+        "score": 0.96,
         "videos": 2
       },
       {
-        "keyword": "theft",
-        "score": 2.48,
+        "keyword": "vice",
+        "score": 0.89,
         "videos": 2
       },
       {
-        "keyword": "mission",
-        "score": 2.26,
+        "keyword": "yhc",
+        "score": 0.78,
         "videos": 2
       },
       {
-        "keyword": "club",
-        "score": 2.08,
-        "videos": 4
-      },
-      {
-        "keyword": "happens",
-        "score": 1.74,
+        "keyword": "evening",
+        "score": 0.78,
         "videos": 2
       },
       {
-        "keyword": "red",
-        "score": 1.34,
+        "keyword": "lovely",
+        "score": 0.78,
         "videos": 2
       },
       {
-        "keyword": "dead",
-        "score": 1.34,
+        "keyword": "fight",
+        "score": 0.61,
         "videos": 2
+      },
+      {
+        "keyword": "ishowspeed",
+        "score": 0.46,
+        "videos": 3
       }
     ],
     "title_patterns_observed": {
-      "sample": 53,
+      "sample": 40,
       "styles": [
         {
-          "style": "action_then_twist",
-          "share_top": 0.11,
-          "share_all": 0.06,
-          "lift": 1.86,
-          "example": "Yes... you can actually do this in GTA 6"
-        },
-        {
           "style": "how_to",
-          "share_top": 0.11,
-          "share_all": 0.08,
-          "lift": 1.39,
-          "example": "How to tuck in your shirt GTA 6 - Grand Theft Auto VI how to wear your shirt tucked in"
-        },
-        {
-          "style": "question",
-          "share_top": 0.11,
-          "share_all": 0.09,
-          "lift": 1.12,
-          "example": "What Happens if Lucia Finds Out about Mandy?"
-        },
-        {
-          "style": "all_caps_shout",
-          "share_top": 0.05,
-          "share_all": 0.08,
-          "lift": 0.7,
-          "example": "🔥 DID YOU KNOW THIS about RED DEAD REDEMPTION 2? 😱 [ ]"
+          "share_top": 0.07,
+          "share_all": 0.07,
+          "lift": 0.95,
+          "example": null
         },
         {
           "style": "emoji",
-          "share_top": 0.21,
-          "share_all": 0.4,
-          "lift": 0.53,
-          "example": "🔥 DID YOU KNOW THIS about RED DEAD REDEMPTION 2? 😱 [ ]"
+          "share_top": 0.07,
+          "share_all": 0.38,
+          "lift": 0.19,
+          "example": "Preesha and Balraj Khurana's fight 🤣"
+        },
+        {
+          "style": "all_caps_shout",
+          "share_top": 0.0,
+          "share_all": 0.1,
+          "lift": 0.0,
+          "example": null
         }
       ],
       "stats": {
-        "top_median_hook_chars": 46.0,
+        "top_median_hook_chars": 38.0,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.21,
-        "top_n": 19
+        "top_emoji_share": 0.07,
+        "top_n": 14
       }
     },
     "hour_score_ist": {
-      "00": 0.53,
-      "01": 0.533,
+      "00": 0.551,
+      "01": 0.558,
       "02": 0.92,
-      "03": 0.757,
-      "04": 0.448,
-      "05": 0.234,
-      "06": 0.516,
-      "07": 0.508,
+      "03": 0.761,
+      "04": 0.467,
+      "05": 0.283,
+      "06": 0.539,
+      "07": 0.499,
       "08": 0.359,
-      "09": 0.106,
+      "09": 0.098,
       "10": 0.08,
-      "11": 0.092,
-      "12": 0.43,
-      "13": 0.446,
-      "14": 0.528,
-      "15": 0.347,
-      "16": 0.327,
-      "17": 0.592,
-      "18": 0.563,
-      "19": 0.577,
-      "20": 0.658,
-      "21": 0.603,
-      "22": 0.707,
-      "23": 0.436
+      "11": 0.09,
+      "12": 0.429,
+      "13": 0.453,
+      "14": 0.519,
+      "15": 0.362,
+      "16": 0.323,
+      "17": 0.568,
+      "18": 0.549,
+      "19": 0.573,
+      "20": 0.656,
+      "21": 0.599,
+      "22": 0.699,
+      "23": 0.454
     }
   },
   "recommendations": {
@@ -280,19 +266,19 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.838,
+        "score": 0.841,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 21,
         "end_hour": 23,
-        "score": 0.655,
+        "score": 0.649,
         "label": "21:00-23:00 IST"
       },
       {
         "start_hour": 19,
         "end_hour": 21,
-        "score": 0.617,
+        "score": 0.615,
         "label": "19:00-21:00 IST"
       }
     ],
@@ -302,30 +288,28 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 198,
+      "market_sample": 202,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
       "lucia",
-      "jason",
+      "theft",
       "grand",
       "auto",
-      "theft",
-      "mission",
-      "club",
-      "happens",
-      "red",
-      "dead",
-      "redemption",
-      "vice"
+      "vice",
+      "yhc",
+      "evening",
+      "lovely",
+      "fight",
+      "ishowspeed",
+      "jason",
+      "moments"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
-      "#arkaygamingtv",
       "#GTAVI",
-      "#Gaming",
       "#gta6clips"
     ],
     "title_patterns": [
@@ -333,8 +317,8 @@
         "name": "streamer_action_twist",
         "template": "<Streamer> <what they did>… <what happened next> <emoji>",
         "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": 1.86,
-        "rule": "front-load the streamer name, hook <= 46 chars"
+        "market_lift": null,
+        "rule": "front-load the streamer name, hook <= 40 chars"
       },
       {
         "name": "streamer_found_discovery",
@@ -358,11 +342,11 @@
         "rule": "only when it truly is a first for the streamer in this stream"
       }
     ],
-    "title_hook_max_chars": 46,
+    "title_hook_max_chars": 40,
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 56.0,
+      "median_top_s": 57.0,
       "source": "market top performers"
     },
     "guardrails": [
