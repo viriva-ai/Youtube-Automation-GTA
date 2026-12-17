@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T10:39:28Z",
+ "updated_at": "2026-12-17T10:46:49Z",
  "queue": [
   {
    "slug": "vod2959705852-29061",
@@ -670,6 +670,53 @@
    },
    "energy": 0.396,
    "queued_at": "2026-12-15T23:02:25Z"
+  },
+  {
+   "slug": "BlitheJoyousDumplingsKeyboardCat-vMOo1g7pquo8e8LK",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/BlitheJoyousDumplingsKeyboardCat-vMOo1g7pquo8e8LK",
+   "title": "CÓDIGOS PARA SUBS 🌴 GTA VI A 60 FPS Y EN PS5 PRO 🤓 DÍA 8 + MARVEL RIVALS EN LA NOCHEEEEE",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2802,
+   "flags": [],
+   "vod_id": "2941494152",
+   "vod_offset": 10726.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 58,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.77,
+    "peak_at": 16.25,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.942,
+    "avg_word_prob": 0.703,
+    "energy": 0.387,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 3.88,
+     "payoff_start": 15.8,
+     "payoff_peak": 16.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 31100217,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/895356175",
+    "release": "pkg-BlitheJoyousDumplingsKeyboardCat-vMOo1g7pquo8e8LK-1797504406",
+    "name": "pkg-BlitheJoyousDumplingsKeyboardCat-vMOo1g7pquo8e8LK.tar.gz",
+    "sha256": "127e4fce0c3dcd797af809b56447eba780afacf6481942662ce5fa02d9cba45c"
+   },
+   "energy": 0.387,
+   "queued_at": "2026-12-17T10:46:49Z"
   },
   {
    "slug": "vod2959705852-28159",
