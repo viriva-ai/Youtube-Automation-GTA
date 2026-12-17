@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T03:20:39Z",
+ "updated_at": "2026-12-17T03:28:19Z",
  "queue": [
   {
    "slug": "vod2959705852-29061",
@@ -250,6 +250,55 @@
    "vod_title": "Silver Palace, an open-world detective action RPG + YRG TNTL + MORE LATER",
    "clip_start": 28326.0,
    "queued_at": "2026-12-16T03:53:39Z"
+  },
+  {
+   "slug": "FairTalentedGoshawkFeelsBadMan-tLqSydS8IuDNo8xe",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/FairTalentedGoshawkFeelsBadMan-tLqSydS8IuDNo8xe",
+   "title": "hh",
+   "duration": 46.74,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3365,
+   "flags": [
+    "possible nudity (exposed 0%, suggestive 17%)"
+   ],
+   "vod_id": "2934967396",
+   "vod_offset": 5036.0,
+   "preroll_seconds": 13.23,
+   "metrics": {
+    "duration": 59.97,
+    "preroll_seconds": 13.23,
+    "words": 174,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.29,
+    "peak_at": 11.25,
+    "tail_silent_ratio": 0.292,
+    "sheets": 3,
+    "language_probability": 0.931,
+    "avg_word_prob": 0.83,
+    "energy": 0.477,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 17.53,
+     "payoff_start": 24.3,
+     "payoff_peak": 25.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.23,
+    "bytes": 23587586,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/893785693",
+    "release": "pkg-FairTalentedGoshawkFeelsBadMan-tLqSydS8IuDNo8xe-1797478096",
+    "name": "pkg-FairTalentedGoshawkFeelsBadMan-tLqSydS8IuDNo8xe.tar.gz",
+    "sha256": "c7f4b1837279d3563507681896fdd3a3f314aac865c8c9a43ec8e65923d5f6bd"
+   },
+   "energy": 0.477,
+   "queued_at": "2026-12-17T03:28:19Z"
   },
   {
    "slug": "vod2959705852-25649",
