@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T17:57:01Z",
+ "updated_at": "2026-12-17T19:44:00Z",
  "queue": [
   {
    "slug": "RealUninterestedMagpieCorgiDerp-GMOHt0_i034ByTck",
@@ -255,55 +255,6 @@
    },
    "energy": 0.405,
    "queued_at": "2026-12-17T12:34:04Z"
-  },
-  {
-   "slug": "TsundereUninterestedAnteaterPRChase-wZSIe1u6hJKZsA70",
-   "channel": "jshock9nine",
-   "url": "https://www.twitch.tv/jshock9nine/clip/TsundereUninterestedAnteaterPRChase-wZSIe1u6hJKZsA70",
-   "title": "Jshock tries to wheellie",
-   "duration": 24.0,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2853,
-   "flags": [
-    "music spans 1 (ratio 8%)"
-   ],
-   "vod_id": "2933229690",
-   "vod_offset": 6800.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 37.98,
-    "preroll_seconds": 13.98,
-    "words": 24,
-    "language": "en",
-    "music_ratio": 0.038,
-    "spike_ratio": 7.34,
-    "peak_at": 22.25,
-    "tail_silent_ratio": 0.0,
-    "sheets": 2,
-    "language_probability": 0.968,
-    "avg_word_prob": 0.727,
-    "energy": 0.407,
-    "review": {
-     "frames": 13,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 27.24,
-     "payoff_start": 32.9,
-     "payoff_peak": 34.05
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 31122598,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/886008436",
-    "release": "pkg-TsundereUninterestedAnteaterPRChase-wZSIe1u6hJKZsA70-1797351703",
-    "name": "pkg-TsundereUninterestedAnteaterPRChase-wZSIe1u6hJKZsA70.tar.gz",
-    "sha256": "73d0b3a5572168e734659f608b7d22cbfa434ccb116e5857b7ef286ca74b7f19"
-   },
-   "energy": 0.407,
-   "queued_at": "2026-12-15T16:21:52Z"
   },
   {
    "slug": "FitWimpyRatPastaThat-cwwIyeoTo_9GYz3j",
@@ -771,6 +722,55 @@
    },
    "energy": 0.189,
    "queued_at": "2026-12-15T21:47:00Z"
+  },
+  {
+   "slug": "TangibleBlightedChickpeaShadyLulu-5oDonioYgYHsNF64",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/TangibleBlightedChickpeaShadyLulu-5oDonioYgYHsNF64",
+   "title": "lol",
+   "duration": 30.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.0892,
+   "flags": [
+    "cutscene-like frames 67%"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 23270.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 43.98,
+    "preroll_seconds": 13.98,
+    "words": 25,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 1.59,
+    "peak_at": 24.5,
+    "tail_silent_ratio": 0.375,
+    "sheets": 3,
+    "language_probability": 0.902,
+    "avg_word_prob": 0.663,
+    "energy": 0.123,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 20.5,
+     "payoff_start": 26.5,
+     "payoff_peak": 27.35
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 19864947,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/897513356",
+    "release": "pkg-TangibleBlightedChickpeaShadyLulu-5oDonioYgYHsNF64-1797536629",
+    "name": "pkg-TangibleBlightedChickpeaShadyLulu-5oDonioYgYHsNF64.tar.gz",
+    "sha256": "041254fff6886a589254d712e9bf718181a3ba3f391404926270b47b62f11de4"
+   },
+   "energy": 0.123,
+   "queued_at": "2026-12-17T19:44:00Z"
   }
  ]
 }
