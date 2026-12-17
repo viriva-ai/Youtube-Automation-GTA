@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T22:59:43Z",
+ "updated_at": "2026-12-17T23:06:10Z",
  "queue": [
   {
    "slug": "RealUninterestedMagpieCorgiDerp-GMOHt0_i034ByTck",
@@ -208,53 +208,6 @@
    },
    "energy": 0.405,
    "queued_at": "2026-12-17T12:34:04Z"
-  },
-  {
-   "slug": "FitWimpyRatPastaThat-cwwIyeoTo_9GYz3j",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/FitWimpyRatPastaThat-cwwIyeoTo_9GYz3j",
-   "title": "HI MY LOVES + TIWTTER REACTS + GTA 6 STORYMODE!! (getting close to the end)",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2804,
-   "flags": [],
-   "vod_id": "2959135788",
-   "vod_offset": 13828.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 94,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 3.02,
-    "peak_at": 29.75,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.998,
-    "avg_word_prob": 0.745,
-    "energy": 0.396,
-    "review": {
-     "frames": 16,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 19.89,
-     "payoff_start": 28.4,
-     "payoff_peak": 29.45
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 24154140,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/887570943",
-    "release": "pkg-FitWimpyRatPastaThat-cwwIyeoTo_9GYz3j-1797375743",
-    "name": "pkg-FitWimpyRatPastaThat-cwwIyeoTo_9GYz3j.tar.gz",
-    "sha256": "8dfdfe9e615db390dc4e163a2aca09c91feb742da042d00abe1f137a4c52907f"
-   },
-   "energy": 0.396,
-   "queued_at": "2026-12-15T23:02:25Z"
   },
   {
    "slug": "BlitheJoyousDumplingsKeyboardCat-vMOo1g7pquo8e8LK",
