@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-16T21:55:04Z",
-  "generated_at_ist": "2026-12-17 03:25 IST",
+  "generated_at_utc": "2026-12-17T07:44:34Z",
+  "generated_at_ist": "2026-12-17 13:14 IST",
   "sources": {
-    "search_rows": 131,
+    "search_rows": 141,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -81,184 +81,198 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 44,
-    "sample_fresh_7d": 40,
-    "history_hour_sample": 185,
+    "sample_shorts": 53,
+    "sample_fresh_7d": 50,
+    "history_hour_sample": 198,
     "top_recent_shorts": [
+      {
+        "id": "kR1gXnafDmU",
+        "title": "I Want A Burger Hee Hee Original vs GTA 6",
+        "channel": "DALV",
+        "views": 253840,
+        "duration_s": 56,
+        "age_hours": 144.0
+      },
+      {
+        "id": "C1Q2y78v04Y",
+        "title": "Yes... you can actually do this in GTA 6",
+        "channel": "The Golden Neck",
+        "views": 50675,
+        "duration_s": 88,
+        "age_hours": 144.0
+      },
       {
         "id": "xVHiYwbHKXw",
         "title": "If you retry this mission Jason knows Mattia is lying",
         "channel": "Unbra",
-        "views": 2377,
+        "views": 3260,
         "duration_s": 72,
-        "age_hours": 14.0
+        "age_hours": 24.0
       },
       {
-        "id": "Gt5lLR5LOYw",
-        "title": "HOW TO GET THE BUCKINGHAM JUBILEE IN GTA 6! (LOCATION)",
-        "channel": "Imack Studios",
-        "views": 15417,
-        "duration_s": 80,
+        "id": "n_n1ynw4OoE",
+        "title": "This Club has a force field to keep people out | GTA 6",
+        "channel": "DarkViperAU Clips",
+        "views": 7239,
+        "duration_s": 58,
         "age_hours": 144.0
       },
       {
-        "id": "0pRgjYDzGkc",
-        "title": "HOW TO EXPORT/IMPORT GTA VI SAVE ON PC",
-        "channel": "DDGkk",
-        "views": 7408,
-        "duration_s": 84,
-        "age_hours": 168.0
+        "id": "gFHv74_rOuo",
+        "title": "How to tuck in your shirt GTA 6 - Grand Theft Auto VI how to wear your shirt tucked in",
+        "channel": "Release-Fire",
+        "views": 5865,
+        "duration_s": 48,
+        "age_hours": 144.0
       },
       {
-        "id": "P4BCt4cedYE",
-        "title": "rudraksha&preesha fight",
-        "channel": "b7_legend",
-        "views": 4678,
-        "duration_s": 40,
-        "age_hours": 168.0
+        "id": "382gKRPyN8c",
+        "title": "What Happens if Lucia Finds Out about Mandy?",
+        "channel": "Unbra",
+        "views": 460,
+        "duration_s": 51,
+        "age_hours": 19.0
       },
       {
-        "id": "uW4U2uFv9GQ",
-        "title": "GTA 6 Bath Time Gets WILD! 😝🔥 | Funny & Crazy Moments",
-        "channel": "Sachiyaps5",
-        "views": 1747,
-        "duration_s": 80,
-        "age_hours": 168.0
-      },
-      {
-        "id": "Fngu7AwUrYA",
+        "id": "-qs13HJaprg",
         "title": "🔥 DID YOU KNOW THIS about RED DEAD REDEMPTION 2? 😱 [ ]",
         "channel": "Arkay Gaming Tv ",
-        "views": 241,
-        "duration_s": 81,
-        "age_hours": 24.0
+        "views": 121,
+        "duration_s": 85,
+        "age_hours": 16.0
       },
       {
         "id": "4DTIUgOjBm4",
         "title": "Fighting Everyone on Vice Beach in GTA 6! | Grand Theft Auto VI Ps5 Gameplay",
         "channel": "SYKNOX and Vibe Verse",
-        "views": 729,
+        "views": 756,
         "duration_s": 63,
-        "age_hours": 96.0
-      },
-      {
-        "id": "4sTzIjsv678",
-        "title": "GTA 6 - Lucia Absolutely Roasts a Guy at the Gym!",
-        "channel": "Critical Gamer",
-        "views": 658,
-        "duration_s": 56,
-        "age_hours": 144.0
+        "age_hours": 120.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "location",
-        "score": 2.74,
-        "videos": 2
+        "keyword": "lucia",
+        "score": 3.09,
+        "videos": 7
       },
       {
         "keyword": "jason",
-        "score": 2.65,
+        "score": 2.5,
         "videos": 5
       },
       {
-        "keyword": "preesha",
+        "keyword": "grand",
         "score": 2.48,
-        "videos": 3
-      },
-      {
-        "keyword": "fight",
-        "score": 2.01,
-        "videos": 3
-      },
-      {
-        "keyword": "funny",
-        "score": 2.0,
-        "videos": 5
-      },
-      {
-        "keyword": "moments",
-        "score": 2.0,
-        "videos": 5
-      },
-      {
-        "keyword": "rudraksha",
-        "score": 1.93,
         "videos": 2
       },
       {
         "keyword": "auto",
-        "score": 1.47,
-        "videos": 3
+        "score": 2.48,
+        "videos": 2
       },
       {
         "keyword": "theft",
-        "score": 1.47,
-        "videos": 3
+        "score": 2.48,
+        "videos": 2
       },
       {
-        "keyword": "vice",
-        "score": 1.44,
+        "keyword": "mission",
+        "score": 2.26,
+        "videos": 2
+      },
+      {
+        "keyword": "club",
+        "score": 2.08,
         "videos": 4
+      },
+      {
+        "keyword": "happens",
+        "score": 1.74,
+        "videos": 2
+      },
+      {
+        "keyword": "red",
+        "score": 1.34,
+        "videos": 2
+      },
+      {
+        "keyword": "dead",
+        "score": 1.34,
+        "videos": 2
       }
     ],
     "title_patterns_observed": {
-      "sample": 44,
+      "sample": 53,
       "styles": [
         {
+          "style": "action_then_twist",
+          "share_top": 0.11,
+          "share_all": 0.06,
+          "lift": 1.86,
+          "example": "Yes... you can actually do this in GTA 6"
+        },
+        {
           "style": "how_to",
-          "share_top": 0.19,
-          "share_all": 0.11,
-          "lift": 1.65,
-          "example": "HOW TO GET THE BUCKINGHAM JUBILEE IN GTA 6! (LOCATION)"
+          "share_top": 0.11,
+          "share_all": 0.08,
+          "lift": 1.39,
+          "example": "How to tuck in your shirt GTA 6 - Grand Theft Auto VI how to wear your shirt tucked in"
+        },
+        {
+          "style": "question",
+          "share_top": 0.11,
+          "share_all": 0.09,
+          "lift": 1.12,
+          "example": "What Happens if Lucia Finds Out about Mandy?"
         },
         {
           "style": "all_caps_shout",
-          "share_top": 0.25,
-          "share_all": 0.18,
-          "lift": 1.38,
-          "example": "LAST GOODBYE TO GTA 5 GAMEPLAY VIDEOS | TIME FOR GTA 6 || TECHNO GAMERZ || UJJWAL GAMER"
+          "share_top": 0.05,
+          "share_all": 0.08,
+          "lift": 0.7,
+          "example": "🔥 DID YOU KNOW THIS about RED DEAD REDEMPTION 2? 😱 [ ]"
         },
         {
           "style": "emoji",
-          "share_top": 0.25,
-          "share_all": 0.36,
-          "lift": 0.69,
-          "example": "GTA 6 Bath Time Gets WILD! 😝🔥 | Funny & Crazy Moments"
+          "share_top": 0.21,
+          "share_all": 0.4,
+          "lift": 0.53,
+          "example": "🔥 DID YOU KNOW THIS about RED DEAD REDEMPTION 2? 😱 [ ]"
         }
       ],
       "stats": {
-        "top_median_hook_chars": 51.0,
+        "top_median_hook_chars": 46.0,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.25,
-        "top_n": 16
+        "top_emoji_share": 0.21,
+        "top_n": 19
       }
     },
     "hour_score_ist": {
-      "00": 0.523,
-      "01": 0.584,
+      "00": 0.53,
+      "01": 0.533,
       "02": 0.92,
-      "03": 0.769,
-      "04": 0.458,
-      "05": 0.266,
-      "06": 0.502,
-      "07": 0.483,
-      "08": 0.351,
-      "09": 0.08,
-      "10": 0.135,
-      "11": 0.146,
-      "12": 0.47,
-      "13": 0.449,
-      "14": 0.531,
-      "15": 0.375,
-      "16": 0.36,
-      "17": 0.47,
-      "18": 0.499,
-      "19": 0.508,
-      "20": 0.621,
-      "21": 0.567,
-      "22": 0.635,
-      "23": 0.448
+      "03": 0.757,
+      "04": 0.448,
+      "05": 0.234,
+      "06": 0.516,
+      "07": 0.508,
+      "08": 0.359,
+      "09": 0.106,
+      "10": 0.08,
+      "11": 0.092,
+      "12": 0.43,
+      "13": 0.446,
+      "14": 0.528,
+      "15": 0.347,
+      "16": 0.327,
+      "17": 0.592,
+      "18": 0.563,
+      "19": 0.577,
+      "20": 0.658,
+      "21": 0.603,
+      "22": 0.707,
+      "23": 0.436
     }
   },
   "recommendations": {
@@ -266,19 +280,19 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.844,
+        "score": 0.838,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 21,
         "end_hour": 23,
-        "score": 0.601,
+        "score": 0.655,
         "label": "21:00-23:00 IST"
       },
       {
         "start_hour": 19,
         "end_hour": 21,
-        "score": 0.565,
+        "score": 0.617,
         "label": "19:00-21:00 IST"
       }
     ],
@@ -288,37 +302,39 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 185,
+      "market_sample": 198,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
-      "location",
+      "lucia",
       "jason",
-      "preesha",
-      "fight",
-      "funny",
-      "moments",
-      "rudraksha",
+      "grand",
       "auto",
       "theft",
-      "vice",
-      "grand",
-      "lucia"
+      "mission",
+      "club",
+      "happens",
+      "red",
+      "dead",
+      "redemption",
+      "vice"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
-      "#gta6clips",
-      "#GTAVI"
+      "#arkaygamingtv",
+      "#GTAVI",
+      "#Gaming",
+      "#gta6clips"
     ],
     "title_patterns": [
       {
         "name": "streamer_action_twist",
         "template": "<Streamer> <what they did>… <what happened next> <emoji>",
         "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": null,
-        "rule": "front-load the streamer name, hook <= 51 chars"
+        "market_lift": 1.86,
+        "rule": "front-load the streamer name, hook <= 46 chars"
       },
       {
         "name": "streamer_found_discovery",
@@ -342,11 +358,11 @@
         "rule": "only when it truly is a first for the streamer in this stream"
       }
     ],
-    "title_hook_max_chars": 51,
+    "title_hook_max_chars": 46,
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 58.5,
+      "median_top_s": 56.0,
       "source": "market top performers"
     },
     "guardrails": [
