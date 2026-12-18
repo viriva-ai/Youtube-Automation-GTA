@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T04:29:04Z",
+ "updated_at": "2026-12-18T04:37:06Z",
  "queue": [
   {
    "slug": "LaconicDeadAdminNononoCat-5K0DDYoGAxVMgm1G",
@@ -403,6 +403,55 @@
    "queued_at": "2026-12-16T20:44:24Z"
   },
   {
+   "slug": "ArtisticInquisitiveSalamanderGOWSkull-2nvHsZAVHy0fdqbc",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/ArtisticInquisitiveSalamanderGOWSkull-2nvHsZAVHy0fdqbc",
+   "title": "Surprise",
+   "duration": 42.965,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2315,
+   "flags": [
+    "cutscene-like frames 60%"
+   ],
+   "vod_id": "2934099165",
+   "vod_offset": 9875.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 56.94,
+    "preroll_seconds": 13.97,
+    "words": 126,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.12,
+    "peak_at": 48.75,
+    "tail_silent_ratio": 0.208,
+    "sheets": 3,
+    "language_probability": 0.997,
+    "avg_word_prob": 0.844,
+    "energy": 0.323,
+    "review": {
+     "frames": 13,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 43.58,
+     "payoff_start": 48.5,
+     "payoff_peak": 48.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 16594831,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/899359628",
+    "release": "pkg-ArtisticInquisitiveSalamanderGOWSkull-2nvHsZAVHy0fdqbc-1797568584",
+    "name": "pkg-ArtisticInquisitiveSalamanderGOWSkull-2nvHsZAVHy0fdqbc.tar.gz",
+    "sha256": "3c3b54ef14c6a8471ed45565635cb70a40c5a7e44d4237b4b7791575812bc472"
+   },
+   "energy": 0.323,
+   "queued_at": "2026-12-18T04:37:06Z"
+  },
+  {
    "slug": "ClumsySilkyRadishStoneLightning-X8PRahuuEa2A-zVq",
    "channel": "rubius",
    "url": "https://www.twitch.tv/rubius/clip/ClumsySilkyRadishStoneLightning-X8PRahuuEa2A-zVq",
@@ -450,6 +499,53 @@
    },
    "energy": 0.327,
    "queued_at": "2026-12-17T11:20:42Z"
+  },
+  {
+   "slug": "AmazingMistyGoblinYouDontSay-xRkjr_g9OwG0JR0A",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/AmazingMistyGoblinYouDontSay-xRkjr_g9OwG0JR0A",
+   "title": "Kiss Kiss",
+   "duration": 36.714,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1848,
+   "flags": [],
+   "vod_id": "2934099165",
+   "vod_offset": 11793.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 50.7,
+    "preroll_seconds": 13.98,
+    "words": 82,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.96,
+    "peak_at": 12.5,
+    "tail_silent_ratio": 0.542,
+    "sheets": 3,
+    "language_probability": 0.988,
+    "avg_word_prob": 0.725,
+    "energy": 0.255,
+    "review": {
+     "frames": 16,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 11.78,
+     "payoff_start": 17.0,
+     "payoff_peak": 18.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 23711760,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/899361865",
+    "release": "pkg-AmazingMistyGoblinYouDontSay-xRkjr_g9OwG0JR0A-1797568624",
+    "name": "pkg-AmazingMistyGoblinYouDontSay-xRkjr_g9OwG0JR0A.tar.gz",
+    "sha256": "dfb850244e5ac2772e538840eb08417a17bfe99aca5b549b0ba798629f1de99e"
+   },
+   "energy": 0.255,
+   "queued_at": "2026-12-18T04:37:06Z"
   },
   {
    "slug": "TangibleBlightedChickpeaShadyLulu-5oDonioYgYHsNF64",
