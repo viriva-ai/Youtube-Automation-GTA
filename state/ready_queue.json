@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T23:28:29Z",
+ "updated_at": "2026-12-18T23:36:11Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -819,6 +819,55 @@
    },
    "energy": 0.367,
    "queued_at": "2026-12-18T14:00:00Z"
+  },
+  {
+   "slug": "NaiveTenuousSalmonDatBoi-zMfndlFxkvifQyjN",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/NaiveTenuousSalmonDatBoi-zMfndlFxkvifQyjN",
+   "title": "stripper",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2573,
+   "flags": [
+    "cutscene-like frames 63%"
+   ],
+   "vod_id": "2933767012",
+   "vod_offset": 36012.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 34,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.93,
+    "peak_at": 29.0,
+    "tail_silent_ratio": 0.292,
+    "sheets": 3,
+    "language_probability": 0.975,
+    "avg_word_prob": 0.713,
+    "energy": 0.364,
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 17.96,
+     "payoff_start": 28.7,
+     "payoff_peak": 29.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 13989256,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/903542751",
+    "release": "pkg-NaiveTenuousSalmonDatBoi-zMfndlFxkvifQyjN-1797636959",
+    "name": "pkg-NaiveTenuousSalmonDatBoi-zMfndlFxkvifQyjN.tar.gz",
+    "sha256": "0a45c5015f5e440c7c4a3d6b906e46d5fafd0631f488390d560cbf21e6bcf33c"
+   },
+   "energy": 0.364,
+   "queued_at": "2026-12-18T23:36:11Z"
   },
   {
    "slug": "ArtisticSmokyDadMikeHogu-A3IOxtC0uUvSD8g8",
