@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T18:57:36Z",
+ "updated_at": "2026-12-18T19:12:30Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -96,6 +96,23 @@
    "queued_at": "2026-12-18T18:43:29Z"
   },
   {
+   "slug": "CuteCourteousMartenLitty-nNwhSH1qzpj06S83",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/CuteCourteousMartenLitty-nNwhSH1qzpj06S83",
+   "title": "poor marlon",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3869,
+   "flags": [
+    "possible nudity (exposed 0%, suggestive 20%)"
+   ],
+   "vod_id": "2933767012",
+   "vod_offset": 62679.0,
+   "preroll_seconds": 13.98,
+   "energy": 0.549,
+   "queued_at": "2026-12-18T19:12:30Z"
+  },
+  {
    "slug": "ResilientDullWolverineYee-rOx7pLYrCkAEkFtU",
    "channel": "lacy",
    "url": "https://www.twitch.tv/lacy/clip/ResilientDullWolverineYee-rOx7pLYrCkAEkFtU",
@@ -144,6 +161,53 @@
    },
    "energy": 0.484,
    "queued_at": "2026-12-18T18:57:36Z"
+  },
+  {
+   "slug": "VainFriendlyGalagoMoreCowbell-KBSClgkrnPeIVTLd",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/VainFriendlyGalagoMoreCowbell-KBSClgkrnPeIVTLd",
+   "title": "Speed Barks after hearing dogs barking in GTA 6",
+   "duration": 31.066667,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3608,
+   "flags": [],
+   "vod_id": "2932319814",
+   "vod_offset": 87727.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 45.03,
+    "preroll_seconds": 13.97,
+    "words": 40,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 6.49,
+    "peak_at": 17.5,
+    "tail_silent_ratio": 0.333,
+    "sheets": 3,
+    "language_probability": 0.996,
+    "avg_word_prob": 0.778,
+    "energy": 0.513,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 9.23,
+     "payoff_start": 17.1,
+     "payoff_peak": 17.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 18904669,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/902592198",
+    "release": "pkg-VainFriendlyGalagoMoreCowbell-KBSClgkrnPeIVTLd-1797620841",
+    "name": "pkg-VainFriendlyGalagoMoreCowbell-KBSClgkrnPeIVTLd.tar.gz",
+    "sha256": "f4e520d3fc3e8cca808c3676df98897d3c41fbe8691d8c9e2c1801cb2626fd5a"
+   },
+   "energy": 0.513,
+   "queued_at": "2026-12-18T19:12:30Z"
   },
   {
    "slug": "HungrySuperSproutMVGame-B67J7iZ6-Mth7PUh",
@@ -390,6 +454,100 @@
    "queued_at": "2026-12-18T18:43:29Z"
   },
   {
+   "slug": "ManlyAlluringDelicataArgieB8-4qANeh2fku7S_HU6",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/ManlyAlluringDelicataArgieB8-4qANeh2fku7S_HU6",
+   "title": "rubius haciendo un caballito 🔥",
+   "duration": 19.157,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2788,
+   "flags": [],
+   "vod_id": "2935100343",
+   "vod_offset": 22366.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 33.13,
+    "preroll_seconds": 13.97,
+    "words": 54,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.43,
+    "peak_at": 18.0,
+    "tail_silent_ratio": 0.333,
+    "sheets": 2,
+    "language_probability": 0.975,
+    "avg_word_prob": 0.684,
+    "energy": 0.396,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 11.6,
+     "payoff_start": 17.6,
+     "payoff_peak": 18.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 20233102,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/902606050",
+    "release": "pkg-ManlyAlluringDelicataArgieB8-4qANeh2fku7S_HU6-1797621057",
+    "name": "pkg-ManlyAlluringDelicataArgieB8-4qANeh2fku7S_HU6.tar.gz",
+    "sha256": "79aafa3a5faf2da5f623fa9ceeec0027b1a595860e56c62476be844d639f6acf"
+   },
+   "energy": 0.396,
+   "queued_at": "2026-12-18T19:12:30Z"
+  },
+  {
+   "slug": "SoftPlayfulMarjoramCeilingCat-cC9H8oVhBToxNLL0",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/SoftPlayfulMarjoramCeilingCat-cC9H8oVhBToxNLL0",
+   "title": "clipballena",
+   "duration": 30.005,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2767,
+   "flags": [],
+   "vod_id": "2935100343",
+   "vod_offset": 12460.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 31,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 8.71,
+    "peak_at": 13.75,
+    "tail_silent_ratio": 0.125,
+    "sheets": 3,
+    "language_probability": 0.936,
+    "avg_word_prob": 0.612,
+    "energy": 0.393,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 19.4,
+     "payoff_start": 29.1,
+     "payoff_peak": 29.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 24232584,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/902595098",
+    "release": "pkg-SoftPlayfulMarjoramCeilingCat-cC9H8oVhBToxNLL0-1797620888",
+    "name": "pkg-SoftPlayfulMarjoramCeilingCat-cC9H8oVhBToxNLL0.tar.gz",
+    "sha256": "f47514623a56f51a456922810a2007116c44b1b2503830797326feedd349ae89"
+   },
+   "energy": 0.393,
+   "queued_at": "2026-12-18T19:12:30Z"
+  },
+  {
    "slug": "PerfectNastyHeronPeteZaroll-V5r_M-_kWqLKzK4N",
    "channel": "ishowspeed_yt",
    "url": "https://www.twitch.tv/ishowspeed/clip/PerfectNastyHeronPeteZaroll-V5r_M-_kWqLKzK4N",
@@ -501,6 +659,53 @@
    "queued_at": "2026-12-18T18:57:36Z"
   },
   {
+   "slug": "PatientCreativeLEDThisIsSparta-_pyAn6VJY1LimTpT",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/PatientCreativeLEDThisIsSparta-_pyAn6VJY1LimTpT",
+   "title": "toma foto",
+   "duration": 46.421,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2494,
+   "flags": [],
+   "vod_id": "2937487056",
+   "vod_offset": 21803.0,
+   "preroll_seconds": 13.57,
+   "metrics": {
+    "duration": 59.99,
+    "preroll_seconds": 13.57,
+    "words": 30,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.29,
+    "peak_at": 11.75,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.691,
+    "avg_word_prob": 0.471,
+    "energy": 0.354,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 24.7,
+     "payoff_start": 31.5,
+     "payoff_peak": 31.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.57,
+    "bytes": 36914296,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/902602977",
+    "release": "pkg-PatientCreativeLEDThisIsSparta-_pyAn6VJY1LimTpT-1797621014",
+    "name": "pkg-PatientCreativeLEDThisIsSparta-_pyAn6VJY1LimTpT.tar.gz",
+    "sha256": "7cad362ec6fc229d22472288ebe62d4ae8898749a5d92939ce71138d79350a8a"
+   },
+   "energy": 0.354,
+   "queued_at": "2026-12-18T19:12:30Z"
+  },
+  {
    "slug": "SmallAstuteScorpionHoneyBadger-QAqKpQ33WYY2l8OA",
    "channel": "yourragegaming",
    "url": "https://www.twitch.tv/yourragegaming/clip/SmallAstuteScorpionHoneyBadger-QAqKpQ33WYY2l8OA",
@@ -595,6 +800,55 @@
    },
    "energy": 0.33,
    "queued_at": "2026-12-16T20:44:24Z"
+  },
+  {
+   "slug": "ScrumptiousDarlingChoughArgieB8-d4gmDQjaHPk8hgQ3",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/ScrumptiousDarlingChoughArgieB8-d4gmDQjaHPk8hgQ3",
+   "title": "Y por esto y mucho más es que Rubius nos entiende a nosotras <3(tqm chepudo eres el mejor)",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2334,
+   "flags": [
+    "possible nudity (exposed 7%, suggestive 0%)"
+   ],
+   "vod_id": "2938666621",
+   "vod_offset": 5942.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 88,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.13,
+    "peak_at": 33.5,
+    "tail_silent_ratio": 0.542,
+    "sheets": 3,
+    "language_probability": 0.977,
+    "avg_word_prob": 0.701,
+    "energy": 0.331,
+    "review": {
+     "frames": 13,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 24.13,
+     "payoff_start": 33.2,
+     "payoff_peak": 33.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 6815621,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/902608406",
+    "release": "pkg-ScrumptiousDarlingChoughArgieB8-d4gmDQjaHPk8hgQ3-1797621096",
+    "name": "pkg-ScrumptiousDarlingChoughArgieB8-d4gmDQjaHPk8hgQ3.tar.gz",
+    "sha256": "96fb575917ee9dd39179219a74f0577cb6f792b1270c4922e530afbb3d8122a8"
+   },
+   "energy": 0.331,
+   "queued_at": "2026-12-18T19:12:30Z"
   },
   {
    "slug": "ArtisticInquisitiveSalamanderGOWSkull-2nvHsZAVHy0fdqbc",
@@ -740,6 +994,55 @@
    },
    "energy": 0.321,
    "queued_at": "2026-12-18T18:57:36Z"
+  },
+  {
+   "slug": "LachrymoseCarelessPoultryEleGiggle-mDD_c0-5OdQ3IjOZ",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/LachrymoseCarelessPoultryEleGiggle-mDD_c0-5OdQ3IjOZ",
+   "title": "😂",
+   "duration": 30.021,
+   "game": "Grand Theft Auto VI",
+   "score": 0.225,
+   "flags": [
+    "cutscene-like frames 60%"
+   ],
+   "vod_id": "2935100343",
+   "vod_offset": 996.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.02,
+    "preroll_seconds": 13.98,
+    "words": 141,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.1,
+    "peak_at": 31.0,
+    "tail_silent_ratio": 0.208,
+    "sheets": 3,
+    "language_probability": 0.943,
+    "avg_word_prob": 0.554,
+    "energy": 0.319,
+    "review": {
+     "frames": 13,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 27.22,
+     "payoff_start": 34.2,
+     "payoff_peak": 34.45
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 12161561,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/902611123",
+    "release": "pkg-LachrymoseCarelessPoultryEleGiggle-mDD_c0-5OdQ3IjOZ-1797621146",
+    "name": "pkg-LachrymoseCarelessPoultryEleGiggle-mDD_c0-5OdQ3IjOZ.tar.gz",
+    "sha256": "1948e3a6ca1f583c88f5b604039accf845d3f61399f22fec7bc227048bd4c59b"
+   },
+   "energy": 0.319,
+   "queued_at": "2026-12-18T19:12:30Z"
   },
   {
    "slug": "SmallBlindingFinchSoonerLater-m1CaoNv7XXQ5tZCm",
