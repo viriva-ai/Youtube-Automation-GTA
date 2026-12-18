@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T03:41:58Z",
+ "updated_at": "2026-12-18T03:48:33Z",
  "queue": [
   {
    "slug": "RealUninterestedMagpieCorgiDerp-GMOHt0_i034ByTck",
@@ -255,71 +255,6 @@
    },
    "energy": 0.387,
    "queued_at": "2026-12-17T10:46:49Z"
-  },
-  {
-   "slug": "vod2959705852-28159",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/videos/2959705852?t=7h49m19s",
-   "title": "",
-   "duration": 32.0,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2723,
-   "flags": [],
-   "vod_id": "2959705852",
-   "vod_offset": 28191.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 45.98,
-    "preroll_seconds": 13.98,
-    "words": 33,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 3.27,
-    "peak_at": 8.25,
-    "tail_silent_ratio": 0.75,
-    "sheets": 3,
-    "language_probability": 0.988,
-    "avg_word_prob": 0.678,
-    "energy": 0.389,
-    "kind": "vod_spike",
-    "chat": {
-     "peak": 28183.0,
-     "onset": 28183.0,
-     "ratio": 3.79,
-     "rate": 2.8,
-     "hype": 0.26
-    },
-    "review": {
-     "frames": 15,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 19.9,
-     "payoff_start": 25.9,
-     "payoff_peak": 26.15
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 29952148,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/888506735",
-    "release": "pkg-vod2959705852-28159-1797392723",
-    "name": "pkg-vod2959705852-28159.tar.gz",
-    "sha256": "51c68c7d6d1b364ee34930b9053541e6f55792b138efd4bef5056c832eabb16e"
-   },
-   "kind": "vod_spike",
-   "energy": 0.389,
-   "chat": {
-    "peak": 28183.0,
-    "onset": 28183.0,
-    "ratio": 3.79,
-    "rate": 2.8,
-    "hype": 0.26
-   },
-   "vod_title": "Silver Palace, an open-world detective action RPG + YRG TNTL + MORE LATER",
-   "clip_start": 28159.0,
-   "queued_at": "2026-12-16T03:45:26Z"
   },
   {
    "slug": "SmallAstuteScorpionHoneyBadger-QAqKpQ33WYY2l8OA",
