@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T20:15:27Z",
+ "updated_at": "2026-12-18T20:23:43Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -402,6 +402,21 @@
    },
    "energy": 0.465,
    "queued_at": "2026-12-18T18:57:36Z"
+  },
+  {
+   "slug": "CourteousSmoggyLettuceGrammarKing-VGdx_JY7-ISBLFJT",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/CourteousSmoggyLettuceGrammarKing-VGdx_JY7-ISBLFJT",
+   "title": "EPIC BUG",
+   "duration": 49.088,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3208,
+   "flags": [],
+   "vod_id": "2939504674",
+   "vod_offset": 5464.0,
+   "preroll_seconds": 10.88,
+   "energy": 0.456,
+   "queued_at": "2026-12-18T20:23:43Z"
   },
   {
    "slug": "TriumphantShySkirretArgieB8-9dMVWeru236pdVE_",
