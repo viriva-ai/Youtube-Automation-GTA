@@ -1,6 +1,56 @@
 {
- "updated_at": "2026-12-18T04:15:07Z",
+ "updated_at": "2026-12-18T04:22:26Z",
  "queue": [
+  {
+   "slug": "LaconicDeadAdminNononoCat-5K0DDYoGAxVMgm1G",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/LaconicDeadAdminNononoCat-5K0DDYoGAxVMgm1G",
+   "title": "Jason Aura Farming Part 1",
+   "duration": 26.966667,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4187,
+   "flags": [
+    "music spans 1 (ratio 5%)",
+    "cutscene-like frames 41%"
+   ],
+   "vod_id": "2932628190",
+   "vod_offset": 10912.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 40.95,
+    "preroll_seconds": 13.98,
+    "words": 70,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.04,
+    "peak_at": 32.5,
+    "tail_silent_ratio": 0.875,
+    "sheets": 3,
+    "language_probability": 0.989,
+    "avg_word_prob": 0.808,
+    "energy": 0.293,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 25.72,
+     "payoff_start": 31.6,
+     "payoff_peak": 32.45
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 18869850,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/899314761",
+    "release": "pkg-LaconicDeadAdminNononoCat-5K0DDYoGAxVMgm1G-1797567743",
+    "name": "pkg-LaconicDeadAdminNononoCat-5K0DDYoGAxVMgm1G.tar.gz",
+    "sha256": "f7717f94914b454db1407062b03d5712f9c7b42753141e08f2306a9e12d3e2eb"
+   },
+   "energy": 0.293,
+   "queued_at": "2026-12-18T04:22:26Z"
+  },
   {
    "slug": "RealUninterestedMagpieCorgiDerp-GMOHt0_i034ByTck",
    "channel": "auronplay",
