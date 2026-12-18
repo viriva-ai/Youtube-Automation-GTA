@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T21:25:03Z",
+ "updated_at": "2026-12-18T21:32:57Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -1280,6 +1280,23 @@
    },
    "energy": 0.215,
    "queued_at": "2026-12-18T11:56:32Z"
+  },
+  {
+   "slug": "DreamyCheerfulPicklesPoooound-i6pOiSKCNMZBAlYj",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/DreamyCheerfulPicklesPoooound-i6pOiSKCNMZBAlYj",
+   "title": "1",
+   "duration": 25.9,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1071,
+   "flags": [
+    "cutscene-like frames 65%"
+   ],
+   "vod_id": "2935283335",
+   "vod_offset": 18330.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.15,
+   "queued_at": "2026-12-18T21:32:57Z"
   },
   {
    "slug": "TangibleBlightedChickpeaShadyLulu-5oDonioYgYHsNF64",
