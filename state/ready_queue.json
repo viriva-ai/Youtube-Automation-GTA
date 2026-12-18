@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T14:50:34Z",
+ "updated_at": "2026-12-18T14:58:28Z",
  "queue": [
   {
    "slug": "CrazyEncouragingDoveFailFish-d0z9aLu93y-4hwfj",
@@ -296,6 +296,55 @@
    },
    "energy": 0.453,
    "queued_at": "2026-12-16T20:51:39Z"
+  },
+  {
+   "slug": "DependableAgreeableDragonflyCclamChamp-TLL-X1D_aPAUZl6F",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/DependableAgreeableDragonflyCclamChamp-TLL-X1D_aPAUZl6F",
+   "title": "45",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3112,
+   "flags": [
+    "music spans 4 (ratio 22%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 53146.0,
+   "preroll_seconds": 10.79,
+   "metrics": {
+    "duration": 40.81,
+    "preroll_seconds": 10.79,
+    "words": 37,
+    "language": "en",
+    "music_ratio": 0.2,
+    "spike_ratio": 4.01,
+    "peak_at": 25.25,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.996,
+    "avg_word_prob": 0.686,
+    "energy": 0.442,
+    "review": {
+     "frames": 16,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 20.4,
+     "payoff_start": 26.4,
+     "payoff_peak": 27.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 10.79,
+    "bytes": 31677266,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/901600211",
+    "release": "pkg-DependableAgreeableDragonflyCclamChamp-TLL-X1D_aPAUZl6F-1797605905",
+    "name": "pkg-DependableAgreeableDragonflyCclamChamp-TLL-X1D_aPAUZl6F.tar.gz",
+    "sha256": "5a8b0e5fb7e33d71a4dd1dbc03c55480c68deb0d0f9316012bc08b00a2577795"
+   },
+   "energy": 0.442,
+   "queued_at": "2026-12-18T14:58:28Z"
   },
   {
    "slug": "EnthusiasticStrongLadiesBCWarrior-M6uNu_xGipArk-wa",
