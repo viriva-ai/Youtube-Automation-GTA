@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T13:49:25Z",
+ "updated_at": "2026-12-18T14:00:00Z",
  "queue": [
   {
    "slug": "CrazyEncouragingDoveFailFish-d0z9aLu93y-4hwfj",
@@ -437,6 +437,102 @@
    },
    "energy": 0.387,
    "queued_at": "2026-12-17T10:46:49Z"
+  },
+  {
+   "slug": "PerfectNastyHeronPeteZaroll-V5r_M-_kWqLKzK4N",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/PerfectNastyHeronPeteZaroll-V5r_M-_kWqLKzK4N",
+   "title": "gta 6 is fire",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2722,
+   "flags": [
+    "music spans 2 (ratio 14%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 92062.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 91,
+    "language": "en",
+    "music_ratio": 0.131,
+    "spike_ratio": 2.46,
+    "peak_at": 26.0,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.946,
+    "avg_word_prob": 0.668,
+    "energy": 0.386,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 17.63,
+     "payoff_start": 25.5,
+     "payoff_peak": 25.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 23268571,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/901357726",
+    "release": "pkg-PerfectNastyHeronPeteZaroll-V5r_M-_kWqLKzK4N-1797602395",
+    "name": "pkg-PerfectNastyHeronPeteZaroll-V5r_M-_kWqLKzK4N.tar.gz",
+    "sha256": "f2a88759c42586fe50a5b978557e6c09d33c31fb771b98493d71ca868daa05b4"
+   },
+   "energy": 0.386,
+   "queued_at": "2026-12-18T14:00:00Z"
+  },
+  {
+   "slug": "BlitheExuberantPresidentFloof-JVcr8xXZW5jMWrrT",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/BlitheExuberantPresidentFloof-JVcr8xXZW5jMWrrT",
+   "title": "speed finnaly hits 24 hours",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2589,
+   "flags": [],
+   "vod_id": "2932319814",
+   "vod_offset": 87128.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 46,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.25,
+    "peak_at": 22.0,
+    "tail_silent_ratio": 0.083,
+    "sheets": 3,
+    "language_probability": 0.995,
+    "avg_word_prob": 0.775,
+    "energy": 0.367,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 14.78,
+     "payoff_start": 21.7,
+     "payoff_peak": 21.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 19071167,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/901354061",
+    "release": "pkg-BlitheExuberantPresidentFloof-JVcr8xXZW5jMWrrT-1797602338",
+    "name": "pkg-BlitheExuberantPresidentFloof-JVcr8xXZW5jMWrrT.tar.gz",
+    "sha256": "c747c14f45eda0d64f4a872057094c79f1676466b88a9eb135b695917dc301c8"
+   },
+   "energy": 0.367,
+   "queued_at": "2026-12-18T14:00:00Z"
   },
   {
    "slug": "SmallAstuteScorpionHoneyBadger-QAqKpQ33WYY2l8OA",
