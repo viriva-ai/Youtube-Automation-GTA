@@ -1,6 +1,199 @@
 {
- "updated_at": "2026-12-18T18:04:49Z",
+ "updated_at": "2026-12-18T18:43:29Z",
  "queue": [
+  {
+   "slug": "DeadToughNarwhalHoneyBadger-DJzen6aCy7zR4FUb",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/DeadToughNarwhalHoneyBadger-DJzen6aCy7zR4FUb",
+   "title": "Speed crashes",
+   "duration": 33.536,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3916,
+   "flags": [],
+   "vod_id": "2932319814",
+   "vod_offset": 66054.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 47.51,
+    "preroll_seconds": 13.97,
+    "words": 47,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.66,
+    "peak_at": 31.75,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.995,
+    "avg_word_prob": 0.814,
+    "energy": 0.514,
+    "review": {
+     "frames": 16,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 22.7,
+     "payoff_start": 28.7,
+     "payoff_peak": 29.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 30128913,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/902490657",
+    "release": "pkg-DeadToughNarwhalHoneyBadger-DJzen6aCy7zR4FUb-1797619167",
+    "name": "pkg-DeadToughNarwhalHoneyBadger-DJzen6aCy7zR4FUb.tar.gz",
+    "sha256": "74c06a6537b25d797a0c3dcfb84e584cfccf094958b912dc8c70d773fb3df1d5"
+   },
+   "energy": 0.514,
+   "queued_at": "2026-12-18T18:43:29Z"
+  },
+  {
+   "slug": "InexpensiveEntertainingSnoodWutFace-eDyq_Y682zAPRjYY",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/InexpensiveEntertainingSnoodWutFace-eDyq_Y682zAPRjYY",
+   "title": "o shit",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3394,
+   "flags": [],
+   "vod_id": "2944524924",
+   "vod_offset": 2416.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 86,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.12,
+    "peak_at": 11.25,
+    "tail_silent_ratio": 0.583,
+    "sheets": 3,
+    "language_probability": 0.973,
+    "avg_word_prob": 0.678,
+    "energy": 0.482,
+    "review": {
+     "frames": 14,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 7.58,
+     "payoff_start": 15.3,
+     "payoff_peak": 15.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 31691178,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/902493942",
+    "release": "pkg-InexpensiveEntertainingSnoodWutFace-eDyq_Y682zAPRjYY-1797619223",
+    "name": "pkg-InexpensiveEntertainingSnoodWutFace-eDyq_Y682zAPRjYY.tar.gz",
+    "sha256": "6197f02d00b3fd76ac048b72984e19ce3e2c96a5771006fa476d86c5020fa4ba"
+   },
+   "energy": 0.482,
+   "queued_at": "2026-12-18T18:43:29Z"
+  },
+  {
+   "slug": "SpookyHorribleMuleBabyRage-0yBY5UZSn_pb8r8-",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/SpookyHorribleMuleBabyRage-0yBY5UZSn_pb8r8-",
+   "title": "GTA",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3348,
+   "flags": [
+    "music spans 3 (ratio 18%)"
+   ],
+   "vod_id": "2934967396",
+   "vod_offset": 11190.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 49,
+    "language": "en",
+    "music_ratio": 0.153,
+    "spike_ratio": 3.47,
+    "peak_at": 20.5,
+    "tail_silent_ratio": 0.333,
+    "sheets": 3,
+    "language_probability": 0.996,
+    "avg_word_prob": 0.862,
+    "energy": 0.474,
+    "review": {
+     "frames": 16,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 15.57,
+     "payoff_start": 19.1,
+     "payoff_peak": 20.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 28329891,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/902497182",
+    "release": "pkg-SpookyHorribleMuleBabyRage-0yBY5UZSn_pb8r8--1797619273",
+    "name": "pkg-SpookyHorribleMuleBabyRage-0yBY5UZSn_pb8r8-.tar.gz",
+    "sha256": "e4b0f3ecb36a7c2734ccb357e682abae54583525048aa12b252b1a826042f1f3"
+   },
+   "energy": 0.474,
+   "queued_at": "2026-12-18T18:43:29Z"
+  },
+  {
+   "slug": "TriumphantShySkirretArgieB8-9dMVWeru236pdVE_",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/TriumphantShySkirretArgieB8-9dMVWeru236pdVE_",
+   "title": "bro only said holy W landing lu for a reason. 🌚",
+   "duration": 19.925,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3068,
+   "flags": [
+    "cutscene-like frames 45%",
+    "possible nudity (exposed 10%, suggestive 0%)"
+   ],
+   "vod_id": "2935059680",
+   "vod_offset": 42692.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 33.9,
+    "preroll_seconds": 13.97,
+    "words": 58,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.96,
+    "peak_at": 15.25,
+    "tail_silent_ratio": 1.0,
+    "sheets": 2,
+    "language_probability": 0.996,
+    "avg_word_prob": 0.831,
+    "energy": 0.306,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 6.74,
+     "payoff_start": 15.0,
+     "payoff_peak": 15.35
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 17004192,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/902504015",
+    "release": "pkg-TriumphantShySkirretArgieB8-9dMVWeru236pdVE_-1797619387",
+    "name": "pkg-TriumphantShySkirretArgieB8-9dMVWeru236pdVE_.tar.gz",
+    "sha256": "a1ca98179e91eb4732179329972c61209e5966b569d0b1b4760f7c5673623829"
+   },
+   "energy": 0.306,
+   "queued_at": "2026-12-18T18:43:29Z"
+  },
   {
    "slug": "PerfectNastyHeronPeteZaroll-V5r_M-_kWqLKzK4N",
    "channel": "ishowspeed_yt",
@@ -290,6 +483,53 @@
    },
    "energy": 0.327,
    "queued_at": "2026-12-17T11:20:42Z"
+  },
+  {
+   "slug": "SmallBlindingFinchSoonerLater-m1CaoNv7XXQ5tZCm",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/SmallBlindingFinchSoonerLater-m1CaoNv7XXQ5tZCm",
+   "title": "Lacy cant drive #GTA6 #Lacy",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2175,
+   "flags": [],
+   "vod_id": "2935059680",
+   "vod_offset": 4610.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 37,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 7.11,
+    "peak_at": 5.0,
+    "tail_silent_ratio": 0.25,
+    "sheets": 3,
+    "language_probability": 0.998,
+    "avg_word_prob": 0.881,
+    "energy": 0.307,
+    "review": {
+     "frames": 11,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 34.4,
+     "payoff_start": 40.4,
+     "payoff_peak": 40.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 24134309,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/902501737",
+    "release": "pkg-SmallBlindingFinchSoonerLater-m1CaoNv7XXQ5tZCm-1797619349",
+    "name": "pkg-SmallBlindingFinchSoonerLater-m1CaoNv7XXQ5tZCm.tar.gz",
+    "sha256": "cca61e718aedb92b9b8733becb5c619d22445c8702d5ad8b56c09f0011f273c2"
+   },
+   "energy": 0.307,
+   "queued_at": "2026-12-18T18:43:29Z"
   },
   {
    "slug": "BrightEagerArmadilloLeeroyJenkins-j7RQOrQD8ap1nLeR",
