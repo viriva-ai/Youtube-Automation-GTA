@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T23:00:55Z",
+ "updated_at": "2026-12-18T23:08:23Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -612,6 +612,23 @@
    "preroll_seconds": 13.97,
    "energy": 0.399,
    "queued_at": "2026-12-18T20:15:27Z"
+  },
+  {
+   "slug": "EphemeralVenomousGerbilBrainSlug-4dv4ri7M0EpkrePi",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/EphemeralVenomousGerbilBrainSlug-4dv4ri7M0EpkrePi",
+   "title": "ahhhhhh",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2794,
+   "flags": [
+    "cutscene-like frames 47%"
+   ],
+   "vod_id": "2932628190",
+   "vod_offset": 32234.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.396,
+   "queued_at": "2026-12-18T23:08:23Z"
   },
   {
    "slug": "ManlyAlluringDelicataArgieB8-4qANeh2fku7S_HU6",
