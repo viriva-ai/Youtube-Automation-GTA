@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T20:07:45Z",
+ "updated_at": "2026-12-18T20:15:27Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -452,6 +452,23 @@
    },
    "energy": 0.306,
    "queued_at": "2026-12-18T18:43:29Z"
+  },
+  {
+   "slug": "AthleticTenderWatermelonPicoMause-T1Saqia-3TdsH6yE",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/AthleticTenderWatermelonPicoMause-T1Saqia-3TdsH6yE",
+   "title": "Messed Up",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2844,
+   "flags": [
+    "music spans 1 (ratio 10%)"
+   ],
+   "vod_id": "2934099165",
+   "vod_offset": 39889.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.399,
+   "queued_at": "2026-12-18T20:15:27Z"
   },
   {
    "slug": "ManlyAlluringDelicataArgieB8-4qANeh2fku7S_HU6",
