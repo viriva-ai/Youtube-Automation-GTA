@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T11:49:17Z",
+ "updated_at": "2026-12-18T11:56:32Z",
  "queue": [
   {
    "slug": "CrazyEncouragingDoveFailFish-d0z9aLu93y-4hwfj",
@@ -528,6 +528,53 @@
    },
    "energy": 0.255,
    "queued_at": "2026-12-18T04:37:06Z"
+  },
+  {
+   "slug": "DeadSpikyCarabeefHassanChop-9wvjEWI07dlXT1n_",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/DeadSpikyCarabeefHassanChop-9wvjEWI07dlXT1n_",
+   "title": "weird lacy",
+   "duration": 27.477,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1533,
+   "flags": [],
+   "vod_id": "2933767012",
+   "vod_offset": 46332.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 41.46,
+    "preroll_seconds": 13.98,
+    "words": 33,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.33,
+    "peak_at": 9.5,
+    "tail_silent_ratio": 0.625,
+    "sheets": 3,
+    "language_probability": 0.949,
+    "avg_word_prob": 0.765,
+    "energy": 0.215,
+    "review": {
+     "frames": 11,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 29.3,
+     "payoff_start": 38.2,
+     "payoff_peak": 38.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 21361464,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/900884282",
+    "release": "pkg-DeadSpikyCarabeefHassanChop-9wvjEWI07dlXT1n_-1797594990",
+    "name": "pkg-DeadSpikyCarabeefHassanChop-9wvjEWI07dlXT1n_.tar.gz",
+    "sha256": "fcd22a43587cbbc40db6dcac7e4c2ad57da529e87cb3385c8cadb5ec8ec1e844"
+   },
+   "energy": 0.215,
+   "queued_at": "2026-12-18T11:56:32Z"
   },
   {
    "slug": "TangibleBlightedChickpeaShadyLulu-5oDonioYgYHsNF64",
