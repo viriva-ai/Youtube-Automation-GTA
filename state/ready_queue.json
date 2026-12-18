@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T12:23:50Z",
+ "updated_at": "2026-12-18T12:31:23Z",
  "queue": [
   {
    "slug": "CrazyEncouragingDoveFailFish-d0z9aLu93y-4hwfj",
@@ -47,6 +47,55 @@
    },
    "energy": 0.436,
    "queued_at": "2026-12-18T08:57:40Z"
+  },
+  {
+   "slug": "ResilientMildToothVoteNay-cL0bxxwHxLArc_SQ",
+   "channel": "clix",
+   "url": "https://www.twitch.tv/clix/clip/ResilientMildToothVoteNay-cL0bxxwHxLArc_SQ",
+   "title": "hh",
+   "duration": 39.466,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4308,
+   "flags": [
+    "possible nudity (exposed 15%, suggestive 5%)"
+   ],
+   "vod_id": "2932204601",
+   "vod_offset": 6183.0,
+   "preroll_seconds": 12.23,
+   "metrics": {
+    "duration": 51.71,
+    "preroll_seconds": 12.23,
+    "words": 48,
+    "language": "en",
+    "music_ratio": 0.056,
+    "spike_ratio": 17.8,
+    "peak_at": 46.75,
+    "tail_silent_ratio": 0.083,
+    "sheets": 3,
+    "language_probability": 0.982,
+    "avg_word_prob": 0.55,
+    "energy": 0.61,
+    "review": {
+     "frames": 13,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 38.84,
+     "payoff_start": 46.5,
+     "payoff_peak": 46.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 12.23,
+    "bytes": 24849855,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/901019021",
+    "release": "pkg-ResilientMildToothVoteNay-cL0bxxwHxLArc_SQ-1797597080",
+    "name": "pkg-ResilientMildToothVoteNay-cL0bxxwHxLArc_SQ.tar.gz",
+    "sha256": "1e24eb51595d30914c624ded254ef1da0c530a1b0bcddaa1a26c24d5e045716a"
+   },
+   "energy": 0.61,
+   "queued_at": "2026-12-18T12:31:23Z"
   },
   {
    "slug": "LaconicDeadAdminNononoCat-5K0DDYoGAxVMgm1G",
