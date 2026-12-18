@@ -1,6 +1,53 @@
 {
- "updated_at": "2026-12-18T08:50:17Z",
+ "updated_at": "2026-12-18T08:57:40Z",
  "queue": [
+  {
+   "slug": "CrazyEncouragingDoveFailFish-d0z9aLu93y-4hwfj",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/CrazyEncouragingDoveFailFish-d0z9aLu93y-4hwfj",
+   "title": "jason esperando al rubius",
+   "duration": 30.009,
+   "game": "Grand Theft Auto VI",
+   "score": 0.5168,
+   "flags": [],
+   "vod_id": "2932415021",
+   "vod_offset": 6032.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 87,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.31,
+    "peak_at": 11.25,
+    "tail_silent_ratio": 1.0,
+    "sheets": 3,
+    "language_probability": 0.934,
+    "avg_word_prob": 0.692,
+    "energy": 0.436,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 10.26,
+     "payoff_start": 15.8,
+     "payoff_peak": 16.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 24593722,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/900228989",
+    "release": "pkg-CrazyEncouragingDoveFailFish-d0z9aLu93y-4hwfj-1797584257",
+    "name": "pkg-CrazyEncouragingDoveFailFish-d0z9aLu93y-4hwfj.tar.gz",
+    "sha256": "06aff48d47cfa9bb01c22225540db9d8dcb56a2c7b7007f9760ad951ea3d273b"
+   },
+   "energy": 0.436,
+   "queued_at": "2026-12-18T08:57:40Z"
+  },
   {
    "slug": "LaconicDeadAdminNononoCat-5K0DDYoGAxVMgm1G",
    "channel": "caseoh_",
