@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-17T18:37:52Z",
-  "generated_at_ist": "2026-12-18 00:07 IST",
+  "generated_at_utc": "2026-12-18T07:09:59Z",
+  "generated_at_ist": "2026-12-18 12:39 IST",
   "sources": {
-    "search_rows": 132,
+    "search_rows": 138,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -81,184 +81,191 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 40,
-    "sample_fresh_7d": 37,
-    "history_hour_sample": 202,
+    "sample_shorts": 48,
+    "sample_fresh_7d": 44,
+    "history_hour_sample": 218,
     "top_recent_shorts": [
       {
-        "id": "kR1gXnafDmU",
-        "title": "I Want A Burger Hee Hee Original vs GTA 6",
-        "channel": "DALV",
-        "views": 261712,
-        "duration_s": 56,
-        "age_hours": 168.0
+        "id": "gq7GFpMO5aM",
+        "title": "CLOWN JUMP SCARE GTA 6!",
+        "channel": "Danny",
+        "views": 1397,
+        "duration_s": 74,
+        "age_hours": 7.0
       },
       {
-        "id": "C1Q2y78v04Y",
-        "title": "Yes... you can actually do this in GTA 6",
-        "channel": "The Golden Neck",
-        "views": 50752,
-        "duration_s": 88,
-        "age_hours": 168.0
+        "id": "Vzl64cznYdo",
+        "title": "GTA 6 has a problem with the criminal profile mechanic...",
+        "channel": "GameSnooK UNIVERSE and GameSnooK",
+        "views": 305,
+        "duration_s": 69,
+        "age_hours": 16.0
+      },
+      {
+        "id": "K4iJbC7EwOA",
+        "title": "This Girl tried to Rob Jason Near An ATM in GTA6...",
+        "channel": "Major Alex",
+        "views": 906,
+        "duration_s": 60,
+        "age_hours": 144.0
+      },
+      {
+        "id": "XSuFzP5VYkU",
+        "title": "Shadow, Gru, Crazy Frog & Disgust! - Tiles Hop EDM Rush",
+        "channel": "BOUNCELYX",
+        "views": 110,
+        "duration_s": 86,
+        "age_hours": 18.0
       },
       {
         "id": "4DTIUgOjBm4",
         "title": "Fighting Everyone on Vice Beach in GTA 6! | Grand Theft Auto VI Ps5 Gameplay",
         "channel": "SYKNOX and Vibe Verse",
-        "views": 804,
+        "views": 860,
         "duration_s": 63,
-        "age_hours": 120.0
+        "age_hours": 144.0
+      },
+      {
+        "id": "IG7BTDIJxlg",
+        "title": "T-REX egg Green Screen 4K VFX Footage for Creators",
+        "channel": "Green Screen Dinosaurs",
+        "views": 67,
+        "duration_s": 14,
+        "age_hours": 13.0
       },
       {
         "id": "OtxuIAta3bI",
         "title": "GTA 6 Belpoint Island Meteorite Location",
         "channel": "Kim Pao's Game Room",
-        "views": 550,
+        "views": 606,
         "duration_s": 30,
-        "age_hours": 120.0
-      },
-      {
-        "id": "4sTzIjsv678",
-        "title": "GTA 6 - Lucia Absolutely Roasts a Guy at the Gym!",
-        "channel": "Critical Gamer",
-        "views": 658,
-        "duration_s": 56,
         "age_hours": 144.0
       },
       {
-        "id": "y0qOdHutZC0",
-        "title": "GTA 6 TWERK",
-        "channel": "MadCai",
-        "views": 155,
-        "duration_s": 38,
-        "age_hours": 48.0
-      },
-      {
-        "id": "aOacMBfJs5E",
-        "title": "Preesha and Balraj Khurana's fight 🤣",
-        "channel": "Crazy_muzic",
-        "views": 221,
-        "duration_s": 58,
-        "age_hours": 72.0
-      },
-      {
-        "id": "uOq4BHMWmok",
-        "title": "I MET IShowSpeed IN GTA 6",
-        "channel": "GaMe LoVeRS",
-        "views": 267,
-        "duration_s": 67,
-        "age_hours": 144.0
+        "id": "uawIubpRc8E",
+        "title": "T-REX Green Screen 4K VFX Footage for Creators",
+        "channel": "Green Screen Dinosaurs",
+        "views": 44,
+        "duration_s": 9,
+        "age_hours": 13.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "lucia",
-        "score": 1.12,
-        "videos": 5
+        "keyword": "footage",
+        "score": 1.97,
+        "videos": 3
       },
       {
-        "keyword": "theft",
-        "score": 0.96,
-        "videos": 2
+        "keyword": "screen",
+        "score": 1.97,
+        "videos": 3
+      },
+      {
+        "keyword": "green",
+        "score": 1.97,
+        "videos": 3
+      },
+      {
+        "keyword": "vfx",
+        "score": 1.97,
+        "videos": 3
+      },
+      {
+        "keyword": "rex",
+        "score": 1.97,
+        "videos": 3
+      },
+      {
+        "keyword": "creators",
+        "score": 1.97,
+        "videos": 3
+      },
+      {
+        "keyword": "vice",
+        "score": 1.11,
+        "videos": 3
+      },
+      {
+        "keyword": "jason",
+        "score": 0.94,
+        "videos": 4
       },
       {
         "keyword": "grand",
-        "score": 0.96,
+        "score": 0.94,
         "videos": 2
       },
       {
         "keyword": "auto",
-        "score": 0.96,
+        "score": 0.94,
         "videos": 2
-      },
-      {
-        "keyword": "vice",
-        "score": 0.89,
-        "videos": 2
-      },
-      {
-        "keyword": "yhc",
-        "score": 0.78,
-        "videos": 2
-      },
-      {
-        "keyword": "evening",
-        "score": 0.78,
-        "videos": 2
-      },
-      {
-        "keyword": "lovely",
-        "score": 0.78,
-        "videos": 2
-      },
-      {
-        "keyword": "fight",
-        "score": 0.61,
-        "videos": 2
-      },
-      {
-        "keyword": "ishowspeed",
-        "score": 0.46,
-        "videos": 3
       }
     ],
     "title_patterns_observed": {
-      "sample": 40,
+      "sample": 48,
       "styles": [
         {
           "style": "how_to",
-          "share_top": 0.07,
-          "share_all": 0.07,
-          "lift": 0.95,
-          "example": null
-        },
-        {
-          "style": "emoji",
-          "share_top": 0.07,
-          "share_all": 0.38,
-          "lift": 0.19,
-          "example": "Preesha and Balraj Khurana's fight 🤣"
+          "share_top": 0.12,
+          "share_all": 0.06,
+          "lift": 1.88,
+          "example": "HOW TO GET A GRENADE LAUNCHER IN GTA 6 !!"
         },
         {
           "style": "all_caps_shout",
+          "share_top": 0.12,
+          "share_all": 0.17,
+          "lift": 0.71,
+          "example": "CLOWN JUMP SCARE GTA 6!"
+        },
+        {
+          "style": "emoji",
+          "share_top": 0.06,
+          "share_all": 0.38,
+          "lift": 0.16,
+          "example": "Preesha and Balraj Khurana's fight 🤣"
+        },
+        {
+          "style": "question",
           "share_top": 0.0,
-          "share_all": 0.1,
+          "share_all": 0.08,
           "lift": 0.0,
           "example": null
         }
       ],
       "stats": {
-        "top_median_hook_chars": 38.0,
+        "top_median_hook_chars": 46.0,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.07,
-        "top_n": 14
+        "top_emoji_share": 0.06,
+        "top_n": 17
       }
     },
     "hour_score_ist": {
-      "00": 0.551,
-      "01": 0.558,
-      "02": 0.92,
-      "03": 0.761,
-      "04": 0.467,
-      "05": 0.283,
-      "06": 0.539,
-      "07": 0.499,
-      "08": 0.359,
-      "09": 0.098,
+      "00": 0.658,
+      "01": 0.544,
+      "02": 0.849,
+      "03": 0.695,
+      "04": 0.68,
+      "05": 0.475,
+      "06": 0.668,
+      "07": 0.427,
+      "08": 0.331,
+      "09": 0.081,
       "10": 0.08,
-      "11": 0.09,
-      "12": 0.429,
-      "13": 0.453,
-      "14": 0.519,
-      "15": 0.362,
-      "16": 0.323,
-      "17": 0.568,
-      "18": 0.549,
-      "19": 0.573,
-      "20": 0.656,
-      "21": 0.599,
-      "22": 0.699,
-      "23": 0.454
+      "11": 0.081,
+      "12": 0.38,
+      "13": 0.407,
+      "14": 0.482,
+      "15": 0.346,
+      "16": 0.329,
+      "17": 0.613,
+      "18": 0.555,
+      "19": 0.633,
+      "20": 0.691,
+      "21": 0.681,
+      "22": 0.765,
+      "23": 0.538
     }
   },
   "recommendations": {
@@ -266,19 +273,19 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.841,
+        "score": 0.772,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 21,
         "end_hour": 23,
-        "score": 0.649,
+        "score": 0.723,
         "label": "21:00-23:00 IST"
       },
       {
         "start_hour": 19,
         "end_hour": 21,
-        "score": 0.615,
+        "score": 0.662,
         "label": "19:00-21:00 IST"
       }
     ],
@@ -288,29 +295,30 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 202,
+      "market_sample": 218,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
-      "lucia",
-      "theft",
+      "footage",
+      "screen",
+      "green",
+      "vfx",
+      "rex",
+      "creators",
+      "vice",
+      "jason",
       "grand",
       "auto",
-      "vice",
-      "yhc",
-      "evening",
-      "lovely",
-      "fight",
-      "ishowspeed",
-      "jason",
-      "moments"
+      "theft",
+      "ps5"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
       "#GTAVI",
-      "#gta6clips"
+      "#gta",
+      "#vicecity"
     ],
     "title_patterns": [
       {
@@ -318,7 +326,7 @@
         "template": "<Streamer> <what they did>… <what happened next> <emoji>",
         "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
         "market_lift": null,
-        "rule": "front-load the streamer name, hook <= 40 chars"
+        "rule": "front-load the streamer name, hook <= 46 chars"
       },
       {
         "name": "streamer_found_discovery",
@@ -342,11 +350,11 @@
         "rule": "only when it truly is a first for the streamer in this stream"
       }
     ],
-    "title_hook_max_chars": 40,
+    "title_hook_max_chars": 46,
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 57.0,
+      "median_top_s": 59.0,
       "source": "market top performers"
     },
     "guardrails": [
