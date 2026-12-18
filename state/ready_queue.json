@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T20:37:12Z",
+ "updated_at": "2026-12-18T20:44:40Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -111,6 +111,21 @@
    "preroll_seconds": 13.98,
    "energy": 0.549,
    "queued_at": "2026-12-18T19:12:30Z"
+  },
+  {
+   "slug": "ApatheticAttractiveTigerCoolStoryBro-7XfkjOlxGVdKAo6a",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/ApatheticAttractiveTigerCoolStoryBro-7XfkjOlxGVdKAo6a",
+   "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3839,
+   "flags": [],
+   "vod_id": "2932319814",
+   "vod_offset": 102855.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.546,
+   "queued_at": "2026-12-18T20:44:40Z"
   },
   {
    "slug": "ResilientDullWolverineYee-rOx7pLYrCkAEkFtU",
@@ -785,53 +800,6 @@
    },
    "energy": 0.334,
    "queued_at": "2026-12-16T21:38:45Z"
-  },
-  {
-   "slug": "AmazonianFancyTardigradeKappaPride-tb4Ibuc5OkuWhawQ",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/AmazonianFancyTardigradeKappaPride-tb4Ibuc5OkuWhawQ",
-   "title": "Buenas que tal 👍😅",
-   "duration": 29.994,
-   "game": "Grand Theft Auto VI",
-   "score": 0.237,
-   "flags": [],
-   "vod_id": "2952171696",
-   "vod_offset": 3549.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 43.98,
-    "preroll_seconds": 13.98,
-    "words": 81,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 1.95,
-    "peak_at": 42.0,
-    "tail_silent_ratio": 0.375,
-    "sheets": 3,
-    "language_probability": 0.986,
-    "avg_word_prob": 0.732,
-    "energy": 0.33,
-    "review": {
-     "frames": 14,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 33.45,
-     "payoff_start": 37.7,
-     "payoff_peak": 38.55
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 29234886,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/892382089",
-    "release": "pkg-AmazonianFancyTardigradeKappaPride-tb4Ibuc5OkuWhawQ-1797453861",
-    "name": "pkg-AmazonianFancyTardigradeKappaPride-tb4Ibuc5OkuWhawQ.tar.gz",
-    "sha256": "d56961dcdb7ef36ceca56551e832a012fb92334e58f4f8a5e263751d8d87f7a8"
-   },
-   "energy": 0.33,
-   "queued_at": "2026-12-16T20:44:24Z"
   },
   {
    "slug": "ScrumptiousDarlingChoughArgieB8-d4gmDQjaHPk8hgQ3",
