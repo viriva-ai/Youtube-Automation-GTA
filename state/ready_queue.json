@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T22:06:18Z",
+ "updated_at": "2026-12-18T22:13:56Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -1201,6 +1201,21 @@
    },
    "energy": 0.307,
    "queued_at": "2026-12-18T18:43:29Z"
+  },
+  {
+   "slug": "CuteTriangularGalagoOSfrog-Y0GfzQjNQ89fjgkW",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/CuteTriangularGalagoOSfrog-Y0GfzQjNQ89fjgkW",
+   "title": "nice scooter idiot",
+   "duration": 11.008,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2086,
+   "flags": [],
+   "vod_id": "2937666104",
+   "vod_offset": 6393.0,
+   "preroll_seconds": 13.98,
+   "energy": 0.295,
+   "queued_at": "2026-12-18T22:13:56Z"
   },
   {
    "slug": "BrightEagerArmadilloLeeroyJenkins-j7RQOrQD8ap1nLeR",
