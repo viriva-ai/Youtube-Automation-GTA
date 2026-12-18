@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T12:09:49Z",
+ "updated_at": "2026-12-18T12:17:05Z",
  "queue": [
   {
    "slug": "CrazyEncouragingDoveFailFish-d0z9aLu93y-4hwfj",
@@ -481,6 +481,53 @@
    },
    "energy": 0.327,
    "queued_at": "2026-12-17T11:20:42Z"
+  },
+  {
+   "slug": "AffluentDreamyNikudonNotLikeThis-Wjcd7dNHtI88YqUW",
+   "channel": "clix",
+   "url": "https://www.twitch.tv/clix/clip/AffluentDreamyNikudonNotLikeThis-Wjcd7dNHtI88YqUW",
+   "title": "Clix Sees GTA 6 Mirror For First Time",
+   "duration": 11.626,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2013,
+   "flags": [],
+   "vod_id": "2932204601",
+   "vod_offset": 5149.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 25.6,
+    "preroll_seconds": 13.97,
+    "words": 10,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.41,
+    "peak_at": 24.5,
+    "tail_silent_ratio": 0.708,
+    "sheets": 2,
+    "language_probability": 0.989,
+    "avg_word_prob": 0.602,
+    "energy": 0.278,
+    "review": {
+     "frames": 9,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 18.66,
+     "payoff_start": 24.1,
+     "payoff_peak": 24.35
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 8522559,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/900959946",
+    "release": "pkg-AffluentDreamyNikudonNotLikeThis-Wjcd7dNHtI88YqUW-1797596223",
+    "name": "pkg-AffluentDreamyNikudonNotLikeThis-Wjcd7dNHtI88YqUW.tar.gz",
+    "sha256": "6b8e0ac2e7beec8b1f353ad700fe824321ca0288deb23dfa7783ee0a055c9027"
+   },
+   "energy": 0.278,
+   "queued_at": "2026-12-18T12:17:05Z"
   },
   {
    "slug": "AmazingMistyGoblinYouDontSay-xRkjr_g9OwG0JR0A",
