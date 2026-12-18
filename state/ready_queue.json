@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T23:49:34Z",
+ "updated_at": "2026-12-18T23:57:34Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -772,6 +772,21 @@
    },
    "energy": 0.386,
    "queued_at": "2026-12-18T14:00:00Z"
+  },
+  {
+   "slug": "AcceptableTriangularPoultryDancingBanana-Zg4EnktRmCs6yL-M",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/AcceptableTriangularPoultryDancingBanana-Zg4EnktRmCs6yL-M",
+   "title": "Animal abuser",
+   "duration": 14.186,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2663,
+   "flags": [],
+   "vod_id": "2933767012",
+   "vod_offset": 12990.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.377,
+   "queued_at": "2026-12-18T23:57:34Z"
   },
   {
    "slug": "BlitheExuberantPresidentFloof-JVcr8xXZW5jMWrrT",
