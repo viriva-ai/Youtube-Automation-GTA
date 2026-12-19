@@ -1,6 +1,53 @@
 {
- "updated_at": "2026-12-19T21:26:18Z",
+ "updated_at": "2026-12-19T21:34:05Z",
  "queue": [
+  {
+   "slug": "RichFrigidWoodpeckerWow-T6IZrnPY3-C2-Z55",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/RichFrigidWoodpeckerWow-T6IZrnPY3-C2-Z55",
+   "title": "fist time meeting mandy",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.6272,
+   "flags": [],
+   "vod_id": "2932319814",
+   "vod_offset": 7215.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 45.98,
+    "preroll_seconds": 13.98,
+    "words": 99,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 6.56,
+    "peak_at": 44.0,
+    "tail_silent_ratio": 0.292,
+    "sheets": 3,
+    "language_probability": 0.997,
+    "avg_word_prob": 0.766,
+    "energy": 0.594,
+    "review": {
+     "frames": 11,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 31.26,
+     "payoff_start": 42.4,
+     "payoff_peak": 43.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 25974562,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/907802997",
+    "release": "pkg-RichFrigidWoodpeckerWow-T6IZrnPY3-C2-Z55-1797716041",
+    "name": "pkg-RichFrigidWoodpeckerWow-T6IZrnPY3-C2-Z55.tar.gz",
+    "sha256": "ff1dea2b31acd64e5c2c211b0a2e5a513f6d7f9cd6aa60dec1f504bda1005d24"
+   },
+   "energy": 0.594,
+   "queued_at": "2026-12-19T21:34:05Z"
+  },
   {
    "slug": "ClearApatheticOrangeCmonBruh-hGz4iKvxdqjU5USY",
    "channel": "rubius",
@@ -1624,55 +1671,6 @@
    },
    "energy": 0.331,
    "queued_at": "2026-12-18T19:12:30Z"
-  },
-  {
-   "slug": "ArtisticInquisitiveSalamanderGOWSkull-2nvHsZAVHy0fdqbc",
-   "channel": "caseoh_",
-   "url": "https://www.twitch.tv/caseoh_/clip/ArtisticInquisitiveSalamanderGOWSkull-2nvHsZAVHy0fdqbc",
-   "title": "Surprise",
-   "duration": 42.965,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2315,
-   "flags": [
-    "cutscene-like frames 60%"
-   ],
-   "vod_id": "2934099165",
-   "vod_offset": 9875.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 56.94,
-    "preroll_seconds": 13.97,
-    "words": 126,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 3.12,
-    "peak_at": 48.75,
-    "tail_silent_ratio": 0.208,
-    "sheets": 3,
-    "language_probability": 0.997,
-    "avg_word_prob": 0.844,
-    "energy": 0.323,
-    "review": {
-     "frames": 13,
-     "flags": 3
-    },
-    "narration": {
-     "setup_start": 43.58,
-     "payoff_start": 48.5,
-     "payoff_peak": 48.85
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 16594831,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/899359628",
-    "release": "pkg-ArtisticInquisitiveSalamanderGOWSkull-2nvHsZAVHy0fdqbc-1797568584",
-    "name": "pkg-ArtisticInquisitiveSalamanderGOWSkull-2nvHsZAVHy0fdqbc.tar.gz",
-    "sha256": "3c3b54ef14c6a8471ed45565635cb70a40c5a7e44d4237b4b7791575812bc472"
-   },
-   "energy": 0.323,
-   "queued_at": "2026-12-18T04:37:06Z"
   }
  ]
 }
