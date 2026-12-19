@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T03:42:11Z",
+ "updated_at": "2026-12-19T03:49:38Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -1237,6 +1237,53 @@
    "queued_at": "2026-12-18T19:12:30Z"
   },
   {
+   "slug": "AmericanArtsyAniseFutureMan-aWoCbXXTK0hBBEm5",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/AmericanArtsyAniseFutureMan-aWoCbXXTK0hBBEm5",
+   "title": "se movio",
+   "duration": 30.02,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2192,
+   "flags": [],
+   "vod_id": "2937487056",
+   "vod_offset": 14344.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 44.01,
+    "preroll_seconds": 13.97,
+    "words": 33,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.18,
+    "peak_at": 32.75,
+    "tail_silent_ratio": 0.417,
+    "sheets": 3,
+    "language_probability": 0.888,
+    "avg_word_prob": 0.547,
+    "energy": 0.311,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 27.96,
+     "payoff_start": 31.8,
+     "payoff_peak": 33.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 21347835,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/904287555",
+    "release": "pkg-AmericanArtsyAniseFutureMan-aWoCbXXTK0hBBEm5-1797652175",
+    "name": "pkg-AmericanArtsyAniseFutureMan-aWoCbXXTK0hBBEm5.tar.gz",
+    "sha256": "a5d65d74673dfa4e9ad8f092ed9f7b8db063da072932e8f68de003950f1ce137"
+   },
+   "energy": 0.311,
+   "queued_at": "2026-12-19T03:49:38Z"
+  },
+  {
    "slug": "SmallBlindingFinchSoonerLater-m1CaoNv7XXQ5tZCm",
    "channel": "lacy",
    "url": "https://www.twitch.tv/lacy/clip/SmallBlindingFinchSoonerLater-m1CaoNv7XXQ5tZCm",
@@ -1553,55 +1600,6 @@
    "preroll_seconds": 13.97,
    "energy": 0.15,
    "queued_at": "2026-12-18T21:32:57Z"
-  },
-  {
-   "slug": "TangibleBlightedChickpeaShadyLulu-5oDonioYgYHsNF64",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/TangibleBlightedChickpeaShadyLulu-5oDonioYgYHsNF64",
-   "title": "lol",
-   "duration": 30.0,
-   "game": "Grand Theft Auto VI",
-   "score": 0.0892,
-   "flags": [
-    "cutscene-like frames 67%"
-   ],
-   "vod_id": "2952171696",
-   "vod_offset": 23270.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 43.98,
-    "preroll_seconds": 13.98,
-    "words": 25,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 1.59,
-    "peak_at": 24.5,
-    "tail_silent_ratio": 0.375,
-    "sheets": 3,
-    "language_probability": 0.902,
-    "avg_word_prob": 0.663,
-    "energy": 0.123,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 20.5,
-     "payoff_start": 26.5,
-     "payoff_peak": 27.35
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 19864947,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/897513356",
-    "release": "pkg-TangibleBlightedChickpeaShadyLulu-5oDonioYgYHsNF64-1797536629",
-    "name": "pkg-TangibleBlightedChickpeaShadyLulu-5oDonioYgYHsNF64.tar.gz",
-    "sha256": "041254fff6886a589254d712e9bf718181a3ba3f391404926270b47b62f11de4"
-   },
-   "energy": 0.123,
-   "queued_at": "2026-12-17T19:44:00Z"
   }
  ]
 }
