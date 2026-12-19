@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T18:02:48Z",
+ "updated_at": "2026-12-19T18:10:17Z",
  "queue": [
   {
    "slug": "PlacidSwissTarsierTF2John-v-NAYDNoZvP2yhUV",
@@ -582,6 +582,55 @@
    },
    "energy": 0.465,
    "queued_at": "2026-12-19T08:12:19Z"
+  },
+  {
+   "slug": "ImportantBlazingTapirTwitchRaid-EiDUH3hc1-3kHA7j",
+   "channel": "clix",
+   "url": "https://www.twitch.tv/clix/clip/ImportantBlazingTapirTwitchRaid-EiDUH3hc1-3kHA7j",
+   "title": "diddy",
+   "duration": 34.005,
+   "game": "Grand Theft Auto VI",
+   "score": 0.326,
+   "flags": [
+    "music spans 1 (ratio 4%)"
+   ],
+   "vod_id": "2934996320",
+   "vod_offset": 41059.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 47.98,
+    "preroll_seconds": 13.97,
+    "words": 26,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 12.12,
+    "peak_at": 21.25,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.961,
+    "avg_word_prob": 0.583,
+    "energy": 0.464,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 17.61,
+     "payoff_start": 21.0,
+     "payoff_peak": 21.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 13718412,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/907111970",
+    "release": "pkg-ImportantBlazingTapirTwitchRaid-EiDUH3hc1-3kHA7j-1797703813",
+    "name": "pkg-ImportantBlazingTapirTwitchRaid-EiDUH3hc1-3kHA7j.tar.gz",
+    "sha256": "b79248ebcf77c35f13689a40f31e613ec0d74a935854d9da55c4aaa9cfca09f9"
+   },
+   "energy": 0.464,
+   "queued_at": "2026-12-19T18:10:17Z"
   },
   {
    "slug": "CourteousSmoggyLettuceGrammarKing-VGdx_JY7-ISBLFJT",
