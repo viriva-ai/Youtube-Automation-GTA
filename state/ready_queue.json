@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T13:09:44Z",
+ "updated_at": "2026-12-19T13:17:10Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -47,6 +47,55 @@
    },
    "energy": 0.578,
    "queued_at": "2026-12-18T18:57:36Z"
+  },
+  {
+   "slug": "ExcitedHedonisticRavenBrainSlug-u7Z-6RjGiBfLF-qZ",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/ExcitedHedonisticRavenBrainSlug-u7Z-6RjGiBfLF-qZ",
+   "title": "mario",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3934,
+   "flags": [
+    "possible nudity (exposed 7%, suggestive 27%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 144322.0,
+   "preroll_seconds": 10.31,
+   "metrics": {
+    "duration": 40.34,
+    "preroll_seconds": 10.31,
+    "words": 47,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 8.25,
+    "peak_at": 37.5,
+    "tail_silent_ratio": 0.083,
+    "sheets": 2,
+    "language_probability": 0.937,
+    "avg_word_prob": 0.679,
+    "energy": 0.56,
+    "review": {
+     "frames": 11,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 30.12,
+     "payoff_start": 36.7,
+     "payoff_peak": 37.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 10.31,
+    "bytes": 16166107,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/906061663",
+    "release": "pkg-ExcitedHedonisticRavenBrainSlug-u7Z-6RjGiBfLF-qZ-1797686227",
+    "name": "pkg-ExcitedHedonisticRavenBrainSlug-u7Z-6RjGiBfLF-qZ.tar.gz",
+    "sha256": "7c5c4318475a2dc9cd9c8fa2fc633bf9662487167d210f58cd6a46c016e52ea0"
+   },
+   "energy": 0.56,
+   "queued_at": "2026-12-19T13:17:10Z"
   },
   {
    "slug": "DeadToughNarwhalHoneyBadger-DJzen6aCy7zR4FUb",
@@ -1618,53 +1667,6 @@
    },
    "energy": 0.319,
    "queued_at": "2026-12-18T19:12:30Z"
-  },
-  {
-   "slug": "AssiduousZealousDootKeyboardCat-2N0uC6UyTd9VcuWU",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/AssiduousZealousDootKeyboardCat-2N0uC6UyTd9VcuWU",
-   "title": "iii",
-   "duration": 30.0,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2245,
-   "flags": [],
-   "vod_id": "2943926244",
-   "vod_offset": 10464.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 43.98,
-    "preroll_seconds": 13.98,
-    "words": 63,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 4.17,
-    "peak_at": 0.25,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.983,
-    "avg_word_prob": 0.62,
-    "energy": 0.319,
-    "review": {
-     "frames": 8,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 35.54,
-     "payoff_start": 43.2,
-     "payoff_peak": 43.45
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 26332687,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/904862275",
-    "release": "pkg-AssiduousZealousDootKeyboardCat-2N0uC6UyTd9VcuWU-1797664410",
-    "name": "pkg-AssiduousZealousDootKeyboardCat-2N0uC6UyTd9VcuWU.tar.gz",
-    "sha256": "cab37b225e3ece27190748e4def8520183a608f5d13264743f11f862fd490636"
-   },
-   "energy": 0.319,
-   "queued_at": "2026-12-19T07:13:36Z"
   }
  ]
 }
