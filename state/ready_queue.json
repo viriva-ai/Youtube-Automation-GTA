@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T07:05:52Z",
+ "updated_at": "2026-12-19T07:13:36Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -1284,6 +1284,53 @@
    "queued_at": "2026-12-18T19:12:30Z"
   },
   {
+   "slug": "AssiduousZealousDootKeyboardCat-2N0uC6UyTd9VcuWU",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/AssiduousZealousDootKeyboardCat-2N0uC6UyTd9VcuWU",
+   "title": "iii",
+   "duration": 30.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2245,
+   "flags": [],
+   "vod_id": "2943926244",
+   "vod_offset": 10464.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 43.98,
+    "preroll_seconds": 13.98,
+    "words": 63,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.17,
+    "peak_at": 0.25,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.983,
+    "avg_word_prob": 0.62,
+    "energy": 0.319,
+    "review": {
+     "frames": 8,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 35.54,
+     "payoff_start": 43.2,
+     "payoff_peak": 43.45
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 26332687,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/904862275",
+    "release": "pkg-AssiduousZealousDootKeyboardCat-2N0uC6UyTd9VcuWU-1797664410",
+    "name": "pkg-AssiduousZealousDootKeyboardCat-2N0uC6UyTd9VcuWU.tar.gz",
+    "sha256": "cab37b225e3ece27190748e4def8520183a608f5d13264743f11f862fd490636"
+   },
+   "energy": 0.319,
+   "queued_at": "2026-12-19T07:13:36Z"
+  },
+  {
    "slug": "AmericanArtsyAniseFutureMan-aWoCbXXTK0hBBEm5",
    "channel": "rubius",
    "url": "https://www.twitch.tv/rubius/clip/AmericanArtsyAniseFutureMan-aWoCbXXTK0hBBEm5",
@@ -1583,55 +1630,6 @@
    },
    "energy": 0.255,
    "queued_at": "2026-12-18T04:37:06Z"
-  },
-  {
-   "slug": "AmorphousPerfectPineappleCharlieBitMe-Krt6JEtbNeaKpP2O",
-   "channel": "ishowspeed_yt",
-   "url": "https://www.twitch.tv/ishowspeed/clip/AmorphousPerfectPineappleCharlieBitMe-Krt6JEtbNeaKpP2O",
-   "title": "Fried",
-   "duration": 36.778,
-   "game": "Grand Theft Auto VI",
-   "score": 0.178,
-   "flags": [
-    "music spans 1 (ratio 6%)"
-   ],
-   "vod_id": "2932319814",
-   "vod_offset": 161609.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 50.75,
-    "preroll_seconds": 13.97,
-    "words": 58,
-    "language": "en",
-    "music_ratio": 0.038,
-    "spike_ratio": 2.11,
-    "peak_at": 25.0,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.975,
-    "avg_word_prob": 0.765,
-    "energy": 0.252,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 16.13,
-     "payoff_start": 24.6,
-     "payoff_peak": 25.05
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 43198747,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/904366575",
-    "release": "pkg-AmorphousPerfectPineappleCharlieBitMe-Krt6JEtbNeaKpP2O-1797653916",
-    "name": "pkg-AmorphousPerfectPineappleCharlieBitMe-Krt6JEtbNeaKpP2O.tar.gz",
-    "sha256": "355934f6930f2199cce1dfe4625e1b0d8d4741cbf091acca09064fd89956b91c"
-   },
-   "energy": 0.252,
-   "queued_at": "2026-12-19T04:18:39Z"
   }
  ]
 }
