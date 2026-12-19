@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T08:04:51Z",
+ "updated_at": "2026-12-19T08:12:19Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -528,6 +528,55 @@
    },
    "energy": 0.465,
    "queued_at": "2026-12-18T18:57:36Z"
+  },
+  {
+   "slug": "BeautifulStupidOwlArsonNoSexy-YyrtHOe562XSdDYk",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/BeautifulStupidOwlArsonNoSexy-YyrtHOe562XSdDYk",
+   "title": "damn",
+   "duration": 29.973,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3263,
+   "flags": [
+    "possible nudity (exposed 13%, suggestive 13%)"
+   ],
+   "vod_id": "2933174196",
+   "vod_offset": 35647.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.95,
+    "preroll_seconds": 13.97,
+    "words": 114,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 6.39,
+    "peak_at": 4.0,
+    "tail_silent_ratio": 0.375,
+    "sheets": 3,
+    "language_probability": 0.967,
+    "avg_word_prob": 0.653,
+    "energy": 0.465,
+    "review": {
+     "frames": 13,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 25.67,
+     "payoff_start": 32.2,
+     "payoff_peak": 32.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 17986552,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/905042039",
+    "release": "pkg-BeautifulStupidOwlArsonNoSexy-YyrtHOe562XSdDYk-1797667931",
+    "name": "pkg-BeautifulStupidOwlArsonNoSexy-YyrtHOe562XSdDYk.tar.gz",
+    "sha256": "dc7c6e26c2e81c60525ea4f5a9fada7c5de7d3c78852e4798af8b1a3931191c2"
+   },
+   "energy": 0.465,
+   "queued_at": "2026-12-19T08:12:19Z"
   },
   {
    "slug": "CourteousSmoggyLettuceGrammarKing-VGdx_JY7-ISBLFJT",
@@ -1615,53 +1664,6 @@
    },
    "energy": 0.311,
    "queued_at": "2026-12-19T03:49:38Z"
-  },
-  {
-   "slug": "SmallBlindingFinchSoonerLater-m1CaoNv7XXQ5tZCm",
-   "channel": "lacy",
-   "url": "https://www.twitch.tv/lacy/clip/SmallBlindingFinchSoonerLater-m1CaoNv7XXQ5tZCm",
-   "title": "Lacy cant drive #GTA6 #Lacy",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2175,
-   "flags": [],
-   "vod_id": "2935059680",
-   "vod_offset": 4610.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 44.0,
-    "preroll_seconds": 13.98,
-    "words": 37,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 7.11,
-    "peak_at": 5.0,
-    "tail_silent_ratio": 0.25,
-    "sheets": 3,
-    "language_probability": 0.998,
-    "avg_word_prob": 0.881,
-    "energy": 0.307,
-    "review": {
-     "frames": 11,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 34.4,
-     "payoff_start": 40.4,
-     "payoff_peak": 40.65
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 24134309,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/902501737",
-    "release": "pkg-SmallBlindingFinchSoonerLater-m1CaoNv7XXQ5tZCm-1797619349",
-    "name": "pkg-SmallBlindingFinchSoonerLater-m1CaoNv7XXQ5tZCm.tar.gz",
-    "sha256": "cca61e718aedb92b9b8733becb5c619d22445c8702d5ad8b56c09f0011f273c2"
-   },
-   "energy": 0.307,
-   "queued_at": "2026-12-18T18:43:29Z"
   }
  ]
 }
