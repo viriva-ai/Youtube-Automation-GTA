@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T04:10:22Z",
+ "updated_at": "2026-12-19T04:18:39Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -1585,51 +1585,53 @@
    "queued_at": "2026-12-18T04:37:06Z"
   },
   {
-   "slug": "DeadSpikyCarabeefHassanChop-9wvjEWI07dlXT1n_",
-   "channel": "lacy",
-   "url": "https://www.twitch.tv/lacy/clip/DeadSpikyCarabeefHassanChop-9wvjEWI07dlXT1n_",
-   "title": "weird lacy",
-   "duration": 27.477,
+   "slug": "AmorphousPerfectPineappleCharlieBitMe-Krt6JEtbNeaKpP2O",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/AmorphousPerfectPineappleCharlieBitMe-Krt6JEtbNeaKpP2O",
+   "title": "Fried",
+   "duration": 36.778,
    "game": "Grand Theft Auto VI",
-   "score": 0.1533,
-   "flags": [],
-   "vod_id": "2933767012",
-   "vod_offset": 46332.0,
-   "preroll_seconds": 13.98,
+   "score": 0.178,
+   "flags": [
+    "music spans 1 (ratio 6%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 161609.0,
+   "preroll_seconds": 13.97,
    "metrics": {
-    "duration": 41.46,
-    "preroll_seconds": 13.98,
-    "words": 33,
+    "duration": 50.75,
+    "preroll_seconds": 13.97,
+    "words": 58,
     "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 3.33,
-    "peak_at": 9.5,
-    "tail_silent_ratio": 0.625,
+    "music_ratio": 0.038,
+    "spike_ratio": 2.11,
+    "peak_at": 25.0,
+    "tail_silent_ratio": 0.0,
     "sheets": 3,
-    "language_probability": 0.949,
+    "language_probability": 0.975,
     "avg_word_prob": 0.765,
-    "energy": 0.215,
+    "energy": 0.252,
     "review": {
-     "frames": 11,
+     "frames": 15,
      "flags": 1
     },
     "narration": {
-     "setup_start": 29.3,
-     "payoff_start": 38.2,
-     "payoff_peak": 38.55
+     "setup_start": 16.13,
+     "payoff_start": 24.6,
+     "payoff_peak": 25.05
     }
    },
    "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 21361464,
+    "preroll_seconds": 13.97,
+    "bytes": 43198747,
     "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/900884282",
-    "release": "pkg-DeadSpikyCarabeefHassanChop-9wvjEWI07dlXT1n_-1797594990",
-    "name": "pkg-DeadSpikyCarabeefHassanChop-9wvjEWI07dlXT1n_.tar.gz",
-    "sha256": "fcd22a43587cbbc40db6dcac7e4c2ad57da529e87cb3385c8cadb5ec8ec1e844"
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/904366575",
+    "release": "pkg-AmorphousPerfectPineappleCharlieBitMe-Krt6JEtbNeaKpP2O-1797653916",
+    "name": "pkg-AmorphousPerfectPineappleCharlieBitMe-Krt6JEtbNeaKpP2O.tar.gz",
+    "sha256": "355934f6930f2199cce1dfe4625e1b0d8d4741cbf091acca09064fd89956b91c"
    },
-   "energy": 0.215,
-   "queued_at": "2026-12-18T11:56:32Z"
+   "energy": 0.252,
+   "queued_at": "2026-12-19T04:18:39Z"
   }
  ]
 }
