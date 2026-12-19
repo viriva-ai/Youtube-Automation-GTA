@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T09:49:52Z",
+ "updated_at": "2026-12-19T09:57:27Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -1080,6 +1080,53 @@
    "queued_at": "2026-12-18T23:36:11Z"
   },
   {
+   "slug": "YawningEphemeralBulgogiNotLikeThis-61XEyF9l9fzVRycl",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/YawningEphemeralBulgogiNotLikeThis-61XEyF9l9fzVRycl",
+   "title": "lol",
+   "duration": 14.85,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2567,
+   "flags": [],
+   "vod_id": "2935283335",
+   "vod_offset": 28132.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 28.83,
+    "preroll_seconds": 13.98,
+    "words": 48,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.36,
+    "peak_at": 26.5,
+    "tail_silent_ratio": 0.0,
+    "sheets": 2,
+    "language_probability": 0.975,
+    "avg_word_prob": 0.76,
+    "energy": 0.364,
+    "review": {
+     "frames": 10,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 18.79,
+     "payoff_start": 26.1,
+     "payoff_peak": 26.45
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 24867934,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/905385535",
+    "release": "pkg-YawningEphemeralBulgogiNotLikeThis-61XEyF9l9fzVRycl-1797674244",
+    "name": "pkg-YawningEphemeralBulgogiNotLikeThis-61XEyF9l9fzVRycl.tar.gz",
+    "sha256": "52551abc1aef2ee56e91e0626ab4d679411c48145d337a4e08a5c0703cb28d10"
+   },
+   "energy": 0.364,
+   "queued_at": "2026-12-19T09:57:27Z"
+  },
+  {
    "slug": "CheerfulBusyNightingalePeanutButterJellyTime-gxe62l8vm6pPvwvY",
    "channel": "yourragegaming",
    "url": "https://www.twitch.tv/yourragegaming/clip/CheerfulBusyNightingalePeanutButterJellyTime-gxe62l8vm6pPvwvY",
@@ -1618,55 +1665,6 @@
    },
    "energy": 0.319,
    "queued_at": "2026-12-19T07:13:36Z"
-  },
-  {
-   "slug": "LuckyTalentedTrianglePRChase-xsmwS5JD0S-LQCC5",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/LuckyTalentedTrianglePRChase-xsmwS5JD0S-LQCC5",
-   "title": "someone try to steal his car",
-   "duration": 29.973,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2193,
-   "flags": [
-    "cutscene-like frames 30%"
-   ],
-   "vod_id": "2937998841",
-   "vod_offset": 24681.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 43.96,
-    "preroll_seconds": 13.98,
-    "words": 92,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 5.28,
-    "peak_at": 2.5,
-    "tail_silent_ratio": 0.292,
-    "sheets": 3,
-    "language_probability": 0.972,
-    "avg_word_prob": 0.728,
-    "energy": 0.312,
-    "review": {
-     "frames": 15,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 24.7,
-     "payoff_start": 30.7,
-     "payoff_peak": 31.05
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 16460544,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/904886010",
-    "release": "pkg-LuckyTalentedTrianglePRChase-xsmwS5JD0S-LQCC5-1797664899",
-    "name": "pkg-LuckyTalentedTrianglePRChase-xsmwS5JD0S-LQCC5.tar.gz",
-    "sha256": "7d8129e56ceb59d1239ea1398dd48d544184239993c9355fa6d996e1657f1938"
-   },
-   "energy": 0.312,
-   "queued_at": "2026-12-19T07:21:42Z"
   }
  ]
 }
