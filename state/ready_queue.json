@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T07:34:39Z",
+ "updated_at": "2026-12-19T07:42:40Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -821,6 +821,55 @@
    "queued_at": "2026-12-18T14:00:00Z"
   },
   {
+   "slug": "StrongSmilingKleeHotPokket-JZco-IMu_04VZ05j",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/StrongSmilingKleeHotPokket-JZco-IMu_04VZ05j",
+   "title": "TWITTER REACTS+DOOMSDAY TRAILER+YRG THANKSGIVING DINNER+ GTA 6 TO FINISH!!!",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2704,
+   "flags": [
+    "music spans 1 (ratio 5%)"
+   ],
+   "vod_id": "2939983603",
+   "vod_offset": 26657.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 75,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 13.74,
+    "peak_at": 8.0,
+    "tail_silent_ratio": 0.5,
+    "sheets": 3,
+    "language_probability": 0.443,
+    "avg_word_prob": 0.624,
+    "energy": 0.385,
+    "review": {
+     "frames": 13,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 7.36,
+     "payoff_start": 15.5,
+     "payoff_peak": 15.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 27045655,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/904950809",
+    "release": "pkg-StrongSmilingKleeHotPokket-JZco-IMu_04VZ05j-1797666126",
+    "name": "pkg-StrongSmilingKleeHotPokket-JZco-IMu_04VZ05j.tar.gz",
+    "sha256": "d93eef0c6ec4cbe08aafdb39615c885dd553a46d4de7bec359e72faf99c617a1"
+   },
+   "energy": 0.385,
+   "queued_at": "2026-12-19T07:42:40Z"
+  },
+  {
    "slug": "AcceptableTriangularPoultryDancingBanana-Zg4EnktRmCs6yL-M",
    "channel": "lacy",
    "url": "https://www.twitch.tv/lacy/clip/AcceptableTriangularPoultryDancingBanana-Zg4EnktRmCs6yL-M",
@@ -1583,55 +1632,6 @@
    "preroll_seconds": 13.98,
    "energy": 0.295,
    "queued_at": "2026-12-18T22:13:56Z"
-  },
-  {
-   "slug": "BrightEagerArmadilloLeeroyJenkins-j7RQOrQD8ap1nLeR",
-   "channel": "ishowspeed_yt",
-   "url": "https://www.twitch.tv/ishowspeed/clip/BrightEagerArmadilloLeeroyJenkins-j7RQOrQD8ap1nLeR",
-   "title": "гг",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2035,
-   "flags": [
-    "possible nudity (exposed 13%, suggestive 0%)"
-   ],
-   "vod_id": "2932319814",
-   "vod_offset": 151142.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 44.0,
-    "preroll_seconds": 13.98,
-    "words": 20,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 5.51,
-    "peak_at": 7.5,
-    "tail_silent_ratio": 0.958,
-    "sheets": 3,
-    "language_probability": 0.981,
-    "avg_word_prob": 0.602,
-    "energy": 0.288,
-    "review": {
-     "frames": 15,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 23.1,
-     "payoff_start": 29.1,
-     "payoff_peak": 29.45
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 29553777,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/901392189",
-    "release": "pkg-BrightEagerArmadilloLeeroyJenkins-j7RQOrQD8ap1nLeR-1797602905",
-    "name": "pkg-BrightEagerArmadilloLeeroyJenkins-j7RQOrQD8ap1nLeR.tar.gz",
-    "sha256": "809e44ffa826c1ae008393e99ebbf6b7a7696474f2ec9d8395c704809d548a07"
-   },
-   "energy": 0.288,
-   "queued_at": "2026-12-18T14:08:28Z"
   }
  ]
 }
