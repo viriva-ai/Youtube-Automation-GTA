@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T13:30:53Z",
+ "updated_at": "2026-12-19T13:38:49Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -1381,6 +1381,55 @@
    "queued_at": "2026-12-18T19:12:30Z"
   },
   {
+   "slug": "CooperativeTsundereGerbilKappaRoss-lXcG3fB4ANTc_Zbj",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/CooperativeTsundereGerbilKappaRoss-lXcG3fB4ANTc_Zbj",
+   "title": "You like my bike?",
+   "duration": 20.916667,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2406,
+   "flags": [
+    "cutscene-like frames 33%"
+   ],
+   "vod_id": "2937666104",
+   "vod_offset": 10418.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 34.88,
+    "preroll_seconds": 13.97,
+    "words": 46,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.34,
+    "peak_at": 12.25,
+    "tail_silent_ratio": 0.25,
+    "sheets": 2,
+    "language_probability": 0.997,
+    "avg_word_prob": 0.792,
+    "energy": 0.341,
+    "review": {
+     "frames": 14,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 19.01,
+     "payoff_start": 24.1,
+     "payoff_peak": 24.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 17514072,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/906134801",
+    "release": "pkg-CooperativeTsundereGerbilKappaRoss-lXcG3fB4ANTc_Zbj-1797687526",
+    "name": "pkg-CooperativeTsundereGerbilKappaRoss-lXcG3fB4ANTc_Zbj.tar.gz",
+    "sha256": "fee490f3d3736f3e08ae0b8d03a26c3d8812dc58d2e3af416edba803d751c120"
+   },
+   "energy": 0.341,
+   "queued_at": "2026-12-19T13:38:49Z"
+  },
+  {
    "slug": "ShortComfortableLobsterCoolStoryBob-ZQEt7mVptynVITzr",
    "channel": "caseoh_",
    "url": "https://www.twitch.tv/caseoh_/clip/ShortComfortableLobsterCoolStoryBob-ZQEt7mVptynVITzr",
@@ -1618,55 +1667,6 @@
    },
    "energy": 0.321,
    "queued_at": "2026-12-19T07:51:40Z"
-  },
-  {
-   "slug": "LachrymoseCarelessPoultryEleGiggle-mDD_c0-5OdQ3IjOZ",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/LachrymoseCarelessPoultryEleGiggle-mDD_c0-5OdQ3IjOZ",
-   "title": "😂",
-   "duration": 30.021,
-   "game": "Grand Theft Auto VI",
-   "score": 0.225,
-   "flags": [
-    "cutscene-like frames 60%"
-   ],
-   "vod_id": "2935100343",
-   "vod_offset": 996.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 44.02,
-    "preroll_seconds": 13.98,
-    "words": 141,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 2.1,
-    "peak_at": 31.0,
-    "tail_silent_ratio": 0.208,
-    "sheets": 3,
-    "language_probability": 0.943,
-    "avg_word_prob": 0.554,
-    "energy": 0.319,
-    "review": {
-     "frames": 13,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 27.22,
-     "payoff_start": 34.2,
-     "payoff_peak": 34.45
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 12161561,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/902611123",
-    "release": "pkg-LachrymoseCarelessPoultryEleGiggle-mDD_c0-5OdQ3IjOZ-1797621146",
-    "name": "pkg-LachrymoseCarelessPoultryEleGiggle-mDD_c0-5OdQ3IjOZ.tar.gz",
-    "sha256": "1948e3a6ca1f583c88f5b604039accf845d3f61399f22fec7bc227048bd4c59b"
-   },
-   "energy": 0.319,
-   "queued_at": "2026-12-18T19:12:30Z"
   }
  ]
 }
