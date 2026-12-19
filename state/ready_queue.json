@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T19:46:31Z",
+ "updated_at": "2026-12-19T19:53:56Z",
  "queue": [
   {
    "slug": "ClearApatheticOrangeCmonBruh-hGz4iKvxdqjU5USY",
@@ -922,6 +922,55 @@
    "queued_at": "2026-12-18T19:12:30Z"
   },
   {
+   "slug": "TransparentSpunkyMilkTF2John-wwwtOLiQKGMHUoNZ",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/TransparentSpunkyMilkTF2John-wwwtOLiQKGMHUoNZ",
+   "title": "PRIMER BUG = GOTY",
+   "duration": 22.6,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2765,
+   "flags": [
+    "music spans 2 (ratio 13%)"
+   ],
+   "vod_id": "2935100343",
+   "vod_offset": 8007.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 36.58,
+    "preroll_seconds": 13.98,
+    "words": 46,
+    "language": "es",
+    "music_ratio": 0.052,
+    "spike_ratio": 2.86,
+    "peak_at": 24.25,
+    "tail_silent_ratio": 0.0,
+    "sheets": 2,
+    "language_probability": 0.979,
+    "avg_word_prob": 0.694,
+    "energy": 0.393,
+    "review": {
+     "frames": 13,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 27.9,
+     "payoff_start": 31.5,
+     "payoff_peak": 31.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 24008131,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/907478513",
+    "release": "pkg-TransparentSpunkyMilkTF2John-wwwtOLiQKGMHUoNZ-1797710033",
+    "name": "pkg-TransparentSpunkyMilkTF2John-wwwtOLiQKGMHUoNZ.tar.gz",
+    "sha256": "c80ceef6dcb91bdd08b9a60d0172b84a159ef702058f533282720c3e98d7e5fc"
+   },
+   "energy": 0.393,
+   "queued_at": "2026-12-19T19:53:56Z"
+  },
+  {
    "slug": "TiredRichElkWholeWheat-_PZIRyU_S6PN3Zrk",
    "channel": "yourragegaming",
    "url": "https://www.twitch.tv/yourragegaming/clip/TiredRichElkWholeWheat-_PZIRyU_S6PN3Zrk",
@@ -1622,53 +1671,6 @@
    },
    "energy": 0.321,
    "queued_at": "2026-12-18T18:57:36Z"
-  },
-  {
-   "slug": "SingleNeighborlyBeaverPermaSmug-n2L7hZm-b9YFfwGc",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/SingleNeighborlyBeaverPermaSmug-n2L7hZm-b9YFfwGc",
-   "title": "IM LATE BACK +TWITTER IS MESSY TODAY+ON MAJOR REACTS TODAY + GTA 6 TO FINISH",
-   "duration": 29.973,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2257,
-   "flags": [],
-   "vod_id": "2941037224",
-   "vod_offset": 21900.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.95,
-    "preroll_seconds": 13.97,
-    "words": 28,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 5.96,
-    "peak_at": 23.0,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.986,
-    "avg_word_prob": 0.703,
-    "energy": 0.321,
-    "review": {
-     "frames": 12,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 15.59,
-     "payoff_start": 22.5,
-     "payoff_peak": 22.95
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 31817777,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/904976401",
-    "release": "pkg-SingleNeighborlyBeaverPermaSmug-n2L7hZm-b9YFfwGc-1797666653",
-    "name": "pkg-SingleNeighborlyBeaverPermaSmug-n2L7hZm-b9YFfwGc.tar.gz",
-    "sha256": "c1d04879995d6157430f560a4b2df492b90d65950f71a4599261ec40579d8909"
-   },
-   "energy": 0.321,
-   "queued_at": "2026-12-19T07:51:40Z"
   }
  ]
 }
