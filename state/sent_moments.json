@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T19:30:59Z",
+ "updated_at": "2026-12-19T19:39:23Z",
  "moments": [
   {
    "slug": "SavoryBoldSalsifySquadGoals-KUUTBDCPmL5Tl3pe",
@@ -38719,6 +38719,51 @@
     "eeef9b2ad98dcd7b",
     "ee6e9626d98ded39",
     "e76ea622d9aded39"
+   ]
+  },
+  {
+   "slug": "NeighborlyModernMinkANELE-eoNdgp1iZ13mJCBb",
+   "vod_id": "2935100343",
+   "vod_offset": 21372.0,
+   "channel": "rubius",
+   "at": 1797709160.8,
+   "title": "Abrazo",
+   "keywords": [
+    "adires",
+    "arma",
+    "guapo",
+    "hola",
+    "leer",
+    "mimito",
+    "mira",
+    "parte",
+    "puedo"
+   ],
+   "vhash": [
+    "f2eeee9a3052d0f0",
+    "93afae9b975397d7",
+    "c5353c8e8f5c5899",
+    "ed6d7c8e8f5c18d9",
+    "e21a1f8f0f5f1c39",
+    "a3b22054d45614d7",
+    "e8281915d56d3c4a",
+    "1c4646d5c6548c5a",
+    "084246d5c64c8c52",
+    "74c6d69ec8548452",
+    "74c6d69ed854a452",
+    "58581094d4443c4a",
+    "e262320c8d5d1e1c",
+    "e0e26aab8e4f1c5e",
+    "e0e2eaab8e4f1c5e",
+    "e0e23bbbae2ebf38",
+    "e0f233b3be1e9798",
+    "82a272b12948585e",
+    "0f069a999a595c59",
+    "711511bb8f4a2e28",
+    "f13999288f4e2e28",
+    "f1b991aaaf2e2e28",
+    "f1b9b1aaaf6e2eac",
+    "f1b9b1a88f6e2eac"
    ]
   }
  ]
