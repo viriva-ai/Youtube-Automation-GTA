@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T23:57:34Z",
+ "updated_at": "2026-12-19T00:05:29Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -1282,6 +1282,55 @@
    },
    "energy": 0.307,
    "queued_at": "2026-12-18T18:43:29Z"
+  },
+  {
+   "slug": "TiredBlitheCattleDuDudu-zKZZi_LaNnsYxCah",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/TiredBlitheCattleDuDudu-zKZZi_LaNnsYxCah",
+   "title": "mejores momentos",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2129,
+   "flags": [
+    "cutscene-like frames 63%"
+   ],
+   "vod_id": "2947213976",
+   "vod_offset": 6077.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 111,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 1.56,
+    "peak_at": 37.25,
+    "tail_silent_ratio": 0.208,
+    "sheets": 3,
+    "language_probability": 0.963,
+    "avg_word_prob": 0.734,
+    "energy": 0.301,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 6.44,
+     "payoff_start": 15.7,
+     "payoff_peak": 15.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 23221987,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/903634972",
+    "release": "pkg-TiredBlitheCattleDuDudu-zKZZi_LaNnsYxCah-1797638726",
+    "name": "pkg-TiredBlitheCattleDuDudu-zKZZi_LaNnsYxCah.tar.gz",
+    "sha256": "f7abdd741bfaab7ac09f234affc89f2526e83ba231433cd470e10a2aa294ce20"
+   },
+   "energy": 0.301,
+   "queued_at": "2026-12-19T00:05:29Z"
   },
   {
    "slug": "CuteTriangularGalagoOSfrog-Y0GfzQjNQ89fjgkW",
