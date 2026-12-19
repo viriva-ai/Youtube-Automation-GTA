@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T23:03:57Z",
+ "updated_at": "2026-12-19T23:11:21Z",
  "queue": [
   {
    "slug": "RichFrigidWoodpeckerWow-T6IZrnPY3-C2-Z55",
@@ -838,6 +838,55 @@
    "queued_at": "2026-12-18T22:06:18Z"
   },
   {
+   "slug": "RepleteGracefulTortoiseFUNgineer-Zs3ifUgshP7nNdnh",
+   "channel": "ishowspeed",
+   "url": "https://www.twitch.tv/ishowspeed/clip/RepleteGracefulTortoiseFUNgineer-Zs3ifUgshP7nNdnh",
+   "title": "48hours",
+   "duration": 19.498,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3142,
+   "flags": [
+    "possible nudity (exposed 0%, suggestive 10%)"
+   ],
+   "vod_id": "2934870795",
+   "vod_offset": 2716.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 33.47,
+    "preroll_seconds": 13.97,
+    "words": 81,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.62,
+    "peak_at": 27.5,
+    "tail_silent_ratio": 0.417,
+    "sheets": 2,
+    "language_probability": 0.995,
+    "avg_word_prob": 0.746,
+    "energy": 0.447,
+    "review": {
+     "frames": 14,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 19.68,
+     "payoff_start": 26.3,
+     "payoff_peak": 27.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 12872596,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/908111826",
+    "release": "pkg-RepleteGracefulTortoiseFUNgineer-Zs3ifUgshP7nNdnh-1797721878",
+    "name": "pkg-RepleteGracefulTortoiseFUNgineer-Zs3ifUgshP7nNdnh.tar.gz",
+    "sha256": "473cb21df586549cf7988221c39de539719d545bcad29aab9aabb861cde0438f"
+   },
+   "energy": 0.447,
+   "queued_at": "2026-12-19T23:11:21Z"
+  },
+  {
    "slug": "DullPuzzledMacaroniTF2John-D-5g0OL9RrKRjnLf",
    "channel": "rubius",
    "url": "https://www.twitch.tv/rubius/clip/DullPuzzledMacaroniTF2John-D-5g0OL9RrKRjnLf",
@@ -1620,55 +1669,6 @@
    },
    "energy": 0.341,
    "queued_at": "2026-12-19T13:38:49Z"
-  },
-  {
-   "slug": "SpineyGracefulClipzAMPEnergy-_xXg2PnSW1zG5lso",
-   "channel": "lacy",
-   "url": "https://www.twitch.tv/lacy/clip/SpineyGracefulClipzAMPEnergy-_xXg2PnSW1zG5lso",
-   "title": "woah",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2382,
-   "flags": [
-    "cutscene-like frames 47%"
-   ],
-   "vod_id": "2935059680",
-   "vod_offset": 75202.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 44,
-    "language": "en",
-    "music_ratio": 0.033,
-    "spike_ratio": 5.29,
-    "peak_at": 18.0,
-    "tail_silent_ratio": 0.75,
-    "sheets": 3,
-    "language_probability": 0.988,
-    "avg_word_prob": 0.807,
-    "energy": 0.337,
-    "review": {
-     "frames": 15,
-     "flags": 5
-    },
-    "narration": {
-     "setup_start": 11.02,
-     "payoff_start": 17.5,
-     "payoff_peak": 17.95
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 16677515,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/907545013",
-    "release": "pkg-SpineyGracefulClipzAMPEnergy-_xXg2PnSW1zG5lso-1797711273",
-    "name": "pkg-SpineyGracefulClipzAMPEnergy-_xXg2PnSW1zG5lso.tar.gz",
-    "sha256": "e203ca55556171ed9ad0011e456b432dec86bade72f1f0c0a53ac28bca67ec35"
-   },
-   "energy": 0.337,
-   "queued_at": "2026-12-19T20:16:12Z"
   }
  ]
 }
