@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T12:35:22Z",
+ "updated_at": "2026-12-19T12:43:03Z",
  "queue": [
   {
    "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
@@ -869,6 +869,55 @@
    },
    "energy": 0.393,
    "queued_at": "2026-12-18T19:12:30Z"
+  },
+  {
+   "slug": "TiredRichElkWholeWheat-_PZIRyU_S6PN3Zrk",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/TiredRichElkWholeWheat-_PZIRyU_S6PN3Zrk",
+   "title": "Jay sean",
+   "duration": 29.973,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2759,
+   "flags": [
+    "cutscene-like frames 33%"
+   ],
+   "vod_id": "2936874294",
+   "vod_offset": 11361.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 43.96,
+    "preroll_seconds": 13.98,
+    "words": 115,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.8,
+    "peak_at": 7.75,
+    "tail_silent_ratio": 0.25,
+    "sheets": 3,
+    "language_probability": 0.989,
+    "avg_word_prob": 0.65,
+    "energy": 0.393,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 19.78,
+     "payoff_start": 28.5,
+     "payoff_peak": 29.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 20800546,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/905940807",
+    "release": "pkg-TiredRichElkWholeWheat-_PZIRyU_S6PN3Zrk-1797684180",
+    "name": "pkg-TiredRichElkWholeWheat-_PZIRyU_S6PN3Zrk.tar.gz",
+    "sha256": "25fe73c246302f715ce553391068bfb413503cb74bb117a3c153adb84c3b81fc"
+   },
+   "energy": 0.393,
+   "queued_at": "2026-12-19T12:43:03Z"
   },
   {
    "slug": "PerfectNastyHeronPeteZaroll-V5r_M-_kWqLKzK4N",
