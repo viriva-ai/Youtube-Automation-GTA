@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-19T06:55:27Z",
-  "generated_at_ist": "2026-12-19 12:25 IST",
+  "generated_at_utc": "2026-12-19T17:52:02Z",
+  "generated_at_ist": "2026-12-19 23:22 IST",
   "sources": {
-    "search_rows": 135,
+    "search_rows": 133,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -81,15 +81,15 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 44,
-    "sample_fresh_7d": 39,
-    "history_hour_sample": 233,
+    "sample_shorts": 40,
+    "sample_fresh_7d": 35,
+    "history_hour_sample": 237,
     "top_recent_shorts": [
       {
         "id": "aOacMBfJs5E",
         "title": "Preesha and Balraj Khurana's fight 🤣",
         "channel": "Crazy_muzic",
-        "views": 490,
+        "views": 609,
         "duration_s": 58,
         "age_hours": 120.0
       },
@@ -97,25 +97,17 @@
         "id": "glcNhNsE4lI",
         "title": "Giorgio Gallo Dance Chapter 5 - Blood in your Eyes (GTA 6 Soundtrack)",
         "channel": "FYNZ",
-        "views": 451,
+        "views": 582,
         "duration_s": 66,
-        "age_hours": 120.0
+        "age_hours": 144.0
       },
       {
         "id": "kJL1JF68KJk",
         "title": "GTA 6 LOGIC MAKES ZERO SENSE! 😂😭 THIS GLITCH IS HILARIOUS!",
         "channel": "GTAKnyghts",
-        "views": 76,
+        "views": 78,
         "duration_s": 54,
         "age_hours": 24.0
-      },
-      {
-        "id": "CKn4GD09dds",
-        "title": "i Unleashed a TIGER in Airport GTA 6",
-        "channel": "Winning ID Shorts",
-        "views": 67,
-        "duration_s": 86,
-        "age_hours": 23.0
       },
       {
         "id": "y0qOdHutZC0",
@@ -126,133 +118,132 @@
         "age_hours": 96.0
       },
       {
-        "id": "3UH6XisbFyY",
-        "title": "Rekor Drag Race Tercepat di Gellhorn Dragway GTA 6?! 🏎️💨",
-        "channel": "Fian Fain",
-        "views": 35,
-        "duration_s": 51,
+        "id": "fJoUGj-UwMA",
+        "title": "",
+        "channel": "GAMEO",
+        "views": 37,
+        "duration_s": 48,
         "age_hours": 23.0
       },
       {
         "id": "bRJaBg1dxAM",
         "title": "What a lovely evening YHC (part-1)",
         "channel": "Crazy_muzic",
-        "views": 182,
+        "views": 205,
         "duration_s": 60,
         "age_hours": 144.0
       },
       {
-        "id": "CBTWjkt5Ntg",
-        "title": "The vice city butcher",
-        "channel": "Qnxk editz ",
-        "views": 115,
-        "duration_s": 21,
-        "age_hours": 144.0
+        "id": "_WvKNdw5mJ0",
+        "title": "I played GTA 6 for the first time! 😍🤩😀",
+        "channel": "ABD's",
+        "views": 128,
+        "duration_s": 46,
+        "age_hours": 96.0
+      },
+      {
+        "id": "TJZmpLnb-5M",
+        "title": "Bro Trying To Rob With Banana 🍌😂 GTA 6",
+        "channel": "G6 GAMING YT",
+        "views": 10,
+        "duration_s": 76,
+        "age_hours": 10.0
       }
     ],
     "trending_this_week": [
       {
         "keyword": "hilarious",
-        "score": 0.67,
+        "score": 0.68,
         "videos": 2
       },
       {
         "keyword": "random",
-        "score": 0.39,
+        "score": 0.4,
         "videos": 2
       },
       {
-        "keyword": "city",
-        "score": 0.27,
-        "videos": 2
-      },
-      {
-        "keyword": "rockstar",
-        "score": 0.13,
-        "videos": 2
-      },
-      {
-        "keyword": "bank",
-        "score": 0.02,
+        "keyword": "flying",
+        "score": 0.08,
         "videos": 2
       },
       {
         "keyword": "lucia",
-        "score": 0.01,
-        "videos": 3
+        "score": 0.07,
+        "videos": 4
+      },
+      {
+        "keyword": "city",
+        "score": 0.05,
+        "videos": 2
+      },
+      {
+        "keyword": "insane",
+        "score": 0.03,
+        "videos": 2
+      },
+      {
+        "keyword": "bigfoot",
+        "score": 0.0,
+        "videos": 2
       }
     ],
     "title_patterns_observed": {
-      "sample": 44,
+      "sample": 40,
       "styles": [
         {
-          "style": "all_caps_shout",
-          "share_top": 0.12,
-          "share_all": 0.11,
-          "lift": 1.1,
+          "style": "action_then_twist",
+          "share_top": 0.07,
+          "share_all": 0.07,
+          "lift": 0.95,
           "example": "5 Times That LUCIA Doing JASON'S Voice in GTA 6 ... !"
         },
         {
-          "style": "question",
-          "share_top": 0.06,
-          "share_all": 0.07,
-          "lift": 0.92,
-          "example": "Rekor Drag Race Tercepat di Gellhorn Dragway GTA 6?! 🏎️💨"
-        },
-        {
-          "style": "action_then_twist",
-          "share_top": 0.06,
-          "share_all": 0.07,
-          "lift": 0.92,
+          "style": "all_caps_shout",
+          "share_top": 0.14,
+          "share_all": 0.15,
+          "lift": 0.95,
           "example": "5 Times That LUCIA Doing JASON'S Voice in GTA 6 ... !"
         },
         {
           "style": "emoji",
-          "share_top": 0.31,
+          "share_top": 0.43,
           "share_all": 0.57,
-          "lift": 0.55,
+          "lift": 0.75,
           "example": "iShowSpeed Finds His LOOKALIKE In GTA 6 🤯"
-        },
-        {
-          "style": "first_time",
-          "share_top": 0.0,
-          "share_all": 0.07,
-          "lift": 0.0,
-          "example": null
         }
       ],
       "stats": {
-        "top_median_hook_chars": 36.0,
+        "top_median_hook_chars": 38.0,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.31,
-        "top_n": 16
+        "top_emoji_share": 0.43,
+        "top_n": 14
       }
     },
     "hour_score_ist": {
-      "00": 0.587,
-      "01": 0.57,
-      "02": 0.891,
-      "03": 0.734,
-      "04": 0.656,
-      "05": 0.464,
+      "00": 0.589,
+      "01": 0.597,
+      "02": 0.897,
+      "03": 0.737,
+      "04": 0.645,
+      "05": 0.453,
       "06": 0.68,
-      "07": 0.472,
-      "08": 0.363,
+      "07": 0.473,
+      "08": 0.356,
       "09": 0.08,
-      "10": 0.08,
-      "11": 0.086,
-      "12": 0.481,
-      "13": 0.52,
-      "14": 0.552,
-      "15": 0.361,
-      "16": 0.313,
-      "17": 0.595,
-      "18": 0.528,
-      "19": 0.595,
-      "20": 0.662,
-      "21": 0.674,
-      "22": 0.725,
-      "23": 0.494
+      "10": 0.092,
+      "11": 0.096,
+      "12": 0.479,
+      "13": 0.507,
+      "14": 0.535,
+      "15": 0.347,
+      "16": 0.318,
+      "17": 0.594,
+      "18": 0.521,
+      "19": 0.577,
+      "20": 0.648,
+      "21": 0.646,
+      "22": 0.695,
+      "23": 0.485
     }
   },
   "recommendations": {
@@ -260,19 +251,19 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.813,
+        "score": 0.817,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 21,
         "end_hour": 23,
-        "score": 0.699,
+        "score": 0.671,
         "label": "21:00-23:00 IST"
       },
       {
         "start_hour": 19,
         "end_hour": 21,
-        "score": 0.629,
+        "score": 0.612,
         "label": "19:00-21:00 IST"
       }
     ],
@@ -282,23 +273,25 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 233,
+      "market_sample": 237,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
       "hilarious",
       "random",
+      "flying",
+      "lucia",
       "city",
-      "rockstar",
-      "bank",
-      "lucia"
+      "insane",
+      "bigfoot"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
       "#Gaming",
-      "#gta"
+      "#gta",
+      "#gta6clips"
     ],
     "title_patterns": [
       {
@@ -319,22 +312,22 @@
         "name": "first_time_moment",
         "template": "<Streamer>'s first <thing> in GTA 6",
         "example": "CaseOh's first motorbike ride in GTA 6",
-        "market_lift": 1.0,
+        "market_lift": null,
         "rule": "only when it truly is a first for the streamer in this stream"
       },
       {
         "name": "streamer_action_twist",
         "template": "<Streamer> <what they did>… <what happened next> <emoji>",
         "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": 0.92,
+        "market_lift": 0.95,
         "rule": "front-load the streamer name, hook <= 40 chars"
       }
     ],
     "title_hook_max_chars": 40,
     "target_length_s": {
       "min_s": 30,
-      "max_s": 60,
-      "median_top_s": 57.0,
+      "max_s": 59,
+      "median_top_s": 55.0,
       "source": "market top performers"
     },
     "guardrails": [
