@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T08:22:26Z",
+ "updated_at": "2026-12-20T08:29:57Z",
  "queue": [
   {
    "slug": "RichFrigidWoodpeckerWow-T6IZrnPY3-C2-Z55",
@@ -1422,6 +1422,73 @@
    "queued_at": "2026-12-18T18:43:29Z"
   },
   {
+   "slug": "vod2963646800-21517",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2963646800?t=5h58m37s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2898,
+   "flags": [
+    "cutscene-like frames 38%"
+   ],
+   "vod_id": "2963646800",
+   "vod_offset": 21549.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 45.98,
+    "preroll_seconds": 13.98,
+    "words": 83,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.76,
+    "peak_at": 38.75,
+    "tail_silent_ratio": 1.0,
+    "sheets": 3,
+    "language_probability": 0.994,
+    "avg_word_prob": 0.773,
+    "energy": 0.414,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 21586.0,
+     "onset": 21541.0,
+     "ratio": 2.8,
+     "rate": 3.0,
+     "hype": 0.4
+    },
+    "review": {
+     "frames": 12,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 34.76,
+     "payoff_start": 38.6,
+     "payoff_peak": 38.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 22226210,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/909734001",
+    "release": "pkg-vod2963646800-21517-1797755394",
+    "name": "pkg-vod2963646800-21517.tar.gz",
+    "sha256": "6a2cea4baf19816a26f1e540bb062f3dbc365296d66ffd56e6f211eb753cec7e"
+   },
+   "kind": "vod_spike",
+   "energy": 0.414,
+   "chat": {
+    "peak": 21586.0,
+    "onset": 21541.0,
+    "ratio": 2.8,
+    "rate": 3.0,
+    "hype": 0.4
+   },
+   "vod_title": "IM HOME + DOOMSDAY DEBATE/BREAKDOWN + CHIRSTMAS TROLL TREE IS BACK + GTA 6 STORYMODE!!!",
+   "clip_start": 21517.0,
+   "queued_at": "2026-12-20T08:29:57Z"
+  },
+  {
    "slug": "RespectfulFastSwallowKappaRoss-RyQLTqvjvFq_SLKc",
    "channel": "lacy",
    "url": "https://www.twitch.tv/lacy/clip/RespectfulFastSwallowKappaRoss-RyQLTqvjvFq_SLKc",
@@ -1742,55 +1809,6 @@
    },
    "energy": 0.386,
    "queued_at": "2026-12-18T14:00:00Z"
-  },
-  {
-   "slug": "StrongSmilingKleeHotPokket-JZco-IMu_04VZ05j",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/StrongSmilingKleeHotPokket-JZco-IMu_04VZ05j",
-   "title": "TWITTER REACTS+DOOMSDAY TRAILER+YRG THANKSGIVING DINNER+ GTA 6 TO FINISH!!!",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2704,
-   "flags": [
-    "music spans 1 (ratio 5%)"
-   ],
-   "vod_id": "2939983603",
-   "vod_offset": 26657.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 75,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 13.74,
-    "peak_at": 8.0,
-    "tail_silent_ratio": 0.5,
-    "sheets": 3,
-    "language_probability": 0.443,
-    "avg_word_prob": 0.624,
-    "energy": 0.385,
-    "review": {
-     "frames": 13,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 7.36,
-     "payoff_start": 15.5,
-     "payoff_peak": 15.85
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 27045655,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/904950809",
-    "release": "pkg-StrongSmilingKleeHotPokket-JZco-IMu_04VZ05j-1797666126",
-    "name": "pkg-StrongSmilingKleeHotPokket-JZco-IMu_04VZ05j.tar.gz",
-    "sha256": "d93eef0c6ec4cbe08aafdb39615c885dd553a46d4de7bec359e72faf99c617a1"
-   },
-   "energy": 0.385,
-   "queued_at": "2026-12-19T07:42:40Z"
   }
  ]
 }
