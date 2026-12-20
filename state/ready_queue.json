@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T09:13:00Z",
+ "updated_at": "2026-12-20T09:21:05Z",
  "queue": [
   {
    "slug": "RichFrigidWoodpeckerWow-T6IZrnPY3-C2-Z55",
@@ -94,6 +94,139 @@
    },
    "energy": 0.369,
    "queued_at": "2026-12-19T19:30:59Z"
+  },
+  {
+   "slug": "vod2963646800-24667",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2963646800?t=6h51m7s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4634,
+   "flags": [
+    "cutscene-like frames 41%",
+    "possible nudity (exposed 0%, suggestive 25%)"
+   ],
+   "vod_id": "2963646800",
+   "vod_offset": 24699.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 45.97,
+    "preroll_seconds": 13.97,
+    "words": 100,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 13.21,
+    "peak_at": 31.25,
+    "tail_silent_ratio": 0.958,
+    "sheets": 3,
+    "language_probability": 0.988,
+    "avg_word_prob": 0.818,
+    "energy": 0.662,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 24691.0,
+     "onset": 24691.0,
+     "ratio": 2.48,
+     "rate": 2.2,
+     "hype": 0.09
+    },
+    "review": {
+     "frames": 12,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 19.0,
+     "payoff_start": 30.5,
+     "payoff_peak": 30.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 16943473,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/909897201",
+    "release": "pkg-vod2963646800-24667-1797758462",
+    "name": "pkg-vod2963646800-24667.tar.gz",
+    "sha256": "124d8592edf53392d40f3ba224399e0f58bc3d82dbd34c58935579b5d8049b21"
+   },
+   "kind": "vod_spike",
+   "energy": 0.662,
+   "chat": {
+    "peak": 24691.0,
+    "onset": 24691.0,
+    "ratio": 2.48,
+    "rate": 2.2,
+    "hype": 0.09
+   },
+   "vod_title": "IM HOME + DOOMSDAY DEBATE/BREAKDOWN + CHIRSTMAS TROLL TREE IS BACK + GTA 6 STORYMODE!!!",
+   "clip_start": 24667.0,
+   "queued_at": "2026-12-20T09:21:05Z"
+  },
+  {
+   "slug": "vod2963646800-24502",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2963646800?t=6h48m22s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.462,
+   "flags": [],
+   "vod_id": "2963646800",
+   "vod_offset": 24534.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 45.97,
+    "preroll_seconds": 13.97,
+    "words": 74,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 6.6,
+    "peak_at": 44.25,
+    "tail_silent_ratio": 0.458,
+    "sheets": 3,
+    "language_probability": 0.996,
+    "avg_word_prob": 0.775,
+    "energy": 0.66,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 24541.0,
+     "onset": 24526.0,
+     "ratio": 4.0,
+     "rate": 2.8,
+     "hype": 0.43
+    },
+    "review": {
+     "frames": 10,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 34.27,
+     "payoff_start": 43.7,
+     "payoff_peak": 43.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 24334072,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/909894954",
+    "release": "pkg-vod2963646800-24502-1797758431",
+    "name": "pkg-vod2963646800-24502.tar.gz",
+    "sha256": "3c2ac5a27b9440d0e91dfafc78b255255dbbb27c055e45b16d147c6d70d2e9a0"
+   },
+   "kind": "vod_spike",
+   "energy": 0.66,
+   "chat": {
+    "peak": 24541.0,
+    "onset": 24526.0,
+    "ratio": 4.0,
+    "rate": 2.8,
+    "hype": 0.43
+   },
+   "vod_title": "IM HOME + DOOMSDAY DEBATE/BREAKDOWN + CHIRSTMAS TROLL TREE IS BACK + GTA 6 STORYMODE!!!",
+   "clip_start": 24502.0,
+   "queued_at": "2026-12-20T09:21:05Z"
   },
   {
    "slug": "vod2963646800-21303",
@@ -1729,104 +1862,6 @@
    },
    "energy": 0.393,
    "queued_at": "2026-12-18T19:12:30Z"
-  },
-  {
-   "slug": "TransparentSpunkyMilkTF2John-wwwtOLiQKGMHUoNZ",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/TransparentSpunkyMilkTF2John-wwwtOLiQKGMHUoNZ",
-   "title": "PRIMER BUG = GOTY",
-   "duration": 22.6,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2765,
-   "flags": [
-    "music spans 2 (ratio 13%)"
-   ],
-   "vod_id": "2935100343",
-   "vod_offset": 8007.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 36.58,
-    "preroll_seconds": 13.98,
-    "words": 46,
-    "language": "es",
-    "music_ratio": 0.052,
-    "spike_ratio": 2.86,
-    "peak_at": 24.25,
-    "tail_silent_ratio": 0.0,
-    "sheets": 2,
-    "language_probability": 0.979,
-    "avg_word_prob": 0.694,
-    "energy": 0.393,
-    "review": {
-     "frames": 13,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 27.9,
-     "payoff_start": 31.5,
-     "payoff_peak": 31.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 24008131,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/907478513",
-    "release": "pkg-TransparentSpunkyMilkTF2John-wwwtOLiQKGMHUoNZ-1797710033",
-    "name": "pkg-TransparentSpunkyMilkTF2John-wwwtOLiQKGMHUoNZ.tar.gz",
-    "sha256": "c80ceef6dcb91bdd08b9a60d0172b84a159ef702058f533282720c3e98d7e5fc"
-   },
-   "energy": 0.393,
-   "queued_at": "2026-12-19T19:53:56Z"
-  },
-  {
-   "slug": "TiredRichElkWholeWheat-_PZIRyU_S6PN3Zrk",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/TiredRichElkWholeWheat-_PZIRyU_S6PN3Zrk",
-   "title": "Jay sean",
-   "duration": 29.973,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2759,
-   "flags": [
-    "cutscene-like frames 33%"
-   ],
-   "vod_id": "2936874294",
-   "vod_offset": 11361.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 43.96,
-    "preroll_seconds": 13.98,
-    "words": 115,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 3.8,
-    "peak_at": 7.75,
-    "tail_silent_ratio": 0.25,
-    "sheets": 3,
-    "language_probability": 0.989,
-    "avg_word_prob": 0.65,
-    "energy": 0.393,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 19.78,
-     "payoff_start": 28.5,
-     "payoff_peak": 29.15
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 20800546,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/905940807",
-    "release": "pkg-TiredRichElkWholeWheat-_PZIRyU_S6PN3Zrk-1797684180",
-    "name": "pkg-TiredRichElkWholeWheat-_PZIRyU_S6PN3Zrk.tar.gz",
-    "sha256": "25fe73c246302f715ce553391068bfb413503cb74bb117a3c153adb84c3b81fc"
-   },
-   "energy": 0.393,
-   "queued_at": "2026-12-19T12:43:03Z"
   }
  ]
 }
