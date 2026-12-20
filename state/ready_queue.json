@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T15:03:13Z",
+ "updated_at": "2026-12-20T16:28:58Z",
  "queue": [
   {
    "slug": "vod2963646800-24502",
@@ -1854,6 +1854,150 @@
    },
    "energy": 0.441,
    "queued_at": "2026-12-19T22:15:28Z"
+  },
+  {
+   "slug": "IgnorantChillyNarwhalArgieB8-cI1tmNeKC1xoqcAy",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/IgnorantChillyNarwhalArgieB8-cI1tmNeKC1xoqcAy",
+   "title": "🌴CODIGOS CADA 10 MIN🌴60 FPS🌴ROBANDO CARTAS LEGENDARIAS🌴PONIENDO GUAPA A LUCIA🌴MUCHO MUNDO ABIERTO HOY🌴",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.304,
+   "flags": [
+    "cutscene-like frames 60%",
+    "possible nudity (exposed 13%, suggestive 0%)"
+   ],
+   "vod_id": "2937487056",
+   "vod_offset": 27080.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 52,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.45,
+    "peak_at": 24.0,
+    "tail_silent_ratio": 0.167,
+    "sheets": 3,
+    "language_probability": 0.978,
+    "avg_word_prob": 0.692,
+    "energy": 0.428,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 17.4,
+     "payoff_start": 23.4,
+     "payoff_peak": 24.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 32481894,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/911519205",
+    "release": "pkg-IgnorantChillyNarwhalArgieB8-cI1tmNeKC1xoqcAy-1797784010",
+    "name": "pkg-IgnorantChillyNarwhalArgieB8-cI1tmNeKC1xoqcAy.tar.gz",
+    "sha256": "3dc6ed99072e239c638228836016949b4de68f5ed16d6b6412c2f53e844bca42"
+   },
+   "energy": 0.428,
+   "queued_at": "2026-12-20T16:28:58Z"
+  },
+  {
+   "slug": "OptimisticYawningLobsterDxAbomb-pn2A4JsOGjSgK9BD",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/OptimisticYawningLobsterDxAbomb-pn2A4JsOGjSgK9BD",
+   "title": "macho alfa",
+   "duration": 30.01,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3011,
+   "flags": [],
+   "vod_id": "2937333836",
+   "vod_offset": 12790.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 41,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 10.43,
+    "peak_at": 23.0,
+    "tail_silent_ratio": 0.875,
+    "sheets": 3,
+    "language_probability": 0.913,
+    "avg_word_prob": 0.584,
+    "energy": 0.429,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 11.69,
+     "payoff_start": 22.4,
+     "payoff_peak": 23.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 23995394,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/911516375",
+    "release": "pkg-OptimisticYawningLobsterDxAbomb-pn2A4JsOGjSgK9BD-1797783971",
+    "name": "pkg-OptimisticYawningLobsterDxAbomb-pn2A4JsOGjSgK9BD.tar.gz",
+    "sha256": "6431f6f3c9306dffdf5711ed943e0e5afd09bd36f9c7f1d8c89b27ad58b1bc2b"
+   },
+   "energy": 0.429,
+   "queued_at": "2026-12-20T16:28:58Z"
+  },
+  {
+   "slug": "DistinctDeadDragonfruitKappaWealth-LIdJ3qmCasPE4nRx",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/DistinctDeadDragonfruitKappaWealth-LIdJ3qmCasPE4nRx",
+   "title": "reembolso ya",
+   "duration": 30.009,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2899,
+   "flags": [],
+   "vod_id": "2934943615",
+   "vod_offset": 18350.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 83,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.42,
+    "peak_at": 20.25,
+    "tail_silent_ratio": 0.083,
+    "sheets": 3,
+    "language_probability": 0.97,
+    "avg_word_prob": 0.673,
+    "energy": 0.413,
+    "review": {
+     "frames": 13,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 31.35,
+     "payoff_start": 36.9,
+     "payoff_peak": 39.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 21341979,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/911522572",
+    "release": "pkg-DistinctDeadDragonfruitKappaWealth-LIdJ3qmCasPE4nRx-1797784052",
+    "name": "pkg-DistinctDeadDragonfruitKappaWealth-LIdJ3qmCasPE4nRx.tar.gz",
+    "sha256": "756e68073cac6a2a99592afc37ec8c735e1675d7c2995e59b075e1529384764e"
+   },
+   "energy": 0.413,
+   "queued_at": "2026-12-20T16:28:58Z"
   }
  ]
 }
