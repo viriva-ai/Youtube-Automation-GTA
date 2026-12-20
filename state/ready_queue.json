@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T04:54:48Z",
+ "updated_at": "2026-12-20T05:02:14Z",
  "queue": [
   {
    "slug": "RichFrigidWoodpeckerWow-T6IZrnPY3-C2-Z55",
@@ -143,6 +143,55 @@
    },
    "energy": 0.569,
    "queued_at": "2026-12-19T17:36:31Z"
+  },
+  {
+   "slug": "BumblingCarefulArtichokeNerfRedBlaster-F8qVCvw84P9cPpA0",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/BumblingCarefulArtichokeNerfRedBlaster-F8qVCvw84P9cPpA0",
+   "title": "🔥TWITTER REACTS🔥GTA 6 STORYMODE(69% COMPLETION)",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3951,
+   "flags": [
+    "music spans 1 (ratio 5%)"
+   ],
+   "vod_id": "2944941080",
+   "vod_offset": 24127.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 127,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.02,
+    "peak_at": 15.0,
+    "tail_silent_ratio": 0.042,
+    "sheets": 3,
+    "language_probability": 0.982,
+    "avg_word_prob": 0.704,
+    "energy": 0.563,
+    "review": {
+     "frames": 13,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 3.66,
+     "payoff_start": 14.9,
+     "payoff_peak": 14.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 28344431,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/909122067",
+    "release": "pkg-BumblingCarefulArtichokeNerfRedBlaster-F8qVCvw84P9cPpA0-1797742931",
+    "name": "pkg-BumblingCarefulArtichokeNerfRedBlaster-F8qVCvw84P9cPpA0.tar.gz",
+    "sha256": "27182409451186045cee15aa694e9e07528954c72feb55d8c50a21a7bdbc3238"
+   },
+   "energy": 0.563,
+   "queued_at": "2026-12-20T05:02:14Z"
   },
   {
    "slug": "CuteCourteousMartenLitty-nNwhSH1qzpj06S83",
@@ -1620,53 +1669,6 @@
    "preroll_seconds": 13.98,
    "energy": 0.354,
    "queued_at": "2026-12-18T18:57:36Z"
-  },
-  {
-   "slug": "PatientCreativeLEDThisIsSparta-_pyAn6VJY1LimTpT",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/PatientCreativeLEDThisIsSparta-_pyAn6VJY1LimTpT",
-   "title": "toma foto",
-   "duration": 46.421,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2494,
-   "flags": [],
-   "vod_id": "2937487056",
-   "vod_offset": 21803.0,
-   "preroll_seconds": 13.57,
-   "metrics": {
-    "duration": 59.99,
-    "preroll_seconds": 13.57,
-    "words": 30,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 5.29,
-    "peak_at": 11.75,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.691,
-    "avg_word_prob": 0.471,
-    "energy": 0.354,
-    "review": {
-     "frames": 15,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 24.7,
-     "payoff_start": 31.5,
-     "payoff_peak": 31.85
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.57,
-    "bytes": 36914296,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/902602977",
-    "release": "pkg-PatientCreativeLEDThisIsSparta-_pyAn6VJY1LimTpT-1797621014",
-    "name": "pkg-PatientCreativeLEDThisIsSparta-_pyAn6VJY1LimTpT.tar.gz",
-    "sha256": "7cad362ec6fc229d22472288ebe62d4ae8898749a5d92939ce71138d79350a8a"
-   },
-   "energy": 0.354,
-   "queued_at": "2026-12-18T19:12:30Z"
   }
  ]
 }
