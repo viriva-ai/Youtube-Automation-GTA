@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T17:15:58Z",
+ "updated_at": "2026-12-20T17:23:00Z",
  "queue": [
   {
    "slug": "vod2963646800-24502",
@@ -362,6 +362,56 @@
    },
    "energy": 0.569,
    "queued_at": "2026-12-19T17:36:31Z"
+  },
+  {
+   "slug": "CheerfulUnusualEndiveStoneLightning-hIqgAG0HQ0ybbhj_",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/CheerfulUnusualEndiveStoneLightning-hIqgAG0HQ0ybbhj_",
+   "title": "lacy playing gta we back!!",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.397,
+   "flags": [
+    "music spans 1 (ratio 5%)",
+    "cutscene-like frames 60%"
+   ],
+   "vod_id": "2936518555",
+   "vod_offset": 1234.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 118,
+    "language": "en",
+    "music_ratio": 0.044,
+    "spike_ratio": 6.28,
+    "peak_at": 24.0,
+    "tail_silent_ratio": 0.083,
+    "sheets": 3,
+    "language_probability": 0.994,
+    "avg_word_prob": 0.788,
+    "energy": 0.564,
+    "review": {
+     "frames": 14,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 25.42,
+     "payoff_start": 30.8,
+     "payoff_peak": 31.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 16180362,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/911737297",
+    "release": "pkg-CheerfulUnusualEndiveStoneLightning-hIqgAG0HQ0ybbhj_-1797787376",
+    "name": "pkg-CheerfulUnusualEndiveStoneLightning-hIqgAG0HQ0ybbhj_.tar.gz",
+    "sha256": "29b0dc06c893f28171500e4ba28bebdba11c360671ca1dade4df5c74e6ad676d"
+   },
+   "energy": 0.564,
+   "queued_at": "2026-12-20T17:23:00Z"
   },
   {
    "slug": "BumblingCarefulArtichokeNerfRedBlaster-F8qVCvw84P9cPpA0",
@@ -1950,53 +2000,6 @@
     "sha256": "6431f6f3c9306dffdf5711ed943e0e5afd09bd36f9c7f1d8c89b27ad58b1bc2b"
    },
    "energy": 0.429,
-   "queued_at": "2026-12-20T16:28:58Z"
-  },
-  {
-   "slug": "DistinctDeadDragonfruitKappaWealth-LIdJ3qmCasPE4nRx",
-   "channel": "auronplay",
-   "url": "https://www.twitch.tv/auronplay/clip/DistinctDeadDragonfruitKappaWealth-LIdJ3qmCasPE4nRx",
-   "title": "reembolso ya",
-   "duration": 30.009,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2899,
-   "flags": [],
-   "vod_id": "2934943615",
-   "vod_offset": 18350.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 83,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 4.42,
-    "peak_at": 20.25,
-    "tail_silent_ratio": 0.083,
-    "sheets": 3,
-    "language_probability": 0.97,
-    "avg_word_prob": 0.673,
-    "energy": 0.413,
-    "review": {
-     "frames": 13,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 31.35,
-     "payoff_start": 36.9,
-     "payoff_peak": 39.95
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 21341979,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/911522572",
-    "release": "pkg-DistinctDeadDragonfruitKappaWealth-LIdJ3qmCasPE4nRx-1797784052",
-    "name": "pkg-DistinctDeadDragonfruitKappaWealth-LIdJ3qmCasPE4nRx.tar.gz",
-    "sha256": "756e68073cac6a2a99592afc37ec8c735e1675d7c2995e59b075e1529384764e"
-   },
-   "energy": 0.413,
    "queued_at": "2026-12-20T16:28:58Z"
   }
  ]
