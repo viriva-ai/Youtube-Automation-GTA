@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T23:43:25Z",
+ "updated_at": "2026-12-20T23:50:50Z",
  "queue": [
   {
    "slug": "vod2963646800-21303",
@@ -1209,6 +1209,55 @@
    },
    "energy": 0.464,
    "queued_at": "2026-12-19T18:10:17Z"
+  },
+  {
+   "slug": "StylishSuaveQuailWutFace-VG8BA4-_z4BUcdoQ",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/StylishSuaveQuailWutFace-VG8BA4-_z4BUcdoQ",
+   "title": "Please Get Out",
+   "duration": 30.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3145,
+   "flags": [
+    "cutscene-like frames 63%"
+   ],
+   "vod_id": "2938655753",
+   "vod_offset": 29643.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 92,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.17,
+    "peak_at": 24.0,
+    "tail_silent_ratio": 0.583,
+    "sheets": 3,
+    "language_probability": 0.983,
+    "avg_word_prob": 0.774,
+    "energy": 0.447,
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 17.06,
+     "payoff_start": 23.1,
+     "payoff_peak": 23.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 20793790,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/913089962",
+    "release": "pkg-StylishSuaveQuailWutFace-VG8BA4-_z4BUcdoQ-1797810647",
+    "name": "pkg-StylishSuaveQuailWutFace-VG8BA4-_z4BUcdoQ.tar.gz",
+    "sha256": "1703e382ffe000fdca85caaa33ebfe7d10b28c3dc3cbe809807038e2427afe39"
+   },
+   "energy": 0.447,
+   "queued_at": "2026-12-20T23:50:50Z"
   },
   {
    "slug": "RepleteGracefulTortoiseFUNgineer-Zs3ifUgshP7nNdnh",
