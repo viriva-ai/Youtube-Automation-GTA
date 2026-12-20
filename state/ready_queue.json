@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T05:24:01Z",
+ "updated_at": "2026-12-20T05:32:00Z",
  "queue": [
   {
    "slug": "RichFrigidWoodpeckerWow-T6IZrnPY3-C2-Z55",
@@ -94,6 +94,55 @@
    },
    "energy": 0.369,
    "queued_at": "2026-12-19T19:30:59Z"
+  },
+  {
+   "slug": "QuaintSlipperyBananaDuDudu-NeGNJD11rK5VmONX",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/QuaintSlipperyBananaDuDudu-NeGNJD11rK5VmONX",
+   "title": "what are the chickens doing",
+   "duration": 20.522,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4025,
+   "flags": [
+    "music spans 2 (ratio 14%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 96850.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 34.5,
+    "preroll_seconds": 13.97,
+    "words": 43,
+    "language": "en",
+    "music_ratio": 0.083,
+    "spike_ratio": 5.95,
+    "peak_at": 26.0,
+    "tail_silent_ratio": 0.0,
+    "sheets": 2,
+    "language_probability": 0.735,
+    "avg_word_prob": 0.498,
+    "energy": 0.53,
+    "review": {
+     "frames": 12,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 22.54,
+     "payoff_start": 30.1,
+     "payoff_peak": 30.45
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 18096546,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/909209701",
+    "release": "pkg-QuaintSlipperyBananaDuDudu-NeGNJD11rK5VmONX-1797744714",
+    "name": "pkg-QuaintSlipperyBananaDuDudu-NeGNJD11rK5VmONX.tar.gz",
+    "sha256": "3c94599fdb9c08de2c726ffa6c1615952384a3f571f052a0f270657202d90a19"
+   },
+   "energy": 0.53,
+   "queued_at": "2026-12-20T05:32:00Z"
   },
   {
    "slug": "PlacidSwissTarsierTF2John-v-NAYDNoZvP2yhUV",
@@ -1654,53 +1703,6 @@
    },
    "energy": 0.364,
    "queued_at": "2026-12-19T09:57:27Z"
-  },
-  {
-   "slug": "CheerfulBusyNightingalePeanutButterJellyTime-gxe62l8vm6pPvwvY",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/CheerfulBusyNightingalePeanutButterJellyTime-gxe62l8vm6pPvwvY",
-   "title": "uuu",
-   "duration": 38.89,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2531,
-   "flags": [],
-   "vod_id": "2944941080",
-   "vod_offset": 15144.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 52.86,
-    "preroll_seconds": 13.97,
-    "words": 27,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 5.83,
-    "peak_at": 46.75,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.986,
-    "avg_word_prob": 0.702,
-    "energy": 0.36,
-    "review": {
-     "frames": 12,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 40.4,
-     "payoff_start": 46.4,
-     "payoff_peak": 46.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 40399971,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/904884242",
-    "release": "pkg-CheerfulBusyNightingalePeanutButterJellyTime-gxe62l8vm6pPvwv-1797664865",
-    "name": "pkg-CheerfulBusyNightingalePeanutButterJellyTime-gxe62l8vm6pPvwvY.tar.gz",
-    "sha256": "1c390980d94d0de9c7a03eb31566051269c44e956234098640dbeac4b7d8c83b"
-   },
-   "energy": 0.36,
-   "queued_at": "2026-12-19T07:21:42Z"
   }
  ]
 }
