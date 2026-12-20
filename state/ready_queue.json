@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T10:31:01Z",
+ "updated_at": "2026-12-20T10:38:34Z",
  "queue": [
   {
    "slug": "RichFrigidWoodpeckerWow-T6IZrnPY3-C2-Z55",
@@ -831,6 +831,71 @@
    },
    "energy": 0.518,
    "queued_at": "2026-12-18T21:53:59Z"
+  },
+  {
+   "slug": "vod2963646800-29523",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2963646800?t=8h12m3s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3619,
+   "flags": [],
+   "vod_id": "2963646800",
+   "vod_offset": 29555.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 45.98,
+    "preroll_seconds": 13.98,
+    "words": 103,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 1.98,
+    "peak_at": 38.25,
+    "tail_silent_ratio": 0.042,
+    "sheets": 3,
+    "language_probability": 0.865,
+    "avg_word_prob": 0.8,
+    "energy": 0.517,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 29547.0,
+     "onset": 29547.0,
+     "ratio": 3.77,
+     "rate": 2.4,
+     "hype": 0.36
+    },
+    "review": {
+     "frames": 13,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 30.18,
+     "payoff_start": 37.5,
+     "payoff_peak": 38.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 19765902,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/910176360",
+    "release": "pkg-vod2963646800-29523-1797763112",
+    "name": "pkg-vod2963646800-29523.tar.gz",
+    "sha256": "4efb6852a95ceba5a2c5b52795bcd3cc77c2e6fc0e00ffb762b242d56eda60cc"
+   },
+   "kind": "vod_spike",
+   "energy": 0.517,
+   "chat": {
+    "peak": 29547.0,
+    "onset": 29547.0,
+    "ratio": 3.77,
+    "rate": 2.4,
+    "hype": 0.36
+   },
+   "vod_title": "IM HOME + DOOMSDAY DEBATE/BREAKDOWN + CHIRSTMAS TROLL TREE IS BACK + GTA 6 STORYMODE!!!",
+   "clip_start": 29523.0,
+   "queued_at": "2026-12-20T10:38:34Z"
   },
   {
    "slug": "VainFriendlyGalagoMoreCowbell-KBSClgkrnPeIVTLd",
@@ -1952,55 +2017,6 @@
    },
    "energy": 0.306,
    "queued_at": "2026-12-18T18:43:29Z"
-  },
-  {
-   "slug": "BlightedSnappyBeefJKanStyle-InO3ILHA4-q6KnoJ",
-   "channel": "ishowspeed_yt",
-   "url": "https://www.twitch.tv/ishowspeed/clip/BlightedSnappyBeefJKanStyle-InO3ILHA4-q6KnoJ",
-   "title": "GTA 6 Finale Momen Seru 7",
-   "duration": 45.013,
-   "game": "Grand Theft Auto VI",
-   "score": 0.297,
-   "flags": [
-    "music spans 1 (ratio 3%)"
-   ],
-   "vod_id": "2934967396",
-   "vod_offset": 12166.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 58.99,
-    "preroll_seconds": 13.97,
-    "words": 186,
-    "language": "en",
-    "music_ratio": 0.024,
-    "spike_ratio": 2.34,
-    "peak_at": 44.25,
-    "tail_silent_ratio": 0.083,
-    "sheets": 3,
-    "language_probability": 0.995,
-    "avg_word_prob": 0.825,
-    "energy": 0.422,
-    "review": {
-     "frames": 16,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 36.53,
-     "payoff_start": 43.5,
-     "payoff_peak": 44.65
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 22776690,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/910087337",
-    "release": "pkg-BlightedSnappyBeefJKanStyle-InO3ILHA4-q6KnoJ-1797761691",
-    "name": "pkg-BlightedSnappyBeefJKanStyle-InO3ILHA4-q6KnoJ.tar.gz",
-    "sha256": "5ae2b918b753fa802d56d89f2f0c339e2f30e16c2b360e7dbb86fefa2499989f"
-   },
-   "energy": 0.422,
-   "queued_at": "2026-12-20T10:14:54Z"
   }
  ]
 }
