@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T02:59:21Z",
+ "updated_at": "2026-12-20T03:06:38Z",
  "queue": [
   {
    "slug": "RichFrigidWoodpeckerWow-T6IZrnPY3-C2-Z55",
@@ -984,6 +984,53 @@
    "queued_at": "2026-12-18T18:43:29Z"
   },
   {
+   "slug": "RespectfulFastSwallowKappaRoss-RyQLTqvjvFq_SLKc",
+   "channel": "lacy",
+   "url": "https://www.twitch.tv/lacy/clip/RespectfulFastSwallowKappaRoss-RyQLTqvjvFq_SLKc",
+   "title": "lacy helps a furry",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2877,
+   "flags": [],
+   "vod_id": "2935059680",
+   "vod_offset": 2422.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 17,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 9.17,
+    "peak_at": 11.5,
+    "tail_silent_ratio": 0.083,
+    "sheets": 3,
+    "language_probability": 0.995,
+    "avg_word_prob": 0.638,
+    "energy": 0.408,
+    "review": {
+     "frames": 12,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 25.96,
+     "payoff_start": 34.4,
+     "payoff_peak": 34.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 16091043,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/908798861",
+    "release": "pkg-RespectfulFastSwallowKappaRoss-RyQLTqvjvFq_SLKc-1797735996",
+    "name": "pkg-RespectfulFastSwallowKappaRoss-RyQLTqvjvFq_SLKc.tar.gz",
+    "sha256": "7d8f9afe938fac031a375a914f6916739c6c69ba522c64175b0bea1be9dfec14"
+   },
+   "energy": 0.408,
+   "queued_at": "2026-12-20T03:06:38Z"
+  },
+  {
    "slug": "AthleticTenderWatermelonPicoMause-T1Saqia-3TdsH6yE",
    "channel": "caseoh_",
    "url": "https://www.twitch.tv/caseoh_/clip/AthleticTenderWatermelonPicoMause-T1Saqia-3TdsH6yE",
@@ -1620,55 +1667,6 @@
    },
    "energy": 0.354,
    "queued_at": "2026-12-18T19:12:30Z"
-  },
-  {
-   "slug": "CooperativeTsundereGerbilKappaRoss-lXcG3fB4ANTc_Zbj",
-   "channel": "caseoh_",
-   "url": "https://www.twitch.tv/caseoh_/clip/CooperativeTsundereGerbilKappaRoss-lXcG3fB4ANTc_Zbj",
-   "title": "You like my bike?",
-   "duration": 20.916667,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2406,
-   "flags": [
-    "cutscene-like frames 33%"
-   ],
-   "vod_id": "2937666104",
-   "vod_offset": 10418.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 34.88,
-    "preroll_seconds": 13.97,
-    "words": 46,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 3.34,
-    "peak_at": 12.25,
-    "tail_silent_ratio": 0.25,
-    "sheets": 2,
-    "language_probability": 0.997,
-    "avg_word_prob": 0.792,
-    "energy": 0.341,
-    "review": {
-     "frames": 14,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 19.01,
-     "payoff_start": 24.1,
-     "payoff_peak": 24.55
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 17514072,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/906134801",
-    "release": "pkg-CooperativeTsundereGerbilKappaRoss-lXcG3fB4ANTc_Zbj-1797687526",
-    "name": "pkg-CooperativeTsundereGerbilKappaRoss-lXcG3fB4ANTc_Zbj.tar.gz",
-    "sha256": "fee490f3d3736f3e08ae0b8d03a26c3d8812dc58d2e3af416edba803d751c120"
-   },
-   "energy": 0.341,
-   "queued_at": "2026-12-19T13:38:49Z"
   }
  ]
 }
