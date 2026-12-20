@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T23:16:00Z",
+ "updated_at": "2026-12-20T23:23:41Z",
  "queue": [
   {
    "slug": "vod2963646800-21303",
@@ -331,6 +331,55 @@
    "vod_title": "IM HOME + DOOMSDAY DEBATE/BREAKDOWN + CHIRSTMAS TROLL TREE IS BACK + GTA 6 STORYMODE!!!",
    "clip_start": 29675.0,
    "queued_at": "2026-12-20T10:40:43Z"
+  },
+  {
+   "slug": "PolishedDependablePidgeonPartyTime-0CqW2Xjuuc0rd4xf",
+   "channel": "ishowspeed",
+   "url": "https://www.twitch.tv/ishowspeed/clip/PolishedDependablePidgeonPartyTime-0CqW2Xjuuc0rd4xf",
+   "title": "live le 18 decembre avant gta6 le 25 decembre ou 26",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3876,
+   "flags": [
+    "music spans 2 (ratio 10%)"
+   ],
+   "vod_id": "2934967396",
+   "vod_offset": 4850.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 77,
+    "language": "en",
+    "music_ratio": 0.033,
+    "spike_ratio": 3.66,
+    "peak_at": 20.0,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.982,
+    "avg_word_prob": 0.671,
+    "energy": 0.552,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 7.67,
+     "payoff_start": 14.9,
+     "payoff_peak": 16.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 41207249,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/913011021",
+    "release": "pkg-PolishedDependablePidgeonPartyTime-0CqW2Xjuuc0rd4xf-1797809018",
+    "name": "pkg-PolishedDependablePidgeonPartyTime-0CqW2Xjuuc0rd4xf.tar.gz",
+    "sha256": "6ed1009f905b304436d1d572be35de2a71401ea2986d9a872df3d13e9743fb19"
+   },
+   "energy": 0.552,
+   "queued_at": "2026-12-20T23:23:41Z"
   },
   {
    "slug": "OriginalTubularCattleSquadGoals--vrA4P7Wb_5vQ3vQ",
