@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T10:14:54Z",
+ "updated_at": "2026-12-20T10:23:15Z",
  "queue": [
   {
    "slug": "RichFrigidWoodpeckerWow-T6IZrnPY3-C2-Z55",
@@ -654,6 +654,71 @@
    },
    "energy": 0.484,
    "queued_at": "2026-12-18T18:57:36Z"
+  },
+  {
+   "slug": "vod2963646800-28339",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2963646800?t=7h52m19s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3696,
+   "flags": [],
+   "vod_id": "2963646800",
+   "vod_offset": 28371.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 45.98,
+    "preroll_seconds": 13.98,
+    "words": 137,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 6.54,
+    "peak_at": 1.5,
+    "tail_silent_ratio": 0.292,
+    "sheets": 3,
+    "language_probability": 0.937,
+    "avg_word_prob": 0.74,
+    "energy": 0.528,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 28378.0,
+     "onset": 28363.0,
+     "ratio": 2.82,
+     "rate": 2.87,
+     "hype": 0.28
+    },
+    "review": {
+     "frames": 14,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 30.58,
+     "payoff_start": 33.7,
+     "payoff_peak": 34.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 31511757,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/910118651",
+    "release": "pkg-vod2963646800-28339-1797762160",
+    "name": "pkg-vod2963646800-28339.tar.gz",
+    "sha256": "6ec82aa588712bddd9a704950925042305ad989b3fe198315f48b376931ce033"
+   },
+   "kind": "vod_spike",
+   "energy": 0.528,
+   "chat": {
+    "peak": 28378.0,
+    "onset": 28363.0,
+    "ratio": 2.82,
+    "rate": 2.87,
+    "hype": 0.28
+   },
+   "vod_title": "IM HOME + DOOMSDAY DEBATE/BREAKDOWN + CHIRSTMAS TROLL TREE IS BACK + GTA 6 STORYMODE!!!",
+   "clip_start": 28339.0,
+   "queued_at": "2026-12-20T10:23:15Z"
   },
   {
    "slug": "VivaciousSpeedyOcelotRuleFive-QRa8GavtLaTwBXyY",
@@ -1938,53 +2003,6 @@
    "vod_title": "IM HOME + DOOMSDAY DEBATE/BREAKDOWN + CHIRSTMAS TROLL TREE IS BACK + GTA 6 STORYMODE!!!",
    "clip_start": 21517.0,
    "queued_at": "2026-12-20T08:29:57Z"
-  },
-  {
-   "slug": "RespectfulFastSwallowKappaRoss-RyQLTqvjvFq_SLKc",
-   "channel": "lacy",
-   "url": "https://www.twitch.tv/lacy/clip/RespectfulFastSwallowKappaRoss-RyQLTqvjvFq_SLKc",
-   "title": "lacy helps a furry",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2877,
-   "flags": [],
-   "vod_id": "2935059680",
-   "vod_offset": 2422.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 44.0,
-    "preroll_seconds": 13.98,
-    "words": 17,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 9.17,
-    "peak_at": 11.5,
-    "tail_silent_ratio": 0.083,
-    "sheets": 3,
-    "language_probability": 0.995,
-    "avg_word_prob": 0.638,
-    "energy": 0.408,
-    "review": {
-     "frames": 12,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 25.96,
-     "payoff_start": 34.4,
-     "payoff_peak": 34.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 16091043,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/908798861",
-    "release": "pkg-RespectfulFastSwallowKappaRoss-RyQLTqvjvFq_SLKc-1797735996",
-    "name": "pkg-RespectfulFastSwallowKappaRoss-RyQLTqvjvFq_SLKc.tar.gz",
-    "sha256": "7d8f9afe938fac031a375a914f6916739c6c69ba522c64175b0bea1be9dfec14"
-   },
-   "energy": 0.408,
-   "queued_at": "2026-12-20T03:06:38Z"
   }
  ]
 }
