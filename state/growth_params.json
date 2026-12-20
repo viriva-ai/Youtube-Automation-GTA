@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-20T07:03:43Z",
-  "generated_at_ist": "2026-12-20 12:33 IST",
+  "generated_at_utc": "2026-12-20T17:55:53Z",
+  "generated_at_ist": "2026-12-20 23:25 IST",
   "sources": {
-    "search_rows": 131,
+    "search_rows": 136,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -81,184 +81,191 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 43,
-    "sample_fresh_7d": 39,
-    "history_hour_sample": 253,
+    "sample_shorts": 57,
+    "sample_fresh_7d": 52,
+    "history_hour_sample": 275,
     "top_recent_shorts": [
-      {
-        "id": "T86mUEXzJk4",
-        "title": "Carnotaurus Vs T-rex Green Screen 4K VFX Footage for Creators",
-        "channel": "Green Screen Dinosaurs",
-        "views": 34,
-        "duration_s": 21,
-        "age_hours": 5.0
-      },
       {
         "id": "glcNhNsE4lI",
         "title": "Giorgio Gallo Dance Chapter 5 - Blood in your Eyes (GTA 6 Soundtrack)",
         "channel": "FYNZ",
-        "views": 935,
+        "views": 3096,
         "duration_s": 66,
-        "age_hours": 144.0
+        "age_hours": 168.0
+      },
+      {
+        "id": "T86mUEXzJk4",
+        "title": "Carnotaurus Vs T-rex Green Screen 4K VFX Footage for Creators",
+        "channel": "Green Screen Dinosaurs",
+        "views": 124,
+        "duration_s": 21,
+        "age_hours": 16.0
       },
       {
         "id": "aOacMBfJs5E",
         "title": "Preesha and Balraj Khurana's fight 🤣",
         "channel": "Crazy_muzic",
-        "views": 762,
+        "views": 971,
         "duration_s": 58,
         "age_hours": 144.0
+      },
+      {
+        "id": "IJ_2c9f0yAQ",
+        "title": "Jurassic Park Brachiosaurus Green Screen 4K VFX Footage for Creators",
+        "channel": "Green Screen Dinosaurs",
+        "views": 159,
+        "duration_s": 19,
+        "age_hours": 24.0
       },
       {
         "id": "1uMH_sqYcdg",
         "title": "Gallimimus Green Screen 4K VFX Footage for Creators",
         "channel": "Green Screen Dinosaurs",
-        "views": 70,
+        "views": 107,
         "duration_s": 7,
-        "age_hours": 14.0
+        "age_hours": 24.0
       },
       {
-        "id": "hVpcPxuIhWI",
-        "title": "What a lovely evening YHC (part-3)",
-        "channel": "Crazy_muzic",
-        "views": 451,
-        "duration_s": 60,
-        "age_hours": 168.0
+        "id": "FsHJ1MyEJjc",
+        "title": "Gallimimus Green Screen 4K VFX Footage for Creators",
+        "channel": "Green Screen Dinosaurs",
+        "views": 104,
+        "duration_s": 8,
+        "age_hours": 24.0
       },
       {
-        "id": "wpwCstdVabs",
-        "title": "Rusha from YHC gets jailed 🤣",
-        "channel": "Crazy_muzic",
-        "views": 39,
-        "duration_s": 60,
-        "age_hours": 18.0
+        "id": "nAviL6WieUg",
+        "title": "Ben 10 Full Animation 🥷",
+        "channel": "Miskat Gaming 91",
+        "views": 50,
+        "duration_s": 73,
+        "age_hours": 13.0
       },
       {
-        "id": "_WvKNdw5mJ0",
-        "title": "I played GTA 6 for the first time! 😍🤩😀",
-        "channel": "ABD's",
-        "views": 211,
-        "duration_s": 46,
-        "age_hours": 120.0
-      },
-      {
-        "id": "kJL1JF68KJk",
-        "title": "GTA 6 LOGIC MAKES ZERO SENSE! 😂😭 THIS GLITCH IS HILARIOUS!",
-        "channel": "GTAKnyghts",
-        "views": 79,
-        "duration_s": 54,
-        "age_hours": 48.0
+        "id": "1LQmyZ8nAJU",
+        "title": "Triceratops Parenting Green Screen 4K VFX Footage for Creators",
+        "channel": "Green Screen Dinosaurs",
+        "views": 55,
+        "duration_s": 17,
+        "age_hours": 16.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "green",
-        "score": 1.67,
-        "videos": 2
-      },
-      {
         "keyword": "creators",
-        "score": 1.67,
-        "videos": 2
+        "score": 4.5,
+        "videos": 6
       },
       {
-        "keyword": "footage",
-        "score": 1.67,
-        "videos": 2
-      },
-      {
-        "keyword": "screen",
-        "score": 1.67,
-        "videos": 2
+        "keyword": "green",
+        "score": 4.5,
+        "videos": 6
       },
       {
         "keyword": "vfx",
-        "score": 1.67,
+        "score": 4.5,
+        "videos": 6
+      },
+      {
+        "keyword": "screen",
+        "score": 4.5,
+        "videos": 6
+      },
+      {
+        "keyword": "footage",
+        "score": 4.5,
+        "videos": 6
+      },
+      {
+        "keyword": "gallimimus",
+        "score": 1.46,
         "videos": 2
       },
       {
-        "keyword": "yhc",
-        "score": 1.43,
-        "videos": 3
-      },
-      {
-        "keyword": "chapter",
-        "score": 0.99,
+        "keyword": "parenting",
+        "score": 1.21,
         "videos": 2
       },
       {
-        "keyword": "lovely",
-        "score": 0.93,
+        "keyword": "triceratops",
+        "score": 1.21,
         "videos": 2
       },
       {
         "keyword": "evening",
-        "score": 0.93,
+        "score": 0.95,
         "videos": 2
       },
       {
-        "keyword": "fight",
-        "score": 0.88,
+        "keyword": "lovely",
+        "score": 0.95,
         "videos": 2
       }
     ],
     "title_patterns_observed": {
-      "sample": 43,
+      "sample": 57,
       "styles": [
         {
-          "style": "all_caps_shout",
-          "share_top": 0.12,
-          "share_all": 0.14,
-          "lift": 0.9,
+          "style": "action_then_twist",
+          "share_top": 0.05,
+          "share_all": 0.05,
+          "lift": 0.95,
           "example": "5 Times That LUCIA Doing JASON'S Voice in GTA 6 ... !"
         },
         {
-          "style": "action_then_twist",
-          "share_top": 0.06,
-          "share_all": 0.07,
-          "lift": 0.9,
+          "style": "all_caps_shout",
+          "share_top": 0.15,
+          "share_all": 0.25,
+          "lift": 0.61,
           "example": "5 Times That LUCIA Doing JASON'S Voice in GTA 6 ... !"
         },
         {
           "style": "emoji",
-          "share_top": 0.31,
-          "share_all": 0.51,
-          "lift": 0.61,
+          "share_top": 0.25,
+          "share_all": 0.53,
+          "lift": 0.48,
           "example": "iShowSpeed Finds His LOOKALIKE In GTA 6 🤯"
+        },
+        {
+          "style": "question",
+          "share_top": 0.0,
+          "share_all": 0.05,
+          "lift": 0.0,
+          "example": null
         }
       ],
       "stats": {
-        "top_median_hook_chars": 37.0,
-        "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.31,
-        "top_n": 16
+        "top_median_hook_chars": 51.0,
+        "top_median_hashtags": 1.0,
+        "top_emoji_share": 0.25,
+        "top_n": 20
       }
     },
     "hour_score_ist": {
-      "00": 0.559,
-      "01": 0.566,
-      "02": 0.835,
-      "03": 0.684,
-      "04": 0.564,
-      "05": 0.409,
+      "00": 0.481,
+      "01": 0.504,
+      "02": 0.778,
+      "03": 0.659,
+      "04": 0.506,
+      "05": 0.338,
       "06": 0.68,
-      "07": 0.537,
-      "08": 0.439,
+      "07": 0.567,
+      "08": 0.472,
       "09": 0.08,
-      "10": 0.088,
-      "11": 0.091,
-      "12": 0.423,
-      "13": 0.463,
-      "14": 0.485,
-      "15": 0.349,
-      "16": 0.291,
-      "17": 0.585,
-      "18": 0.514,
-      "19": 0.567,
-      "20": 0.619,
-      "21": 0.667,
-      "22": 0.708,
-      "23": 0.515
+      "10": 0.083,
+      "11": 0.086,
+      "12": 0.349,
+      "13": 0.398,
+      "14": 0.419,
+      "15": 0.276,
+      "16": 0.221,
+      "17": 0.52,
+      "18": 0.449,
+      "19": 0.498,
+      "20": 0.549,
+      "21": 0.581,
+      "22": 0.631,
+      "23": 0.425
     }
   },
   "recommendations": {
@@ -266,20 +273,20 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.759,
+        "score": 0.718,
         "label": "02:00-04:00 IST"
-      },
-      {
-        "start_hour": 21,
-        "end_hour": 23,
-        "score": 0.687,
-        "label": "21:00-23:00 IST"
       },
       {
         "start_hour": 6,
         "end_hour": 8,
-        "score": 0.608,
+        "score": 0.624,
         "label": "06:00-08:00 IST"
+      },
+      {
+        "start_hour": 21,
+        "end_hour": 23,
+        "score": 0.606,
+        "label": "21:00-23:00 IST"
       }
     ],
     "best_post_hours_meta": {
@@ -288,29 +295,31 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 253,
+      "market_sample": 275,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
-      "green",
       "creators",
-      "footage",
-      "screen",
+      "green",
       "vfx",
-      "yhc",
-      "chapter",
-      "lovely",
+      "screen",
+      "footage",
+      "gallimimus",
+      "parenting",
+      "triceratops",
       "evening",
-      "fight",
-      "first",
-      "hilarious"
+      "lovely",
+      "yhc",
+      "first"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
-      "#GTAVI",
-      "#Gaming"
+      "#Gaming",
+      "#gta",
+      "#RockstarGames",
+      "#gta6shorts"
     ],
     "title_patterns": [
       {
@@ -338,15 +347,15 @@
         "name": "streamer_action_twist",
         "template": "<Streamer> <what they did>… <what happened next> <emoji>",
         "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": 0.9,
-        "rule": "front-load the streamer name, hook <= 40 chars"
+        "market_lift": 0.95,
+        "rule": "front-load the streamer name, hook <= 51 chars"
       }
     ],
-    "title_hook_max_chars": 40,
+    "title_hook_max_chars": 51,
     "target_length_s": {
-      "min_s": 30,
+      "min_s": 20,
       "max_s": 60,
-      "median_top_s": 55.0,
+      "median_top_s": 52.5,
       "source": "market top performers"
     },
     "guardrails": [
