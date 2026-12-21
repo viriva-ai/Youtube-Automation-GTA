@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T11:34:08Z",
+ "updated_at": "2026-12-21T11:41:09Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -1208,6 +1208,53 @@
    },
    "energy": 0.464,
    "queued_at": "2026-12-19T18:10:17Z"
+  },
+  {
+   "slug": "BrightMuddyAlbatrossPhilosoraptor-mHCvbIKVBDDwZsma",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/BrightMuddyAlbatrossPhilosoraptor-mHCvbIKVBDDwZsma",
+   "title": "SON",
+   "duration": 14.336,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3187,
+   "flags": [],
+   "vod_id": "2944941080",
+   "vod_offset": 29792.0,
+   "preroll_seconds": 10.31,
+   "metrics": {
+    "duration": 24.67,
+    "preroll_seconds": 10.31,
+    "words": 32,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.53,
+    "peak_at": 18.25,
+    "tail_silent_ratio": 0.0,
+    "sheets": 2,
+    "language_probability": 0.995,
+    "avg_word_prob": 0.523,
+    "energy": 0.454,
+    "review": {
+     "frames": 12,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 14.06,
+     "payoff_start": 17.8,
+     "payoff_peak": 18.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 10.31,
+    "bytes": 7580642,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/915564973",
+    "release": "pkg-BrightMuddyAlbatrossPhilosoraptor-mHCvbIKVBDDwZsma-1797853266",
+    "name": "pkg-BrightMuddyAlbatrossPhilosoraptor-mHCvbIKVBDDwZsma.tar.gz",
+    "sha256": "7c562f78a9ec6b30d93fa05121bb9e78d82d9e41c3d737787077dcb9da4d6e01"
+   },
+   "energy": 0.454,
+   "queued_at": "2026-12-21T11:41:09Z"
   },
   {
    "slug": "PrettiestUnusualJayPhilosoraptor-0b3yOZ-VcKYI5eXH",
