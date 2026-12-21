@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T03:17:29Z",
+ "updated_at": "2026-12-21T03:25:02Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -1256,6 +1256,53 @@
    },
    "energy": 0.464,
    "queued_at": "2026-12-19T18:10:17Z"
+  },
+  {
+   "slug": "PrettiestUnusualJayPhilosoraptor-0b3yOZ-VcKYI5eXH",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/PrettiestUnusualJayPhilosoraptor-0b3yOZ-VcKYI5eXH",
+   "title": "ATRACO",
+   "duration": 30.015,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3149,
+   "flags": [],
+   "vod_id": "2937487056",
+   "vod_offset": 24010.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 90,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.97,
+    "peak_at": 34.5,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.982,
+    "avg_word_prob": 0.59,
+    "energy": 0.448,
+    "review": {
+     "frames": 13,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 30.09,
+     "payoff_start": 33.8,
+     "payoff_peak": 34.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 29506210,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/913788440",
+    "release": "pkg-PrettiestUnusualJayPhilosoraptor-0b3yOZ-VcKYI5eXH-1797823498",
+    "name": "pkg-PrettiestUnusualJayPhilosoraptor-0b3yOZ-VcKYI5eXH.tar.gz",
+    "sha256": "f43ccb3664d7150cd9adb52e9c3fc586939c1706693a22e2628f2833d690f7e6"
+   },
+   "energy": 0.448,
+   "queued_at": "2026-12-21T03:25:02Z"
   },
   {
    "slug": "StylishSuaveQuailWutFace-VG8BA4-_z4BUcdoQ",
