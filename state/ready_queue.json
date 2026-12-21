@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T14:53:57Z",
+ "updated_at": "2026-12-21T15:01:32Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -1737,6 +1737,53 @@
    },
    "energy": 0.385,
    "queued_at": "2026-12-20T22:15:07Z"
+  },
+  {
+   "slug": "BusyComfortableLatteCharlietheUnicorn-8vA00rMCSXNTqFRB",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/BusyComfortableLatteCharlietheUnicorn-8vA00rMCSXNTqFRB",
+   "title": "🦎GTA VI🦎CODIGOS CADA 10 MIN🦎DROPS EXCLUSIVOS🦎SEGUIMOS SIMPEANDO A LUCIA🦎",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2031,
+   "flags": [],
+   "vod_id": "2933884560",
+   "vod_offset": 28050.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 96,
+    "language": "es",
+    "music_ratio": 0.033,
+    "spike_ratio": 1.77,
+    "peak_at": 28.5,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.96,
+    "avg_word_prob": 0.66,
+    "energy": 0.285,
+    "review": {
+     "frames": 15,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 22.72,
+     "payoff_start": 26.1,
+     "payoff_peak": 26.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 30391920,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/916390778",
+    "release": "pkg-BusyComfortableLatteCharlietheUnicorn-8vA00rMCSXNTqFRB-1797865287",
+    "name": "pkg-BusyComfortableLatteCharlietheUnicorn-8vA00rMCSXNTqFRB.tar.gz",
+    "sha256": "8f995723c9b0060174044e0c9f83237aaec7404fcc4283430dbc50ee53e06aec"
+   },
+   "energy": 0.285,
+   "queued_at": "2026-12-21T15:01:32Z"
   },
   {
    "slug": "HilariousHedonisticSnakeRickroll-nSenOnMEczKEq65p",
