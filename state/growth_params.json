@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-21T07:50:56Z",
-  "generated_at_ist": "2026-12-21 13:20 IST",
+  "generated_at_utc": "2026-12-21T21:49:52Z",
+  "generated_at_ist": "2026-12-22 03:19 IST",
   "sources": {
-    "search_rows": 131,
+    "search_rows": 130,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -81,87 +81,85 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 48,
-    "sample_fresh_7d": 44,
-    "history_hour_sample": 289,
+    "sample_shorts": 41,
+    "sample_fresh_7d": 36,
+    "history_hour_sample": 296,
     "top_recent_shorts": [
       {
         "id": "B79YdRo5HCU",
         "title": "COMET '88 | GTA 6 Cinematic [5K]",
         "channel": "Logic Films",
-        "views": 34929,
+        "views": 35136,
         "duration_s": 49,
-        "age_hours": 144.0
-      },
-      {
-        "id": "aOacMBfJs5E",
-        "title": "Preesha and Balraj Khurana's fight 🤣",
-        "channel": "Crazy_muzic",
-        "views": 1268,
-        "duration_s": 58,
         "age_hours": 168.0
-      },
-      {
-        "id": "hYrVUkMp_Iw",
-        "title": "RATE MY LOOKS",
-        "channel": "mrsclipstuff",
-        "views": 79,
-        "duration_s": 37,
-        "age_hours": 11.0
-      },
-      {
-        "id": "BWB6p7PN9ac",
-        "title": "Predator attack Green Screen 4K VFX Footage for Creators",
-        "channel": "Green Screen Dinosaurs",
-        "views": 68,
-        "duration_s": 13,
-        "age_hours": 13.0
       },
       {
         "id": "YU-ZWa4byYk",
         "title": "Monalisa Took All My Money 💸 GTA 6 VIP",
         "channel": "RozayDaStoner",
-        "views": 103,
+        "views": 169,
         "duration_s": 30,
         "age_hours": 24.0
       },
       {
-        "id": "Fngu7AwUrYA",
-        "title": "🔥 DID YOU KNOW THIS about RED DEAD REDEMPTION 2? 😱 [ ]",
-        "channel": "Arkay Gaming Tv ",
-        "views": 321,
-        "duration_s": 81,
-        "age_hours": 120.0
+        "id": "hYrVUkMp_Iw",
+        "title": "RATE MY LOOKS",
+        "channel": "mrsclipstuff",
+        "views": 141,
+        "duration_s": 37,
+        "age_hours": 24.0
       },
       {
-        "id": "wpwCstdVabs",
-        "title": "Rusha from YHC gets jailed 🤣",
-        "channel": "Crazy_muzic",
-        "views": 58,
-        "duration_s": 60,
+        "id": "CEf4EdXocLg",
+        "title": "Gta vi gameplay 4k 60fps",
+        "channel": "Gaming Babaji",
+        "views": 21,
+        "duration_s": 26,
+        "age_hours": 5.0
+      },
+      {
+        "id": "JnhYnC9DdD8",
+        "title": "How to Get 10 Bag Slots in ANY Vehicle in GTA 6!",
+        "channel": "Remedyvill",
+        "views": 129,
+        "duration_s": 82,
+        "age_hours": 48.0
+      },
+      {
+        "id": "xndSQF8YSag",
+        "title": "How To Get The BEST THRAX Early In GTA 6 (BUGATTI In 2 MINS!)",
+        "channel": "AIMSKE",
+        "views": 35,
+        "duration_s": 73,
+        "age_hours": 21.0
+      },
+      {
+        "id": "Fr4RROznGiY",
+        "title": "Jason Steals ATM & Poor Lucia Caught In The Explosion 🤣😂🤣 - GTA 6 Story Game Play",
+        "channel": "Mario Hinsche",
+        "views": 30,
+        "duration_s": 61,
         "age_hours": 24.0
+      },
+      {
+        "id": "kJL1JF68KJk",
+        "title": "GTA 6 LOGIC MAKES ZERO SENSE! 😂😭 THIS GLITCH IS HILARIOUS!",
+        "channel": "GTAKnyghts",
+        "views": 85,
+        "duration_s": 54,
+        "age_hours": 72.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "fight",
-        "score": 1.03,
-        "videos": 2
-      },
-      {
-        "keyword": "glitch",
-        "score": 0.72,
-        "videos": 2
+        "keyword": "lucia",
+        "score": 0.69,
+        "videos": 5
       },
       {
         "keyword": "jason",
-        "score": 0.58,
-        "videos": 3
-      },
-      {
-        "keyword": "bag",
-        "score": 0.51,
-        "videos": 3
+        "score": 0.39,
+        "videos": 2
       },
       {
         "keyword": "hilarious",
@@ -169,102 +167,88 @@
         "videos": 2
       },
       {
-        "keyword": "drive",
-        "score": 0.27,
-        "videos": 2
-      },
-      {
-        "keyword": "lucia",
-        "score": 0.21,
-        "videos": 3
-      },
-      {
-        "keyword": "hidden",
-        "score": 0.2,
+        "keyword": "npc",
+        "score": 0.28,
         "videos": 2
       },
       {
         "keyword": "vibes",
         "score": 0.08,
+        "videos": 2
+      },
+      {
+        "keyword": "funny",
+        "score": 0.03,
         "videos": 3
       },
       {
-        "keyword": "run",
-        "score": 0.04,
+        "keyword": "bridge",
+        "score": 0.02,
+        "videos": 2
+      },
+      {
+        "keyword": "moments",
+        "score": 0.01,
         "videos": 2
       }
     ],
     "title_patterns_observed": {
-      "sample": 48,
+      "sample": 41,
       "styles": [
         {
           "style": "how_to",
-          "share_top": 0.24,
-          "share_all": 0.1,
-          "lift": 2.26,
+          "share_top": 0.27,
+          "share_all": 0.12,
+          "lift": 2.19,
           "example": "How to Get 10 Bag Slots in ANY Vehicle in GTA 6!"
         },
         {
           "style": "all_caps_shout",
-          "share_top": 0.35,
-          "share_all": 0.23,
-          "lift": 1.54,
+          "share_top": 0.4,
+          "share_all": 0.22,
+          "lift": 1.82,
           "example": "LAST GOODBYE TO GTA 5 GAMEPLAY VIDEOS | TIME FOR GTA 6 || TECHNO GAMERZ || UJJWAL GAMER"
         },
         {
-          "style": "action_then_twist",
-          "share_top": 0.06,
-          "share_all": 0.06,
-          "lift": 0.94,
-          "example": "5 Times That LUCIA Doing JASON'S Voice in GTA 6 ... !"
-        },
-        {
           "style": "emoji",
-          "share_top": 0.35,
-          "share_all": 0.48,
-          "lift": 0.74,
+          "share_top": 0.27,
+          "share_all": 0.39,
+          "lift": 0.68,
           "example": "iShowSpeed Finds His LOOKALIKE In GTA 6 🤯"
-        },
-        {
-          "style": "question",
-          "share_top": 0.06,
-          "share_all": 0.08,
-          "lift": 0.71,
-          "example": "🔥 DID YOU KNOW THIS about RED DEAD REDEMPTION 2? 😱 [ ]"
         }
       ],
       "stats": {
         "top_median_hook_chars": 41.0,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.35,
-        "top_n": 17
+        "top_emoji_share": 0.27,
+        "top_n": 15
       }
     },
     "hour_score_ist": {
-      "00": 0.578,
-      "01": 0.679,
-      "02": 0.92,
-      "03": 0.839,
-      "04": 0.573,
-      "05": 0.392,
-      "06": 0.665,
-      "07": 0.554,
-      "08": 0.454,
-      "09": 0.094,
-      "10": 0.095,
-      "11": 0.08,
-      "12": 0.393,
-      "13": 0.438,
-      "14": 0.49,
-      "15": 0.37,
-      "16": 0.328,
-      "17": 0.568,
-      "18": 0.499,
-      "19": 0.554,
-      "20": 0.621,
-      "21": 0.658,
-      "22": 0.696,
-      "23": 0.527
+      "00": 0.542,
+      "01": 0.651,
+      "02": 0.913,
+      "03": 0.84,
+      "04": 0.571,
+      "05": 0.439,
+      "06": 0.666,
+      "07": 0.562,
+      "08": 0.414,
+      "09": 0.08,
+      "10": 0.081,
+      "11": 0.083,
+      "12": 0.391,
+      "13": 0.427,
+      "14": 0.474,
+      "15": 0.363,
+      "16": 0.329,
+      "17": 0.551,
+      "18": 0.486,
+      "19": 0.522,
+      "20": 0.598,
+      "21": 0.669,
+      "22": 0.717,
+      "23": 0.532
     }
   },
   "recommendations": {
@@ -272,20 +256,20 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.88,
+        "score": 0.876,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 21,
         "end_hour": 23,
-        "score": 0.677,
+        "score": 0.693,
         "label": "21:00-23:00 IST"
       },
       {
-        "start_hour": 0,
-        "end_hour": 2,
-        "score": 0.628,
-        "label": "00:00-02:00 IST"
+        "start_hour": 6,
+        "end_hour": 8,
+        "score": 0.614,
+        "label": "06:00-08:00 IST"
       }
     ],
     "best_post_hours_meta": {
@@ -294,31 +278,36 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 289,
+      "market_sample": 296,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
-      "fight",
-      "glitch",
-      "jason",
-      "bag",
-      "hilarious",
-      "drive",
       "lucia",
-      "hidden",
+      "jason",
+      "hilarious",
+      "npc",
       "vibes",
-      "run",
       "funny",
-      "bridge"
+      "bridge",
+      "moments"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
-      "#Gaming",
+      "#GTAVI",
+      "#RockstarGames",
+      "#gta6clips",
       "#gta"
     ],
     "title_patterns": [
+      {
+        "name": "streamer_action_twist",
+        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
+        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
+        "market_lift": null,
+        "rule": "front-load the streamer name, hook <= 41 chars"
+      },
       {
         "name": "streamer_found_discovery",
         "template": "<Streamer> found <thing> in GTA 6… <reaction>",
@@ -339,20 +328,13 @@
         "example": "CaseOh's first motorbike ride in GTA 6",
         "market_lift": null,
         "rule": "only when it truly is a first for the streamer in this stream"
-      },
-      {
-        "name": "streamer_action_twist",
-        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
-        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": 0.94,
-        "rule": "front-load the streamer name, hook <= 41 chars"
       }
     ],
     "title_hook_max_chars": 41,
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 59.0,
+      "median_top_s": 54.0,
       "source": "market top performers"
     },
     "guardrails": [
