@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T09:53:06Z",
+ "updated_at": "2026-12-21T10:00:36Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -1061,6 +1061,55 @@
    },
    "energy": 0.467,
    "queued_at": "2026-12-20T05:24:01Z"
+  },
+  {
+   "slug": "DreamyCovertFerretShadyLulu-PbGwwJnSUOpiK1G_",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/DreamyCovertFerretShadyLulu-PbGwwJnSUOpiK1G_",
+   "title": "tetet",
+   "duration": 46.144,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3262,
+   "flags": [
+    "music spans 1 (ratio 4%)"
+   ],
+   "vod_id": "2935679784",
+   "vod_offset": 29033.0,
+   "preroll_seconds": 13.83,
+   "metrics": {
+    "duration": 59.98,
+    "preroll_seconds": 13.83,
+    "words": 43,
+    "language": "en",
+    "music_ratio": 0.048,
+    "spike_ratio": 9.77,
+    "peak_at": 20.75,
+    "tail_silent_ratio": 0.375,
+    "sheets": 3,
+    "language_probability": 0.99,
+    "avg_word_prob": 0.671,
+    "energy": 0.465,
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 15.39,
+     "payoff_start": 20.4,
+     "payoff_peak": 20.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.83,
+    "bytes": 36892608,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/915158304",
+    "release": "pkg-DreamyCovertFerretShadyLulu-PbGwwJnSUOpiK1G_-1797847232",
+    "name": "pkg-DreamyCovertFerretShadyLulu-PbGwwJnSUOpiK1G_.tar.gz",
+    "sha256": "b12ba1779718c8794c5e66b75a4baaf59d28003ba8e45de35b9c3eeb09c26db1"
+   },
+   "energy": 0.465,
+   "queued_at": "2026-12-21T10:00:36Z"
   },
   {
    "slug": "ImportantBlazingTapirTwitchRaid-EiDUH3hc1-3kHA7j",
