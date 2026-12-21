@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T08:11:48Z",
+ "updated_at": "2026-12-21T08:18:34Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -1111,55 +1111,6 @@
    },
    "energy": 0.467,
    "queued_at": "2026-12-20T05:24:01Z"
-  },
-  {
-   "slug": "BeautifulStupidOwlArsonNoSexy-YyrtHOe562XSdDYk",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/BeautifulStupidOwlArsonNoSexy-YyrtHOe562XSdDYk",
-   "title": "damn",
-   "duration": 29.973,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3263,
-   "flags": [
-    "possible nudity (exposed 13%, suggestive 13%)"
-   ],
-   "vod_id": "2933174196",
-   "vod_offset": 35647.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.95,
-    "preroll_seconds": 13.97,
-    "words": 114,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 6.39,
-    "peak_at": 4.0,
-    "tail_silent_ratio": 0.375,
-    "sheets": 3,
-    "language_probability": 0.967,
-    "avg_word_prob": 0.653,
-    "energy": 0.465,
-    "review": {
-     "frames": 13,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 25.67,
-     "payoff_start": 32.2,
-     "payoff_peak": 32.55
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 17986552,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/905042039",
-    "release": "pkg-BeautifulStupidOwlArsonNoSexy-YyrtHOe562XSdDYk-1797667931",
-    "name": "pkg-BeautifulStupidOwlArsonNoSexy-YyrtHOe562XSdDYk.tar.gz",
-    "sha256": "dc7c6e26c2e81c60525ea4f5a9fada7c5de7d3c78852e4798af8b1a3931191c2"
-   },
-   "energy": 0.465,
-   "queued_at": "2026-12-19T08:12:19Z"
   },
   {
    "slug": "ImportantBlazingTapirTwitchRaid-EiDUH3hc1-3kHA7j",
