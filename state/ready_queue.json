@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T22:12:05Z",
+ "updated_at": "2026-12-21T22:18:45Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -822,53 +822,6 @@
    },
    "energy": 0.402,
    "queued_at": "2026-12-20T05:24:01Z"
-  },
-  {
-   "slug": "DullPuzzledMacaroniTF2John-D-5g0OL9RrKRjnLf",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/DullPuzzledMacaroniTF2John-D-5g0OL9RrKRjnLf",
-   "title": "stream nocturno 🌴 GTA VI a 60fps",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3102,
-   "flags": [],
-   "vod_id": "2938666621",
-   "vod_offset": 4126.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 52,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 6.68,
-    "peak_at": 17.5,
-    "tail_silent_ratio": 0.583,
-    "sheets": 3,
-    "language_probability": 0.95,
-    "avg_word_prob": 0.548,
-    "energy": 0.441,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 8.9,
-     "payoff_start": 14.9,
-     "payoff_peak": 14.95
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 39706932,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/907931459",
-    "release": "pkg-DullPuzzledMacaroniTF2John-D-5g0OL9RrKRjnLf-1797718524",
-    "name": "pkg-DullPuzzledMacaroniTF2John-D-5g0OL9RrKRjnLf.tar.gz",
-    "sha256": "c902dad08bd56a2f4067b8b30b9cbab8075f09b61e170a7a5df13f85a0cb5ab9"
-   },
-   "energy": 0.441,
-   "queued_at": "2026-12-19T22:15:28Z"
   },
   {
    "slug": "IgnorantChillyNarwhalArgieB8-cI1tmNeKC1xoqcAy",
