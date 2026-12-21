@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T15:49:22Z",
+ "updated_at": "2026-12-21T15:56:29Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -1443,6 +1443,53 @@
    },
    "energy": 0.429,
    "queued_at": "2026-12-20T16:28:58Z"
+  },
+  {
+   "slug": "ImpartialPunchyJalapenoWoofer-xLXR5FTRh7abbHTv",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/ImpartialPunchyJalapenoWoofer-xLXR5FTRh7abbHTv",
+   "title": "Potencial de clip",
+   "duration": 20.483333,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2946,
+   "flags": [],
+   "vod_id": "2937487056",
+   "vod_offset": 2742.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 34.45,
+    "preroll_seconds": 13.97,
+    "words": 48,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 7.14,
+    "peak_at": 8.5,
+    "tail_silent_ratio": 0.208,
+    "sheets": 2,
+    "language_probability": 0.975,
+    "avg_word_prob": 0.69,
+    "energy": 0.419,
+    "review": {
+     "frames": 13,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 24.51,
+     "payoff_start": 28.8,
+     "payoff_peak": 29.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 20701569,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/916634285",
+    "release": "pkg-ImpartialPunchyJalapenoWoofer-xLXR5FTRh7abbHTv-1797868586",
+    "name": "pkg-ImpartialPunchyJalapenoWoofer-xLXR5FTRh7abbHTv.tar.gz",
+    "sha256": "acb9af3bb0c94a20ff65b4b38ee4f2d7b68e18c1a8c768f9d62c3cc8aeb6f439"
+   },
+   "energy": 0.419,
+   "queued_at": "2026-12-21T15:56:29Z"
   },
   {
    "slug": "BeautifulVainDonutDatSheffy-B9xbjmxqw4QtO0EI",
