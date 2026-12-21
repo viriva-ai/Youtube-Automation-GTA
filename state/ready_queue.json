@@ -1,6 +1,53 @@
 {
- "updated_at": "2026-12-21T02:56:55Z",
+ "updated_at": "2026-12-21T03:04:18Z",
  "queue": [
+  {
+   "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
+   "title": "HOLD MY HAND JASON",
+   "duration": 19.072,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4818,
+   "flags": [],
+   "vod_id": "2935283335",
+   "vod_offset": 47225.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 33.05,
+    "preroll_seconds": 13.97,
+    "words": 112,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.11,
+    "peak_at": 27.5,
+    "tail_silent_ratio": 0.458,
+    "sheets": 2,
+    "language_probability": 0.995,
+    "avg_word_prob": 0.684,
+    "energy": 0.386,
+    "review": {
+     "frames": 12,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 16.14,
+     "payoff_start": 27.0,
+     "payoff_peak": 27.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 12590001,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/913722511",
+    "release": "pkg-CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU-1797822255",
+    "name": "pkg-CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU.tar.gz",
+    "sha256": "557951f7729ab3035e8160704090c3a44a85a45de6af052f679ee82a8f989cd0"
+   },
+   "energy": 0.386,
+   "queued_at": "2026-12-21T03:04:18Z"
+  },
   {
    "slug": "vod2963646800-21303",
    "channel": "yourragegaming",
