@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T23:07:01Z",
+ "updated_at": "2026-12-21T23:13:36Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -679,55 +679,6 @@
    },
    "energy": 0.447,
    "queued_at": "2026-12-20T23:50:50Z"
-  },
-  {
-   "slug": "RepleteGracefulTortoiseFUNgineer-Zs3ifUgshP7nNdnh",
-   "channel": "ishowspeed",
-   "url": "https://www.twitch.tv/ishowspeed/clip/RepleteGracefulTortoiseFUNgineer-Zs3ifUgshP7nNdnh",
-   "title": "48hours",
-   "duration": 19.498,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3142,
-   "flags": [
-    "possible nudity (exposed 0%, suggestive 10%)"
-   ],
-   "vod_id": "2934870795",
-   "vod_offset": 2716.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 33.47,
-    "preroll_seconds": 13.97,
-    "words": 81,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 3.62,
-    "peak_at": 27.5,
-    "tail_silent_ratio": 0.417,
-    "sheets": 2,
-    "language_probability": 0.995,
-    "avg_word_prob": 0.746,
-    "energy": 0.447,
-    "review": {
-     "frames": 14,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 19.68,
-     "payoff_start": 26.3,
-     "payoff_peak": 27.95
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 12872596,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/908111826",
-    "release": "pkg-RepleteGracefulTortoiseFUNgineer-Zs3ifUgshP7nNdnh-1797721878",
-    "name": "pkg-RepleteGracefulTortoiseFUNgineer-Zs3ifUgshP7nNdnh.tar.gz",
-    "sha256": "473cb21df586549cf7988221c39de539719d545bcad29aab9aabb861cde0438f"
-   },
-   "energy": 0.447,
-   "queued_at": "2026-12-19T23:11:21Z"
   },
   {
    "slug": "SmilingElatedHummingbird4Head-o4Dvi6mYgZl7WYmP",
