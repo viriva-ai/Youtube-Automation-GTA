@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T22:32:54Z",
+ "updated_at": "2026-12-21T22:40:10Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -163,53 +163,6 @@
    },
    "energy": 0.53,
    "queued_at": "2026-12-20T05:32:00Z"
-  },
-  {
-   "slug": "IcyWiseVampireStinkyCheese-1Y-G6h6nbqjxlCy8",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/IcyWiseVampireStinkyCheese-1Y-G6h6nbqjxlCy8",
-   "title": "mono se vuelve salvaje y ataca",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3479,
-   "flags": [],
-   "vod_id": "2952171696",
-   "vod_offset": 1672.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 100,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 4.68,
-    "peak_at": 18.75,
-    "tail_silent_ratio": 0.208,
-    "sheets": 3,
-    "language_probability": 0.993,
-    "avg_word_prob": 0.707,
-    "energy": 0.494,
-    "review": {
-     "frames": 15,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 11.38,
-     "payoff_start": 18.1,
-     "payoff_peak": 18.85
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 31582840,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/907998597",
-    "release": "pkg-IcyWiseVampireStinkyCheese-1Y-G6h6nbqjxlCy8-1797719822",
-    "name": "pkg-IcyWiseVampireStinkyCheese-1Y-G6h6nbqjxlCy8.tar.gz",
-    "sha256": "4d72443239612dc04f4b9b6e51dcba13b63e2f1f82b61adeae4c86b6c621d358"
-   },
-   "energy": 0.494,
-   "queued_at": "2026-12-19T22:37:06Z"
   },
   {
    "slug": "vod2963646800-26948",
@@ -919,6 +872,55 @@
    },
    "energy": 0.429,
    "queued_at": "2026-12-20T16:28:58Z"
+  },
+  {
+   "slug": "ElegantMagnificentSalmonCopyThis-VYbOHFXReVhA7sbU",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/ElegantMagnificentSalmonCopyThis-VYbOHFXReVhA7sbU",
+   "title": "pon el focus",
+   "duration": 13.55,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2986,
+   "flags": [
+    "music spans 1 (ratio 11%)"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 2082.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 27.52,
+    "preroll_seconds": 13.97,
+    "words": 58,
+    "language": "es",
+    "music_ratio": 0.052,
+    "spike_ratio": 2.68,
+    "peak_at": 8.75,
+    "tail_silent_ratio": 0.042,
+    "sheets": 2,
+    "language_probability": 0.981,
+    "avg_word_prob": 0.705,
+    "energy": 0.424,
+    "review": {
+     "frames": 13,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 12.28,
+     "payoff_start": 17.0,
+     "payoff_peak": 17.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 15475942,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/918258528",
+    "release": "pkg-ElegantMagnificentSalmonCopyThis-VYbOHFXReVhA7sbU-1797892808",
+    "name": "pkg-ElegantMagnificentSalmonCopyThis-VYbOHFXReVhA7sbU.tar.gz",
+    "sha256": "5ea8fce25249136ef0c942b12fac22b57285ba3da29f996198f627e5658f1a49"
+   },
+   "energy": 0.424,
+   "queued_at": "2026-12-21T22:40:10Z"
   },
   {
    "slug": "ImpartialPunchyJalapenoWoofer-xLXR5FTRh7abbHTv",
