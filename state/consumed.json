@@ -1,21 +1,6 @@
 {
- "updated_at": "2026-12-22T12:01:05Z",
+ "updated_at": "2026-12-22T12:07:30Z",
  "consumed": [
-  {
-   "slug": "SpeedyProudSpindleYouWHY-jREfb-ZwES7yCkVq",
-   "consumed_at": "2026-12-08T12:05:15Z",
-   "by": "queue-pull"
-  },
-  {
-   "slug": "CrepuscularCogentGoatKappaRoss-b9MS8IojLV4O_6do",
-   "consumed_at": "2026-12-08T12:05:15Z",
-   "by": "queue-pull"
-  },
-  {
-   "slug": "FuriousPrettyCaterpillarDoritosChip-qtMKvo_DiD1jywEU",
-   "consumed_at": "2026-12-08T12:05:27Z",
-   "by": "queue-pull"
-  },
   {
    "slug": "WanderingTalentedBurritoFunRun-YgrAT6gRpWcZh0uo",
    "consumed_at": "2026-12-08T18:11:52Z",
