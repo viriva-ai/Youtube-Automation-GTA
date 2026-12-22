@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T05:21:22Z",
+ "updated_at": "2026-12-22T05:27:55Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -442,53 +442,6 @@
    "queued_at": "2026-12-21T21:58:53Z"
   },
   {
-   "slug": "RespectfulAlluringAardvark4Head-opy9a_tHImS5P5Xm",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/RespectfulAlluringAardvark4Head-opy9a_tHImS5P5Xm",
-   "title": "put you to sleep",
-   "duration": 47.296,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3277,
-   "flags": [],
-   "vod_id": "2934505601",
-   "vod_offset": 18952.0,
-   "preroll_seconds": 12.67,
-   "metrics": {
-    "duration": 59.97,
-    "preroll_seconds": 12.67,
-    "words": 112,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 6.23,
-    "peak_at": 43.25,
-    "tail_silent_ratio": 0.417,
-    "sheets": 3,
-    "language_probability": 0.985,
-    "avg_word_prob": 0.631,
-    "energy": 0.467,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 37.09,
-     "payoff_start": 42.9,
-     "payoff_peak": 43.35
-    }
-   },
-   "package": {
-    "preroll_seconds": 12.67,
-    "bytes": 46647990,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/909186303",
-    "release": "pkg-RespectfulAlluringAardvark4Head-opy9a_tHImS5P5Xm-1797744204",
-    "name": "pkg-RespectfulAlluringAardvark4Head-opy9a_tHImS5P5Xm.tar.gz",
-    "sha256": "6c49ecf4254fd8f8b61e71070a55c9da4b43eb92f8cf5e867c88e5a81bf8c968"
-   },
-   "energy": 0.467,
-   "queued_at": "2026-12-20T05:24:01Z"
-  },
-  {
    "slug": "DreamyCovertFerretShadyLulu-PbGwwJnSUOpiK1G_",
    "channel": "yourragegaming",
    "url": "https://www.twitch.tv/yourragegaming/clip/DreamyCovertFerretShadyLulu-PbGwwJnSUOpiK1G_",
@@ -679,53 +632,6 @@
    },
    "energy": 0.447,
    "queued_at": "2026-12-20T23:50:50Z"
-  },
-  {
-   "slug": "SmilingElatedHummingbird4Head-o4Dvi6mYgZl7WYmP",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/SmilingElatedHummingbird4Head-o4Dvi6mYgZl7WYmP",
-   "title": "bro found himself in the game",
-   "duration": 26.966667,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3123,
-   "flags": [],
-   "vod_id": "2943926244",
-   "vod_offset": 20072.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 40.94,
-    "preroll_seconds": 13.97,
-    "words": 77,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 3.4,
-    "peak_at": 9.75,
-    "tail_silent_ratio": 0.417,
-    "sheets": 3,
-    "language_probability": 0.978,
-    "avg_word_prob": 0.726,
-    "energy": 0.402,
-    "review": {
-     "frames": 16,
-     "flags": 3
-    },
-    "narration": {
-     "setup_start": 8.82,
-     "payoff_start": 14.9,
-     "payoff_peak": 15.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 19202107,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/909188081",
-    "release": "pkg-SmilingElatedHummingbird4Head-o4Dvi6mYgZl7WYmP-1797744239",
-    "name": "pkg-SmilingElatedHummingbird4Head-o4Dvi6mYgZl7WYmP.tar.gz",
-    "sha256": "c02e345635507a10dd4f48f6a61a7ceb60c1e190fb1120e114961943b7b12b40"
-   },
-   "energy": 0.402,
-   "queued_at": "2026-12-20T05:24:01Z"
   },
   {
    "slug": "IgnorantChillyNarwhalArgieB8-cI1tmNeKC1xoqcAy",
