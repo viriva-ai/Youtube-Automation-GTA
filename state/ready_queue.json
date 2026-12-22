@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T13:46:15Z",
+ "updated_at": "2026-12-22T13:53:35Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -768,6 +768,53 @@
    },
    "energy": 0.317,
    "queued_at": "2026-12-22T12:34:15Z"
+  },
+  {
+   "slug": "DepressedWrongHippoBlargNaut-8WEoW8uJInxjXy0G",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/DepressedWrongHippoBlargNaut-8WEoW8uJInxjXy0G",
+   "title": "que viva el amor",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2201,
+   "flags": [],
+   "vod_id": "2946200240",
+   "vod_offset": 5320.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 61,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.15,
+    "peak_at": 32.25,
+    "tail_silent_ratio": 0.875,
+    "sheets": 3,
+    "language_probability": 0.99,
+    "avg_word_prob": 0.843,
+    "energy": 0.313,
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 27.33,
+     "payoff_start": 31.8,
+     "payoff_peak": 32.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 18646293,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/921903238",
+    "release": "pkg-DepressedWrongHippoBlargNaut-8WEoW8uJInxjXy0G-1797947604",
+    "name": "pkg-DepressedWrongHippoBlargNaut-8WEoW8uJInxjXy0G.tar.gz",
+    "sha256": "a59e16458fceb634d6cdc98184421f1fbcf5bfc322122cb036ba6b8e66d3d67c"
+   },
+   "energy": 0.313,
+   "queued_at": "2026-12-22T13:53:35Z"
   },
   {
    "slug": "BusyComfortableLatteCharlietheUnicorn-8vA00rMCSXNTqFRB",
