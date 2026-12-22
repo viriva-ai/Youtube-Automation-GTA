@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T22:04:59Z",
+ "updated_at": "2026-12-22T22:12:15Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -287,6 +287,53 @@
    },
    "energy": 0.478,
    "queued_at": "2026-12-22T21:08:21Z"
+  },
+  {
+   "slug": "IgnorantObliqueBottleTBTacoRight-CI5K30zvRRjOPYIe",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/IgnorantObliqueBottleTBTacoRight-CI5K30zvRRjOPYIe",
+   "title": "Si entro",
+   "duration": 21.568,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3145,
+   "flags": [],
+   "vod_id": "2952171696",
+   "vod_offset": 1555.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 35.54,
+    "preroll_seconds": 13.97,
+    "words": 76,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.48,
+    "peak_at": 16.75,
+    "tail_silent_ratio": 0.333,
+    "sheets": 2,
+    "language_probability": 0.965,
+    "avg_word_prob": 0.72,
+    "energy": 0.447,
+    "review": {
+     "frames": 9,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 26.73,
+     "payoff_start": 33.6,
+     "payoff_peak": 33.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 17245801,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/924217200",
+    "release": "pkg-IgnorantObliqueBottleTBTacoRight-CI5K30zvRRjOPYIe-1797977531",
+    "name": "pkg-IgnorantObliqueBottleTBTacoRight-CI5K30zvRRjOPYIe.tar.gz",
+    "sha256": "e6955a0a6d950c1d04816b1b5310e1ef8e34f7788b07297b3c22bec54177d523"
+   },
+   "energy": 0.447,
+   "queued_at": "2026-12-22T22:12:15Z"
   },
   {
    "slug": "ObliqueCreativeFlamingoMau5-3KL21JipdXH4WJ7W",
