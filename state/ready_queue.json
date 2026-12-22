@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T22:12:15Z",
+ "updated_at": "2026-12-22T22:18:54Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -384,53 +384,6 @@
    },
    "energy": 0.387,
    "queued_at": "2026-12-22T20:20:51Z"
-  },
-  {
-   "slug": "HealthyTemperedOilTBTacoRight-tc-XDuM6tP_r9Cjr",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/HealthyTemperedOilTBTacoRight-tc-XDuM6tP_r9Cjr",
-   "title": "Aura o a la primera gente?",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2709,
-   "flags": [],
-   "vod_id": "2939504674",
-   "vod_offset": 4761.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 44.0,
-    "preroll_seconds": 13.98,
-    "words": 71,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 3.5,
-    "peak_at": 5.0,
-    "tail_silent_ratio": 0.125,
-    "sheets": 3,
-    "language_probability": 0.974,
-    "avg_word_prob": 0.68,
-    "energy": 0.385,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 8.33,
-     "payoff_start": 14.9,
-     "payoff_peak": 15.45
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 42030929,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/912789808",
-    "release": "pkg-HealthyTemperedOilTBTacoRight-tc-XDuM6tP_r9Cjr-1797804849",
-    "name": "pkg-HealthyTemperedOilTBTacoRight-tc-XDuM6tP_r9Cjr.tar.gz",
-    "sha256": "7a297f37e8c0cba88c1f093a904607ebde3322d314ebb311e2baa23f21e8ed94"
-   },
-   "energy": 0.385,
-   "queued_at": "2026-12-20T22:15:07Z"
   },
   {
    "slug": "ConcernedAdorableMooseLeeroyJenkins-nF3hs07dP6eHjNta",
@@ -862,57 +815,6 @@
    },
    "energy": 0.279,
    "queued_at": "2026-12-22T21:29:14Z"
-  },
-  {
-   "slug": "HilariousHedonisticSnakeRickroll-nSenOnMEczKEq65p",
-   "channel": "caseoh_",
-   "url": "https://www.twitch.tv/caseoh_/clip/HilariousHedonisticSnakeRickroll-nSenOnMEczKEq65p",
-   "title": "oh lor",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.1801,
-   "flags": [
-    "music spans 2 (ratio 10%)",
-    "cutscene-like frames 60%",
-    "possible nudity (exposed 0%, suggestive 27%)"
-   ],
-   "vod_id": "2935283335",
-   "vod_offset": 43024.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 44.0,
-    "preroll_seconds": 13.98,
-    "words": 93,
-    "language": "en",
-    "music_ratio": 0.098,
-    "spike_ratio": 2.84,
-    "peak_at": 16.5,
-    "tail_silent_ratio": 1.0,
-    "sheets": 3,
-    "language_probability": 0.974,
-    "avg_word_prob": 0.793,
-    "energy": 0.255,
-    "review": {
-     "frames": 15,
-     "flags": 3
-    },
-    "narration": {
-     "setup_start": 24.02,
-     "payoff_start": 29.1,
-     "payoff_peak": 29.55
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 15045510,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/912792860",
-    "release": "pkg-HilariousHedonisticSnakeRickroll-nSenOnMEczKEq65p-1797804904",
-    "name": "pkg-HilariousHedonisticSnakeRickroll-nSenOnMEczKEq65p.tar.gz",
-    "sha256": "da54ef7556e1c0f9312f184897533d4b80d68a9aee77773e573b41d5b84a0c45"
-   },
-   "energy": 0.255,
-   "queued_at": "2026-12-20T22:15:07Z"
   },
   {
    "slug": "AmorphousLovelyMomArgieB8-Bs6dI_pSmExL2UoT",
