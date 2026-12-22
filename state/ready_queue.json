@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T15:09:27Z",
+ "updated_at": "2026-12-22T18:02:50Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -47,102 +47,6 @@
    },
    "energy": 0.386,
    "queued_at": "2026-12-21T03:04:18Z"
-  },
-  {
-   "slug": "OptimisticYawningLobsterDxAbomb-pn2A4JsOGjSgK9BD",
-   "channel": "auronplay",
-   "url": "https://www.twitch.tv/auronplay/clip/OptimisticYawningLobsterDxAbomb-pn2A4JsOGjSgK9BD",
-   "title": "macho alfa",
-   "duration": 30.01,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3011,
-   "flags": [],
-   "vod_id": "2937333836",
-   "vod_offset": 12790.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 41,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 10.43,
-    "peak_at": 23.0,
-    "tail_silent_ratio": 0.875,
-    "sheets": 3,
-    "language_probability": 0.913,
-    "avg_word_prob": 0.584,
-    "energy": 0.429,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 11.69,
-     "payoff_start": 22.4,
-     "payoff_peak": 23.15
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 23995394,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/911516375",
-    "release": "pkg-OptimisticYawningLobsterDxAbomb-pn2A4JsOGjSgK9BD-1797783971",
-    "name": "pkg-OptimisticYawningLobsterDxAbomb-pn2A4JsOGjSgK9BD.tar.gz",
-    "sha256": "6431f6f3c9306dffdf5711ed943e0e5afd09bd36f9c7f1d8c89b27ad58b1bc2b"
-   },
-   "energy": 0.429,
-   "queued_at": "2026-12-20T16:28:58Z"
-  },
-  {
-   "slug": "ElegantMagnificentSalmonCopyThis-VYbOHFXReVhA7sbU",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/ElegantMagnificentSalmonCopyThis-VYbOHFXReVhA7sbU",
-   "title": "pon el focus",
-   "duration": 13.55,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2986,
-   "flags": [
-    "music spans 1 (ratio 11%)"
-   ],
-   "vod_id": "2952171696",
-   "vod_offset": 2082.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 27.52,
-    "preroll_seconds": 13.97,
-    "words": 58,
-    "language": "es",
-    "music_ratio": 0.052,
-    "spike_ratio": 2.68,
-    "peak_at": 8.75,
-    "tail_silent_ratio": 0.042,
-    "sheets": 2,
-    "language_probability": 0.981,
-    "avg_word_prob": 0.705,
-    "energy": 0.424,
-    "review": {
-     "frames": 13,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 12.28,
-     "payoff_start": 17.0,
-     "payoff_peak": 17.55
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 15475942,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/918258528",
-    "release": "pkg-ElegantMagnificentSalmonCopyThis-VYbOHFXReVhA7sbU-1797892808",
-    "name": "pkg-ElegantMagnificentSalmonCopyThis-VYbOHFXReVhA7sbU.tar.gz",
-    "sha256": "5ea8fce25249136ef0c942b12fac22b57285ba3da29f996198f627e5658f1a49"
-   },
-   "energy": 0.424,
-   "queued_at": "2026-12-21T22:40:10Z"
   },
   {
    "slug": "ImpartialPunchyJalapenoWoofer-xLXR5FTRh7abbHTv",
