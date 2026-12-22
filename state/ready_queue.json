@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T07:06:59Z",
+ "updated_at": "2026-12-22T07:13:33Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -295,53 +295,6 @@
    "vod_title": "IM HOME + DOOMSDAY DEBATE/BREAKDOWN + CHIRSTMAS TROLL TREE IS BACK + GTA 6 STORYMODE!!!",
    "clip_start": 21078.0,
    "queued_at": "2026-12-20T08:22:26Z"
-  },
-  {
-   "slug": "CleverEnthusiasticTroutHumbleLife-n8vJduR6CtR3lNh4",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/CleverEnthusiasticTroutHumbleLife-n8vJduR6CtR3lNh4",
-   "title": "tts",
-   "duration": 18.816,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3375,
-   "flags": [],
-   "vod_id": "2936874294",
-   "vod_offset": 8284.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 32.8,
-    "preroll_seconds": 13.98,
-    "words": 75,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 5.7,
-    "peak_at": 13.5,
-    "tail_silent_ratio": 0.375,
-    "sheets": 2,
-    "language_probability": 0.978,
-    "avg_word_prob": 0.832,
-    "energy": 0.481,
-    "review": {
-     "frames": 14,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 17.52,
-     "payoff_start": 24.4,
-     "payoff_peak": 24.95
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 27911639,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/909495368",
-    "release": "pkg-CleverEnthusiasticTroutHumbleLife-n8vJduR6CtR3lNh4-1797750771",
-    "name": "pkg-CleverEnthusiasticTroutHumbleLife-n8vJduR6CtR3lNh4.tar.gz",
-    "sha256": "31d141897ceb96a73b7847e6ca500ec5256851ae0282ee086c3c130a54aab5fe"
-   },
-   "energy": 0.481,
-   "queued_at": "2026-12-20T07:12:54Z"
   },
   {
    "slug": "SmilingSuperEagleArsonNoSexy-cp51mPxhHRM_90tr",
