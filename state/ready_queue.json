@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T05:27:55Z",
+ "updated_at": "2026-12-22T05:34:33Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -114,55 +114,6 @@
    "vod_title": "IM HOME + DOOMSDAY DEBATE/BREAKDOWN + CHIRSTMAS TROLL TREE IS BACK + GTA 6 STORYMODE!!!",
    "clip_start": 21303.0,
    "queued_at": "2026-12-20T08:22:26Z"
-  },
-  {
-   "slug": "QuaintSlipperyBananaDuDudu-NeGNJD11rK5VmONX",
-   "channel": "ishowspeed_yt",
-   "url": "https://www.twitch.tv/ishowspeed/clip/QuaintSlipperyBananaDuDudu-NeGNJD11rK5VmONX",
-   "title": "what are the chickens doing",
-   "duration": 20.522,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4025,
-   "flags": [
-    "music spans 2 (ratio 14%)"
-   ],
-   "vod_id": "2932319814",
-   "vod_offset": 96850.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 34.5,
-    "preroll_seconds": 13.97,
-    "words": 43,
-    "language": "en",
-    "music_ratio": 0.083,
-    "spike_ratio": 5.95,
-    "peak_at": 26.0,
-    "tail_silent_ratio": 0.0,
-    "sheets": 2,
-    "language_probability": 0.735,
-    "avg_word_prob": 0.498,
-    "energy": 0.53,
-    "review": {
-     "frames": 12,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 22.54,
-     "payoff_start": 30.1,
-     "payoff_peak": 30.45
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 18096546,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/909209701",
-    "release": "pkg-QuaintSlipperyBananaDuDudu-NeGNJD11rK5VmONX-1797744714",
-    "name": "pkg-QuaintSlipperyBananaDuDudu-NeGNJD11rK5VmONX.tar.gz",
-    "sha256": "3c94599fdb9c08de2c726ffa6c1615952384a3f571f052a0f270657202d90a19"
-   },
-   "energy": 0.53,
-   "queued_at": "2026-12-20T05:32:00Z"
   },
   {
    "slug": "vod2963646800-26948",
