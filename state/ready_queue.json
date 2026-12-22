@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T11:47:01Z",
+ "updated_at": "2026-12-22T11:54:40Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -676,6 +676,53 @@
    },
    "energy": 0.385,
    "queued_at": "2026-12-20T22:15:07Z"
+  },
+  {
+   "slug": "SpotlessUninterestedQuailChefFrank-kvLNwdBeZTOeO3Fp",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/SpotlessUninterestedQuailChefFrank-kvLNwdBeZTOeO3Fp",
+   "title": "Me Encanta el CHISME",
+   "duration": 44.333333,
+   "game": "Grand Theft Auto VI",
+   "score": 0.248,
+   "flags": [],
+   "vod_id": "2946200240",
+   "vod_offset": 6586.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 58.3,
+    "preroll_seconds": 13.97,
+    "words": 58,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 8.35,
+    "peak_at": 8.5,
+    "tail_silent_ratio": 0.083,
+    "sheets": 3,
+    "language_probability": 0.988,
+    "avg_word_prob": 0.737,
+    "energy": 0.353,
+    "review": {
+     "frames": 13,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 44.5,
+     "payoff_start": 50.6,
+     "payoff_peak": 50.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 46565381,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/921352339",
+    "release": "pkg-SpotlessUninterestedQuailChefFrank-kvLNwdBeZTOeO3Fp-1797940476",
+    "name": "pkg-SpotlessUninterestedQuailChefFrank-kvLNwdBeZTOeO3Fp.tar.gz",
+    "sha256": "eff05bb5c3283eca7d5ee4bafd4321af66cc84fa85ad7204bf3bb9da82e93f24"
+   },
+   "energy": 0.353,
+   "queued_at": "2026-12-22T11:54:40Z"
   },
   {
    "slug": "BusyComfortableLatteCharlietheUnicorn-8vA00rMCSXNTqFRB",
