@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T18:02:50Z",
+ "updated_at": "2026-12-22T18:05:39Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -47,102 +47,6 @@
    },
    "energy": 0.386,
    "queued_at": "2026-12-21T03:04:18Z"
-  },
-  {
-   "slug": "ImpartialPunchyJalapenoWoofer-xLXR5FTRh7abbHTv",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/ImpartialPunchyJalapenoWoofer-xLXR5FTRh7abbHTv",
-   "title": "Potencial de clip",
-   "duration": 20.483333,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2946,
-   "flags": [],
-   "vod_id": "2937487056",
-   "vod_offset": 2742.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 34.45,
-    "preroll_seconds": 13.97,
-    "words": 48,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 7.14,
-    "peak_at": 8.5,
-    "tail_silent_ratio": 0.208,
-    "sheets": 2,
-    "language_probability": 0.975,
-    "avg_word_prob": 0.69,
-    "energy": 0.419,
-    "review": {
-     "frames": 13,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 24.51,
-     "payoff_start": 28.8,
-     "payoff_peak": 29.15
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 20701569,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/916634285",
-    "release": "pkg-ImpartialPunchyJalapenoWoofer-xLXR5FTRh7abbHTv-1797868586",
-    "name": "pkg-ImpartialPunchyJalapenoWoofer-xLXR5FTRh7abbHTv.tar.gz",
-    "sha256": "acb9af3bb0c94a20ff65b4b38ee4f2d7b68e18c1a8c768f9d62c3cc8aeb6f439"
-   },
-   "energy": 0.419,
-   "queued_at": "2026-12-21T15:56:29Z"
-  },
-  {
-   "slug": "BeautifulVainDonutDatSheffy-B9xbjmxqw4QtO0EI",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/BeautifulVainDonutDatSheffy-B9xbjmxqw4QtO0EI",
-   "title": "bank robbery",
-   "duration": 30.0,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2878,
-   "flags": [
-    "cutscene-like frames 60%"
-   ],
-   "vod_id": "2941037224",
-   "vod_offset": 25205.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 43.98,
-    "preroll_seconds": 13.98,
-    "words": 116,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 6.17,
-    "peak_at": 9.25,
-    "tail_silent_ratio": 0.25,
-    "sheets": 3,
-    "language_probability": 0.99,
-    "avg_word_prob": 0.778,
-    "energy": 0.41,
-    "review": {
-     "frames": 14,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 21.2,
-     "payoff_start": 32.4,
-     "payoff_peak": 33.25
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 19381666,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/914619816",
-    "release": "pkg-BeautifulVainDonutDatSheffy-B9xbjmxqw4QtO0EI-1797838718",
-    "name": "pkg-BeautifulVainDonutDatSheffy-B9xbjmxqw4QtO0EI.tar.gz",
-    "sha256": "9973c3c3cc388e9c4185049e2cec32761d1795b82890c42d2f1a45eb5d570275"
-   },
-   "energy": 0.41,
-   "queued_at": "2026-12-21T07:38:41Z"
   },
   {
    "slug": "BraveFunJaguarWutFace-pd6BVoubljURpS_a",
