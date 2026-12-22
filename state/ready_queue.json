@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T21:56:58Z",
+ "updated_at": "2026-12-22T22:04:59Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -622,6 +622,55 @@
    },
    "energy": 0.308,
    "queued_at": "2026-12-22T21:08:21Z"
+  },
+  {
+   "slug": "FunnyNastyThymeGingerPower-G__DLQKhQnxKJVxU",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/FunnyNastyThymeGingerPower-G__DLQKhQnxKJVxU",
+   "title": "Pensar es lava",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.206,
+   "flags": [
+    "cutscene-like frames 40%"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 5808.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 33,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 6.79,
+    "peak_at": 0.75,
+    "tail_silent_ratio": 0.917,
+    "sheets": 3,
+    "language_probability": 0.58,
+    "avg_word_prob": 0.562,
+    "energy": 0.292,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 12.6,
+     "payoff_start": 18.6,
+     "payoff_peak": 18.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 29949662,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/924184736",
+    "release": "pkg-FunnyNastyThymeGingerPower-G__DLQKhQnxKJVxU-1797977085",
+    "name": "pkg-FunnyNastyThymeGingerPower-G__DLQKhQnxKJVxU.tar.gz",
+    "sha256": "adc1b6a4b358ee9e80521b1e60d5db33c9b35ed66705d99430131617968496a3"
+   },
+   "energy": 0.292,
+   "queued_at": "2026-12-22T22:04:59Z"
   },
   {
    "slug": "BusyComfortableLatteCharlietheUnicorn-8vA00rMCSXNTqFRB",
