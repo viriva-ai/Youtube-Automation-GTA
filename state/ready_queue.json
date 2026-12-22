@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:41:39Z",
+ "updated_at": "2026-12-22T20:50:40Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -576,6 +576,55 @@
    },
    "energy": 0.243,
    "queued_at": "2026-12-21T00:44:56Z"
+  },
+  {
+   "slug": "JollyPleasantAirGuitarSpicyBoy-Rz0PypMXhhnNVraD",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/JollyPleasantAirGuitarSpicyBoy-Rz0PypMXhhnNVraD",
+   "title": "Mi compa que ya superó a su ex:",
+   "duration": 45.802,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1601,
+   "flags": [
+    "cutscene-like frames 59%"
+   ],
+   "vod_id": "2937487056",
+   "vod_offset": 27323.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 59.78,
+    "preroll_seconds": 13.97,
+    "words": 58,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.35,
+    "peak_at": 21.75,
+    "tail_silent_ratio": 0.542,
+    "sheets": 3,
+    "language_probability": 0.985,
+    "avg_word_prob": 0.668,
+    "energy": 0.227,
+    "review": {
+     "frames": 16,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 21.17,
+     "payoff_start": 26.6,
+     "payoff_peak": 28.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 37571110,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/923875118",
+    "release": "pkg-JollyPleasantAirGuitarSpicyBoy-Rz0PypMXhhnNVraD-1797972637",
+    "name": "pkg-JollyPleasantAirGuitarSpicyBoy-Rz0PypMXhhnNVraD.tar.gz",
+    "sha256": "270682ee3d3761744fc53612e703c6fdf82a4408036156166e8960b3a298fa63"
+   },
+   "energy": 0.227,
+   "queued_at": "2026-12-22T20:50:40Z"
   }
  ]
 }
