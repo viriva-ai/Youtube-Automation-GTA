@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T21:21:53Z",
+ "updated_at": "2026-12-22T21:29:14Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -669,6 +669,56 @@
    },
    "energy": 0.285,
    "queued_at": "2026-12-22T20:20:51Z"
+  },
+  {
+   "slug": "BraveFamousFishCopyThis-4zYle6RiLc2Ck3Au",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/BraveFamousFishCopyThis-4zYle6RiLc2Ck3Au",
+   "title": "hmmmmm",
+   "duration": 30.01,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1968,
+   "flags": [
+    "music spans 2 (ratio 11%)",
+    "cutscene-like frames 33%"
+   ],
+   "vod_id": "2937666104",
+   "vod_offset": 8215.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 59,
+    "language": "en",
+    "music_ratio": 0.076,
+    "spike_ratio": 2.63,
+    "peak_at": 25.25,
+    "tail_silent_ratio": 0.583,
+    "sheets": 3,
+    "language_probability": 0.993,
+    "avg_word_prob": 0.853,
+    "energy": 0.279,
+    "review": {
+     "frames": 15,
+     "flags": 4
+    },
+    "narration": {
+     "setup_start": 15.39,
+     "payoff_start": 19.5,
+     "payoff_peak": 19.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 19819659,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/924037283",
+    "release": "pkg-BraveFamousFishCopyThis-4zYle6RiLc2Ck3Au-1797974951",
+    "name": "pkg-BraveFamousFishCopyThis-4zYle6RiLc2Ck3Au.tar.gz",
+    "sha256": "c4af54235e1dc40a875d040c6821f30655e335d0952f8ffc438a82e80933722f"
+   },
+   "energy": 0.279,
+   "queued_at": "2026-12-22T21:29:14Z"
   },
   {
    "slug": "HilariousHedonisticSnakeRickroll-nSenOnMEczKEq65p",
