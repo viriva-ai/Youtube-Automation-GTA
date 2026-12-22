@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:57:40Z",
+ "updated_at": "2026-12-22T21:08:21Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -146,6 +146,102 @@
    "queued_at": "2026-12-22T20:20:51Z"
   },
   {
+   "slug": "CourageousFilthyTitanTebowing-06YtupBvlzrjPn4_",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/CourageousFilthyTitanTebowing-06YtupBvlzrjPn4_",
+   "title": "culos👅👅",
+   "duration": 12.233333,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3428,
+   "flags": [
+    "possible nudity (exposed 0%, suggestive 67%)"
+   ],
+   "vod_id": "2941531941",
+   "vod_offset": 4039.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 26.22,
+    "preroll_seconds": 13.98,
+    "words": 62,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.24,
+    "peak_at": 25.75,
+    "tail_silent_ratio": 0.25,
+    "sheets": 2,
+    "language_probability": 0.98,
+    "avg_word_prob": 0.413,
+    "energy": 0.488,
+    "review": {
+     "frames": 8,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 19.84,
+     "payoff_start": 25.2,
+     "payoff_peak": 25.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 15349956,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/923938873",
+    "release": "pkg-CourageousFilthyTitanTebowing-06YtupBvlzrjPn4_-1797973561",
+    "name": "pkg-CourageousFilthyTitanTebowing-06YtupBvlzrjPn4_.tar.gz",
+    "sha256": "f245a9ab05741dcfd658a730465afda16518d03f411e0d9c1270746441018ddc"
+   },
+   "energy": 0.488,
+   "queued_at": "2026-12-22T21:08:21Z"
+  },
+  {
+   "slug": "CheerfulPluckyPlumberFutureMan-fhW6Uke8JF24Poy6",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/CheerfulPluckyPlumberFutureMan-fhW6Uke8JF24Poy6",
+   "title": "Rubius no se da cuenta del Duende en GTA VI (detras del arbol se levanta y sale corriendo)",
+   "duration": 18.005,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3358,
+   "flags": [],
+   "vod_id": "2935100343",
+   "vod_offset": 6069.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 31.98,
+    "preroll_seconds": 13.97,
+    "words": 52,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 7.91,
+    "peak_at": 5.0,
+    "tail_silent_ratio": 0.375,
+    "sheets": 2,
+    "language_probability": 0.965,
+    "avg_word_prob": 0.742,
+    "energy": 0.478,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 12.4,
+     "payoff_start": 18.4,
+     "payoff_peak": 18.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 29441913,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/923936941",
+    "release": "pkg-CheerfulPluckyPlumberFutureMan-fhW6Uke8JF24Poy6-1797973529",
+    "name": "pkg-CheerfulPluckyPlumberFutureMan-fhW6Uke8JF24Poy6.tar.gz",
+    "sha256": "83b78e34b90c2908e047a99c7a031ea4f0a548a425874f57fbd1c0a1a978a3b0"
+   },
+   "energy": 0.478,
+   "queued_at": "2026-12-22T21:08:21Z"
+  },
+  {
    "slug": "ObliqueCreativeFlamingoMau5-3KL21JipdXH4WJ7W",
    "channel": "rubius",
    "url": "https://www.twitch.tv/rubius/clip/ObliqueCreativeFlamingoMau5-3KL21JipdXH4WJ7W",
@@ -241,6 +337,53 @@
    },
    "energy": 0.385,
    "queued_at": "2026-12-20T22:15:07Z"
+  },
+  {
+   "slug": "ConcernedAdorableMooseLeeroyJenkins-nF3hs07dP6eHjNta",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/ConcernedAdorableMooseLeeroyJenkins-nF3hs07dP6eHjNta",
+   "title": "Morgan momento",
+   "duration": 29.738,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2658,
+   "flags": [],
+   "vod_id": "2937487056",
+   "vod_offset": 22233.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.71,
+    "preroll_seconds": 13.97,
+    "words": 31,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 8.65,
+    "peak_at": 1.5,
+    "tail_silent_ratio": 0.333,
+    "sheets": 3,
+    "language_probability": 0.822,
+    "avg_word_prob": 0.598,
+    "energy": 0.378,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 12.95,
+     "payoff_start": 18.3,
+     "payoff_peak": 18.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 19512964,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/923942790",
+    "release": "pkg-ConcernedAdorableMooseLeeroyJenkins-nF3hs07dP6eHjNta-1797973618",
+    "name": "pkg-ConcernedAdorableMooseLeeroyJenkins-nF3hs07dP6eHjNta.tar.gz",
+    "sha256": "cea67c2849e351e2a22cb44e03eeac2f7651ae893cd35b4fd912ae89c0361786"
+   },
+   "energy": 0.378,
+   "queued_at": "2026-12-22T21:08:21Z"
   },
   {
    "slug": "SpotlessUninterestedQuailChefFrank-kvLNwdBeZTOeO3Fp",
@@ -382,6 +525,56 @@
    },
    "energy": 0.313,
    "queued_at": "2026-12-22T13:53:35Z"
+  },
+  {
+   "slug": "PluckyRelentlessTigerHeyGirl-FtGeSFgF591RepVQ",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/PluckyRelentlessTigerHeyGirl-FtGeSFgF591RepVQ",
+   "title": "intentando hacer un record mundial en GTA 6 🏀 MAÑANA UNBOXING",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2172,
+   "flags": [
+    "music spans 1 (ratio 5%)",
+    "cutscene-like frames 40%"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 22926.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 36,
+    "language": "es",
+    "music_ratio": 0.033,
+    "spike_ratio": 2.64,
+    "peak_at": 37.5,
+    "tail_silent_ratio": 0.417,
+    "sheets": 3,
+    "language_probability": 0.96,
+    "avg_word_prob": 0.651,
+    "energy": 0.308,
+    "review": {
+     "frames": 14,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 32.17,
+     "payoff_start": 37.0,
+     "payoff_peak": 37.45
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 21251574,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/923945925",
+    "release": "pkg-PluckyRelentlessTigerHeyGirl-FtGeSFgF591RepVQ-1797973659",
+    "name": "pkg-PluckyRelentlessTigerHeyGirl-FtGeSFgF591RepVQ.tar.gz",
+    "sha256": "54ffbab62f8f8b06d416e805f5464e1be122dd88e2eb39af582e27a7bf3c0381"
+   },
+   "energy": 0.308,
+   "queued_at": "2026-12-22T21:08:21Z"
   },
   {
    "slug": "BusyComfortableLatteCharlietheUnicorn-8vA00rMCSXNTqFRB",
@@ -625,6 +818,56 @@
    },
    "energy": 0.227,
    "queued_at": "2026-12-22T20:50:40Z"
+  },
+  {
+   "slug": "FlaccidVivaciousLEDWholeWheat-h_LicGEvEEdT8Q2M",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/FlaccidVivaciousLEDWholeWheat-h_LicGEvEEdT8Q2M",
+   "title": "rubius dinero",
+   "duration": 46.005,
+   "game": "Grand Theft Auto VI",
+   "score": 0.0942,
+   "flags": [
+    "music spans 2 (ratio 9%)",
+    "cutscene-like frames 63%"
+   ],
+   "vod_id": "2937487056",
+   "vod_offset": 10186.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 60.0,
+    "preroll_seconds": 13.98,
+    "words": 104,
+    "language": "es",
+    "music_ratio": 0.088,
+    "spike_ratio": 1.56,
+    "peak_at": 18.0,
+    "tail_silent_ratio": 0.625,
+    "sheets": 3,
+    "language_probability": 0.957,
+    "avg_word_prob": 0.73,
+    "energy": 0.133,
+    "review": {
+     "frames": 15,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 17.36,
+     "payoff_start": 22.1,
+     "payoff_peak": 22.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 18930030,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/923948572",
+    "release": "pkg-FlaccidVivaciousLEDWholeWheat-h_LicGEvEEdT8Q2M-1797973698",
+    "name": "pkg-FlaccidVivaciousLEDWholeWheat-h_LicGEvEEdT8Q2M.tar.gz",
+    "sha256": "1dea1eba5c561fe217bd8f9f7030d5b16739dc53dae54d7d0391ac8fe9ea8df3"
+   },
+   "energy": 0.133,
+   "queued_at": "2026-12-22T21:08:21Z"
   }
  ]
 }
