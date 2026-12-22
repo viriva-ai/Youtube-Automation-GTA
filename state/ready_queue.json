@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T18:06:29Z",
+ "updated_at": "2026-12-22T20:20:51Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -47,6 +47,153 @@
    },
    "energy": 0.386,
    "queued_at": "2026-12-21T03:04:18Z"
+  },
+  {
+   "slug": "FreezingShakingSoybeanPeanutButterJellyTime-VnwYC43D4kRaADQ4",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/FreezingShakingSoybeanPeanutButterJellyTime-VnwYC43D4kRaADQ4",
+   "title": "Chat is crazy",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.402,
+   "flags": [],
+   "vod_id": "2934967396",
+   "vod_offset": 7080.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 82,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.19,
+    "peak_at": 38.5,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.997,
+    "avg_word_prob": 0.679,
+    "energy": 0.53,
+    "review": {
+     "frames": 14,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 28.7,
+     "payoff_start": 37.6,
+     "payoff_peak": 38.45
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 14786250,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/923731145",
+    "release": "pkg-FreezingShakingSoybeanPeanutButterJellyTime-VnwYC43D4kRaADQ4-1797970739",
+    "name": "pkg-FreezingShakingSoybeanPeanutButterJellyTime-VnwYC43D4kRaADQ4.tar.gz",
+    "sha256": "0a0210160aa864548fbad530ba7c4d115a31d490a80740c240b56d000e116874"
+   },
+   "energy": 0.53,
+   "queued_at": "2026-12-22T20:20:51Z"
+  },
+  {
+   "slug": "EasyTentativeTriangleBrokeBack-erf0rK_W93DmiYlF",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/EasyTentativeTriangleBrokeBack-erf0rK_W93DmiYlF",
+   "title": "jj",
+   "duration": 43.69,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3785,
+   "flags": [
+    "music spans 4 (ratio 20%)",
+    "possible nudity (exposed 4%, suggestive 0%)"
+   ],
+   "vod_id": "2934967396",
+   "vod_offset": 7340.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 57.66,
+    "preroll_seconds": 13.97,
+    "words": 104,
+    "language": "en",
+    "music_ratio": 0.125,
+    "spike_ratio": 4.22,
+    "peak_at": 56.25,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.908,
+    "avg_word_prob": 0.568,
+    "energy": 0.539,
+    "review": {
+     "frames": 9,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 48.19,
+     "payoff_start": 55.8,
+     "payoff_peak": 56.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 26364574,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/923725544",
+    "release": "pkg-EasyTentativeTriangleBrokeBack-erf0rK_W93DmiYlF-1797970662",
+    "name": "pkg-EasyTentativeTriangleBrokeBack-erf0rK_W93DmiYlF.tar.gz",
+    "sha256": "57fdb60ed752d7058a75ed7dea3e3b50ef44d34a3ed1b717ac6968115f2fc1dd"
+   },
+   "energy": 0.539,
+   "queued_at": "2026-12-22T20:20:51Z"
+  },
+  {
+   "slug": "ObliqueCreativeFlamingoMau5-3KL21JipdXH4WJ7W",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/ObliqueCreativeFlamingoMau5-3KL21JipdXH4WJ7W",
+   "title": "what my name",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3022,
+   "flags": [
+    "cutscene-like frames 40%",
+    "possible nudity (exposed 0%, suggestive 13%)"
+   ],
+   "vod_id": "2940532060",
+   "vod_offset": 14274.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 43,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 6.09,
+    "peak_at": 41.0,
+    "tail_silent_ratio": 0.25,
+    "sheets": 3,
+    "language_probability": 0.965,
+    "avg_word_prob": 0.486,
+    "energy": 0.387,
+    "review": {
+     "frames": 12,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 21.87,
+     "payoff_start": 28.5,
+     "payoff_peak": 28.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 18633713,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/923728653",
+    "release": "pkg-ObliqueCreativeFlamingoMau5-3KL21JipdXH4WJ7W-1797970705",
+    "name": "pkg-ObliqueCreativeFlamingoMau5-3KL21JipdXH4WJ7W.tar.gz",
+    "sha256": "ecdb16329ad315f5fbe211eaa621d37ddc2317763cb1b069c111252aaf6e004a"
+   },
+   "energy": 0.387,
+   "queued_at": "2026-12-22T20:20:51Z"
   },
   {
    "slug": "HealthyTemperedOilTBTacoRight-tc-XDuM6tP_r9Cjr",
@@ -282,6 +429,53 @@
    },
    "energy": 0.285,
    "queued_at": "2026-12-21T15:01:32Z"
+  },
+  {
+   "slug": "SpikyDeterminedKittenPogChamp-f8o9yvS3rPCS9TxI",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/SpikyDeterminedKittenPogChamp-f8o9yvS3rPCS9TxI",
+   "title": "find n kill",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.203,
+   "flags": [],
+   "vod_id": "2934967396",
+   "vod_offset": 1470.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 49,
+    "language": "en",
+    "music_ratio": 0.044,
+    "spike_ratio": 2.43,
+    "peak_at": 33.25,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.9,
+    "avg_word_prob": 0.541,
+    "energy": 0.285,
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 14.23,
+     "payoff_start": 17.8,
+     "payoff_peak": 18.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 16570654,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/923737381",
+    "release": "pkg-SpikyDeterminedKittenPogChamp-f8o9yvS3rPCS9TxI-1797970826",
+    "name": "pkg-SpikyDeterminedKittenPogChamp-f8o9yvS3rPCS9TxI.tar.gz",
+    "sha256": "a2a4bfa8dc180e168fba3a896625e2835a63996f84b7171c059515fda09d1ed1"
+   },
+   "energy": 0.285,
+   "queued_at": "2026-12-22T20:20:51Z"
   },
   {
    "slug": "HilariousHedonisticSnakeRickroll-nSenOnMEczKEq65p",
