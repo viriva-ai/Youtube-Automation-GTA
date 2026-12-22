@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T12:27:12Z",
+ "updated_at": "2026-12-22T12:34:15Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -723,6 +723,53 @@
    },
    "energy": 0.353,
    "queued_at": "2026-12-22T11:54:40Z"
+  },
+  {
+   "slug": "SuspiciousBlightedRaisinBatChest-whGOCNorqMFzbHxl",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/SuspiciousBlightedRaisinBatChest-whGOCNorqMFzbHxl",
+   "title": "13 años haciendo c*los",
+   "duration": 20.683008,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2229,
+   "flags": [],
+   "vod_id": "2946200240",
+   "vod_offset": 15969.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 34.65,
+    "preroll_seconds": 13.97,
+    "words": 78,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.86,
+    "peak_at": 16.0,
+    "tail_silent_ratio": 0.542,
+    "sheets": 2,
+    "language_probability": 0.658,
+    "avg_word_prob": 0.475,
+    "energy": 0.317,
+    "review": {
+     "frames": 16,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 15.07,
+     "payoff_start": 19.9,
+     "payoff_peak": 22.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 13930343,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/921531687",
+    "release": "pkg-SuspiciousBlightedRaisinBatChest-whGOCNorqMFzbHxl-1797942852",
+    "name": "pkg-SuspiciousBlightedRaisinBatChest-whGOCNorqMFzbHxl.tar.gz",
+    "sha256": "8ddea1ad8b4da25ff65b4ac6655aebb37edca6dd21f064b31ff02d1078400cc4"
+   },
+   "energy": 0.317,
+   "queued_at": "2026-12-22T12:34:15Z"
   },
   {
    "slug": "BusyComfortableLatteCharlietheUnicorn-8vA00rMCSXNTqFRB",
