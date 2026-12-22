@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T12:34:15Z",
+ "updated_at": "2026-12-22T12:41:40Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -47,55 +47,6 @@
    },
    "energy": 0.386,
    "queued_at": "2026-12-21T03:04:18Z"
-  },
-  {
-   "slug": "AgitatedViscousAntFailFish-um85NvQR9QMPEmGs",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/AgitatedViscousAntFailFish-um85NvQR9QMPEmGs",
-   "title": "😂",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3419,
-   "flags": [
-    "music spans 1 (ratio 5%)"
-   ],
-   "vod_id": "2943926244",
-   "vod_offset": 19464.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 18,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 17.05,
-    "peak_at": 24.5,
-    "tail_silent_ratio": 0.083,
-    "sheets": 3,
-    "language_probability": 0.769,
-    "avg_word_prob": 0.608,
-    "energy": 0.487,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 18.2,
-     "payoff_start": 24.2,
-     "payoff_peak": 24.55
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 36256825,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/910623831",
-    "release": "pkg-AgitatedViscousAntFailFish-um85NvQR9QMPEmGs-1797770474",
-    "name": "pkg-AgitatedViscousAntFailFish-um85NvQR9QMPEmGs.tar.gz",
-    "sha256": "dd8162baff1c41d28441cb9a24dd763c5972576e11b62faa5cb6237c16c0d114"
-   },
-   "energy": 0.487,
-   "queued_at": "2026-12-20T12:41:17Z"
   },
   {
    "slug": "SmilingSuperEagleArsonNoSexy-cp51mPxhHRM_90tr",
@@ -629,6 +580,53 @@
    },
    "energy": 0.306,
    "queued_at": "2026-12-21T07:18:04Z"
+  },
+  {
+   "slug": "LittleSingleShieldDBstyle-O21HHQ1SdH0MdjUm",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/LittleSingleShieldDBstyle-O21HHQ1SdH0MdjUm",
+   "title": "VISITANDO A MIS HUERFANOS (VOSOTROS) 🌴 GTA VI A 60 FPS Y EN PS5 PRO 🤓 DÍA 19",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2748,
+   "flags": [],
+   "vod_id": "2951190901",
+   "vod_offset": 10418.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 76,
+    "language": "es",
+    "music_ratio": 0.033,
+    "spike_ratio": 4.34,
+    "peak_at": 19.0,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.954,
+    "avg_word_prob": 0.579,
+    "energy": 0.391,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 12.6,
+     "payoff_start": 18.6,
+     "payoff_peak": 19.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 35833087,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/921566185",
+    "release": "pkg-LittleSingleShieldDBstyle-O21HHQ1SdH0MdjUm-1797943296",
+    "name": "pkg-LittleSingleShieldDBstyle-O21HHQ1SdH0MdjUm.tar.gz",
+    "sha256": "d0da3500ecc872496612ca5af9b4cde730f1aa7dc3b010a5487c6e13cb27ac2d"
+   },
+   "energy": 0.391,
+   "queued_at": "2026-12-22T12:41:40Z"
   },
   {
    "slug": "HealthyTemperedOilTBTacoRight-tc-XDuM6tP_r9Cjr",
