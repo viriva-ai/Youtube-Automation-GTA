@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T08:49:27Z",
+ "updated_at": "2026-12-23T08:58:10Z",
  "queue": [
   {
    "slug": "vod2966399597-4070",
@@ -1438,6 +1438,73 @@
    "queued_at": "2026-12-22T22:26:19Z"
   },
   {
+   "slug": "vod2966399597-24420",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2966399597?t=6h47m0s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3108,
+   "flags": [
+    "cutscene-like frames 59%"
+   ],
+   "vod_id": "2966399597",
+   "vod_offset": 24452.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 45.98,
+    "preroll_seconds": 13.98,
+    "words": 86,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.94,
+    "peak_at": 0.25,
+    "tail_silent_ratio": 0.708,
+    "sheets": 3,
+    "language_probability": 0.981,
+    "avg_word_prob": 0.671,
+    "energy": 0.444,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 24444.0,
+     "onset": 24444.0,
+     "ratio": 2.56,
+     "rate": 2.4,
+     "hype": 0.28
+    },
+    "review": {
+     "frames": 10,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 38.28,
+     "payoff_start": 43.4,
+     "payoff_peak": 43.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 30385087,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/926902278",
+    "release": "pkg-vod2966399597-24420-1798016287",
+    "name": "pkg-vod2966399597-24420.tar.gz",
+    "sha256": "2e81ec02944a78baa3728ede7e19ce048d4ceb1baf2cbe60bcbacec44ad16e0d"
+   },
+   "kind": "vod_spike",
+   "energy": 0.444,
+   "chat": {
+    "peak": 24444.0,
+    "onset": 24444.0,
+    "ratio": 2.56,
+    "rate": 2.4,
+    "hype": 0.28
+   },
+   "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
+   "clip_start": 24420.0,
+   "queued_at": "2026-12-23T08:58:10Z"
+  },
+  {
    "slug": "vod2966399597-8976",
    "channel": "yourragegaming",
    "url": "https://www.twitch.tv/videos/2966399597?t=2h29m36s",
@@ -1603,6 +1670,71 @@
    },
    "energy": 0.364,
    "queued_at": "2026-12-23T06:29:08Z"
+  },
+  {
+   "slug": "vod2966399597-24615",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2966399597?t=6h50m15s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2856,
+   "flags": [],
+   "vod_id": "2966399597",
+   "vod_offset": 24647.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 45.97,
+    "preroll_seconds": 13.97,
+    "words": 75,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.33,
+    "peak_at": 45.5,
+    "tail_silent_ratio": 0.042,
+    "sheets": 3,
+    "language_probability": 0.983,
+    "avg_word_prob": 0.462,
+    "energy": 0.408,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 24639.0,
+     "onset": 24639.0,
+     "ratio": 2.41,
+     "rate": 1.8,
+     "hype": 0.3
+    },
+    "review": {
+     "frames": 13,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 33.49,
+     "payoff_start": 37.2,
+     "payoff_peak": 37.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 31368627,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/926899528",
+    "release": "pkg-vod2966399597-24615-1798016253",
+    "name": "pkg-vod2966399597-24615.tar.gz",
+    "sha256": "d4069889144af67bc71e9a9011ff4d72c657b5541576555c445b15e8721ad325"
+   },
+   "kind": "vod_spike",
+   "energy": 0.408,
+   "chat": {
+    "peak": 24639.0,
+    "onset": 24639.0,
+    "ratio": 2.41,
+    "rate": 1.8,
+    "hype": 0.3
+   },
+   "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
+   "clip_start": 24615.0,
+   "queued_at": "2026-12-23T08:58:10Z"
   },
   {
    "slug": "ConcernedAdorableMooseLeeroyJenkins-nF3hs07dP6eHjNta",
@@ -2116,106 +2248,6 @@
    },
    "energy": 0.285,
    "queued_at": "2026-12-22T20:20:51Z"
-  },
-  {
-   "slug": "WanderingUninterestedMinkSSSsss-jq1Zo2-VwT91cjsr",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/WanderingUninterestedMinkSSSsss-jq1Zo2-VwT91cjsr",
-   "title": "AAHHHHHHH",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2028,
-   "flags": [
-    "music spans 2 (ratio 13%)",
-    "cutscene-like frames 37%"
-   ],
-   "vod_id": "2946312362",
-   "vod_offset": 12488.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 44.0,
-    "preroll_seconds": 13.98,
-    "words": 70,
-    "language": "es",
-    "music_ratio": 0.044,
-    "spike_ratio": 2.25,
-    "peak_at": 7.0,
-    "tail_silent_ratio": 0.625,
-    "sheets": 3,
-    "language_probability": 0.96,
-    "avg_word_prob": 0.708,
-    "energy": 0.288,
-    "review": {
-     "frames": 11,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 35.04,
-     "payoff_start": 40.6,
-     "payoff_peak": 40.85
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 11993893,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/926610791",
-    "release": "pkg-WanderingUninterestedMinkSSSsss-jq1Zo2-VwT91cjsr-1798012379",
-    "name": "pkg-WanderingUninterestedMinkSSSsss-jq1Zo2-VwT91cjsr.tar.gz",
-    "sha256": "8be9e974fc32240c4ee1709de22315368c8c39a86fc0e204da9dce0c8cd3e012"
-   },
-   "energy": 0.288,
-   "queued_at": "2026-12-23T07:53:21Z"
-  },
-  {
-   "slug": "BraveFamousFishCopyThis-4zYle6RiLc2Ck3Au",
-   "channel": "caseoh_",
-   "url": "https://www.twitch.tv/caseoh_/clip/BraveFamousFishCopyThis-4zYle6RiLc2Ck3Au",
-   "title": "hmmmmm",
-   "duration": 30.01,
-   "game": "Grand Theft Auto VI",
-   "score": 0.1968,
-   "flags": [
-    "music spans 2 (ratio 11%)",
-    "cutscene-like frames 33%"
-   ],
-   "vod_id": "2937666104",
-   "vod_offset": 8215.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 59,
-    "language": "en",
-    "music_ratio": 0.076,
-    "spike_ratio": 2.63,
-    "peak_at": 25.25,
-    "tail_silent_ratio": 0.583,
-    "sheets": 3,
-    "language_probability": 0.993,
-    "avg_word_prob": 0.853,
-    "energy": 0.279,
-    "review": {
-     "frames": 15,
-     "flags": 4
-    },
-    "narration": {
-     "setup_start": 15.39,
-     "payoff_start": 19.5,
-     "payoff_peak": 19.85
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 19819659,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/924037283",
-    "release": "pkg-BraveFamousFishCopyThis-4zYle6RiLc2Ck3Au-1797974951",
-    "name": "pkg-BraveFamousFishCopyThis-4zYle6RiLc2Ck3Au.tar.gz",
-    "sha256": "c4af54235e1dc40a875d040c6821f30655e335d0952f8ffc438a82e80933722f"
-   },
-   "energy": 0.279,
-   "queued_at": "2026-12-22T21:29:14Z"
   }
  ]
 }
