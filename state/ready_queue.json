@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T09:12:15Z",
+ "updated_at": "2026-12-23T09:19:46Z",
  "queue": [
   {
    "slug": "vod2966399597-4070",
@@ -1963,6 +1963,71 @@
    "queued_at": "2026-12-22T11:54:40Z"
   },
   {
+   "slug": "vod2966399597-26028",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2966399597?t=7h13m48s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2261,
+   "flags": [],
+   "vod_id": "2966399597",
+   "vod_offset": 26060.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 45.97,
+    "preroll_seconds": 13.97,
+    "words": 46,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.3,
+    "peak_at": 5.0,
+    "tail_silent_ratio": 0.792,
+    "sheets": 3,
+    "language_probability": 0.994,
+    "avg_word_prob": 0.773,
+    "energy": 0.323,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 26067.0,
+     "onset": 26052.0,
+     "ratio": 2.86,
+     "rate": 3.0,
+     "hype": 0.4
+    },
+    "review": {
+     "frames": 16,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 19.93,
+     "payoff_start": 29.0,
+     "payoff_peak": 30.45
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 31503099,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/926999830",
+    "release": "pkg-vod2966399597-26028-1798017583",
+    "name": "pkg-vod2966399597-26028.tar.gz",
+    "sha256": "173699a1097970a37359e11bf0715cade6433570a872bb66521e6e0094d2420f"
+   },
+   "kind": "vod_spike",
+   "energy": 0.323,
+   "chat": {
+    "peak": 26067.0,
+    "onset": 26052.0,
+    "ratio": 2.86,
+    "rate": 3.0,
+    "hype": 0.4
+   },
+   "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
+   "clip_start": 26028.0,
+   "queued_at": "2026-12-23T09:19:46Z"
+  },
+  {
    "slug": "SuspiciousBlightedRaisinBatChest-whGOCNorqMFzbHxl",
    "channel": "auronplay",
    "url": "https://www.twitch.tv/auronplay/clip/SuspiciousBlightedRaisinBatChest-whGOCNorqMFzbHxl",
@@ -2201,53 +2266,6 @@
    },
    "energy": 0.285,
    "queued_at": "2026-12-21T15:01:32Z"
-  },
-  {
-   "slug": "SpikyDeterminedKittenPogChamp-f8o9yvS3rPCS9TxI",
-   "channel": "ishowspeed_yt",
-   "url": "https://www.twitch.tv/ishowspeed/clip/SpikyDeterminedKittenPogChamp-f8o9yvS3rPCS9TxI",
-   "title": "find n kill",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.203,
-   "flags": [],
-   "vod_id": "2934967396",
-   "vod_offset": 1470.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 49,
-    "language": "en",
-    "music_ratio": 0.044,
-    "spike_ratio": 2.43,
-    "peak_at": 33.25,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.9,
-    "avg_word_prob": 0.541,
-    "energy": 0.285,
-    "review": {
-     "frames": 15,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 14.23,
-     "payoff_start": 17.8,
-     "payoff_peak": 18.25
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 16570654,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/923737381",
-    "release": "pkg-SpikyDeterminedKittenPogChamp-f8o9yvS3rPCS9TxI-1797970826",
-    "name": "pkg-SpikyDeterminedKittenPogChamp-f8o9yvS3rPCS9TxI.tar.gz",
-    "sha256": "a2a4bfa8dc180e168fba3a896625e2835a63996f84b7171c059515fda09d1ed1"
-   },
-   "energy": 0.285,
-   "queued_at": "2026-12-22T20:20:51Z"
   }
  ]
 }
