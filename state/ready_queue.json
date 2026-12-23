@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T20:46:37Z",
+ "updated_at": "2026-12-23T20:54:26Z",
  "queue": [
   {
    "slug": "vod2966399597-4250",
@@ -961,6 +961,23 @@
    },
    "energy": 0.478,
    "queued_at": "2026-12-22T21:08:21Z"
+  },
+  {
+   "slug": "CharmingImpartialOilMVGame-nlF8KFCF4JFBWnEA",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/CharmingImpartialOilMVGame-nlF8KFCF4JFBWnEA",
+   "title": "Hoy conoció a Sitetampo",
+   "duration": 21.546,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3314,
+   "flags": [
+    "music spans 3 (ratio 22%)"
+   ],
+   "vod_id": "2939504674",
+   "vod_offset": 20321.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.472,
+   "queued_at": "2026-12-23T20:54:26Z"
   },
   {
    "slug": "vod2966399597-7643",
