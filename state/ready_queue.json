@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T21:08:22Z",
+ "updated_at": "2026-12-23T21:16:22Z",
  "queue": [
   {
    "slug": "vod2966399597-4250",
@@ -1915,6 +1915,21 @@
    "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
    "clip_start": 14128.0,
    "queued_at": "2026-12-23T06:01:05Z"
+  },
+  {
+   "slug": "ExquisiteGentleSangCoolStoryBob-MsxyWQm6q5iB--xA",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/ExquisiteGentleSangCoolStoryBob-MsxyWQm6q5iB--xA",
+   "title": "___________",
+   "duration": 24.725,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2597,
+   "flags": [],
+   "vod_id": "2940391075",
+   "vod_offset": 5069.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.366,
+   "queued_at": "2026-12-23T21:16:22Z"
   },
   {
    "slug": "KindUnsightlyYogurtSMOrc-e8zFVv0qM6LUMpyi",
