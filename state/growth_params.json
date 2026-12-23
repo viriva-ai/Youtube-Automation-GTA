@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-22T20:00:48Z",
-  "generated_at_ist": "2026-12-23 01:30 IST",
+  "generated_at_utc": "2026-12-23T07:48:35Z",
+  "generated_at_ist": "2026-12-23 13:18 IST",
   "sources": {
     "search_rows": 134,
     "own_channel_ok": false,
@@ -81,15 +81,23 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 49,
-    "sample_fresh_7d": 48,
-    "history_hour_sample": 326,
+    "sample_shorts": 58,
+    "sample_fresh_7d": 57,
+    "history_hour_sample": 343,
     "top_recent_shorts": [
+      {
+        "id": "P_44ZS92Kfc",
+        "title": "The Gayest Game Rockstar Has Made | GTA 6",
+        "channel": "DarkViperAU Clips",
+        "views": 22175,
+        "duration_s": 48,
+        "age_hours": 72.0
+      },
       {
         "id": "KMQzSr1VKEg",
         "title": "RIDE OR DIE | GTA 6 Jason & Lucia Cinematic [5K]",
         "channel": "Logic Films",
-        "views": 20159,
+        "views": 21429,
         "duration_s": 82,
         "age_hours": 72.0
       },
@@ -97,174 +105,174 @@
         "id": "6PlFnqjNz4o",
         "title": "He Played GTA 6 With His Dad and the TV EXPLODED! | Klasky Csupo Effects",
         "channel": "SharpFx",
-        "views": 69,
+        "views": 392,
         "duration_s": 76,
-        "age_hours": 4.0
+        "age_hours": 16.0
+      },
+      {
+        "id": "tq9E0GwGT20",
+        "title": "GTA 6 Ringtone Sound Effect For Youtubers !",
+        "channel": "Gaming Sound QX",
+        "views": 146,
+        "duration_s": 14,
+        "age_hours": 15.0
+      },
+      {
+        "id": "GS1-yoO2xBs",
+        "title": "GTA 6 - Jason Tek",
+        "channel": "Husowap",
+        "views": 459,
+        "duration_s": 61,
+        "age_hours": 72.0
+      },
+      {
+        "id": "o8KWsulAjn4",
+        "title": "T-REX Green Screen 4K VFX Footage for Creators",
+        "channel": "Green Screen Dinosaurs",
+        "views": 62,
+        "duration_s": 11,
+        "age_hours": 14.0
       },
       {
         "id": "YU-ZWa4byYk",
         "title": "Monalisa Took All My Money 💸 GTA 6 VIP",
         "channel": "RozayDaStoner",
-        "views": 222,
+        "views": 235,
         "duration_s": 30,
-        "age_hours": 48.0
-      },
-      {
-        "id": "PojHe4Q16z8",
-        "title": "Indominus Rex Green Screen 4K VFX Footage for Creators",
-        "channel": "Green Screen Dinosaurs",
-        "views": 76,
-        "duration_s": 21,
-        "age_hours": 21.0
-      },
-      {
-        "id": "K7JiR46VuX4",
-        "title": "Indominus Rex Green Screen 4K VFX Footage for Creators",
-        "channel": "Green Screen Dinosaurs",
-        "views": 68,
-        "duration_s": 21,
-        "age_hours": 20.0
-      },
-      {
-        "id": "JnhYnC9DdD8",
-        "title": "How to Get 10 Bag Slots in ANY Vehicle in GTA 6!",
-        "channel": "Remedyvill",
-        "views": 177,
-        "duration_s": 82,
         "age_hours": 72.0
       },
       {
-        "id": "fNN07FKMGN8",
-        "title": "Lucia BetrayedJason? !",
-        "channel": "ItsAFtv",
-        "views": 53,
-        "duration_s": 53,
-        "age_hours": 24.0
+        "id": "1LkjFK6EcmU",
+        "title": "T-REX Green Screen 4K VFX Footage for Creators",
+        "channel": "Green Screen Dinosaurs",
+        "views": 70,
+        "duration_s": 17,
+        "age_hours": 23.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "lucia",
-        "score": 2.95,
+        "keyword": "jason",
+        "score": 3.41,
         "videos": 4
       },
       {
-        "keyword": "cinematic",
-        "score": 2.7,
-        "videos": 2
+        "keyword": "lucia",
+        "score": 3.15,
+        "videos": 7
       },
       {
-        "keyword": "green",
-        "score": 1.31,
-        "videos": 2
-      },
-      {
-        "keyword": "rex",
-        "score": 1.31,
-        "videos": 2
-      },
-      {
-        "keyword": "footage",
-        "score": 1.31,
-        "videos": 2
-      },
-      {
-        "keyword": "creators",
-        "score": 1.31,
-        "videos": 2
-      },
-      {
-        "keyword": "indominus",
-        "score": 1.31,
-        "videos": 2
-      },
-      {
-        "keyword": "screen",
-        "score": 1.31,
+        "keyword": "rockstar",
+        "score": 2.87,
         "videos": 2
       },
       {
         "keyword": "vfx",
-        "score": 1.31,
+        "score": 1.88,
+        "videos": 3
+      },
+      {
+        "keyword": "green",
+        "score": 1.88,
+        "videos": 3
+      },
+      {
+        "keyword": "footage",
+        "score": 1.88,
+        "videos": 3
+      },
+      {
+        "keyword": "screen",
+        "score": 1.88,
+        "videos": 3
+      },
+      {
+        "keyword": "creators",
+        "score": 1.88,
+        "videos": 3
+      },
+      {
+        "keyword": "rex",
+        "score": 1.34,
         "videos": 2
       },
       {
-        "keyword": "money",
-        "score": 0.92,
-        "videos": 2
+        "keyword": "insane",
+        "score": 0.85,
+        "videos": 5
       }
     ],
     "title_patterns_observed": {
-      "sample": 49,
+      "sample": 58,
       "styles": [
         {
           "style": "how_to",
-          "share_top": 0.22,
-          "share_all": 0.08,
-          "lift": 2.72,
+          "share_top": 0.19,
+          "share_all": 0.07,
+          "lift": 2.76,
           "example": "How to Get 10 Bag Slots in ANY Vehicle in GTA 6!"
         },
         {
           "style": "question",
-          "share_top": 0.17,
-          "share_all": 0.08,
-          "lift": 2.04,
+          "share_top": 0.1,
+          "share_all": 0.07,
+          "lift": 1.38,
           "example": "Lucia BetrayedJason? !"
         },
         {
           "style": "all_caps_shout",
-          "share_top": 0.28,
-          "share_all": 0.22,
-          "lift": 1.24,
-          "example": "GTA 6 Running Smoothly on RTX 3050?! 😳🔥 |PC Port ||4GB VRAM|| 16GB RAM|| SMOOTH ISN'T IT? 😎"
+          "share_top": 0.19,
+          "share_all": 0.26,
+          "lift": 0.74,
+          "example": "LUCIAS POPULAR EDITT"
         },
         {
           "style": "emoji",
-          "share_top": 0.44,
-          "share_all": 0.49,
-          "lift": 0.91,
+          "share_top": 0.38,
+          "share_all": 0.53,
+          "lift": 0.71,
           "example": "Monalisa Took All My Money 💸 GTA 6 VIP"
         },
         {
           "style": "reaction",
           "share_top": 0.0,
-          "share_all": 0.06,
+          "share_all": 0.05,
           "lift": 0.0,
           "example": null
         }
       ],
       "stats": {
-        "top_median_hook_chars": 51.0,
+        "top_median_hook_chars": 46.0,
         "top_median_hashtags": 1.0,
-        "top_emoji_share": 0.44,
-        "top_n": 18
+        "top_emoji_share": 0.38,
+        "top_n": 21
       }
     },
     "hour_score_ist": {
-      "00": 0.528,
-      "01": 0.566,
-      "02": 0.774,
+      "00": 0.625,
+      "01": 0.582,
+      "02": 0.842,
       "03": 0.84,
-      "04": 0.636,
-      "05": 0.505,
-      "06": 0.507,
-      "07": 0.411,
-      "08": 0.311,
-      "09": 0.093,
+      "04": 0.596,
+      "05": 0.476,
+      "06": 0.529,
+      "07": 0.449,
+      "08": 0.335,
+      "09": 0.088,
       "10": 0.08,
-      "11": 0.139,
-      "12": 0.341,
-      "13": 0.365,
-      "14": 0.352,
-      "15": 0.277,
-      "16": 0.348,
-      "17": 0.547,
-      "18": 0.466,
-      "19": 0.431,
-      "20": 0.556,
-      "21": 0.62,
-      "22": 0.689,
-      "23": 0.479
+      "11": 0.151,
+      "12": 0.393,
+      "13": 0.465,
+      "14": 0.444,
+      "15": 0.373,
+      "16": 0.38,
+      "17": 0.588,
+      "18": 0.496,
+      "19": 0.47,
+      "20": 0.633,
+      "21": 0.745,
+      "22": 0.858,
+      "23": 0.605
     }
   },
   "recommendations": {
@@ -272,20 +280,20 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.807,
+        "score": 0.841,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 21,
         "end_hour": 23,
-        "score": 0.654,
+        "score": 0.801,
         "label": "21:00-23:00 IST"
       },
       {
-        "start_hour": 4,
-        "end_hour": 6,
-        "score": 0.57,
-        "label": "04:00-06:00 IST"
+        "start_hour": 23,
+        "end_hour": 1,
+        "score": 0.615,
+        "label": "23:00-01:00 IST"
       }
     ],
     "best_post_hours_meta": {
@@ -294,29 +302,31 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 326,
+      "market_sample": 343,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
+      "jason",
       "lucia",
-      "cinematic",
-      "green",
-      "rex",
-      "footage",
-      "creators",
-      "indominus",
-      "screen",
+      "rockstar",
       "vfx",
-      "money",
-      "glitch",
-      "hilarious"
+      "green",
+      "footage",
+      "screen",
+      "creators",
+      "rex",
+      "insane",
+      "car",
+      "glitch"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
       "#GTAVI",
-      "#Gaming"
+      "#Gaming",
+      "#gta6clips",
+      "#gta"
     ],
     "title_patterns": [
       {
@@ -324,7 +334,7 @@
         "template": "<Streamer> <what they did>… <what happened next> <emoji>",
         "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
         "market_lift": null,
-        "rule": "front-load the streamer name, hook <= 51 chars"
+        "rule": "front-load the streamer name, hook <= 46 chars"
       },
       {
         "name": "streamer_found_discovery",
@@ -348,11 +358,11 @@
         "rule": "only when it truly is a first for the streamer in this stream"
       }
     ],
-    "title_hook_max_chars": 51,
+    "title_hook_max_chars": 46,
     "target_length_s": {
-      "min_s": 29,
+      "min_s": 23,
       "max_s": 60,
-      "median_top_s": 53.5,
+      "median_top_s": 53.0,
       "source": "market top performers"
     },
     "guardrails": [
