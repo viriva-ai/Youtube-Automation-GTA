@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T06:21:42Z",
+ "updated_at": "2026-12-23T06:29:08Z",
  "queue": [
   {
    "slug": "vod2966399597-4070",
@@ -1082,6 +1082,56 @@
    },
    "energy": 0.387,
    "queued_at": "2026-12-22T20:20:51Z"
+  },
+  {
+   "slug": "VastGentleHorseradishUnSane-I0-UkLi3JBP4dAyD",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/VastGentleHorseradishUnSane-I0-UkLi3JBP4dAyD",
+   "title": "Rage: AURA · Grand Theft Auto VI",
+   "duration": 39.978,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2907,
+   "flags": [
+    "cutscene-like frames 68%",
+    "possible nudity (exposed 5%, suggestive 0%)"
+   ],
+   "vod_id": "2966399597",
+   "vod_offset": 5565.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 53.95,
+    "preroll_seconds": 13.97,
+    "words": 112,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.97,
+    "peak_at": 7.0,
+    "tail_silent_ratio": 0.292,
+    "sheets": 3,
+    "language_probability": 0.942,
+    "avg_word_prob": 0.764,
+    "energy": 0.364,
+    "review": {
+     "frames": 14,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 35.71,
+     "payoff_start": 45.1,
+     "payoff_peak": 45.45
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 16734002,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/926243803",
+    "release": "pkg-VastGentleHorseradishUnSane-I0-UkLi3JBP4dAyD-1798007341",
+    "name": "pkg-VastGentleHorseradishUnSane-I0-UkLi3JBP4dAyD.tar.gz",
+    "sha256": "90b4905e0c9e009c33fbdd5c9f6e73bfffefc2e461165653680136f4526abecb"
+   },
+   "energy": 0.364,
+   "queued_at": "2026-12-23T06:29:08Z"
   },
   {
    "slug": "ConcernedAdorableMooseLeeroyJenkins-nF3hs07dP6eHjNta",
