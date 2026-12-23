@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T07:43:32Z",
+ "updated_at": "2026-12-23T07:53:21Z",
  "queue": [
   {
    "slug": "vod2966399597-4070",
@@ -692,6 +692,55 @@
    "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
    "clip_start": 10203.0,
    "queued_at": "2026-12-23T04:58:31Z"
+  },
+  {
+   "slug": "TangentialWanderingGalagoPartyTime--GWZw1V7JZILNPWB",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/TangentialWanderingGalagoPartyTime--GWZw1V7JZILNPWB",
+   "title": "mira mami lo que sé hacer",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3574,
+   "flags": [
+    "cutscene-like frames 60%"
+   ],
+   "vod_id": "2938666621",
+   "vod_offset": 4854.0,
+   "preroll_seconds": 10.32,
+   "metrics": {
+    "duration": 40.34,
+    "preroll_seconds": 10.32,
+    "words": 90,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.7,
+    "peak_at": 37.75,
+    "tail_silent_ratio": 0.0,
+    "sheets": 2,
+    "language_probability": 0.891,
+    "avg_word_prob": 0.42,
+    "energy": 0.509,
+    "review": {
+     "frames": 11,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 31.4,
+     "payoff_start": 36.5,
+     "payoff_peak": 37.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 10.32,
+    "bytes": 31064650,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/926609095",
+    "release": "pkg-TangentialWanderingGalagoPartyTime--GWZw1V7JZILNPWB-1798012352",
+    "name": "pkg-TangentialWanderingGalagoPartyTime--GWZw1V7JZILNPWB.tar.gz",
+    "sha256": "a882f6295ac3504bc43369f28c296ed1c1ba6b2b78d204964c543cc00bb50db9"
+   },
+   "energy": 0.509,
+   "queued_at": "2026-12-23T07:53:21Z"
   },
   {
    "slug": "vod2966399597-7887",
@@ -1905,6 +1954,56 @@
    },
    "energy": 0.285,
    "queued_at": "2026-12-22T20:20:51Z"
+  },
+  {
+   "slug": "WanderingUninterestedMinkSSSsss-jq1Zo2-VwT91cjsr",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/WanderingUninterestedMinkSSSsss-jq1Zo2-VwT91cjsr",
+   "title": "AAHHHHHHH",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2028,
+   "flags": [
+    "music spans 2 (ratio 13%)",
+    "cutscene-like frames 37%"
+   ],
+   "vod_id": "2946312362",
+   "vod_offset": 12488.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 70,
+    "language": "es",
+    "music_ratio": 0.044,
+    "spike_ratio": 2.25,
+    "peak_at": 7.0,
+    "tail_silent_ratio": 0.625,
+    "sheets": 3,
+    "language_probability": 0.96,
+    "avg_word_prob": 0.708,
+    "energy": 0.288,
+    "review": {
+     "frames": 11,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 35.04,
+     "payoff_start": 40.6,
+     "payoff_peak": 40.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 11993893,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/926610791",
+    "release": "pkg-WanderingUninterestedMinkSSSsss-jq1Zo2-VwT91cjsr-1798012379",
+    "name": "pkg-WanderingUninterestedMinkSSSsss-jq1Zo2-VwT91cjsr.tar.gz",
+    "sha256": "8be9e974fc32240c4ee1709de22315368c8c39a86fc0e204da9dce0c8cd3e012"
+   },
+   "energy": 0.288,
+   "queued_at": "2026-12-23T07:53:21Z"
   },
   {
    "slug": "BraveFamousFishCopyThis-4zYle6RiLc2Ck3Au",
