@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T04:42:40Z",
+ "updated_at": "2026-12-23T04:50:51Z",
  "queue": [
   {
    "slug": "vod2966399597-4070",
@@ -687,6 +687,55 @@
    },
    "energy": 0.452,
    "queued_at": "2026-12-23T01:13:54Z"
+  },
+  {
+   "slug": "PatientAgreeableSalamanderNerfRedBlaster-cxHsaqepxsuAsxVK",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/PatientAgreeableSalamanderNerfRedBlaster-cxHsaqepxsuAsxVK",
+   "title": "la caída más tonta xddd",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3168,
+   "flags": [
+    "cutscene-like frames 50%"
+   ],
+   "vod_id": "2939504674",
+   "vod_offset": 8394.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 43,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 8.77,
+    "peak_at": 12.0,
+    "tail_silent_ratio": 0.833,
+    "sheets": 3,
+    "language_probability": 0.971,
+    "avg_word_prob": 0.687,
+    "energy": 0.451,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 7.06,
+     "payoff_start": 14.9,
+     "payoff_peak": 15.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 31593623,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/925836720",
+    "release": "pkg-PatientAgreeableSalamanderNerfRedBlaster-cxHsaqepxsuAsxVK-1798001447",
+    "name": "pkg-PatientAgreeableSalamanderNerfRedBlaster-cxHsaqepxsuAsxVK.tar.gz",
+    "sha256": "2b84d617b4fb3fe291321d16065861b1e3d53937ae1b015d7b5890c8439408db"
+   },
+   "energy": 0.451,
+   "queued_at": "2026-12-23T04:50:51Z"
   },
   {
    "slug": "IgnorantObliqueBottleTBTacoRight-CI5K30zvRRjOPYIe",
