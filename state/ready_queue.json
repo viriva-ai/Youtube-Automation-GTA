@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T18:00:05Z",
+ "updated_at": "2026-12-23T19:18:39Z",
  "queue": [
   {
    "slug": "vod2966399597-4250",
@@ -180,6 +180,53 @@
    "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
    "clip_start": 17858.0,
    "queued_at": "2026-12-23T07:08:18Z"
+  },
+  {
+   "slug": "SassyAntediluvianEchidnaWutFace-mXRLcCO1SGvLTia6",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/SassyAntediluvianEchidnaWutFace-mXRLcCO1SGvLTia6",
+   "title": "Asín yo aprendí a reportar manualmente 🚗 GTA VI",
+   "duration": 32.15,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3902,
+   "flags": [],
+   "vod_id": "2937487056",
+   "vod_offset": 11702.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 46.13,
+    "preroll_seconds": 13.98,
+    "words": 66,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.48,
+    "peak_at": 0.5,
+    "tail_silent_ratio": 0.333,
+    "sheets": 3,
+    "language_probability": 0.878,
+    "avg_word_prob": 0.681,
+    "energy": 0.549,
+    "review": {
+     "frames": 11,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 38.55,
+     "payoff_start": 42.4,
+     "payoff_peak": 43.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 29817394,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/929939761",
+    "release": "pkg-SassyAntediluvianEchidnaWutFace-mXRLcCO1SGvLTia6-1798053381",
+    "name": "pkg-SassyAntediluvianEchidnaWutFace-mXRLcCO1SGvLTia6.tar.gz",
+    "sha256": "0b1b985f0ba36161966b44585c0e4f12c2a98dd1f970d9d30ea89f7e3e3dcd3a"
+   },
+   "energy": 0.549,
+   "queued_at": "2026-12-23T19:18:39Z"
   },
   {
    "slug": "vod2966399597-3800",
@@ -478,6 +525,53 @@
    },
    "energy": 0.528,
    "queued_at": "2026-12-23T08:01:51Z"
+  },
+  {
+   "slug": "ResilientMoistCardKevinTurtle-MysAg_ASWNBHYVM3",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/ResilientMoistCardKevinTurtle-MysAg_ASWNBHYVM3",
+   "title": "g g",
+   "duration": 47.317,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3627,
+   "flags": [],
+   "vod_id": "2934870795",
+   "vod_offset": 3900.0,
+   "preroll_seconds": 12.65,
+   "metrics": {
+    "duration": 59.97,
+    "preroll_seconds": 12.65,
+    "words": 139,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.8,
+    "peak_at": 51.25,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.827,
+    "avg_word_prob": 0.743,
+    "energy": 0.514,
+    "review": {
+     "frames": 13,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 45.53,
+     "payoff_start": 50.7,
+     "payoff_peak": 51.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 12.65,
+    "bytes": 27577121,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/929946619",
+    "release": "pkg-ResilientMoistCardKevinTurtle-MysAg_ASWNBHYVM3-1798053463",
+    "name": "pkg-ResilientMoistCardKevinTurtle-MysAg_ASWNBHYVM3.tar.gz",
+    "sha256": "34ae9facee3f7addf6f78112ed40ac9458c462fa9cc92d9525877a143889f5e4"
+   },
+   "energy": 0.514,
+   "queued_at": "2026-12-23T19:18:39Z"
   },
   {
    "slug": "vod2966399597-10203",
@@ -1966,6 +2060,21 @@
    },
    "energy": 0.347,
    "queued_at": "2026-12-23T10:36:46Z"
+  },
+  {
+   "slug": "HonestHotZucchiniAMPEnergy-QOgLnHQUkGcMcRq-",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/HonestHotZucchiniAMPEnergy-QOgLnHQUkGcMcRq-",
+   "title": "El pendrive del chino",
+   "duration": 29.717,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1309,
+   "flags": [],
+   "vod_id": "2934943615",
+   "vod_offset": 15911.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.186,
+   "queued_at": "2026-12-23T19:18:39Z"
   }
  ]
 }
