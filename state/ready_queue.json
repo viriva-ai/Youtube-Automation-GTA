@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T19:18:39Z",
+ "updated_at": "2026-12-23T19:26:48Z",
  "queue": [
   {
    "slug": "vod2966399597-4250",
@@ -1898,6 +1898,24 @@
    "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
    "clip_start": 14128.0,
    "queued_at": "2026-12-23T06:01:05Z"
+  },
+  {
+   "slug": "KindUnsightlyYogurtSMOrc-e8zFVv0qM6LUMpyi",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/KindUnsightlyYogurtSMOrc-e8zFVv0qM6LUMpyi",
+   "title": "😎😎",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2553,
+   "flags": [
+    "music spans 4 (ratio 24%)",
+    "cutscene-like frames 40%"
+   ],
+   "vod_id": "2966399597",
+   "vod_offset": 9977.0,
+   "preroll_seconds": 13.98,
+   "energy": 0.361,
+   "queued_at": "2026-12-23T19:26:48Z"
   },
   {
    "slug": "vod2966399597-17734",
