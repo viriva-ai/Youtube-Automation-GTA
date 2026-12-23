@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T23:19:16Z",
+ "updated_at": "2026-12-23T23:27:15Z",
  "queue": [
   {
    "slug": "vod2966399597-4250",
@@ -1417,6 +1417,21 @@
    "queued_at": "2026-12-22T22:26:19Z"
   },
   {
+   "slug": "CourteousUnusualPonyCorgiDerp-IeOy5j5d5AbL2v7k",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/CourteousUnusualPonyCorgiDerp-IeOy5j5d5AbL2v7k",
+   "title": "Seguro seguro",
+   "duration": 33.216667,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3139,
+   "flags": [],
+   "vod_id": "2939504674",
+   "vod_offset": 16841.0,
+   "preroll_seconds": 13.97,
+   "energy": 0.447,
+   "queued_at": "2026-12-23T23:27:15Z"
+  },
+  {
    "slug": "vod2966399597-24420",
    "channel": "yourragegaming",
    "url": "https://www.twitch.tv/videos/2966399597?t=6h47m0s",
@@ -2107,56 +2122,6 @@
    },
    "energy": 0.353,
    "queued_at": "2026-12-22T11:54:40Z"
-  },
-  {
-   "slug": "AggressiveElatedLampOpieOP-HZIiLexgoLGX5ojb",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/AggressiveElatedLampOpieOP-HZIiLexgoLGX5ojb",
-   "title": "FINISHING GTA 6 TONIGHT!!!!!",
-   "duration": 29.994,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2466,
-   "flags": [
-    "music spans 2 (ratio 18%)",
-    "cutscene-like frames 43%"
-   ],
-   "vod_id": "2966399597",
-   "vod_offset": 3302.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 43.98,
-    "preroll_seconds": 13.98,
-    "words": 54,
-    "language": "en",
-    "music_ratio": 0.098,
-    "spike_ratio": 4.18,
-    "peak_at": 17.0,
-    "tail_silent_ratio": 1.0,
-    "sheets": 3,
-    "language_probability": 0.995,
-    "avg_word_prob": 0.705,
-    "energy": 0.347,
-    "review": {
-     "frames": 15,
-     "flags": 5
-    },
-    "narration": {
-     "setup_start": 13.42,
-     "payoff_start": 16.6,
-     "payoff_peak": 16.95
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 17240230,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/927373255",
-    "release": "pkg-AggressiveElatedLampOpieOP-HZIiLexgoLGX5ojb-1798022204",
-    "name": "pkg-AggressiveElatedLampOpieOP-HZIiLexgoLGX5ojb.tar.gz",
-    "sha256": "ed69389c754f135a1a9d5326aa5820d3a2f758c4f6084226284d6020232f58bd"
-   },
-   "energy": 0.347,
-   "queued_at": "2026-12-23T10:36:46Z"
   }
  ]
 }
