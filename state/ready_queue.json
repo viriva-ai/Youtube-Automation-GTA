@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T01:06:21Z",
+ "updated_at": "2026-12-23T01:13:54Z",
  "queue": [
   {
    "slug": "CharmingAwkwardChipmunkKappaRoss-AnfMbVQT-sZl5JiU",
@@ -287,6 +287,55 @@
    },
    "energy": 0.478,
    "queued_at": "2026-12-22T21:08:21Z"
+  },
+  {
+   "slug": "HedonisticTenderJaguarPlanking-BacBGzOHMUx6DvY4",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/HedonisticTenderJaguarPlanking-BacBGzOHMUx6DvY4",
+   "title": "🗣️🔥LUCIA DE TEMU ( 🤗SALE VIOLADA Y ROBADA)",
+   "duration": 33.322,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3176,
+   "flags": [
+    "cutscene-like frames 39%"
+   ],
+   "vod_id": "2943416430",
+   "vod_offset": 8243.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 47.31,
+    "preroll_seconds": 13.98,
+    "words": 92,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.68,
+    "peak_at": 45.0,
+    "tail_silent_ratio": 0.458,
+    "sheets": 3,
+    "language_probability": 0.99,
+    "avg_word_prob": 0.579,
+    "energy": 0.452,
+    "review": {
+     "frames": 10,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 38.86,
+     "payoff_start": 44.6,
+     "payoff_peak": 45.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 37785553,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/924968396",
+    "release": "pkg-HedonisticTenderJaguarPlanking-BacBGzOHMUx6DvY4-1797988430",
+    "name": "pkg-HedonisticTenderJaguarPlanking-BacBGzOHMUx6DvY4.tar.gz",
+    "sha256": "06646e90184e15e95c50fea80d50ef3917fad5062ef8fc9d55bbef8bb2709cfc"
+   },
+   "energy": 0.452,
+   "queued_at": "2026-12-23T01:13:54Z"
   },
   {
    "slug": "IgnorantObliqueBottleTBTacoRight-CI5K30zvRRjOPYIe",
