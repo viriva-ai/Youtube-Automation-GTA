@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T03:07:47Z",
+ "updated_at": "2026-12-23T03:14:15Z",
  "vods": {
   "2959135788": {
    "channel": "yourragegaming",
@@ -85,9 +85,13 @@
   },
   "2966399597": {
    "channel": "yourragegaming",
-   "tried": [],
-   "scanned_to": 3629.0,
-   "at": 1797995267.7
+   "tried": [
+    4070.0,
+    4250.0,
+    3800.0
+   ],
+   "scanned_to": 4018.0,
+   "at": 1797995655.9
   }
  }
 }
