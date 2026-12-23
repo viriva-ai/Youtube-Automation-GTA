@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T21:16:22Z",
+ "updated_at": "2026-12-23T21:24:10Z",
  "queue": [
   {
    "slug": "vod2966399597-4250",
@@ -2112,19 +2112,21 @@
    "queued_at": "2026-12-23T10:36:46Z"
   },
   {
-   "slug": "HonestHotZucchiniAMPEnergy-QOgLnHQUkGcMcRq-",
-   "channel": "auronplay",
-   "url": "https://www.twitch.tv/auronplay/clip/HonestHotZucchiniAMPEnergy-QOgLnHQUkGcMcRq-",
-   "title": "El pendrive del chino",
-   "duration": 29.717,
+   "slug": "AmusedCogentNostrilRuleFive-gJSVmZXHjzhc1Awy",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/AmusedCogentNostrilRuleFive-gJSVmZXHjzhc1Awy",
+   "title": ":0000",
+   "duration": 27.669,
    "game": "Grand Theft Auto VI",
-   "score": 0.1309,
-   "flags": [],
-   "vod_id": "2934943615",
-   "vod_offset": 15911.0,
-   "preroll_seconds": 13.97,
-   "energy": 0.186,
-   "queued_at": "2026-12-23T19:18:39Z"
+   "score": 0.1802,
+   "flags": [
+    "cutscene-like frames 39%"
+   ],
+   "vod_id": "2938666621",
+   "vod_offset": 22536.0,
+   "preroll_seconds": 13.98,
+   "energy": 0.256,
+   "queued_at": "2026-12-23T21:24:10Z"
   }
  ]
 }
