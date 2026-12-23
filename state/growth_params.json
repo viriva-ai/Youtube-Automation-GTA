@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-23T07:48:35Z",
-  "generated_at_ist": "2026-12-23 13:18 IST",
+  "generated_at_utc": "2026-12-23T19:42:07Z",
+  "generated_at_ist": "2026-12-24 01:12 IST",
   "sources": {
-    "search_rows": 134,
+    "search_rows": 139,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -81,41 +81,49 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 58,
-    "sample_fresh_7d": 57,
-    "history_hour_sample": 343,
+    "sample_shorts": 53,
+    "sample_fresh_7d": 52,
+    "history_hour_sample": 359,
     "top_recent_shorts": [
       {
         "id": "P_44ZS92Kfc",
-        "title": "The Gayest Game Rockstar Has Made | GTA 6",
+        "title": "The lies people told when it came out | GTA 6",
         "channel": "DarkViperAU Clips",
-        "views": 22175,
+        "views": 22756,
         "duration_s": 48,
         "age_hours": 72.0
       },
       {
         "id": "KMQzSr1VKEg",
-        "title": "RIDE OR DIE | GTA 6 Jason & Lucia Cinematic [5K]",
+        "title": "BONNIE & CLYDE | GTA 6 Jason & Lucia Cinematic [5K]",
         "channel": "Logic Films",
-        "views": 21429,
+        "views": 23864,
         "duration_s": 82,
-        "age_hours": 72.0
+        "age_hours": 96.0
       },
       {
-        "id": "6PlFnqjNz4o",
-        "title": "He Played GTA 6 With His Dad and the TV EXPLODED! | Klasky Csupo Effects",
-        "channel": "SharpFx",
-        "views": 392,
-        "duration_s": 76,
-        "age_hours": 16.0
+        "id": "b6q83rDNAuM",
+        "title": "T-REX Green Screen 4K VFX Footage for Creators",
+        "channel": "Green Screen Dinosaurs",
+        "views": 246,
+        "duration_s": 8,
+        "age_hours": 24.0
       },
       {
         "id": "tq9E0GwGT20",
         "title": "GTA 6 Ringtone Sound Effect For Youtubers !",
         "channel": "Gaming Sound QX",
-        "views": 146,
+        "views": 195,
         "duration_s": 14,
-        "age_hours": 15.0
+        "age_hours": 24.0
+      },
+      {
+        "id": "79LJi-nnD6E",
+        "title": "T-REX Green Screen 4K VFX Footage for Creators",
+        "channel": "Green Screen Dinosaurs",
+        "views": 188,
+        "duration_s": 8,
+        "age_hours": 24.0
       },
       {
         "id": "GS1-yoO2xBs",
@@ -123,120 +131,104 @@
         "channel": "Husowap",
         "views": 459,
         "duration_s": 61,
-        "age_hours": 72.0
+        "age_hours": 96.0
       },
       {
-        "id": "o8KWsulAjn4",
-        "title": "T-REX Green Screen 4K VFX Footage for Creators",
-        "channel": "Green Screen Dinosaurs",
-        "views": 62,
-        "duration_s": 11,
-        "age_hours": 14.0
-      },
-      {
-        "id": "YU-ZWa4byYk",
-        "title": "Monalisa Took All My Money 💸 GTA 6 VIP",
-        "channel": "RozayDaStoner",
-        "views": 235,
-        "duration_s": 30,
-        "age_hours": 72.0
-      },
-      {
-        "id": "1LkjFK6EcmU",
-        "title": "T-REX Green Screen 4K VFX Footage for Creators",
-        "channel": "Green Screen Dinosaurs",
-        "views": 70,
-        "duration_s": 17,
-        "age_hours": 23.0
+        "id": "eN69j8Q1a7U",
+        "title": "GTA 6 | ♥♥ | Take that, take that | from",
+        "channel": "Yosy de Galicia",
+        "views": 76,
+        "duration_s": 36,
+        "age_hours": 17.0
       }
     ],
     "trending_this_week": [
       {
         "keyword": "jason",
-        "score": 3.41,
-        "videos": 4
+        "score": 3.17,
+        "videos": 3
       },
       {
         "keyword": "lucia",
-        "score": 3.15,
-        "videos": 7
+        "score": 2.98,
+        "videos": 4
       },
       {
-        "keyword": "rockstar",
-        "score": 2.87,
+        "keyword": "green",
+        "score": 2.0,
+        "videos": 2
+      },
+      {
+        "keyword": "screen",
+        "score": 2.0,
+        "videos": 2
+      },
+      {
+        "keyword": "creators",
+        "score": 2.0,
         "videos": 2
       },
       {
         "keyword": "vfx",
-        "score": 1.88,
-        "videos": 3
-      },
-      {
-        "keyword": "green",
-        "score": 1.88,
-        "videos": 3
-      },
-      {
-        "keyword": "footage",
-        "score": 1.88,
-        "videos": 3
-      },
-      {
-        "keyword": "screen",
-        "score": 1.88,
-        "videos": 3
-      },
-      {
-        "keyword": "creators",
-        "score": 1.88,
-        "videos": 3
-      },
-      {
-        "keyword": "rex",
-        "score": 1.34,
+        "score": 2.0,
         "videos": 2
       },
       {
-        "keyword": "insane",
-        "score": 0.85,
-        "videos": 5
+        "keyword": "footage",
+        "score": 2.0,
+        "videos": 2
+      },
+      {
+        "keyword": "rex",
+        "score": 2.0,
+        "videos": 2
+      },
+      {
+        "keyword": "npc",
+        "score": 0.36,
+        "videos": 2
+      },
+      {
+        "keyword": "hilarious",
+        "score": 0.32,
+        "videos": 3
       }
     ],
     "title_patterns_observed": {
-      "sample": 58,
+      "sample": 53,
       "styles": [
         {
           "style": "how_to",
-          "share_top": 0.19,
-          "share_all": 0.07,
-          "lift": 2.76,
+          "share_top": 0.16,
+          "share_all": 0.08,
+          "lift": 2.09,
           "example": "How to Get 10 Bag Slots in ANY Vehicle in GTA 6!"
         },
         {
+          "style": "all_caps_shout",
+          "share_top": 0.21,
+          "share_all": 0.34,
+          "lift": 0.62,
+          "example": "BONNIE & CLYDE | GTA 6 Jason & Lucia Cinematic [5K]"
+        },
+        {
           "style": "question",
-          "share_top": 0.1,
-          "share_all": 0.07,
-          "lift": 1.38,
+          "share_top": 0.05,
+          "share_all": 0.09,
+          "lift": 0.56,
           "example": "Lucia BetrayedJason? !"
         },
         {
-          "style": "all_caps_shout",
-          "share_top": 0.19,
-          "share_all": 0.26,
-          "lift": 0.74,
-          "example": "LUCIAS POPULAR EDITT"
-        },
-        {
           "style": "emoji",
-          "share_top": 0.38,
-          "share_all": 0.53,
-          "lift": 0.71,
-          "example": "Monalisa Took All My Money 💸 GTA 6 VIP"
+          "share_top": 0.26,
+          "share_all": 0.51,
+          "lift": 0.52,
+          "example": "GTA 6 | ♥♥ | Take that, take that | from"
         },
         {
           "style": "reaction",
           "share_top": 0.0,
-          "share_all": 0.05,
+          "share_all": 0.06,
           "lift": 0.0,
           "example": null
         }
@@ -244,35 +236,35 @@
       "stats": {
         "top_median_hook_chars": 46.0,
         "top_median_hashtags": 1.0,
-        "top_emoji_share": 0.38,
-        "top_n": 21
+        "top_emoji_share": 0.26,
+        "top_n": 19
       }
     },
     "hour_score_ist": {
-      "00": 0.625,
-      "01": 0.582,
-      "02": 0.842,
+      "00": 0.587,
+      "01": 0.583,
+      "02": 0.859,
       "03": 0.84,
-      "04": 0.596,
-      "05": 0.476,
-      "06": 0.529,
-      "07": 0.449,
-      "08": 0.335,
-      "09": 0.088,
+      "04": 0.52,
+      "05": 0.425,
+      "06": 0.497,
+      "07": 0.582,
+      "08": 0.479,
+      "09": 0.27,
       "10": 0.08,
-      "11": 0.151,
-      "12": 0.393,
-      "13": 0.465,
-      "14": 0.444,
-      "15": 0.373,
-      "16": 0.38,
-      "17": 0.588,
-      "18": 0.496,
-      "19": 0.47,
-      "20": 0.633,
-      "21": 0.745,
-      "22": 0.858,
-      "23": 0.605
+      "11": 0.137,
+      "12": 0.398,
+      "13": 0.462,
+      "14": 0.451,
+      "15": 0.371,
+      "16": 0.372,
+      "17": 0.594,
+      "18": 0.544,
+      "19": 0.524,
+      "20": 0.679,
+      "21": 0.746,
+      "22": 0.828,
+      "23": 0.572
     }
   },
   "recommendations": {
@@ -280,20 +272,20 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.841,
+        "score": 0.85,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 21,
         "end_hour": 23,
-        "score": 0.801,
+        "score": 0.787,
         "label": "21:00-23:00 IST"
       },
       {
-        "start_hour": 23,
-        "end_hour": 1,
-        "score": 0.615,
-        "label": "23:00-01:00 IST"
+        "start_hour": 19,
+        "end_hour": 21,
+        "score": 0.602,
+        "label": "19:00-21:00 IST"
       }
     ],
     "best_post_hours_meta": {
@@ -302,31 +294,33 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 343,
+      "market_sample": 359,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
       "jason",
       "lucia",
-      "rockstar",
-      "vfx",
       "green",
-      "footage",
       "screen",
       "creators",
+      "vfx",
+      "footage",
       "rex",
-      "insane",
-      "car",
-      "glitch"
+      "npc",
+      "hilarious",
+      "linas013",
+      "car"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
-      "#GTAVI",
+      "#gta",
       "#Gaming",
+      "#GTAVI",
+      "#RockstarGames",
       "#gta6clips",
-      "#gta"
+      "#gtaclips"
     ],
     "title_patterns": [
       {
@@ -360,9 +354,9 @@
     ],
     "title_hook_max_chars": 46,
     "target_length_s": {
-      "min_s": 23,
+      "min_s": 29,
       "max_s": 60,
-      "median_top_s": 53.0,
+      "median_top_s": 54.0,
       "source": "market top performers"
     },
     "guardrails": [
