@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T05:38:31Z",
+ "updated_at": "2026-12-23T05:45:57Z",
  "queue": [
   {
    "slug": "vod2966399597-4070",
@@ -705,6 +705,74 @@
    "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
    "clip_start": 7643.0,
    "queued_at": "2026-12-23T04:13:02Z"
+  },
+  {
+   "slug": "vod2966399597-13259",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/videos/2966399597?t=3h40m59s",
+   "title": "",
+   "duration": 32.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3199,
+   "flags": [
+    "cutscene-like frames 72%",
+    "possible nudity (exposed 0%, suggestive 12%)"
+   ],
+   "vod_id": "2966399597",
+   "vod_offset": 13291.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 45.97,
+    "preroll_seconds": 13.97,
+    "words": 105,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.81,
+    "peak_at": 31.0,
+    "tail_silent_ratio": 1.0,
+    "sheets": 3,
+    "language_probability": 0.979,
+    "avg_word_prob": 0.743,
+    "energy": 0.457,
+    "kind": "vod_spike",
+    "chat": {
+     "peak": 13283.0,
+     "onset": 13283.0,
+     "ratio": 2.45,
+     "rate": 2.87,
+     "hype": 0.26
+    },
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 24.8,
+     "payoff_start": 30.8,
+     "payoff_peak": 31.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 20244511,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/926058505",
+    "release": "pkg-vod2966399597-13259-1798004754",
+    "name": "pkg-vod2966399597-13259.tar.gz",
+    "sha256": "030c93b5cf9e4472fcd318cbcef1f5a1289cd062b8429deaf8afd121d6b20ec7"
+   },
+   "kind": "vod_spike",
+   "energy": 0.457,
+   "chat": {
+    "peak": 13283.0,
+    "onset": 13283.0,
+    "ratio": 2.45,
+    "rate": 2.87,
+    "hype": 0.26
+   },
+   "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
+   "clip_start": 13259.0,
+   "queued_at": "2026-12-23T05:45:57Z"
   },
   {
    "slug": "HedonisticTenderJaguarPlanking-BacBGzOHMUx6DvY4",
