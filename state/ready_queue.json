@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T23:50:57Z",
+ "updated_at": "2026-12-24T23:58:19Z",
  "queue": [
   {
    "slug": "SassyAntediluvianEchidnaWutFace-mXRLcCO1SGvLTia6",
@@ -289,6 +289,55 @@
    },
    "energy": 0.499,
    "queued_at": "2026-12-24T18:30:39Z"
+  },
+  {
+   "slug": "BlueAnnoyingAlfalfaMau5-MYnLT9qDNcM2Bpi7",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/BlueAnnoyingAlfalfaMau5-MYnLT9qDNcM2Bpi7",
+   "title": "NIKO!!!!!!!!!!",
+   "duration": 46.037,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3517,
+   "flags": [
+    "music spans 1 (ratio 7%)"
+   ],
+   "vod_id": "2966399597",
+   "vod_offset": 5415.0,
+   "preroll_seconds": 13.93,
+   "metrics": {
+    "duration": 59.97,
+    "preroll_seconds": 13.93,
+    "words": 83,
+    "language": "en",
+    "music_ratio": 0.04,
+    "spike_ratio": 5.82,
+    "peak_at": 25.5,
+    "tail_silent_ratio": 0.208,
+    "sheets": 3,
+    "language_probability": 0.992,
+    "avg_word_prob": 0.767,
+    "energy": 0.498,
+    "review": {
+     "frames": 15,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 27.0,
+     "payoff_start": 33.0,
+     "payoff_peak": 33.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.93,
+    "bytes": 16888067,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/937441818",
+    "release": "pkg-BlueAnnoyingAlfalfaMau5-MYnLT9qDNcM2Bpi7-1798156696",
+    "name": "pkg-BlueAnnoyingAlfalfaMau5-MYnLT9qDNcM2Bpi7.tar.gz",
+    "sha256": "ccd2695c9496d53c3cdc0a8fe61cd6f732f483a052988a9102d50b670035ab1f"
+   },
+   "energy": 0.498,
+   "queued_at": "2026-12-24T23:58:19Z"
   },
   {
    "slug": "CharmingImpartialOilMVGame-nlF8KFCF4JFBWnEA",
