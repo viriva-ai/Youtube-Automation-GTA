@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T21:44:33Z",
+ "updated_at": "2026-12-24T21:51:06Z",
  "queue": [
   {
    "slug": "SassyAntediluvianEchidnaWutFace-mXRLcCO1SGvLTia6",
@@ -289,53 +289,6 @@
    },
    "energy": 0.499,
    "queued_at": "2026-12-24T18:30:39Z"
-  },
-  {
-   "slug": "DepressedThirstyBasenjiPartyTime-Ht8LEJOa0yjniqIE",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/DepressedThirstyBasenjiPartyTime-Ht8LEJOa0yjniqIE",
-   "title": "ayy love papi",
-   "duration": 30.009,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3406,
-   "flags": [],
-   "vod_id": "2937487056",
-   "vod_offset": 25748.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 44.0,
-    "preroll_seconds": 13.98,
-    "words": 92,
-    "language": "es",
-    "music_ratio": 0.055,
-    "spike_ratio": 4.48,
-    "peak_at": 1.25,
-    "tail_silent_ratio": 0.333,
-    "sheets": 3,
-    "language_probability": 0.985,
-    "avg_word_prob": 0.582,
-    "energy": 0.485,
-    "review": {
-     "frames": 15,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 22.3,
-     "payoff_start": 25.7,
-     "payoff_peak": 26.05
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 30254270,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/924125611",
-    "release": "pkg-DepressedThirstyBasenjiPartyTime-Ht8LEJOa0yjniqIE-1797976213",
-    "name": "pkg-DepressedThirstyBasenjiPartyTime-Ht8LEJOa0yjniqIE.tar.gz",
-    "sha256": "ae4065101af4f3bef683e189af5dd9753a91978d7d4e719ed98cd6c5bda15bd2"
-   },
-   "energy": 0.485,
-   "queued_at": "2026-12-22T21:50:16Z"
   },
   {
    "slug": "CharmingImpartialOilMVGame-nlF8KFCF4JFBWnEA",
