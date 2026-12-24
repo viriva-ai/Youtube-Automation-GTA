@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T19:04:00Z",
+ "updated_at": "2026-12-24T19:11:18Z",
  "queue": [
   {
    "slug": "SassyAntediluvianEchidnaWutFace-mXRLcCO1SGvLTia6",
@@ -97,6 +97,53 @@
    },
    "energy": 0.528,
    "queued_at": "2026-12-23T08:01:51Z"
+  },
+  {
+   "slug": "FuriousRelatedHareSquadGoals-dehJVplFtYPsKeZt",
+   "channel": "caseoh_",
+   "url": "https://www.twitch.tv/caseoh_/clip/FuriousRelatedHareSquadGoals-dehJVplFtYPsKeZt",
+   "title": "Medium build Jason lol",
+   "duration": 33.366667,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3616,
+   "flags": [],
+   "vod_id": "2934099165",
+   "vod_offset": 36524.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 47.34,
+    "preroll_seconds": 13.97,
+    "words": 63,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.37,
+    "peak_at": 19.25,
+    "tail_silent_ratio": 0.208,
+    "sheets": 3,
+    "language_probability": 0.985,
+    "avg_word_prob": 0.752,
+    "energy": 0.214,
+    "review": {
+     "frames": 15,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 5.88,
+     "payoff_start": 17.0,
+     "payoff_peak": 17.35
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 12818987,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/936290263",
+    "release": "pkg-FuriousRelatedHareSquadGoals-dehJVplFtYPsKeZt-1798139476",
+    "name": "pkg-FuriousRelatedHareSquadGoals-dehJVplFtYPsKeZt.tar.gz",
+    "sha256": "35bb5cfdafb3c8ce213a0423052ca4c713d1caa14ec7574a1fbd5dfc334d7d04"
+   },
+   "energy": 0.214,
+   "queued_at": "2026-12-24T19:11:18Z"
   },
   {
    "slug": "TangentialWanderingGalagoPartyTime--GWZw1V7JZILNPWB",
