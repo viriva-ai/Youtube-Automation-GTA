@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T20:18:29Z",
+ "updated_at": "2026-12-24T20:25:11Z",
  "queue": [
   {
    "slug": "SassyAntediluvianEchidnaWutFace-mXRLcCO1SGvLTia6",
@@ -770,56 +770,6 @@
    "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
    "clip_start": 8976.0,
    "queued_at": "2026-12-23T04:35:53Z"
-  },
-  {
-   "slug": "ObliqueCreativeFlamingoMau5-3KL21JipdXH4WJ7W",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/ObliqueCreativeFlamingoMau5-3KL21JipdXH4WJ7W",
-   "title": "what my name",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3022,
-   "flags": [
-    "cutscene-like frames 40%",
-    "possible nudity (exposed 0%, suggestive 13%)"
-   ],
-   "vod_id": "2940532060",
-   "vod_offset": 14274.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 44.0,
-    "preroll_seconds": 13.98,
-    "words": 43,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 6.09,
-    "peak_at": 41.0,
-    "tail_silent_ratio": 0.25,
-    "sheets": 3,
-    "language_probability": 0.965,
-    "avg_word_prob": 0.486,
-    "energy": 0.387,
-    "review": {
-     "frames": 12,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 21.87,
-     "payoff_start": 28.5,
-     "payoff_peak": 28.85
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 18633713,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/923728653",
-    "release": "pkg-ObliqueCreativeFlamingoMau5-3KL21JipdXH4WJ7W-1797970705",
-    "name": "pkg-ObliqueCreativeFlamingoMau5-3KL21JipdXH4WJ7W.tar.gz",
-    "sha256": "ecdb16329ad315f5fbe211eaa621d37ddc2317763cb1b069c111252aaf6e004a"
-   },
-   "energy": 0.387,
-   "queued_at": "2026-12-22T20:20:51Z"
   },
   {
    "slug": "VastGentleHorseradishUnSane-I0-UkLi3JBP4dAyD",
