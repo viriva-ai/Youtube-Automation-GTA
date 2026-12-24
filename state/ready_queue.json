@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T20:04:25Z",
+ "updated_at": "2026-12-24T20:11:54Z",
  "queue": [
   {
    "slug": "SassyAntediluvianEchidnaWutFace-mXRLcCO1SGvLTia6",
@@ -1281,6 +1281,56 @@
    "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
    "clip_start": 17734.0,
    "queued_at": "2026-12-23T07:00:45Z"
+  },
+  {
+   "slug": "TsundereAcceptableWatermelonTakeNRG-IclT5qK0Pgg29coL",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/TsundereAcceptableWatermelonTakeNRG-IclT5qK0Pgg29coL",
+   "title": "xde",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2445,
+   "flags": [
+    "music spans 2 (ratio 13%)",
+    "cutscene-like frames 40%"
+   ],
+   "vod_id": "2941531941",
+   "vod_offset": 13340.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 96,
+    "language": "en",
+    "music_ratio": 0.098,
+    "spike_ratio": 2.06,
+    "peak_at": 30.75,
+    "tail_silent_ratio": 0.833,
+    "sheets": 3,
+    "language_probability": 0.994,
+    "avg_word_prob": 0.835,
+    "energy": 0.348,
+    "review": {
+     "frames": 16,
+     "flags": 4
+    },
+    "narration": {
+     "setup_start": 20.24,
+     "payoff_start": 28.9,
+     "payoff_peak": 30.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 15640995,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/936541561",
+    "release": "pkg-TsundereAcceptableWatermelonTakeNRG-IclT5qK0Pgg29coL-1798143110",
+    "name": "pkg-TsundereAcceptableWatermelonTakeNRG-IclT5qK0Pgg29coL.tar.gz",
+    "sha256": "5c83ad8ea662c3bac8c64939f6f9cd7ab561a3d3966e02fbb61419ee43f4e502"
+   },
+   "energy": 0.348,
+   "queued_at": "2026-12-24T20:11:54Z"
   }
  ]
 }
