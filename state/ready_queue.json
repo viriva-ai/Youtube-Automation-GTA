@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T01:33:47Z",
+ "updated_at": "2026-12-24T01:41:31Z",
  "queue": [
   {
    "slug": "vod2966399597-4250",
@@ -688,6 +688,53 @@
    },
    "energy": 0.509,
    "queued_at": "2026-12-23T07:53:21Z"
+  },
+  {
+   "slug": "VenomousWealthyHornetPraiseIt-lOD-SGf0eidr1bcO",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/VenomousWealthyHornetPraiseIt-lOD-SGf0eidr1bcO",
+   "title": "atropello",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3573,
+   "flags": [],
+   "vod_id": "2940532060",
+   "vod_offset": 2356.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 74,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 6.06,
+    "peak_at": 10.0,
+    "tail_silent_ratio": 0.292,
+    "sheets": 3,
+    "language_probability": 0.982,
+    "avg_word_prob": 0.702,
+    "energy": 0.509,
+    "review": {
+     "frames": 16,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 23.76,
+     "payoff_start": 31.2,
+     "payoff_peak": 32.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 19757819,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/931648701",
+    "release": "pkg-VenomousWealthyHornetPraiseIt-lOD-SGf0eidr1bcO-1798076488",
+    "name": "pkg-VenomousWealthyHornetPraiseIt-lOD-SGf0eidr1bcO.tar.gz",
+    "sha256": "44f5ca9daf806667a78d49e072dd2fe3ca7b149a0eab595a8574d45b1dcf9161"
+   },
+   "energy": 0.509,
+   "queued_at": "2026-12-24T01:41:31Z"
   },
   {
    "slug": "vod2966399597-7887",
@@ -2075,53 +2122,6 @@
    "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
    "clip_start": 17734.0,
    "queued_at": "2026-12-23T07:00:45Z"
-  },
-  {
-   "slug": "SpotlessUninterestedQuailChefFrank-kvLNwdBeZTOeO3Fp",
-   "channel": "auronplay",
-   "url": "https://www.twitch.tv/auronplay/clip/SpotlessUninterestedQuailChefFrank-kvLNwdBeZTOeO3Fp",
-   "title": "Me Encanta el CHISME",
-   "duration": 44.333333,
-   "game": "Grand Theft Auto VI",
-   "score": 0.248,
-   "flags": [],
-   "vod_id": "2946200240",
-   "vod_offset": 6586.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 58.3,
-    "preroll_seconds": 13.97,
-    "words": 58,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 8.35,
-    "peak_at": 8.5,
-    "tail_silent_ratio": 0.083,
-    "sheets": 3,
-    "language_probability": 0.988,
-    "avg_word_prob": 0.737,
-    "energy": 0.353,
-    "review": {
-     "frames": 13,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 44.5,
-     "payoff_start": 50.6,
-     "payoff_peak": 50.95
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 46565381,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/921352339",
-    "release": "pkg-SpotlessUninterestedQuailChefFrank-kvLNwdBeZTOeO3Fp-1797940476",
-    "name": "pkg-SpotlessUninterestedQuailChefFrank-kvLNwdBeZTOeO3Fp.tar.gz",
-    "sha256": "eff05bb5c3283eca7d5ee4bafd4321af66cc84fa85ad7204bf3bb9da82e93f24"
-   },
-   "energy": 0.353,
-   "queued_at": "2026-12-22T11:54:40Z"
   }
  ]
 }
