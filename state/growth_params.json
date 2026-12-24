@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-23T19:42:07Z",
-  "generated_at_ist": "2026-12-24 01:12 IST",
+  "generated_at_utc": "2026-12-24T07:51:05Z",
+  "generated_at_ist": "2026-12-24 13:21 IST",
   "sources": {
-    "search_rows": 139,
+    "search_rows": 137,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -81,49 +81,49 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 53,
-    "sample_fresh_7d": 52,
-    "history_hour_sample": 359,
+    "sample_shorts": 59,
+    "sample_fresh_7d": 57,
+    "history_hour_sample": 376,
     "top_recent_shorts": [
       {
-        "id": "P_44ZS92Kfc",
-        "title": "The lies people told when it came out | GTA 6",
-        "channel": "DarkViperAU Clips",
-        "views": 22756,
-        "duration_s": 48,
-        "age_hours": 72.0
-      },
-      {
         "id": "KMQzSr1VKEg",
-        "title": "BONNIE & CLYDE | GTA 6 Jason & Lucia Cinematic [5K]",
+        "title": "JOYRIDE | GTA 6 Jason & Lucia Cinematic [5K]",
         "channel": "Logic Films",
-        "views": 23864,
+        "views": 25609,
         "duration_s": 82,
         "age_hours": 96.0
       },
       {
-        "id": "b6q83rDNAuM",
-        "title": "T-REX Green Screen 4K VFX Footage for Creators",
-        "channel": "Green Screen Dinosaurs",
-        "views": 246,
-        "duration_s": 8,
-        "age_hours": 24.0
+        "id": "xNy0U8clA3E",
+        "title": "He Played GTA 6 Past Bedtime, So Dad BROKE the TV With the Remote!",
+        "channel": "SharpFx",
+        "views": 511,
+        "duration_s": 76,
+        "age_hours": 21.0
       },
       {
         "id": "tq9E0GwGT20",
         "title": "GTA 6 Ringtone Sound Effect For Youtubers !",
         "channel": "Gaming Sound QX",
-        "views": 195,
+        "views": 242,
         "duration_s": 14,
         "age_hours": 24.0
       },
       {
-        "id": "79LJi-nnD6E",
-        "title": "T-REX Green Screen 4K VFX Footage for Creators",
-        "channel": "Green Screen Dinosaurs",
-        "views": 188,
-        "duration_s": 8,
-        "age_hours": 24.0
+        "id": "4KpU58yLHPI",
+        "title": "Glitch Lucia sans pantalon 👖 : la nouvelle méthode qui marche après le patch (GTA 6)",
+        "channel": "DVTX",
+        "views": 1379,
+        "duration_s": 66,
+        "age_hours": 144.0
+      },
+      {
+        "id": "4NSIeAoFEV0",
+        "title": "Police Siren sound effect 🔊 | GTA 6",
+        "channel": "aeon - sounds of cinema",
+        "views": 133,
+        "duration_s": 26,
+        "age_hours": 16.0
       },
       {
         "id": "GS1-yoO2xBs",
@@ -134,136 +134,136 @@
         "age_hours": 96.0
       },
       {
-        "id": "eN69j8Q1a7U",
-        "title": "GTA 6 | ♥♥ | Take that, take that | from",
-        "channel": "Yosy de Galicia",
-        "views": 76,
-        "duration_s": 36,
-        "age_hours": 17.0
+        "id": "u_246kSfXTg",
+        "title": "GTA 6 - I'M ENJOYING PLAYING AS LUCIA MORE...",
+        "channel": "Jackson Santos",
+        "views": 47,
+        "duration_s": 57,
+        "age_hours": 13.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "jason",
-        "score": 3.17,
-        "videos": 3
+        "keyword": "lucia",
+        "score": 4.89,
+        "videos": 8
       },
       {
-        "keyword": "lucia",
-        "score": 2.98,
+        "keyword": "jason",
+        "score": 4.39,
+        "videos": 7
+      },
+      {
+        "keyword": "cinematic",
+        "score": 3.05,
+        "videos": 2
+      },
+      {
+        "keyword": "sound",
+        "score": 2.01,
+        "videos": 2
+      },
+      {
+        "keyword": "effect",
+        "score": 2.01,
+        "videos": 2
+      },
+      {
+        "keyword": "glitch",
+        "score": 1.71,
         "videos": 4
       },
       {
-        "keyword": "green",
-        "score": 2.0,
-        "videos": 2
+        "keyword": "auto",
+        "score": 0.49,
+        "videos": 3
       },
       {
-        "keyword": "screen",
-        "score": 2.0,
-        "videos": 2
+        "keyword": "theft",
+        "score": 0.49,
+        "videos": 3
       },
       {
-        "keyword": "creators",
-        "score": 2.0,
-        "videos": 2
+        "keyword": "moments",
+        "score": 0.41,
+        "videos": 4
       },
       {
-        "keyword": "vfx",
-        "score": 2.0,
-        "videos": 2
-      },
-      {
-        "keyword": "footage",
-        "score": 2.0,
-        "videos": 2
-      },
-      {
-        "keyword": "rex",
-        "score": 2.0,
-        "videos": 2
-      },
-      {
-        "keyword": "npc",
-        "score": 0.36,
-        "videos": 2
-      },
-      {
-        "keyword": "hilarious",
-        "score": 0.32,
+        "keyword": "funny",
+        "score": 0.35,
         "videos": 3
       }
     ],
     "title_patterns_observed": {
-      "sample": 53,
+      "sample": 59,
       "styles": [
         {
           "style": "how_to",
-          "share_top": 0.16,
-          "share_all": 0.08,
-          "lift": 2.09,
-          "example": "How to Get 10 Bag Slots in ANY Vehicle in GTA 6!"
+          "share_top": 0.14,
+          "share_all": 0.12,
+          "lift": 1.2,
+          "example": "Glitch Lucia sans pantalon 👖 : la nouvelle méthode qui marche après le patch (GTA 6)"
         },
         {
           "style": "all_caps_shout",
-          "share_top": 0.21,
-          "share_all": 0.34,
-          "lift": 0.62,
-          "example": "BONNIE & CLYDE | GTA 6 Jason & Lucia Cinematic [5K]"
+          "share_top": 0.19,
+          "share_all": 0.27,
+          "lift": 0.7,
+          "example": "LUCIA CALLS OUT JASON | GTAVI"
         },
         {
           "style": "question",
           "share_top": 0.05,
-          "share_all": 0.09,
-          "lift": 0.56,
+          "share_all": 0.07,
+          "lift": 0.7,
           "example": "Lucia BetrayedJason? !"
         },
         {
           "style": "emoji",
-          "share_top": 0.26,
-          "share_all": 0.51,
-          "lift": 0.52,
-          "example": "GTA 6 | ♥♥ | Take that, take that | from"
+          "share_top": 0.33,
+          "share_all": 0.47,
+          "lift": 0.7,
+          "example": "Glitch Lucia sans pantalon 👖 : la nouvelle méthode qui marche après le patch (GTA 6)"
         },
         {
-          "style": "reaction",
-          "share_top": 0.0,
-          "share_all": 0.06,
-          "lift": 0.0,
-          "example": null
+          "style": "action_then_twist",
+          "share_top": 0.05,
+          "share_all": 0.07,
+          "lift": 0.7,
+          "example": "GTA 6 - I'M ENJOYING PLAYING AS LUCIA MORE..."
         }
       ],
       "stats": {
-        "top_median_hook_chars": 46.0,
-        "top_median_hashtags": 1.0,
-        "top_emoji_share": 0.26,
-        "top_n": 19
+        "top_median_hook_chars": 43.0,
+        "top_median_hashtags": 0.0,
+        "top_emoji_share": 0.33,
+        "top_n": 21
       }
     },
     "hour_score_ist": {
-      "00": 0.587,
-      "01": 0.583,
-      "02": 0.859,
-      "03": 0.84,
-      "04": 0.52,
-      "05": 0.425,
-      "06": 0.497,
-      "07": 0.582,
-      "08": 0.479,
-      "09": 0.27,
+      "00": 0.59,
+      "01": 0.606,
+      "02": 0.834,
+      "03": 0.795,
+      "04": 0.462,
+      "05": 0.375,
+      "06": 0.49,
+      "07": 0.562,
+      "08": 0.462,
+      "09": 0.214,
       "10": 0.08,
-      "11": 0.137,
+      "11": 0.126,
       "12": 0.398,
-      "13": 0.462,
-      "14": 0.451,
-      "15": 0.371,
-      "16": 0.372,
-      "17": 0.594,
-      "18": 0.544,
-      "19": 0.524,
-      "20": 0.679,
-      "21": 0.746,
-      "22": 0.828,
+      "13": 0.475,
+      "14": 0.519,
+      "15": 0.582,
+      "16": 0.628,
+      "17": 0.8,
+      "18": 0.6,
+      "19": 0.529,
+      "20": 0.702,
+      "21": 0.765,
+      "22": 0.839,
       "23": 0.572
     }
   },
@@ -272,20 +272,20 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.85,
+        "score": 0.815,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 21,
         "end_hour": 23,
-        "score": 0.787,
+        "score": 0.802,
         "label": "21:00-23:00 IST"
       },
       {
-        "start_hour": 19,
-        "end_hour": 21,
-        "score": 0.602,
-        "label": "19:00-21:00 IST"
+        "start_hour": 16,
+        "end_hour": 18,
+        "score": 0.714,
+        "label": "16:00-18:00 IST"
       }
     ],
     "best_post_hours_meta": {
@@ -294,42 +294,35 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 359,
+      "market_sample": 376,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
-      "jason",
       "lucia",
-      "green",
-      "screen",
-      "creators",
-      "vfx",
-      "footage",
-      "rex",
-      "npc",
-      "hilarious",
-      "linas013",
-      "car"
+      "jason",
+      "cinematic",
+      "sound",
+      "effect",
+      "glitch",
+      "auto",
+      "theft",
+      "moments",
+      "funny",
+      "car",
+      "grand"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
-      "#gta",
-      "#Gaming",
       "#GTAVI",
-      "#RockstarGames",
+      "#gta",
+      "#lucia",
+      "#Gaming",
       "#gta6clips",
       "#gtaclips"
     ],
     "title_patterns": [
-      {
-        "name": "streamer_action_twist",
-        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
-        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": null,
-        "rule": "front-load the streamer name, hook <= 46 chars"
-      },
       {
         "name": "streamer_found_discovery",
         "template": "<Streamer> found <thing> in GTA 6… <reaction>",
@@ -341,7 +334,7 @@
         "name": "streamer_reacts",
         "template": "<Streamer> reacts to <what> in GTA 6",
         "example": "xQc reacts to GTA 6's jail intro",
-        "market_lift": 1.0,
+        "market_lift": null,
         "rule": "only when the clip is mostly the reaction"
       },
       {
@@ -350,13 +343,20 @@
         "example": "CaseOh's first motorbike ride in GTA 6",
         "market_lift": null,
         "rule": "only when it truly is a first for the streamer in this stream"
+      },
+      {
+        "name": "streamer_action_twist",
+        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
+        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
+        "market_lift": 0.7,
+        "rule": "front-load the streamer name, hook <= 43 chars"
       }
     ],
-    "title_hook_max_chars": 46,
+    "title_hook_max_chars": 43,
     "target_length_s": {
-      "min_s": 29,
+      "min_s": 26,
       "max_s": 60,
-      "median_top_s": 54.0,
+      "median_top_s": 60.0,
       "source": "market top performers"
     },
     "guardrails": [
