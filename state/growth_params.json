@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-24T07:51:05Z",
-  "generated_at_ist": "2026-12-24 13:21 IST",
+  "generated_at_utc": "2026-12-24T19:39:34Z",
+  "generated_at_ist": "2026-12-25 01:09 IST",
   "sources": {
-    "search_rows": 137,
+    "search_rows": 139,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -83,47 +83,39 @@
   "trends": {
     "sample_shorts": 59,
     "sample_fresh_7d": 57,
-    "history_hour_sample": 376,
+    "history_hour_sample": 390,
     "top_recent_shorts": [
       {
         "id": "KMQzSr1VKEg",
-        "title": "JOYRIDE | GTA 6 Jason & Lucia Cinematic [5K]",
+        "title": "RIDE OR DIE | GTA 6 Jason & Lucia Cinematic [5K]",
         "channel": "Logic Films",
-        "views": 25609,
+        "views": 28729,
         "duration_s": 82,
-        "age_hours": 96.0
+        "age_hours": 120.0
       },
       {
-        "id": "xNy0U8clA3E",
-        "title": "He Played GTA 6 Past Bedtime, So Dad BROKE the TV With the Remote!",
-        "channel": "SharpFx",
-        "views": 511,
-        "duration_s": 76,
-        "age_hours": 21.0
+        "id": "Bxg9HznZtfs",
+        "title": "OnePlus 16 5G Mobile Ringtone",
+        "channel": "NEW RINGTONE 10M",
+        "views": 2717,
+        "duration_s": 31,
+        "age_hours": 12.0
+      },
+      {
+        "id": "MkG_8xcQ_Oo",
+        "title": "Rudra's truth is finally out 😱",
+        "channel": "Crazy_muzic",
+        "views": 1594,
+        "duration_s": 41,
+        "age_hours": 10.0
       },
       {
         "id": "tq9E0GwGT20",
         "title": "GTA 6 Ringtone Sound Effect For Youtubers !",
         "channel": "Gaming Sound QX",
-        "views": 242,
+        "views": 281,
         "duration_s": 14,
-        "age_hours": 24.0
-      },
-      {
-        "id": "4KpU58yLHPI",
-        "title": "Glitch Lucia sans pantalon 👖 : la nouvelle méthode qui marche après le patch (GTA 6)",
-        "channel": "DVTX",
-        "views": 1379,
-        "duration_s": 66,
-        "age_hours": 144.0
-      },
-      {
-        "id": "4NSIeAoFEV0",
-        "title": "Police Siren sound effect 🔊 | GTA 6",
-        "channel": "aeon - sounds of cinema",
-        "views": 133,
-        "duration_s": 26,
-        "age_hours": 16.0
+        "age_hours": 48.0
       },
       {
         "id": "GS1-yoO2xBs",
@@ -131,140 +123,149 @@
         "channel": "Husowap",
         "views": 459,
         "duration_s": 61,
+        "age_hours": 120.0
+      },
+      {
+        "id": "t5aBzM0eTq0",
+        "title": "How to Make GTA 5 Style Videos on Mobile | Create Viral GTA V Videos Without PC",
+        "channel": "Apex Motion • 1.3M views • 1 hour ago\n\n\n... ",
+        "views": 72,
+        "duration_s": 76,
+        "age_hours": 24.0
+      },
+      {
+        "id": "YU-ZWa4byYk",
+        "title": "Monalisa Took All My Money 💸 GTA 6 VIP",
+        "channel": "RozayDaStoner",
+        "views": 284,
+        "duration_s": 30,
         "age_hours": 96.0
       },
       {
-        "id": "u_246kSfXTg",
-        "title": "GTA 6 - I'M ENJOYING PLAYING AS LUCIA MORE...",
-        "channel": "Jackson Santos",
-        "views": 47,
-        "duration_s": 57,
-        "age_hours": 13.0
+        "id": "kiQzqJBTbM8",
+        "title": "GTA 6: What Happens When You Smoke From This Cannon? (GTA 6 Hidden Cannon Location)",
+        "channel": "QuestTrackers",
+        "views": 61,
+        "duration_s": 53,
+        "age_hours": 22.0
       }
     ],
     "trending_this_week": [
       {
+        "keyword": "jason",
+        "score": 3.79,
+        "videos": 5
+      },
+      {
         "keyword": "lucia",
-        "score": 4.89,
+        "score": 3.67,
         "videos": 8
       },
       {
-        "keyword": "jason",
-        "score": 4.39,
-        "videos": 7
-      },
-      {
-        "keyword": "cinematic",
-        "score": 3.05,
+        "keyword": "ringtone",
+        "score": 3.19,
         "videos": 2
       },
       {
-        "keyword": "sound",
-        "score": 2.01,
+        "keyword": "mobile",
+        "score": 2.96,
         "videos": 2
       },
       {
         "keyword": "effect",
-        "score": 2.01,
+        "score": 0.93,
         "videos": 2
       },
       {
-        "keyword": "glitch",
-        "score": 1.71,
-        "videos": 4
+        "keyword": "sound",
+        "score": 0.93,
+        "videos": 2
       },
       {
-        "keyword": "auto",
-        "score": 0.49,
+        "keyword": "hidden",
+        "score": 0.58,
         "videos": 3
       },
       {
-        "keyword": "theft",
-        "score": 0.49,
-        "videos": 3
+        "keyword": "different",
+        "score": 0.57,
+        "videos": 2
       },
       {
-        "keyword": "moments",
-        "score": 0.41,
-        "videos": 4
+        "keyword": "scene",
+        "score": 0.4,
+        "videos": 2
       },
       {
-        "keyword": "funny",
-        "score": 0.35,
-        "videos": 3
+        "keyword": "donnie",
+        "score": 0.37,
+        "videos": 2
       }
     ],
     "title_patterns_observed": {
       "sample": 59,
       "styles": [
         {
+          "style": "question",
+          "share_top": 0.1,
+          "share_all": 0.05,
+          "lift": 1.87,
+          "example": "GTA 6: What Happens When You Smoke From This Cannon? (GTA 6 Hidden Cannon Location)"
+        },
+        {
           "style": "how_to",
-          "share_top": 0.14,
-          "share_all": 0.12,
-          "lift": 1.2,
-          "example": "Glitch Lucia sans pantalon 👖 : la nouvelle méthode qui marche après le patch (GTA 6)"
+          "share_top": 0.1,
+          "share_all": 0.08,
+          "lift": 1.12,
+          "example": "How to Make GTA 5 Style Videos on Mobile | Create Viral GTA V Videos Without PC"
         },
         {
           "style": "all_caps_shout",
           "share_top": 0.19,
-          "share_all": 0.27,
-          "lift": 0.7,
+          "share_all": 0.29,
+          "lift": 0.66,
           "example": "LUCIA CALLS OUT JASON | GTAVI"
         },
         {
-          "style": "question",
-          "share_top": 0.05,
-          "share_all": 0.07,
-          "lift": 0.7,
-          "example": "Lucia BetrayedJason? !"
-        },
-        {
           "style": "emoji",
-          "share_top": 0.33,
+          "share_top": 0.29,
           "share_all": 0.47,
-          "lift": 0.7,
-          "example": "Glitch Lucia sans pantalon 👖 : la nouvelle méthode qui marche après le patch (GTA 6)"
-        },
-        {
-          "style": "action_then_twist",
-          "share_top": 0.05,
-          "share_all": 0.07,
-          "lift": 0.7,
-          "example": "GTA 6 - I'M ENJOYING PLAYING AS LUCIA MORE..."
+          "lift": 0.6,
+          "example": "Rudra's truth is finally out 😱"
         }
       ],
       "stats": {
-        "top_median_hook_chars": 43.0,
-        "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.33,
+        "top_median_hook_chars": 39.0,
+        "top_median_hashtags": 1.0,
+        "top_emoji_share": 0.29,
         "top_n": 21
       }
     },
     "hour_score_ist": {
-      "00": 0.59,
-      "01": 0.606,
-      "02": 0.834,
-      "03": 0.795,
-      "04": 0.462,
-      "05": 0.375,
-      "06": 0.49,
-      "07": 0.562,
-      "08": 0.462,
-      "09": 0.214,
+      "00": 0.525,
+      "01": 0.534,
+      "02": 0.691,
+      "03": 0.62,
+      "04": 0.354,
+      "05": 0.271,
+      "06": 0.345,
+      "07": 0.375,
+      "08": 0.315,
+      "09": 0.152,
       "10": 0.08,
-      "11": 0.126,
-      "12": 0.398,
-      "13": 0.475,
-      "14": 0.519,
-      "15": 0.582,
-      "16": 0.628,
-      "17": 0.8,
-      "18": 0.6,
-      "19": 0.529,
-      "20": 0.702,
-      "21": 0.765,
-      "22": 0.839,
-      "23": 0.572
+      "11": 0.151,
+      "12": 0.532,
+      "13": 0.538,
+      "14": 0.68,
+      "15": 0.541,
+      "16": 0.562,
+      "17": 0.58,
+      "18": 0.463,
+      "19": 0.423,
+      "20": 0.531,
+      "21": 0.601,
+      "22": 0.664,
+      "23": 0.496
     }
   },
   "recommendations": {
@@ -272,20 +273,20 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.815,
+        "score": 0.655,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 21,
         "end_hour": 23,
-        "score": 0.802,
+        "score": 0.633,
         "label": "21:00-23:00 IST"
       },
       {
-        "start_hour": 16,
-        "end_hour": 18,
-        "score": 0.714,
-        "label": "16:00-18:00 IST"
+        "start_hour": 14,
+        "end_hour": 16,
+        "score": 0.61,
+        "label": "14:00-16:00 IST"
       }
     ],
     "best_post_hours_meta": {
@@ -294,35 +295,40 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 376,
+      "market_sample": 390,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
-      "lucia",
       "jason",
-      "cinematic",
-      "sound",
+      "lucia",
+      "ringtone",
+      "mobile",
       "effect",
+      "sound",
+      "hidden",
+      "different",
+      "scene",
+      "donnie",
       "glitch",
-      "auto",
-      "theft",
-      "moments",
-      "funny",
-      "car",
-      "grand"
+      "car"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
-      "#GTAVI",
       "#gta",
+      "#RockstarGames",
       "#lucia",
-      "#Gaming",
-      "#gta6clips",
-      "#gtaclips"
+      "#GTAVI"
     ],
     "title_patterns": [
+      {
+        "name": "streamer_action_twist",
+        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
+        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
+        "market_lift": null,
+        "rule": "front-load the streamer name, hook <= 40 chars"
+      },
       {
         "name": "streamer_found_discovery",
         "template": "<Streamer> found <thing> in GTA 6… <reaction>",
@@ -343,20 +349,13 @@
         "example": "CaseOh's first motorbike ride in GTA 6",
         "market_lift": null,
         "rule": "only when it truly is a first for the streamer in this stream"
-      },
-      {
-        "name": "streamer_action_twist",
-        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
-        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": 0.7,
-        "rule": "front-load the streamer name, hook <= 43 chars"
       }
     ],
-    "title_hook_max_chars": 43,
+    "title_hook_max_chars": 40,
     "target_length_s": {
-      "min_s": 26,
+      "min_s": 30,
       "max_s": 60,
-      "median_top_s": 60.0,
+      "median_top_s": 53.0,
       "source": "market top performers"
     },
     "guardrails": [
