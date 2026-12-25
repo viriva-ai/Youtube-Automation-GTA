@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T03:25:49Z",
+ "updated_at": "2026-12-25T03:33:15Z",
  "queue": [
   {
    "slug": "FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8",
@@ -878,6 +878,53 @@
    "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
    "clip_start": 28267.0,
    "queued_at": "2026-12-23T10:01:06Z"
+  },
+  {
+   "slug": "SuaveWimpyElephantPeoplesChamp-vNI1izllJPW4Lopy",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/SuaveWimpyElephantPeoplesChamp-vNI1izllJPW4Lopy",
+   "title": "3",
+   "duration": 47.189,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2751,
+   "flags": [],
+   "vod_id": "2934870795",
+   "vod_offset": 2590.0,
+   "preroll_seconds": 12.8,
+   "metrics": {
+    "duration": 59.99,
+    "preroll_seconds": 12.8,
+    "words": 46,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 8.12,
+    "peak_at": 6.5,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.989,
+    "avg_word_prob": 0.665,
+    "energy": 0.387,
+    "review": {
+     "frames": 11,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 49.64,
+     "payoff_start": 56.5,
+     "payoff_peak": 56.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 12.8,
+    "bytes": 46716295,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/938300800",
+    "release": "pkg-SuaveWimpyElephantPeoplesChamp-vNI1izllJPW4Lopy-1798169591",
+    "name": "pkg-SuaveWimpyElephantPeoplesChamp-vNI1izllJPW4Lopy.tar.gz",
+    "sha256": "38d5f1da95e8d2c1990d40a997357cee21ba8ee78a37c6db4795c9844c7c9c97"
+   },
+   "energy": 0.387,
+   "queued_at": "2026-12-25T03:33:15Z"
   },
   {
    "slug": "vod2966399597-14128",
