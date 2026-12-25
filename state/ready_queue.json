@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T10:35:35Z",
+ "updated_at": "2026-12-25T10:42:09Z",
  "queue": [
   {
    "slug": "FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8",
@@ -414,73 +414,6 @@
    "preroll_seconds": 13.97,
    "energy": 0.447,
    "queued_at": "2026-12-23T23:27:15Z"
-  },
-  {
-   "slug": "vod2966399597-30684",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/videos/2966399597?t=8h31m24s",
-   "title": "",
-   "duration": 32.0,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2814,
-   "flags": [
-    "music spans 4 (ratio 22%)"
-   ],
-   "vod_id": "2966399597",
-   "vod_offset": 30716.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 45.97,
-    "preroll_seconds": 13.97,
-    "words": 73,
-    "language": "en",
-    "music_ratio": 0.115,
-    "spike_ratio": 2.49,
-    "peak_at": 38.0,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.956,
-    "avg_word_prob": 0.458,
-    "energy": 0.402,
-    "kind": "vod_spike",
-    "chat": {
-     "peak": 30708.0,
-     "onset": 30708.0,
-     "ratio": 2.41,
-     "rate": 2.33,
-     "hype": 0.17
-    },
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 20.57,
-     "payoff_start": 31.0,
-     "payoff_peak": 31.45
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 23713666,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/927370945",
-    "release": "pkg-vod2966399597-30684-1798022177",
-    "name": "pkg-vod2966399597-30684.tar.gz",
-    "sha256": "b323c9ad7fda707b6126ee620e5c222651d559094afc61e610aed654cd5b3120"
-   },
-   "kind": "vod_spike",
-   "energy": 0.402,
-   "chat": {
-    "peak": 30708.0,
-    "onset": 30708.0,
-    "ratio": 2.41,
-    "rate": 2.33,
-    "hype": 0.17
-   },
-   "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
-   "clip_start": 30684.0,
-   "queued_at": "2026-12-23T10:36:46Z"
   },
   {
    "slug": "DullChillyBurritoKlappa-HaPA6evlHf9hSrs4",
