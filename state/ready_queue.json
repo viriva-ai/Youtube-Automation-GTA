@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T07:49:52Z",
+ "updated_at": "2026-12-25T07:56:26Z",
  "queue": [
   {
    "slug": "FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8",
@@ -193,55 +193,6 @@
    },
    "energy": 0.214,
    "queued_at": "2026-12-24T19:11:18Z"
-  },
-  {
-   "slug": "TangentialWanderingGalagoPartyTime--GWZw1V7JZILNPWB",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/TangentialWanderingGalagoPartyTime--GWZw1V7JZILNPWB",
-   "title": "mira mami lo que sé hacer",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3574,
-   "flags": [
-    "cutscene-like frames 60%"
-   ],
-   "vod_id": "2938666621",
-   "vod_offset": 4854.0,
-   "preroll_seconds": 10.32,
-   "metrics": {
-    "duration": 40.34,
-    "preroll_seconds": 10.32,
-    "words": 90,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 4.7,
-    "peak_at": 37.75,
-    "tail_silent_ratio": 0.0,
-    "sheets": 2,
-    "language_probability": 0.891,
-    "avg_word_prob": 0.42,
-    "energy": 0.509,
-    "review": {
-     "frames": 11,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 31.4,
-     "payoff_start": 36.5,
-     "payoff_peak": 37.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 10.32,
-    "bytes": 31064650,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/926609095",
-    "release": "pkg-TangentialWanderingGalagoPartyTime--GWZw1V7JZILNPWB-1798012352",
-    "name": "pkg-TangentialWanderingGalagoPartyTime--GWZw1V7JZILNPWB.tar.gz",
-    "sha256": "a882f6295ac3504bc43369f28c296ed1c1ba6b2b78d204964c543cc00bb50db9"
-   },
-   "energy": 0.509,
-   "queued_at": "2026-12-23T07:53:21Z"
   },
   {
    "slug": "VenomousWealthyHornetPraiseIt-lOD-SGf0eidr1bcO",
