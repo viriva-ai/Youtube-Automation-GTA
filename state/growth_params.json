@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-24T19:39:34Z",
-  "generated_at_ist": "2026-12-25 01:09 IST",
+  "generated_at_utc": "2026-12-25T08:03:45Z",
+  "generated_at_ist": "2026-12-25 13:33 IST",
   "sources": {
-    "search_rows": 139,
+    "search_rows": 136,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -81,191 +81,191 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 59,
-    "sample_fresh_7d": 57,
-    "history_hour_sample": 390,
+    "sample_shorts": 60,
+    "sample_fresh_7d": 58,
+    "history_hour_sample": 401,
     "top_recent_shorts": [
       {
         "id": "KMQzSr1VKEg",
         "title": "RIDE OR DIE | GTA 6 Jason & Lucia Cinematic [5K]",
         "channel": "Logic Films",
-        "views": 28729,
+        "views": 30536,
         "duration_s": 82,
         "age_hours": 120.0
-      },
-      {
-        "id": "Bxg9HznZtfs",
-        "title": "OnePlus 16 5G Mobile Ringtone",
-        "channel": "NEW RINGTONE 10M",
-        "views": 2717,
-        "duration_s": 31,
-        "age_hours": 12.0
       },
       {
         "id": "MkG_8xcQ_Oo",
         "title": "Rudra's truth is finally out 😱",
         "channel": "Crazy_muzic",
-        "views": 1594,
+        "views": 2288,
         "duration_s": 41,
-        "age_hours": 10.0
+        "age_hours": 22.0
+      },
+      {
+        "id": "YddpGkiiDyQ",
+        "title": "Dad Caught Him Playing GTA 6 on Christmas and Let Him PLAY ALL NIGHT! | Klasky Csupo Effects",
+        "channel": "SharpFx",
+        "views": 602,
+        "duration_s": 66,
+        "age_hours": 17.0
+      },
+      {
+        "id": "mgRkVfLDPx8",
+        "title": "GTA 6 WASN'T EVEN NOMINATED! The real GAME OF THE YEAR list?",
+        "channel": "Cortes do Davy Jones [OFICIAL]",
+        "views": 3128,
+        "duration_s": 69,
+        "age_hours": 96.0
+      },
+      {
+        "id": "P6LWhVCIRyg",
+        "title": "GTA 6 and BURPS",
+        "channel": "Secret Fox",
+        "views": 3109,
+        "duration_s": 61,
+        "age_hours": 120.0
+      },
+      {
+        "id": "eN69j8Q1a7U",
+        "title": "GTA 6 | ♥♥ | Take that, take that | from",
+        "channel": "Yosy de Galicia",
+        "views": 347,
+        "duration_s": 36,
+        "age_hours": 48.0
       },
       {
         "id": "tq9E0GwGT20",
         "title": "GTA 6 Ringtone Sound Effect For Youtubers !",
         "channel": "Gaming Sound QX",
-        "views": 281,
+        "views": 336,
         "duration_s": 14,
         "age_hours": 48.0
       },
       {
-        "id": "GS1-yoO2xBs",
-        "title": "GTA 6 - Jason Tek",
-        "channel": "Husowap",
-        "views": 459,
-        "duration_s": 61,
-        "age_hours": 120.0
-      },
-      {
-        "id": "t5aBzM0eTq0",
-        "title": "How to Make GTA 5 Style Videos on Mobile | Create Viral GTA V Videos Without PC",
-        "channel": "Apex Motion • 1.3M views • 1 hour ago\n\n\n... ",
-        "views": 72,
-        "duration_s": 76,
-        "age_hours": 24.0
-      },
-      {
-        "id": "YU-ZWa4byYk",
-        "title": "Monalisa Took All My Money 💸 GTA 6 VIP",
-        "channel": "RozayDaStoner",
-        "views": 284,
-        "duration_s": 30,
-        "age_hours": 96.0
-      },
-      {
-        "id": "kiQzqJBTbM8",
-        "title": "GTA 6: What Happens When You Smoke From This Cannon? (GTA 6 Hidden Cannon Location)",
-        "channel": "QuestTrackers",
-        "views": 61,
-        "duration_s": 53,
-        "age_hours": 22.0
+        "id": "pJ54KtkDsXU",
+        "title": "Lucia Crazy Fight Outside Gym With Bodybuilders",
+        "channel": "Game Cave",
+        "views": 41,
+        "duration_s": 54,
+        "age_hours": 9.0
       }
     ],
     "trending_this_week": [
       {
         "keyword": "jason",
-        "score": 3.79,
+        "score": 3.77,
         "videos": 5
       },
       {
         "keyword": "lucia",
-        "score": 3.67,
-        "videos": 8
+        "score": 3.49,
+        "videos": 5
       },
       {
-        "keyword": "ringtone",
-        "score": 3.19,
+        "keyword": "cinematic",
+        "score": 3.05,
         "videos": 2
       },
       {
-        "keyword": "mobile",
-        "score": 2.96,
+        "keyword": "christmas",
+        "score": 1.71,
         "videos": 2
       },
       {
         "keyword": "effect",
-        "score": 0.93,
+        "score": 0.99,
         "videos": 2
       },
       {
         "keyword": "sound",
-        "score": 0.93,
+        "score": 0.99,
         "videos": 2
       },
       {
-        "keyword": "hidden",
-        "score": 0.58,
+        "keyword": "crazy",
+        "score": 0.78,
+        "videos": 2
+      },
+      {
+        "keyword": "moments",
+        "score": 0.6,
+        "videos": 4
+      },
+      {
+        "keyword": "funny",
+        "score": 0.49,
         "videos": 3
       },
       {
-        "keyword": "different",
-        "score": 0.57,
-        "videos": 2
-      },
-      {
         "keyword": "scene",
-        "score": 0.4,
-        "videos": 2
-      },
-      {
-        "keyword": "donnie",
-        "score": 0.37,
+        "score": 0.41,
         "videos": 2
       }
     ],
     "title_patterns_observed": {
-      "sample": 59,
+      "sample": 60,
       "styles": [
         {
-          "style": "question",
-          "share_top": 0.1,
-          "share_all": 0.05,
-          "lift": 1.87,
-          "example": "GTA 6: What Happens When You Smoke From This Cannon? (GTA 6 Hidden Cannon Location)"
-        },
-        {
-          "style": "how_to",
-          "share_top": 0.1,
-          "share_all": 0.08,
-          "lift": 1.12,
-          "example": "How to Make GTA 5 Style Videos on Mobile | Create Viral GTA V Videos Without PC"
+          "style": "emoji",
+          "share_top": 0.38,
+          "share_all": 0.53,
+          "lift": 0.71,
+          "example": "Rudra's truth is finally out 😱"
         },
         {
           "style": "all_caps_shout",
-          "share_top": 0.19,
-          "share_all": 0.29,
-          "lift": 0.66,
+          "share_top": 0.14,
+          "share_all": 0.23,
+          "lift": 0.61,
           "example": "LUCIA CALLS OUT JASON | GTAVI"
         },
         {
-          "style": "emoji",
-          "share_top": 0.29,
-          "share_all": 0.47,
-          "lift": 0.6,
-          "example": "Rudra's truth is finally out 😱"
+          "style": "action_then_twist",
+          "share_top": 0.0,
+          "share_all": 0.05,
+          "lift": 0.0,
+          "example": null
+        },
+        {
+          "style": "how_to",
+          "share_top": 0.0,
+          "share_all": 0.05,
+          "lift": 0.0,
+          "example": null
         }
       ],
       "stats": {
-        "top_median_hook_chars": 39.0,
-        "top_median_hashtags": 1.0,
-        "top_emoji_share": 0.29,
+        "top_median_hook_chars": 43.0,
+        "top_median_hashtags": 0.0,
+        "top_emoji_share": 0.38,
         "top_n": 21
       }
     },
     "hour_score_ist": {
-      "00": 0.525,
-      "01": 0.534,
-      "02": 0.691,
-      "03": 0.62,
-      "04": 0.354,
-      "05": 0.271,
-      "06": 0.345,
-      "07": 0.375,
-      "08": 0.315,
-      "09": 0.152,
+      "00": 0.53,
+      "01": 0.549,
+      "02": 0.7,
+      "03": 0.668,
+      "04": 0.409,
+      "05": 0.319,
+      "06": 0.359,
+      "07": 0.418,
+      "08": 0.365,
+      "09": 0.21,
       "10": 0.08,
-      "11": 0.151,
-      "12": 0.532,
-      "13": 0.538,
+      "11": 0.134,
+      "12": 0.525,
+      "13": 0.524,
       "14": 0.68,
-      "15": 0.541,
-      "16": 0.562,
-      "17": 0.58,
-      "18": 0.463,
-      "19": 0.423,
-      "20": 0.531,
-      "21": 0.601,
-      "22": 0.664,
-      "23": 0.496
+      "15": 0.549,
+      "16": 0.585,
+      "17": 0.6,
+      "18": 0.479,
+      "19": 0.512,
+      "20": 0.613,
+      "21": 0.688,
+      "22": 0.674,
+      "23": 0.504
     }
   },
   "recommendations": {
@@ -273,19 +273,19 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.655,
+        "score": 0.684,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 21,
         "end_hour": 23,
-        "score": 0.633,
+        "score": 0.681,
         "label": "21:00-23:00 IST"
       },
       {
         "start_hour": 14,
         "end_hour": 16,
-        "score": 0.61,
+        "score": 0.615,
         "label": "14:00-16:00 IST"
       }
     ],
@@ -295,39 +295,41 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 390,
+      "market_sample": 401,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
       "jason",
       "lucia",
-      "ringtone",
-      "mobile",
+      "cinematic",
+      "christmas",
       "effect",
       "sound",
-      "hidden",
-      "different",
+      "crazy",
+      "moments",
+      "funny",
       "scene",
-      "donnie",
       "glitch",
       "car"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
+      "#GTAVI",
       "#gta",
       "#RockstarGames",
-      "#lucia",
-      "#GTAVI"
+      "#gtaclips",
+      "#Gaming",
+      "#gta6clips"
     ],
     "title_patterns": [
       {
         "name": "streamer_action_twist",
         "template": "<Streamer> <what they did>… <what happened next> <emoji>",
         "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": null,
-        "rule": "front-load the streamer name, hook <= 40 chars"
+        "market_lift": 1.0,
+        "rule": "front-load the streamer name, hook <= 43 chars"
       },
       {
         "name": "streamer_found_discovery",
@@ -351,11 +353,11 @@
         "rule": "only when it truly is a first for the streamer in this stream"
       }
     ],
-    "title_hook_max_chars": 40,
+    "title_hook_max_chars": 43,
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 53.0,
+      "median_top_s": 60.0,
       "source": "market top performers"
     },
     "guardrails": [
