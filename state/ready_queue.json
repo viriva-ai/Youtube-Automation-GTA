@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T03:12:04Z",
+ "updated_at": "2026-12-25T03:19:23Z",
  "queue": [
   {
    "slug": "FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8",
@@ -1142,6 +1142,53 @@
    },
    "energy": 0.319,
    "queued_at": "2026-12-25T01:06:13Z"
+  },
+  {
+   "slug": "HelplessHungryMonitorVoHiYo-Xw59cFgv7YHtobTA",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/HelplessHungryMonitorVoHiYo-Xw59cFgv7YHtobTA",
+   "title": "dad",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2049,
+   "flags": [],
+   "vod_id": "2934967396",
+   "vod_offset": 910.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 80,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 1.95,
+    "peak_at": 5.25,
+    "tail_silent_ratio": 1.0,
+    "sheets": 3,
+    "language_probability": 0.928,
+    "avg_word_prob": 0.825,
+    "energy": 0.288,
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 20.86,
+     "payoff_start": 28.5,
+     "payoff_peak": 28.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 16610836,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/938245305",
+    "release": "pkg-HelplessHungryMonitorVoHiYo-Xw59cFgv7YHtobTA-1798168761",
+    "name": "pkg-HelplessHungryMonitorVoHiYo-Xw59cFgv7YHtobTA.tar.gz",
+    "sha256": "eda5159dbaff3a353aa6ac6142704c88df92952d3cb14b4b15cc31501b2b97a2"
+   },
+   "energy": 0.288,
+   "queued_at": "2026-12-25T03:19:23Z"
   },
   {
    "slug": "SpeedyFantasticHerbsBatChest-6OCIIBA3opDpUK2M",
