@@ -1,6 +1,151 @@
 {
- "updated_at": "2026-12-25T18:10:35Z",
+ "updated_at": "2026-12-25T23:08:34Z",
  "queue": [
+  {
+   "slug": "EasyAdorableSpindleKappaRoss-2_1EU8me2cwz03Ic",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/EasyAdorableSpindleKappaRoss-2_1EU8me2cwz03Ic",
+   "title": "El Diablo",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3124,
+   "flags": [
+    "cutscene-like frames 60%"
+   ],
+   "vod_id": "2947213976",
+   "vod_offset": 17630.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 99,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.58,
+    "peak_at": 16.5,
+    "tail_silent_ratio": 0.625,
+    "sheets": 3,
+    "language_probability": 0.969,
+    "avg_word_prob": 0.695,
+    "energy": 0.445,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 9.06,
+     "payoff_start": 16.3,
+     "payoff_peak": 16.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 22213324,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/943228003",
+    "release": "pkg-EasyAdorableSpindleKappaRoss-2_1EU8me2cwz03Ic-1798239978",
+    "name": "pkg-EasyAdorableSpindleKappaRoss-2_1EU8me2cwz03Ic.tar.gz",
+    "sha256": "665bc0c13bce7eef89b16cb975406ec90013b1a68be6df52de8a023e03d46f5a"
+   },
+   "energy": 0.445,
+   "queued_at": "2026-12-25T23:08:34Z"
+  },
+  {
+   "slug": "AmazonianGenerousEggCclamChamp-OkquahQfLBA4HuIs",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/AmazonianGenerousEggCclamChamp-OkquahQfLBA4HuIs",
+   "title": "rubius mono",
+   "duration": 30.0,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3047,
+   "flags": [
+    "cutscene-like frames 33%"
+   ],
+   "vod_id": "2946312362",
+   "vod_offset": 18420.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 43.98,
+    "preroll_seconds": 13.98,
+    "words": 41,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 12.45,
+    "peak_at": 9.5,
+    "tail_silent_ratio": 0.833,
+    "sheets": 3,
+    "language_probability": 0.958,
+    "avg_word_prob": 0.632,
+    "energy": 0.434,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 13.7,
+     "payoff_start": 19.7,
+     "payoff_peak": 20.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 19186644,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/943223770",
+    "release": "pkg-AmazonianGenerousEggCclamChamp-OkquahQfLBA4HuIs-1798239913",
+    "name": "pkg-AmazonianGenerousEggCclamChamp-OkquahQfLBA4HuIs.tar.gz",
+    "sha256": "bc5abc06031d914ad038ac1165a8ef94a373179e40fff168825ee11c5c2717b6"
+   },
+   "energy": 0.434,
+   "queued_at": "2026-12-25T23:08:34Z"
+  },
+  {
+   "slug": "ExuberantGentleCrabsCurseLit-B9jTHJSsWwBYjWeE",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/ExuberantGentleCrabsCurseLit-B9jTHJSsWwBYjWeE",
+   "title": "striper",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3024,
+   "flags": [],
+   "vod_id": "2937333836",
+   "vod_offset": 14720.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 26,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.67,
+    "peak_at": 30.25,
+    "tail_silent_ratio": 0.333,
+    "sheets": 3,
+    "language_probability": 0.688,
+    "avg_word_prob": 0.748,
+    "energy": 0.431,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 13.59,
+     "payoff_start": 21.5,
+     "payoff_peak": 21.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 31438681,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/943213722",
+    "release": "pkg-ExuberantGentleCrabsCurseLit-B9jTHJSsWwBYjWeE-1798239751",
+    "name": "pkg-ExuberantGentleCrabsCurseLit-B9jTHJSsWwBYjWeE.tar.gz",
+    "sha256": "4ea685f1cbeced3bc38f08bf5f565b0ff896b29e80ff17d4f98645d06998c662"
+   },
+   "energy": 0.431,
+   "queued_at": "2026-12-25T23:08:34Z"
+  },
   {
    "slug": "TsundereAcceptableWatermelonTakeNRG-IclT5qK0Pgg29coL",
    "channel": "rubius",
@@ -149,6 +294,55 @@
    },
    "energy": 0.262,
    "queued_at": "2026-12-25T02:33:35Z"
+  },
+  {
+   "slug": "CarelessHappyCattleFloof-OYWwqGFg80L5zqDH",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/CarelessHappyCattleFloof-OYWwqGFg80L5zqDH",
+   "title": "BOYOS BOYOS BOOYOOS 🗣️",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1737,
+   "flags": [
+    "cutscene-like frames 47%"
+   ],
+   "vod_id": "2941531941",
+   "vod_offset": 3416.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 44.0,
+    "preroll_seconds": 13.98,
+    "words": 24,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.49,
+    "peak_at": 43.25,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.813,
+    "avg_word_prob": 0.546,
+    "energy": 0.247,
+    "review": {
+     "frames": 8,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 32.6,
+     "payoff_start": 42.9,
+     "payoff_peak": 43.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 42709581,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/943237169",
+    "release": "pkg-CarelessHappyCattleFloof-OYWwqGFg80L5zqDH-1798240111",
+    "name": "pkg-CarelessHappyCattleFloof-OYWwqGFg80L5zqDH.tar.gz",
+    "sha256": "90a5dd5b21d1c35378d2731299253ac1463808a3ceeb1747a500bde164dd408a"
+   },
+   "energy": 0.247,
+   "queued_at": "2026-12-25T23:08:34Z"
   }
  ]
 }
