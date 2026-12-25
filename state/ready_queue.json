@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T02:25:40Z",
+ "updated_at": "2026-12-25T02:33:35Z",
  "queue": [
   {
    "slug": "FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8",
@@ -1142,6 +1142,56 @@
    },
    "energy": 0.319,
    "queued_at": "2026-12-25T01:06:13Z"
+  },
+  {
+   "slug": "SpeedyFantasticHerbsBatChest-6OCIIBA3opDpUK2M",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/SpeedyFantasticHerbsBatChest-6OCIIBA3opDpUK2M",
+   "title": "soldado caido",
+   "duration": 40.064,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1844,
+   "flags": [
+    "music spans 5 (ratio 20%)",
+    "cutscene-like frames 45%"
+   ],
+   "vod_id": "2946312362",
+   "vod_offset": 11612.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 54.04,
+    "preroll_seconds": 13.97,
+    "words": 39,
+    "language": "es",
+    "music_ratio": 0.133,
+    "spike_ratio": 2.9,
+    "peak_at": 33.25,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.929,
+    "avg_word_prob": 0.513,
+    "energy": 0.262,
+    "review": {
+     "frames": 16,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 24.66,
+     "payoff_start": 31.8,
+     "payoff_peak": 33.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 24445129,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/938060488",
+    "release": "pkg-SpeedyFantasticHerbsBatChest-6OCIIBA3opDpUK2M-1798166001",
+    "name": "pkg-SpeedyFantasticHerbsBatChest-6OCIIBA3opDpUK2M.tar.gz",
+    "sha256": "8a11110a534754c9acb8aa925007b200f6c19ff402bea4f1c82d506e306154d8"
+   },
+   "energy": 0.262,
+   "queued_at": "2026-12-25T02:33:35Z"
   }
  ]
 }
