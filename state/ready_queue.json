@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T05:57:14Z",
+ "updated_at": "2026-12-25T06:03:47Z",
  "queue": [
   {
    "slug": "FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8",
@@ -809,73 +809,6 @@
    },
    "energy": 0.387,
    "queued_at": "2026-12-25T03:33:15Z"
-  },
-  {
-   "slug": "vod2966399597-14128",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/videos/2966399597?t=3h55m28s",
-   "title": "",
-   "duration": 32.0,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2632,
-   "flags": [
-    "cutscene-like frames 53%"
-   ],
-   "vod_id": "2966399597",
-   "vod_offset": 14160.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 45.97,
-    "preroll_seconds": 13.97,
-    "words": 122,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 2.47,
-    "peak_at": 36.5,
-    "tail_silent_ratio": 0.708,
-    "sheets": 3,
-    "language_probability": 0.987,
-    "avg_word_prob": 0.805,
-    "energy": 0.376,
-    "kind": "vod_spike",
-    "chat": {
-     "peak": 14152.0,
-     "onset": 14152.0,
-     "ratio": 2.35,
-     "rate": 2.67,
-     "hype": 0.17
-    },
-    "review": {
-     "frames": 15,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 19.9,
-     "payoff_start": 27.7,
-     "payoff_peak": 27.95
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 12896914,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/926114792",
-    "release": "pkg-vod2966399597-14128-1798005615",
-    "name": "pkg-vod2966399597-14128.tar.gz",
-    "sha256": "901a1fc9d76f63c8e94252e4e0503d9cdb0a041e4d0610fe169ce9d14331ea91"
-   },
-   "kind": "vod_spike",
-   "energy": 0.376,
-   "chat": {
-    "peak": 14152.0,
-    "onset": 14152.0,
-    "ratio": 2.35,
-    "rate": 2.67,
-    "hype": 0.17
-   },
-   "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
-   "clip_start": 14128.0,
-   "queued_at": "2026-12-23T06:01:05Z"
   },
   {
    "slug": "ExquisiteGentleSangCoolStoryBob-MsxyWQm6q5iB--xA",
