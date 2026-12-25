@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T07:56:26Z",
+ "updated_at": "2026-12-25T08:03:00Z",
  "queue": [
   {
    "slug": "FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8",
@@ -96,56 +96,6 @@
    },
    "energy": 0.549,
    "queued_at": "2026-12-23T19:18:39Z"
-  },
-  {
-   "slug": "ThoughtfulCautiousJamBabyRage-GLyryJU-0vf1Pv4E",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/ThoughtfulCautiousJamBabyRage-GLyryJU-0vf1Pv4E",
-   "title": "rubius roba el coche mas rapudo del juego GTA VI #GTAVI",
-   "duration": 39.018,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3707,
-   "flags": [
-    "music spans 1 (ratio 6%)",
-    "cutscene-like frames 33%"
-   ],
-   "vod_id": "2940532060",
-   "vod_offset": 25063.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 52.99,
-    "preroll_seconds": 13.97,
-    "words": 80,
-    "language": "es",
-    "music_ratio": 0.045,
-    "spike_ratio": 5.55,
-    "peak_at": 51.5,
-    "tail_silent_ratio": 0.042,
-    "sheets": 3,
-    "language_probability": 0.983,
-    "avg_word_prob": 0.68,
-    "energy": 0.528,
-    "review": {
-     "frames": 10,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 44.7,
-     "payoff_start": 50.7,
-     "payoff_peak": 51.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 30308129,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/926645869",
-    "release": "pkg-ThoughtfulCautiousJamBabyRage-GLyryJU-0vf1Pv4E-1798012901",
-    "name": "pkg-ThoughtfulCautiousJamBabyRage-GLyryJU-0vf1Pv4E.tar.gz",
-    "sha256": "7a0f7f4328ea8e65f2db52c898fe4ee7673a4313d321f54e27ef1b9d938e443d"
-   },
-   "energy": 0.528,
-   "queued_at": "2026-12-23T08:01:51Z"
   },
   {
    "slug": "FuriousRelatedHareSquadGoals-dehJVplFtYPsKeZt",
