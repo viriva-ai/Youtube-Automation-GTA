@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T14:55:31Z",
+ "updated_at": "2026-12-25T14:59:09Z",
  "queue": [
   {
    "slug": "FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8",
@@ -241,55 +241,6 @@
    "queued_at": "2026-12-24T18:30:39Z"
   },
   {
-   "slug": "BlueAnnoyingAlfalfaMau5-MYnLT9qDNcM2Bpi7",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/BlueAnnoyingAlfalfaMau5-MYnLT9qDNcM2Bpi7",
-   "title": "NIKO!!!!!!!!!!",
-   "duration": 46.037,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3517,
-   "flags": [
-    "music spans 1 (ratio 7%)"
-   ],
-   "vod_id": "2966399597",
-   "vod_offset": 5415.0,
-   "preroll_seconds": 13.93,
-   "metrics": {
-    "duration": 59.97,
-    "preroll_seconds": 13.93,
-    "words": 83,
-    "language": "en",
-    "music_ratio": 0.04,
-    "spike_ratio": 5.82,
-    "peak_at": 25.5,
-    "tail_silent_ratio": 0.208,
-    "sheets": 3,
-    "language_probability": 0.992,
-    "avg_word_prob": 0.767,
-    "energy": 0.498,
-    "review": {
-     "frames": 15,
-     "flags": 3
-    },
-    "narration": {
-     "setup_start": 27.0,
-     "payoff_start": 33.0,
-     "payoff_peak": 33.65
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.93,
-    "bytes": 16888067,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/937441818",
-    "release": "pkg-BlueAnnoyingAlfalfaMau5-MYnLT9qDNcM2Bpi7-1798156696",
-    "name": "pkg-BlueAnnoyingAlfalfaMau5-MYnLT9qDNcM2Bpi7.tar.gz",
-    "sha256": "ccd2695c9496d53c3cdc0a8fe61cd6f732f483a052988a9102d50b670035ab1f"
-   },
-   "energy": 0.498,
-   "queued_at": "2026-12-24T23:58:19Z"
-  },
-  {
    "slug": "CharmingImpartialOilMVGame-nlF8KFCF4JFBWnEA",
    "channel": "rubius",
    "url": "https://www.twitch.tv/rubius/clip/CharmingImpartialOilMVGame-nlF8KFCF4JFBWnEA",
@@ -414,100 +365,6 @@
    "preroll_seconds": 13.97,
    "energy": 0.447,
    "queued_at": "2026-12-23T23:27:15Z"
-  },
-  {
-   "slug": "DullChillyBurritoKlappa-HaPA6evlHf9hSrs4",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/DullChillyBurritoKlappa-HaPA6evlHf9hSrs4",
-   "title": "brick are too good LMAO",
-   "duration": 42.583333,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2814,
-   "flags": [],
-   "vod_id": "2943926244",
-   "vod_offset": 10636.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 56.57,
-    "preroll_seconds": 13.98,
-    "words": 47,
-    "language": "en",
-    "music_ratio": 0.025,
-    "spike_ratio": 8.27,
-    "peak_at": 11.0,
-    "tail_silent_ratio": 0.083,
-    "sheets": 3,
-    "language_probability": 0.971,
-    "avg_word_prob": 0.781,
-    "energy": 0.358,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 9.88,
-     "payoff_start": 21.6,
-     "payoff_peak": 22.35
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 36026357,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/939570430",
-    "release": "pkg-DullChillyBurritoKlappa-HaPA6evlHf9hSrs4-1798188599",
-    "name": "pkg-DullChillyBurritoKlappa-HaPA6evlHf9hSrs4.tar.gz",
-    "sha256": "9952029e7cb5e206381bb646f47386e502352f43f86ce0744c740fa9cd824c48"
-   },
-   "energy": 0.358,
-   "queued_at": "2026-12-25T08:50:19Z"
-  },
-  {
-   "slug": "SuaveWimpyElephantPeoplesChamp-vNI1izllJPW4Lopy",
-   "channel": "ishowspeed_yt",
-   "url": "https://www.twitch.tv/ishowspeed/clip/SuaveWimpyElephantPeoplesChamp-vNI1izllJPW4Lopy",
-   "title": "3",
-   "duration": 47.189,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2751,
-   "flags": [],
-   "vod_id": "2934870795",
-   "vod_offset": 2590.0,
-   "preroll_seconds": 12.8,
-   "metrics": {
-    "duration": 59.99,
-    "preroll_seconds": 12.8,
-    "words": 46,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 8.12,
-    "peak_at": 6.5,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.989,
-    "avg_word_prob": 0.665,
-    "energy": 0.387,
-    "review": {
-     "frames": 11,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 49.64,
-     "payoff_start": 56.5,
-     "payoff_peak": 56.85
-    }
-   },
-   "package": {
-    "preroll_seconds": 12.8,
-    "bytes": 46716295,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/938300800",
-    "release": "pkg-SuaveWimpyElephantPeoplesChamp-vNI1izllJPW4Lopy-1798169591",
-    "name": "pkg-SuaveWimpyElephantPeoplesChamp-vNI1izllJPW4Lopy.tar.gz",
-    "sha256": "38d5f1da95e8d2c1990d40a997357cee21ba8ee78a37c6db4795c9844c7c9c97"
-   },
-   "energy": 0.387,
-   "queued_at": "2026-12-25T03:33:15Z"
   },
   {
    "slug": "ExquisiteGentleSangCoolStoryBob-MsxyWQm6q5iB--xA",
