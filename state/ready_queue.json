@@ -1,6 +1,55 @@
 {
- "updated_at": "2026-12-25T01:45:24Z",
+ "updated_at": "2026-12-25T01:52:53Z",
  "queue": [
+  {
+   "slug": "FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8",
+   "title": "🚨PON COCOTEO🚨VISITA A MANDY🚨DUCHATE🚨VE AL TACON🚨PON COCOTEO🚨VISITA A MANDY🚨DUCHATE🚨VE AL TACON🚨PON COCOTEO🚨VISITA A MANDY🚨DUCHATE",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4944,
+   "flags": [
+    "cutscene-like frames 57%"
+   ],
+   "vod_id": "2944524924",
+   "vod_offset": 18328.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 44,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.53,
+    "peak_at": 24.75,
+    "tail_silent_ratio": 0.042,
+    "sheets": 3,
+    "language_probability": 0.946,
+    "avg_word_prob": 0.586,
+    "energy": 0.405,
+    "review": {
+     "frames": 15,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 17.3,
+     "payoff_start": 23.3,
+     "payoff_peak": 24.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 24048090,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/937888852",
+    "release": "pkg-FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8-1798163557",
+    "name": "pkg-FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8.tar.gz",
+    "sha256": "a31578bb14adc405907340112dd90cd66a2065a52b9b34411bd5bd1f011f0b56"
+   },
+   "energy": 0.405,
+   "queued_at": "2026-12-25T01:52:53Z"
+  },
   {
    "slug": "SassyAntediluvianEchidnaWutFace-mXRLcCO1SGvLTia6",
    "channel": "rubius",
