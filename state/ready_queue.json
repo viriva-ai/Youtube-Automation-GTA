@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T08:42:20Z",
+ "updated_at": "2026-12-25T08:50:19Z",
  "queue": [
   {
    "slug": "FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8",
@@ -546,6 +546,53 @@
    "vod_title": "FINISHING GTA 6 TONIGHT!!!!!",
    "clip_start": 30684.0,
    "queued_at": "2026-12-23T10:36:46Z"
+  },
+  {
+   "slug": "DullChillyBurritoKlappa-HaPA6evlHf9hSrs4",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/DullChillyBurritoKlappa-HaPA6evlHf9hSrs4",
+   "title": "brick are too good LMAO",
+   "duration": 42.583333,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2814,
+   "flags": [],
+   "vod_id": "2943926244",
+   "vod_offset": 10636.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 56.57,
+    "preroll_seconds": 13.98,
+    "words": 47,
+    "language": "en",
+    "music_ratio": 0.025,
+    "spike_ratio": 8.27,
+    "peak_at": 11.0,
+    "tail_silent_ratio": 0.083,
+    "sheets": 3,
+    "language_probability": 0.971,
+    "avg_word_prob": 0.781,
+    "energy": 0.358,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 9.88,
+     "payoff_start": 21.6,
+     "payoff_peak": 22.35
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 36026357,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/939570430",
+    "release": "pkg-DullChillyBurritoKlappa-HaPA6evlHf9hSrs4-1798188599",
+    "name": "pkg-DullChillyBurritoKlappa-HaPA6evlHf9hSrs4.tar.gz",
+    "sha256": "9952029e7cb5e206381bb646f47386e502352f43f86ce0744c740fa9cd824c48"
+   },
+   "energy": 0.358,
+   "queued_at": "2026-12-25T08:50:19Z"
   },
   {
    "slug": "vod2966399597-28267",
