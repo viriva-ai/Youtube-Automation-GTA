@@ -1,55 +1,6 @@
 {
- "updated_at": "2026-12-25T14:59:09Z",
+ "updated_at": "2026-12-25T15:01:48Z",
  "queue": [
-  {
-   "slug": "FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8",
-   "title": "🚨PON COCOTEO🚨VISITA A MANDY🚨DUCHATE🚨VE AL TACON🚨PON COCOTEO🚨VISITA A MANDY🚨DUCHATE🚨VE AL TACON🚨PON COCOTEO🚨VISITA A MANDY🚨DUCHATE",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.4944,
-   "flags": [
-    "cutscene-like frames 57%"
-   ],
-   "vod_id": "2944524924",
-   "vod_offset": 18328.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 44,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 5.53,
-    "peak_at": 24.75,
-    "tail_silent_ratio": 0.042,
-    "sheets": 3,
-    "language_probability": 0.946,
-    "avg_word_prob": 0.586,
-    "energy": 0.405,
-    "review": {
-     "frames": 15,
-     "flags": 3
-    },
-    "narration": {
-     "setup_start": 17.3,
-     "payoff_start": 23.3,
-     "payoff_peak": 24.15
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 24048090,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/937888852",
-    "release": "pkg-FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8-1798163557",
-    "name": "pkg-FunnyBlushingSalsifyTinyFace-OGWgOGkw1jyIUzh8.tar.gz",
-    "sha256": "a31578bb14adc405907340112dd90cd66a2065a52b9b34411bd5bd1f011f0b56"
-   },
-   "energy": 0.405,
-   "queued_at": "2026-12-25T01:52:53Z"
-  },
   {
    "slug": "SassyAntediluvianEchidnaWutFace-mXRLcCO1SGvLTia6",
    "channel": "rubius",
@@ -382,24 +333,6 @@
    "queued_at": "2026-12-23T21:16:22Z"
   },
   {
-   "slug": "KindUnsightlyYogurtSMOrc-e8zFVv0qM6LUMpyi",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/KindUnsightlyYogurtSMOrc-e8zFVv0qM6LUMpyi",
-   "title": "😎😎",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2553,
-   "flags": [
-    "music spans 4 (ratio 24%)",
-    "cutscene-like frames 40%"
-   ],
-   "vod_id": "2966399597",
-   "vod_offset": 9977.0,
-   "preroll_seconds": 13.98,
-   "energy": 0.361,
-   "queued_at": "2026-12-23T19:26:48Z"
-  },
-  {
    "slug": "TsundereAcceptableWatermelonTakeNRG-IclT5qK0Pgg29coL",
    "channel": "rubius",
    "url": "https://www.twitch.tv/rubius/clip/TsundereAcceptableWatermelonTakeNRG-IclT5qK0Pgg29coL",
@@ -497,53 +430,6 @@
    },
    "energy": 0.319,
    "queued_at": "2026-12-25T01:06:13Z"
-  },
-  {
-   "slug": "HelplessHungryMonitorVoHiYo-Xw59cFgv7YHtobTA",
-   "channel": "ishowspeed_yt",
-   "url": "https://www.twitch.tv/ishowspeed/clip/HelplessHungryMonitorVoHiYo-Xw59cFgv7YHtobTA",
-   "title": "dad",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2049,
-   "flags": [],
-   "vod_id": "2934967396",
-   "vod_offset": 910.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 80,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 1.95,
-    "peak_at": 5.25,
-    "tail_silent_ratio": 1.0,
-    "sheets": 3,
-    "language_probability": 0.928,
-    "avg_word_prob": 0.825,
-    "energy": 0.288,
-    "review": {
-     "frames": 15,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 20.86,
-     "payoff_start": 28.5,
-     "payoff_peak": 28.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 16610836,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/938245305",
-    "release": "pkg-HelplessHungryMonitorVoHiYo-Xw59cFgv7YHtobTA-1798168761",
-    "name": "pkg-HelplessHungryMonitorVoHiYo-Xw59cFgv7YHtobTA.tar.gz",
-    "sha256": "eda5159dbaff3a353aa6ac6142704c88df92952d3cb14b4b15cc31501b2b97a2"
-   },
-   "energy": 0.288,
-   "queued_at": "2026-12-25T03:19:23Z"
   },
   {
    "slug": "SpeedyFantasticHerbsBatChest-6OCIIBA3opDpUK2M",
