@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T00:58:42Z",
+ "updated_at": "2026-12-25T01:06:13Z",
  "queue": [
   {
    "slug": "SassyAntediluvianEchidnaWutFace-mXRLcCO1SGvLTia6",
@@ -1046,6 +1046,55 @@
    },
    "energy": 0.348,
    "queued_at": "2026-12-24T20:11:54Z"
+  },
+  {
+   "slug": "SteamyCleverHerbsDeIlluminati-9MpM3sx22GxnvTVr",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/SteamyCleverHerbsDeIlluminati-9MpM3sx22GxnvTVr",
+   "title": "Pero Rubiuuuu JAJAJAJA",
+   "duration": 17.816667,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2242,
+   "flags": [
+    "cutscene-like frames 72%"
+   ],
+   "vod_id": "2939504674",
+   "vod_offset": 29272.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 31.79,
+    "preroll_seconds": 13.97,
+    "words": 41,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.67,
+    "peak_at": 22.5,
+    "tail_silent_ratio": 0.458,
+    "sheets": 2,
+    "language_probability": 0.322,
+    "avg_word_prob": 0.491,
+    "energy": 0.319,
+    "review": {
+     "frames": 14,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 15.62,
+     "payoff_start": 22.1,
+     "payoff_peak": 22.45
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 11756088,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/937706016",
+    "release": "pkg-SteamyCleverHerbsDeIlluminati-9MpM3sx22GxnvTVr-1798160770",
+    "name": "pkg-SteamyCleverHerbsDeIlluminati-9MpM3sx22GxnvTVr.tar.gz",
+    "sha256": "810b3f16d0820a1a7c501bec1cb74f31efa1cdf55f39d9a9c305fe4107f1a2a9"
+   },
+   "energy": 0.319,
+   "queued_at": "2026-12-25T01:06:13Z"
   }
  ]
 }
