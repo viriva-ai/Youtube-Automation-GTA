@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-25T19:27:49Z",
-  "generated_at_ist": "2026-12-26 00:57 IST",
+  "generated_at_utc": "2026-12-26T07:47:48Z",
+  "generated_at_ist": "2026-12-26 13:17 IST",
   "sources": {
-    "search_rows": 118,
+    "search_rows": 132,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -81,23 +81,55 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 46,
-    "sample_fresh_7d": 44,
-    "history_hour_sample": 406,
+    "sample_shorts": 62,
+    "sample_fresh_7d": 60,
+    "history_hour_sample": 420,
     "top_recent_shorts": [
       {
-        "id": "qmlMJO3UnP0",
-        "title": "I Added a K9 Unit to My GTA 6 Police Mod | Florinida FR 0.8.0",
-        "channel": "Its MK1",
-        "views": 637,
-        "duration_s": 68,
-        "age_hours": 23.0
+        "id": "KMQzSr1VKEg",
+        "title": "RIDE OR DIE | GTA 6 Jason & Lucia Cinematic [5K]",
+        "channel": "Logic Films",
+        "views": 33100,
+        "duration_s": 82,
+        "age_hours": 144.0
+      },
+      {
+        "id": "MkG_8xcQ_Oo",
+        "title": "Rudra's truth is finally out 😱",
+        "channel": "Crazy_muzic",
+        "views": 3919,
+        "duration_s": 41,
+        "age_hours": 24.0
+      },
+      {
+        "id": "YddpGkiiDyQ",
+        "title": "Dad Caught Him Playing GTA 6 on Christmas and Let Him PLAY ALL NIGHT! | Klasky Csupo Effects",
+        "channel": "SharpFx",
+        "views": 1950,
+        "duration_s": 66,
+        "age_hours": 24.0
+      },
+      {
+        "id": "AA94HNkzbMQ",
+        "title": "GTA VI - Steam Deck Short Gameplay Beta 6",
+        "channel": "John Eagle (MASTER RACE)",
+        "views": 354,
+        "duration_s": 73,
+        "age_hours": 11.0
+      },
+      {
+        "id": "mgRkVfLDPx8",
+        "title": "GTA 6 WASN'T EVEN NOMINATED! The real GAME OF THE YEAR list?",
+        "channel": "Cortes do Davy Jones [OFICIAL]",
+        "views": 3163,
+        "duration_s": 69,
+        "age_hours": 120.0
       },
       {
         "id": "P6LWhVCIRyg",
         "title": "GTA 6 and BURPS",
         "channel": "Secret Fox",
-        "views": 3149,
+        "views": 3190,
         "duration_s": 61,
         "age_hours": 144.0
       },
@@ -105,7 +137,7 @@
         "id": "tAHfmEuhQ0U",
         "title": "GTA 6 - NEW Invisible Torso & Arms Glitch For Lucia! (Easy Tutorial)",
         "channel": "Game Time Live",
-        "views": 1801,
+        "views": 1841,
         "duration_s": 90,
         "age_hours": 120.0
       },
@@ -113,152 +145,134 @@
         "id": "01-vT5Ntgak",
         "title": "Updated Version First Person Glitch GTA 6",
         "channel": "TMK",
-        "views": 1076,
+        "views": 1148,
         "duration_s": 54,
         "age_hours": 120.0
-      },
-      {
-        "id": "eN69j8Q1a7U",
-        "title": "GTA 6 | ♥♥ | Take that, take that | from",
-        "channel": "Yosy de Galicia",
-        "views": 430,
-        "duration_s": 36,
-        "age_hours": 48.0
-      },
-      {
-        "id": "GS1-yoO2xBs",
-        "title": "GTA 6 - Jason Tek",
-        "channel": "Husowap",
-        "views": 459,
-        "duration_s": 61,
-        "age_hours": 144.0
-      },
-      {
-        "id": "wpwCstdVabs",
-        "title": "Rusha from YHC gets jailed 🤣",
-        "channel": "Crazy_muzic",
-        "views": 422,
-        "duration_s": 60,
-        "age_hours": 144.0
-      },
-      {
-        "id": "pJ54KtkDsXU",
-        "title": "Lucia Crazy Fight Outside Gym With Bodybuilders",
-        "channel": "Game Cave",
-        "views": 51,
-        "duration_s": 54,
-        "age_hours": 21.0
       }
     ],
     "trending_this_week": [
       {
         "keyword": "lucia",
-        "score": 2.5,
-        "videos": 6
-      },
-      {
-        "keyword": "glitch",
-        "score": 2.2,
-        "videos": 2
-      },
-      {
-        "keyword": "police",
-        "score": 1.49,
-        "videos": 2
+        "score": 3.93,
+        "videos": 5
       },
       {
         "keyword": "jason",
-        "score": 1.09,
-        "videos": 3
+        "score": 3.64,
+        "videos": 6
       },
       {
-        "keyword": "edit",
-        "score": 0.85,
+        "keyword": "cinematic",
+        "score": 2.81,
         "videos": 2
       },
       {
-        "keyword": "crazy",
-        "score": 0.59,
+        "keyword": "glitch",
+        "score": 2.78,
         "videos": 4
       },
       {
-        "keyword": "easter",
-        "score": 0.16,
+        "keyword": "car",
+        "score": 0.91,
+        "videos": 3
+      },
+      {
+        "keyword": "insane",
+        "score": 0.88,
         "videos": 2
       },
       {
-        "keyword": "egg",
-        "score": 0.16,
+        "keyword": "money",
+        "score": 0.5,
         "videos": 2
       },
       {
-        "keyword": "city",
-        "score": 0.07,
-        "videos": 2
+        "keyword": "scene",
+        "score": 0.41,
+        "videos": 3
       },
       {
         "keyword": "vice",
-        "score": 0.07,
+        "score": 0.41,
+        "videos": 2
+      },
+      {
+        "keyword": "wrong",
+        "score": 0.39,
         "videos": 2
       }
     ],
     "title_patterns_observed": {
-      "sample": 46,
+      "sample": 62,
       "styles": [
         {
           "style": "first_time",
-          "share_top": 0.12,
-          "share_all": 0.07,
-          "lift": 1.8,
+          "share_top": 0.09,
+          "share_all": 0.05,
+          "lift": 1.88,
           "example": "GTA 6 - NEW Invisible Torso & Arms Glitch For Lucia! (Easy Tutorial)"
         },
         {
+          "style": "how_to",
+          "share_top": 0.14,
+          "share_all": 0.08,
+          "lift": 1.69,
+          "example": "GTA 6 - NEW Invisible Torso & Arms Glitch For Lucia! (Easy Tutorial)"
+        },
+        {
+          "style": "question",
+          "share_top": 0.05,
+          "share_all": 0.05,
+          "lift": 0.94,
+          "example": "GTA 6 WASN'T EVEN NOMINATED! The real GAME OF THE YEAR list?"
+        },
+        {
           "style": "emoji",
-          "share_top": 0.24,
-          "share_all": 0.43,
-          "lift": 0.54,
-          "example": "GTA 6 | ♥♥ | Take that, take that | from"
+          "share_top": 0.45,
+          "share_all": 0.56,
+          "lift": 0.81,
+          "example": "Rudra's truth is finally out 😱"
         },
         {
           "style": "all_caps_shout",
-          "share_top": 0.06,
-          "share_all": 0.26,
-          "lift": 0.23,
+          "share_top": 0.18,
+          "share_all": 0.23,
+          "lift": 0.81,
           "example": "LUCIA CALLS OUT JASON | GTAVI"
         }
       ],
       "stats": {
         "top_median_hook_chars": 41.0,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.24,
-        "top_n": 17
+        "top_emoji_share": 0.45,
+        "top_n": 22
       }
     },
     "hour_score_ist": {
-      "00": 0.598,
-      "01": 0.635,
-      "02": 0.848,
-      "03": 0.669,
-      "04": 0.414,
-      "05": 0.318,
-      "06": 0.377,
-      "07": 0.434,
-      "08": 0.367,
-      "09": 0.211,
+      "00": 0.575,
+      "01": 0.713,
+      "02": 0.92,
+      "03": 0.734,
+      "04": 0.372,
+      "05": 0.274,
+      "06": 0.336,
+      "07": 0.384,
+      "08": 0.33,
+      "09": 0.189,
       "10": 0.08,
-      "11": 0.127,
-      "12": 0.53,
-      "13": 0.528,
-      "14": 0.68,
-      "15": 0.546,
-      "16": 0.579,
-      "17": 0.607,
-      "18": 0.482,
-      "19": 0.515,
-      "20": 0.615,
-      "21": 0.687,
-      "22": 0.674,
-      "23": 0.492
+      "11": 0.114,
+      "12": 0.464,
+      "13": 0.461,
+      "14": 0.604,
+      "15": 0.492,
+      "16": 0.518,
+      "17": 0.542,
+      "18": 0.439,
+      "19": 0.525,
+      "20": 0.627,
+      "21": 0.694,
+      "22": 0.639,
+      "23": 0.462
     }
   },
   "recommendations": {
@@ -266,19 +280,19 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.758,
+        "score": 0.827,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 21,
         "end_hour": 23,
-        "score": 0.681,
+        "score": 0.666,
         "label": "21:00-23:00 IST"
       },
       {
         "start_hour": 0,
         "end_hour": 2,
-        "score": 0.617,
+        "score": 0.644,
         "label": "00:00-02:00 IST"
       }
     ],
@@ -288,39 +302,37 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 406,
+      "market_sample": 420,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
       "lucia",
-      "glitch",
-      "police",
       "jason",
-      "edit",
-      "crazy",
-      "easter",
-      "egg",
-      "city",
+      "cinematic",
+      "glitch",
+      "car",
+      "insane",
+      "money",
+      "scene",
       "vice",
-      "linas013",
-      "went"
+      "wrong",
+      "moments",
+      "funny"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
-      "#GTAVI",
-      "#RockstarGames",
-      "#Gaming",
+      "#gta",
       "#gta6clips",
-      "#gta"
+      "#Gaming"
     ],
     "title_patterns": [
       {
         "name": "first_time_moment",
         "template": "<Streamer>'s first <thing> in GTA 6",
         "example": "CaseOh's first motorbike ride in GTA 6",
-        "market_lift": 1.8,
+        "market_lift": 1.88,
         "rule": "only when it truly is a first for the streamer in this stream"
       },
       {
@@ -349,7 +361,7 @@
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 60.0,
+      "median_top_s": 60.5,
       "source": "market top performers"
     },
     "guardrails": [
