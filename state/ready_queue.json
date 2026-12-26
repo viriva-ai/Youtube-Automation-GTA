@@ -1,6 +1,53 @@
 {
- "updated_at": "2026-12-26T00:05:09Z",
+ "updated_at": "2026-12-26T00:12:49Z",
  "queue": [
+  {
+   "slug": "PuzzledEasyKumquatCclamChamp-XaT-UO2ZGX_xuq25",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/PuzzledEasyKumquatCclamChamp-XaT-UO2ZGX_xuq25",
+   "title": "middle portion of GTA6",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3877,
+   "flags": [],
+   "vod_id": "2932319814",
+   "vod_offset": 6030.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 46,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 7.15,
+    "peak_at": 12.25,
+    "tail_silent_ratio": 0.208,
+    "sheets": 3,
+    "language_probability": 0.991,
+    "avg_word_prob": 0.779,
+    "energy": 0.543,
+    "review": {
+     "frames": 13,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 32.0,
+     "payoff_start": 38.0,
+     "payoff_peak": 39.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 41873147,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/943484372",
+    "release": "pkg-PuzzledEasyKumquatCclamChamp-XaT-UO2ZGX_xuq25-1798243966",
+    "name": "pkg-PuzzledEasyKumquatCclamChamp-XaT-UO2ZGX_xuq25.tar.gz",
+    "sha256": "ea70d6c089633451ef762e64a4c71c1526c3e3a38cd986356869bd078b58da4c"
+   },
+   "energy": 0.543,
+   "queued_at": "2026-12-26T00:12:49Z"
+  },
   {
    "slug": "EasyAdorableSpindleKappaRoss-2_1EU8me2cwz03Ic",
    "channel": "rubius",
