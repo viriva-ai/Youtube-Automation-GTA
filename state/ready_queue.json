@@ -1,6 +1,53 @@
 {
- "updated_at": "2026-12-26T23:03:34Z",
+ "updated_at": "2026-12-26T23:10:59Z",
  "queue": [
+  {
+   "slug": "GiantKnottySkirretRlyTho-03GzFd-bkNhUJMcr",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/GiantKnottySkirretRlyTho-03GzFd-bkNhUJMcr",
+   "title": "milk",
+   "duration": 10.432,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2191,
+   "flags": [],
+   "vod_id": "2940532060",
+   "vod_offset": 17861.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 24.41,
+    "preroll_seconds": 13.98,
+    "words": 12,
+    "language": "es",
+    "music_ratio": 0.059,
+    "spike_ratio": 7.53,
+    "peak_at": 23.75,
+    "tail_silent_ratio": 0.167,
+    "sheets": 2,
+    "language_probability": 0.959,
+    "avg_word_prob": 0.763,
+    "energy": 0.312,
+    "review": {
+     "frames": 8,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 17.4,
+     "payoff_start": 23.4,
+     "payoff_peak": 23.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 9108950,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/949123393",
+    "release": "pkg-GiantKnottySkirretRlyTho-03GzFd-bkNhUJMcr-1798326654",
+    "name": "pkg-GiantKnottySkirretRlyTho-03GzFd-bkNhUJMcr.tar.gz",
+    "sha256": "61d5cf56a64044c35a088eaa8a6f419f3e5e8a2d9ddb31146964784867690268"
+   },
+   "energy": 0.312,
+   "queued_at": "2026-12-26T23:10:59Z"
+  },
   {
    "slug": "PopularVivaciousDotterelPhilosoraptor-Hbre6nkox8aPMY0j",
    "channel": "auronplay",
