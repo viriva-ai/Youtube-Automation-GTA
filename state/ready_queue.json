@@ -1,4 +1,99 @@
 {
- "updated_at": "2026-12-26T18:01:06Z",
- "queue": []
+ "updated_at": "2026-12-26T21:55:53Z",
+ "queue": [
+  {
+   "slug": "PopularVivaciousDotterelPhilosoraptor-Hbre6nkox8aPMY0j",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/PopularVivaciousDotterelPhilosoraptor-Hbre6nkox8aPMY0j",
+   "title": "lol",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1968,
+   "flags": [],
+   "vod_id": "2946200240",
+   "vod_offset": 5520.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 49,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.81,
+    "peak_at": 3.25,
+    "tail_silent_ratio": 0.25,
+    "sheets": 3,
+    "language_probability": 0.985,
+    "avg_word_prob": 0.786,
+    "energy": 0.28,
+    "review": {
+     "frames": 9,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 35.85,
+     "payoff_start": 42.0,
+     "payoff_peak": 42.45
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 20659936,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/948823225",
+    "release": "pkg-PopularVivaciousDotterelPhilosoraptor-Hbre6nkox8aPMY0j-1798322072",
+    "name": "pkg-PopularVivaciousDotterelPhilosoraptor-Hbre6nkox8aPMY0j.tar.gz",
+    "sha256": "d7b89376bae73c7c0de5bb7f9a8f1eac995e04c2640fc7601996f133a4b1d83f"
+   },
+   "energy": 0.28,
+   "queued_at": "2026-12-26T21:55:53Z"
+  },
+  {
+   "slug": "BrainyRespectfulOysterKappaClaus-QZQYrEjJkujoSdu8",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/BrainyRespectfulOysterKappaClaus-QZQYrEjJkujoSdu8",
+   "title": "Rubius falla una ocacion",
+   "duration": 21.61,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1037,
+   "flags": [],
+   "vod_id": "2947213976",
+   "vod_offset": 9485.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 35.58,
+    "preroll_seconds": 13.97,
+    "words": 52,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.08,
+    "peak_at": 3.25,
+    "tail_silent_ratio": 0.708,
+    "sheets": 2,
+    "language_probability": 0.973,
+    "avg_word_prob": 0.58,
+    "energy": 0.147,
+    "review": {
+     "frames": 14,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 7.66,
+     "payoff_start": 15.3,
+     "payoff_peak": 16.05
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 11046087,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/948826144",
+    "release": "pkg-BrainyRespectfulOysterKappaClaus-QZQYrEjJkujoSdu8-1798322117",
+    "name": "pkg-BrainyRespectfulOysterKappaClaus-QZQYrEjJkujoSdu8.tar.gz",
+    "sha256": "9b5f4caf4e175b8b12d50df21591d12d3e3c3c8fc4b5e7e6a5c8ecc66278dfad"
+   },
+   "energy": 0.147,
+   "queued_at": "2026-12-26T21:55:53Z"
+  }
+ ]
 }
