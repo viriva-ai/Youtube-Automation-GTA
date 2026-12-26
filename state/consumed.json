@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T17:59:14Z",
+ "updated_at": "2026-12-26T18:01:06Z",
  "consumed": [
   {
    "slug": "AbstruseBoldPassionfruitFrankerZ-6E4_SZC8peKJr4au",
@@ -574,6 +574,11 @@
   {
    "slug": "SpeedyFantasticHerbsBatChest-6OCIIBA3opDpUK2M",
    "consumed_at": "2026-12-26T17:59:14Z",
+   "by": "queue-pull"
+  },
+  {
+   "slug": "CarelessHappyCattleFloof-OYWwqGFg80L5zqDH",
+   "consumed_at": "2026-12-26T18:01:06Z",
    "by": "queue-pull"
   }
  ]
