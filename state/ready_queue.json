@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T23:57:09Z",
+ "updated_at": "2026-12-26T00:05:09Z",
  "queue": [
   {
    "slug": "EasyAdorableSpindleKappaRoss-2_1EU8me2cwz03Ic",
@@ -145,6 +145,53 @@
    },
    "energy": 0.431,
    "queued_at": "2026-12-25T23:08:34Z"
+  },
+  {
+   "slug": "NimbleImpossibleDonkeyGOWSkull-8TkoCp0iuizOVU-r",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/NimbleImpossibleDonkeyGOWSkull-8TkoCp0iuizOVU-r",
+   "title": "al agua patos",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3011,
+   "flags": [],
+   "vod_id": "2941494152",
+   "vod_offset": 14330.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 28,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 9.18,
+    "peak_at": 40.25,
+    "tail_silent_ratio": 0.5,
+    "sheets": 3,
+    "language_probability": 0.983,
+    "avg_word_prob": 0.638,
+    "energy": 0.429,
+    "review": {
+     "frames": 12,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 32.9,
+     "payoff_start": 39.7,
+     "payoff_peak": 40.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 42174072,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/943454085",
+    "release": "pkg-NimbleImpossibleDonkeyGOWSkull-8TkoCp0iuizOVU-r-1798243495",
+    "name": "pkg-NimbleImpossibleDonkeyGOWSkull-8TkoCp0iuizOVU-r.tar.gz",
+    "sha256": "b8156123b4c3ff650f2af08022718947cac0363428888a6648989878ccf6528d"
+   },
+   "energy": 0.429,
+   "queued_at": "2026-12-26T00:05:09Z"
   },
   {
    "slug": "TsundereAcceptableWatermelonTakeNRG-IclT5qK0Pgg29coL",
