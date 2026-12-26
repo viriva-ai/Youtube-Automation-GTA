@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-26T07:47:48Z",
-  "generated_at_ist": "2026-12-26 13:17 IST",
+  "generated_at_utc": "2026-12-26T18:21:00Z",
+  "generated_at_ist": "2026-12-26 23:51 IST",
   "sources": {
-    "search_rows": 132,
+    "search_rows": 130,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -81,198 +81,198 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 62,
-    "sample_fresh_7d": 60,
-    "history_hour_sample": 420,
+    "sample_shorts": 61,
+    "sample_fresh_7d": 59,
+    "history_hour_sample": 433,
     "top_recent_shorts": [
-      {
-        "id": "KMQzSr1VKEg",
-        "title": "RIDE OR DIE | GTA 6 Jason & Lucia Cinematic [5K]",
-        "channel": "Logic Films",
-        "views": 33100,
-        "duration_s": 82,
-        "age_hours": 144.0
-      },
       {
         "id": "MkG_8xcQ_Oo",
         "title": "Rudra's truth is finally out 😱",
         "channel": "Crazy_muzic",
-        "views": 3919,
+        "views": 4628,
         "duration_s": 41,
-        "age_hours": 24.0
+        "age_hours": 48.0
       },
       {
         "id": "YddpGkiiDyQ",
         "title": "Dad Caught Him Playing GTA 6 on Christmas and Let Him PLAY ALL NIGHT! | Klasky Csupo Effects",
         "channel": "SharpFx",
-        "views": 1950,
+        "views": 2453,
         "duration_s": 66,
-        "age_hours": 24.0
+        "age_hours": 48.0
       },
       {
         "id": "AA94HNkzbMQ",
         "title": "GTA VI - Steam Deck Short Gameplay Beta 6",
         "channel": "John Eagle (MASTER RACE)",
-        "views": 354,
+        "views": 746,
         "duration_s": 73,
-        "age_hours": 11.0
+        "age_hours": 21.0
       },
       {
         "id": "mgRkVfLDPx8",
         "title": "GTA 6 WASN'T EVEN NOMINATED! The real GAME OF THE YEAR list?",
         "channel": "Cortes do Davy Jones [OFICIAL]",
-        "views": 3163,
+        "views": 3169,
         "duration_s": 69,
         "age_hours": 120.0
+      },
+      {
+        "id": "EvE-Greac2M",
+        "title": "Dad Wouldn't Let Him Go AND Said NO GTA 6! 😭 | Puppet Animation",
+        "channel": "SharpFx",
+        "views": 90,
+        "duration_s": 70,
+        "age_hours": 4.0
       },
       {
         "id": "P6LWhVCIRyg",
         "title": "GTA 6 and BURPS",
         "channel": "Secret Fox",
-        "views": 3190,
+        "views": 3212,
         "duration_s": 61,
-        "age_hours": 144.0
+        "age_hours": 168.0
+      },
+      {
+        "id": "SlV1iSvPfoY",
+        "title": "Dad Caught Him Studying Hard and Promised Him GTA 6! | Puppet Animation",
+        "channel": "SharpFx",
+        "views": 93,
+        "duration_s": 70,
+        "age_hours": 7.0
       },
       {
         "id": "tAHfmEuhQ0U",
         "title": "GTA 6 - NEW Invisible Torso & Arms Glitch For Lucia! (Easy Tutorial)",
         "channel": "Game Time Live",
-        "views": 1841,
+        "views": 1864,
         "duration_s": 90,
-        "age_hours": 120.0
-      },
-      {
-        "id": "01-vT5Ntgak",
-        "title": "Updated Version First Person Glitch GTA 6",
-        "channel": "TMK",
-        "views": 1148,
-        "duration_s": 54,
-        "age_hours": 120.0
+        "age_hours": 144.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "lucia",
-        "score": 3.93,
-        "videos": 5
+        "keyword": "dad",
+        "score": 4.24,
+        "videos": 3
       },
       {
-        "keyword": "jason",
-        "score": 3.64,
-        "videos": 6
+        "keyword": "him",
+        "score": 4.24,
+        "videos": 3
       },
       {
-        "keyword": "cinematic",
-        "score": 2.81,
+        "keyword": "let",
+        "score": 3.09,
+        "videos": 2
+      },
+      {
+        "keyword": "caught",
+        "score": 2.87,
+        "videos": 3
+      },
+      {
+        "keyword": "animation",
+        "score": 2.53,
+        "videos": 2
+      },
+      {
+        "keyword": "puppet",
+        "score": 2.53,
         "videos": 2
       },
       {
         "keyword": "glitch",
-        "score": 2.78,
-        "videos": 4
-      },
-      {
-        "keyword": "car",
-        "score": 0.91,
+        "score": 2.29,
         "videos": 3
       },
       {
-        "keyword": "insane",
-        "score": 0.88,
-        "videos": 2
+        "keyword": "lucia",
+        "score": 1.71,
+        "videos": 6
       },
       {
-        "keyword": "money",
-        "score": 0.5,
-        "videos": 2
+        "keyword": "jason",
+        "score": 1.53,
+        "videos": 5
       },
       {
-        "keyword": "scene",
+        "keyword": "selfie",
         "score": 0.41,
-        "videos": 3
-      },
-      {
-        "keyword": "vice",
-        "score": 0.41,
-        "videos": 2
-      },
-      {
-        "keyword": "wrong",
-        "score": 0.39,
         "videos": 2
       }
     ],
     "title_patterns_observed": {
-      "sample": 62,
+      "sample": 61,
       "styles": [
+        {
+          "style": "how_to",
+          "share_top": 0.09,
+          "share_all": 0.05,
+          "lift": 1.85,
+          "example": "GTA 6 - NEW Invisible Torso & Arms Glitch For Lucia! (Easy Tutorial)"
+        },
         {
           "style": "first_time",
           "share_top": 0.09,
-          "share_all": 0.05,
-          "lift": 1.88,
-          "example": "GTA 6 - NEW Invisible Torso & Arms Glitch For Lucia! (Easy Tutorial)"
-        },
-        {
-          "style": "how_to",
-          "share_top": 0.14,
           "share_all": 0.08,
-          "lift": 1.69,
+          "lift": 1.11,
           "example": "GTA 6 - NEW Invisible Torso & Arms Glitch For Lucia! (Easy Tutorial)"
         },
         {
-          "style": "question",
+          "style": "action_then_twist",
           "share_top": 0.05,
           "share_all": 0.05,
-          "lift": 0.94,
-          "example": "GTA 6 WASN'T EVEN NOMINATED! The real GAME OF THE YEAR list?"
-        },
-        {
-          "style": "emoji",
-          "share_top": 0.45,
-          "share_all": 0.56,
-          "lift": 0.81,
-          "example": "Rudra's truth is finally out 😱"
+          "lift": 0.92,
+          "example": "She Flamed Me, Then Jason Jumped The Queue | GTA 6"
         },
         {
           "style": "all_caps_shout",
           "share_top": 0.18,
-          "share_all": 0.23,
-          "lift": 0.81,
+          "share_all": 0.28,
+          "lift": 0.65,
           "example": "LUCIA CALLS OUT JASON | GTAVI"
+        },
+        {
+          "style": "emoji",
+          "share_top": 0.32,
+          "share_all": 0.51,
+          "lift": 0.63,
+          "example": "Rudra's truth is finally out 😱"
         }
       ],
       "stats": {
-        "top_median_hook_chars": 41.0,
+        "top_median_hook_chars": 41.5,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.45,
+        "top_emoji_share": 0.32,
         "top_n": 22
       }
     },
     "hour_score_ist": {
-      "00": 0.575,
-      "01": 0.713,
+      "00": 0.552,
+      "01": 0.706,
       "02": 0.92,
-      "03": 0.734,
-      "04": 0.372,
-      "05": 0.274,
-      "06": 0.336,
-      "07": 0.384,
-      "08": 0.33,
-      "09": 0.189,
+      "03": 0.728,
+      "04": 0.345,
+      "05": 0.267,
+      "06": 0.343,
+      "07": 0.431,
+      "08": 0.36,
+      "09": 0.214,
       "10": 0.08,
-      "11": 0.114,
-      "12": 0.464,
-      "13": 0.461,
-      "14": 0.604,
-      "15": 0.492,
-      "16": 0.518,
-      "17": 0.542,
-      "18": 0.439,
-      "19": 0.525,
-      "20": 0.627,
-      "21": 0.694,
-      "22": 0.639,
-      "23": 0.462
+      "11": 0.177,
+      "12": 0.554,
+      "13": 0.512,
+      "14": 0.627,
+      "15": 0.581,
+      "16": 0.607,
+      "17": 0.611,
+      "18": 0.493,
+      "19": 0.576,
+      "20": 0.679,
+      "21": 0.681,
+      "22": 0.623,
+      "23": 0.446
     }
   },
   "recommendations": {
@@ -280,19 +280,19 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.827,
+        "score": 0.824,
         "label": "02:00-04:00 IST"
       },
       {
-        "start_hour": 21,
-        "end_hour": 23,
-        "score": 0.666,
-        "label": "21:00-23:00 IST"
+        "start_hour": 20,
+        "end_hour": 22,
+        "score": 0.68,
+        "label": "20:00-22:00 IST"
       },
       {
         "start_hour": 0,
         "end_hour": 2,
-        "score": 0.644,
+        "score": 0.629,
         "label": "00:00-02:00 IST"
       }
     ],
@@ -302,45 +302,39 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 420,
+      "market_sample": 433,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
+      "dad",
+      "him",
+      "let",
+      "caught",
+      "animation",
+      "puppet",
+      "glitch",
       "lucia",
       "jason",
-      "cinematic",
-      "glitch",
-      "car",
-      "insane",
-      "money",
-      "scene",
-      "vice",
-      "wrong",
+      "selfie",
       "moments",
-      "funny"
+      "scene"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
+      "#GTAVI",
       "#gta",
-      "#gta6clips",
-      "#Gaming"
+      "#Gaming",
+      "#gta6clips"
     ],
     "title_patterns": [
       {
         "name": "first_time_moment",
         "template": "<Streamer>'s first <thing> in GTA 6",
         "example": "CaseOh's first motorbike ride in GTA 6",
-        "market_lift": 1.88,
+        "market_lift": 1.11,
         "rule": "only when it truly is a first for the streamer in this stream"
-      },
-      {
-        "name": "streamer_action_twist",
-        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
-        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": null,
-        "rule": "front-load the streamer name, hook <= 41 chars"
       },
       {
         "name": "streamer_found_discovery",
@@ -355,13 +349,20 @@
         "example": "xQc reacts to GTA 6's jail intro",
         "market_lift": null,
         "rule": "only when the clip is mostly the reaction"
+      },
+      {
+        "name": "streamer_action_twist",
+        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
+        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
+        "market_lift": 0.92,
+        "rule": "front-load the streamer name, hook <= 41 chars"
       }
     ],
     "title_hook_max_chars": 41,
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 60.5,
+      "median_top_s": 66.5,
       "source": "market top performers"
     },
     "guardrails": [
