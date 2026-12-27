@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-27T07:45:07Z",
-  "generated_at_ist": "2026-12-27 13:15 IST",
+  "generated_at_utc": "2026-12-27T18:35:28Z",
+  "generated_at_ist": "2026-12-28 00:05 IST",
   "sources": {
-    "search_rows": 132,
+    "search_rows": 134,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -81,198 +81,198 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 57,
-    "sample_fresh_7d": 54,
-    "history_hour_sample": 442,
+    "sample_shorts": 64,
+    "sample_fresh_7d": 61,
+    "history_hour_sample": 463,
     "top_recent_shorts": [
       {
         "id": "ecCnK48uq6Y",
         "title": "IS GTA 6 ALREADY DEAD?",
         "channel": "Cortes do Davy Jones [OFICIAL]",
-        "views": 48937,
+        "views": 63568,
         "duration_s": 82,
-        "age_hours": 10.0
+        "age_hours": 21.0
+      },
+      {
+        "id": "DFRfPUHvwFE",
+        "title": "The Guys Are DESPERATE for a Vanoss Crew Reference in GTA 6",
+        "channel": "Nogla Clips",
+        "views": 20944,
+        "duration_s": 82,
+        "age_hours": 96.0
+      },
+      {
+        "id": "JlYkx4TmSiY",
+        "title": "GTA 6 Ocelot Jugular Location Guide (Randy's Wish List) - Bloodless Race Version",
+        "channel": "360GameTV",
+        "views": 32797,
+        "duration_s": 69,
+        "age_hours": 168.0
       },
       {
         "id": "MkG_8xcQ_Oo",
         "title": "Rudra's truth is finally out 😱",
         "channel": "Crazy_muzic",
-        "views": 5210,
+        "views": 5945,
         "duration_s": 41,
-        "age_hours": 48.0
+        "age_hours": 72.0
       },
       {
         "id": "YddpGkiiDyQ",
         "title": "Dad Caught Him Playing GTA 6 on Christmas and Let Him PLAY ALL NIGHT! | Klasky Csupo Effects",
         "channel": "SharpFx",
-        "views": 3259,
+        "views": 3721,
         "duration_s": 66,
-        "age_hours": 48.0
+        "age_hours": 72.0
       },
       {
         "id": "EvE-Greac2M",
         "title": "Dad Wouldn't Let Him Go AND Said NO GTA 6! 😭 | Puppet Animation",
         "channel": "SharpFx",
-        "views": 468,
+        "views": 1034,
         "duration_s": 70,
-        "age_hours": 17.0
+        "age_hours": 24.0
       },
       {
-        "id": "mgRkVfLDPx8",
-        "title": "GTA 6 WASN'T EVEN NOMINATED! The real GAME OF THE YEAR list?",
-        "channel": "Cortes do Davy Jones [OFICIAL]",
-        "views": 3179,
-        "duration_s": 69,
-        "age_hours": 144.0
-      },
-      {
-        "id": "SlV1iSvPfoY",
-        "title": "Dad Caught Him Studying Hard and Promised Him GTA 6! | Puppet Animation",
+        "id": "HWI2VC2WYHk",
+        "title": "He Finally Got to Play GTA 6... Then the Power Went Out! 😭 | Puppet Animation",
         "channel": "SharpFx",
-        "views": 312,
+        "views": 122,
         "duration_s": 70,
-        "age_hours": 21.0
+        "age_hours": 4.0
       },
       {
         "id": "tAHfmEuhQ0U",
         "title": "GTA 6 - NEW Invisible Torso & Arms Glitch For Lucia! (Easy Tutorial)",
         "channel": "Game Time Live",
-        "views": 1896,
+        "views": 1910,
         "duration_s": 90,
-        "age_hours": 144.0
-      },
-      {
-        "id": "eN69j8Q1a7U",
-        "title": "GTA 6 | ♥♥ | Take that, take that | from",
-        "channel": "Yosy de Galicia",
-        "views": 706,
-        "duration_s": 36,
-        "age_hours": 96.0
+        "age_hours": 168.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "dad",
-        "score": 4.49,
-        "videos": 3
-      },
-      {
-        "keyword": "him",
-        "score": 4.49,
-        "videos": 3
-      },
-      {
-        "keyword": "let",
-        "score": 3.29,
+        "keyword": "finally",
+        "score": 3.42,
         "videos": 2
       },
       {
-        "keyword": "caught",
-        "score": 3.06,
-        "videos": 3
+        "keyword": "let",
+        "score": 3.37,
+        "videos": 2
+      },
+      {
+        "keyword": "him",
+        "score": 3.37,
+        "videos": 2
+      },
+      {
+        "keyword": "dad",
+        "score": 3.37,
+        "videos": 2
       },
       {
         "keyword": "animation",
-        "score": 2.66,
+        "score": 3.14,
         "videos": 2
       },
       {
         "keyword": "puppet",
-        "score": 2.66,
+        "score": 3.14,
         "videos": 2
       },
       {
-        "keyword": "lucia",
-        "score": 2.01,
-        "videos": 6
-      },
-      {
         "keyword": "night",
-        "score": 1.85,
+        "score": 1.72,
         "videos": 2
       },
       {
         "keyword": "glitch",
-        "score": 1.76,
-        "videos": 4
+        "score": 1.67,
+        "videos": 5
       },
       {
-        "keyword": "invisible",
+        "keyword": "went",
         "score": 1.52,
+        "videos": 2
+      },
+      {
+        "keyword": "power",
+        "score": 1.5,
         "videos": 2
       }
     ],
     "title_patterns_observed": {
-      "sample": 57,
+      "sample": 64,
       "styles": [
         {
-          "style": "question",
-          "share_top": 0.15,
-          "share_all": 0.07,
-          "lift": 2.14,
-          "example": "IS GTA 6 ALREADY DEAD?"
+          "style": "how_to",
+          "share_top": 0.22,
+          "share_all": 0.14,
+          "lift": 1.55,
+          "example": "GTA 6 Ocelot Jugular Location Guide (Randy's Wish List) - Bloodless Race Version"
         },
         {
-          "style": "how_to",
-          "share_top": 0.15,
-          "share_all": 0.11,
-          "lift": 1.43,
-          "example": "GTA 6 - NEW Invisible Torso & Arms Glitch For Lucia! (Easy Tutorial)"
+          "style": "question",
+          "share_top": 0.09,
+          "share_all": 0.09,
+          "lift": 0.93,
+          "example": "IS GTA 6 ALREADY DEAD?"
         },
         {
           "style": "first_time",
-          "share_top": 0.05,
+          "share_top": 0.04,
           "share_all": 0.05,
-          "lift": 0.95,
+          "lift": 0.93,
           "example": "GTA 6 - NEW Invisible Torso & Arms Glitch For Lucia! (Easy Tutorial)"
         },
         {
-          "style": "all_caps_shout",
-          "share_top": 0.2,
-          "share_all": 0.23,
-          "lift": 0.88,
-          "example": "IS GTA 6 ALREADY DEAD?"
+          "style": "emoji",
+          "share_top": 0.48,
+          "share_all": 0.55,
+          "lift": 0.87,
+          "example": "Rudra's truth is finally out 😱"
         },
         {
-          "style": "emoji",
-          "share_top": 0.4,
-          "share_all": 0.53,
-          "lift": 0.76,
-          "example": "Rudra's truth is finally out 😱"
+          "style": "all_caps_shout",
+          "share_top": 0.17,
+          "share_all": 0.23,
+          "lift": 0.74,
+          "example": "IS GTA 6 ALREADY DEAD?"
         }
       ],
       "stats": {
-        "top_median_hook_chars": 48.5,
+        "top_median_hook_chars": 49.0,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.4,
-        "top_n": 20
+        "top_emoji_share": 0.48,
+        "top_n": 23
       }
     },
     "hour_score_ist": {
-      "00": 0.471,
-      "01": 0.565,
+      "00": 0.506,
+      "01": 0.571,
       "02": 0.92,
-      "03": 0.765,
-      "04": 0.448,
-      "05": 0.194,
-      "06": 0.265,
-      "07": 0.313,
-      "08": 0.274,
-      "09": 0.154,
+      "03": 0.768,
+      "04": 0.463,
+      "05": 0.218,
+      "06": 0.286,
+      "07": 0.325,
+      "08": 0.281,
+      "09": 0.16,
       "10": 0.08,
-      "11": 0.137,
-      "12": 0.388,
-      "13": 0.363,
-      "14": 0.443,
-      "15": 0.431,
-      "16": 0.454,
-      "17": 0.497,
-      "18": 0.407,
-      "19": 0.458,
-      "20": 0.541,
-      "21": 0.559,
-      "22": 0.531,
-      "23": 0.392
+      "11": 0.177,
+      "12": 0.405,
+      "13": 0.414,
+      "14": 0.467,
+      "15": 0.429,
+      "16": 0.446,
+      "17": 0.49,
+      "18": 0.425,
+      "19": 0.525,
+      "20": 0.597,
+      "21": 0.608,
+      "22": 0.554,
+      "23": 0.42
     }
   },
   "recommendations": {
@@ -280,19 +280,19 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.842,
+        "score": 0.844,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 20,
         "end_hour": 22,
-        "score": 0.55,
+        "score": 0.603,
         "label": "20:00-22:00 IST"
       },
       {
         "start_hour": 0,
         "end_hour": 2,
-        "score": 0.518,
+        "score": 0.539,
         "label": "00:00-02:00 IST"
       }
     ],
@@ -302,29 +302,31 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 442,
+      "market_sample": 463,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
-      "dad",
-      "him",
+      "finally",
       "let",
-      "caught",
+      "him",
+      "dad",
       "animation",
       "puppet",
-      "lucia",
       "night",
       "glitch",
+      "went",
+      "power",
       "invisible",
-      "real",
-      "jason"
+      "lucia"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
-      "#GTAVI",
-      "#Gaming"
+      "#gta6clips",
+      "#RockstarGames",
+      "#Gaming",
+      "#gta"
     ],
     "title_patterns": [
       {
@@ -332,7 +334,7 @@
         "template": "<Streamer> <what they did>… <what happened next> <emoji>",
         "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
         "market_lift": null,
-        "rule": "front-load the streamer name, hook <= 48 chars"
+        "rule": "front-load the streamer name, hook <= 49 chars"
       },
       {
         "name": "streamer_found_discovery",
@@ -352,15 +354,15 @@
         "name": "first_time_moment",
         "template": "<Streamer>'s first <thing> in GTA 6",
         "example": "CaseOh's first motorbike ride in GTA 6",
-        "market_lift": 0.95,
+        "market_lift": 0.93,
         "rule": "only when it truly is a first for the streamer in this stream"
       }
     ],
-    "title_hook_max_chars": 48,
+    "title_hook_max_chars": 49,
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 66.5,
+      "median_top_s": 68.0,
       "source": "market top performers"
     },
     "guardrails": [
