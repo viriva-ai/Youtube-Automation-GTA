@@ -1,6 +1,105 @@
 {
- "updated_at": "2026-12-27T00:24:04Z",
+ "updated_at": "2026-12-27T00:32:49Z",
  "queue": [
+  {
+   "slug": "CheerfulConfidentPastaJebaited-g6W1hF6KWUn6HPZH",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/CheerfulConfidentPastaJebaited-g6W1hF6KWUn6HPZH",
+   "title": "Rubius Llama a califax",
+   "duration": 25.173,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3087,
+   "flags": [
+    "music spans 1 (ratio 6%)",
+    "possible nudity (exposed 0%, suggestive 23%)"
+   ],
+   "vod_id": "2941531941",
+   "vod_offset": 5340.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 39.15,
+    "preroll_seconds": 13.97,
+    "words": 63,
+    "language": "es",
+    "music_ratio": 0.037,
+    "spike_ratio": 5.25,
+    "peak_at": 0.25,
+    "tail_silent_ratio": 0.458,
+    "sheets": 2,
+    "language_probability": 0.929,
+    "avg_word_prob": 0.684,
+    "energy": 0.44,
+    "review": {
+     "frames": 12,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 21.28,
+     "payoff_start": 27.1,
+     "payoff_peak": 27.45
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 20539033,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/949426397",
+    "release": "pkg-CheerfulConfidentPastaJebaited-g6W1hF6KWUn6HPZH-1798331493",
+    "name": "pkg-CheerfulConfidentPastaJebaited-g6W1hF6KWUn6HPZH.tar.gz",
+    "sha256": "e997161ec301870aa7c2862d265e18bc115629ded82060d663d8d8b4c6830302"
+   },
+   "energy": 0.44,
+   "queued_at": "2026-12-27T00:32:49Z"
+  },
+  {
+   "slug": "AgreeableAdorableClipzArgieB8-Alf2KUTGmvJq9uZf",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/AgreeableAdorableClipzArgieB8-Alf2KUTGmvJq9uZf",
+   "title": "carma",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2821,
+   "flags": [
+    "music spans 1 (ratio 5%)"
+   ],
+   "vod_id": "2944524924",
+   "vod_offset": 26720.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 36,
+    "language": "es",
+    "music_ratio": 0.033,
+    "spike_ratio": 4.14,
+    "peak_at": 30.5,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.866,
+    "avg_word_prob": 0.642,
+    "energy": 0.402,
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 21.83,
+     "payoff_start": 29.9,
+     "payoff_peak": 30.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 40439872,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/949430094",
+    "release": "pkg-AgreeableAdorableClipzArgieB8-Alf2KUTGmvJq9uZf-1798331555",
+    "name": "pkg-AgreeableAdorableClipzArgieB8-Alf2KUTGmvJq9uZf.tar.gz",
+    "sha256": "7eec26fa48980547ae1b1a90db09d4abfb192ab1829e54f6fd4eb9cf0c82ab20"
+   },
+   "energy": 0.402,
+   "queued_at": "2026-12-27T00:32:49Z"
+  },
   {
    "slug": "GiantKnottySkirretRlyTho-03GzFd-bkNhUJMcr",
    "channel": "rubius",
