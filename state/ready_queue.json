@@ -1,6 +1,55 @@
 {
- "updated_at": "2026-12-27T17:58:33Z",
+ "updated_at": "2026-12-27T20:53:24Z",
  "queue": [
+  {
+   "slug": "RamshackleFlirtyWolfRedCoat-0LIhpdPxfPnvmysS",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/RamshackleFlirtyWolfRedCoat-0LIhpdPxfPnvmysS",
+   "title": "fly n fire",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2673,
+   "flags": [
+    "music spans 2 (ratio 13%)"
+   ],
+   "vod_id": "2934967396",
+   "vod_offset": 3550.0,
+   "preroll_seconds": 10.31,
+   "metrics": {
+    "duration": 40.34,
+    "preroll_seconds": 10.31,
+    "words": 84,
+    "language": "en",
+    "music_ratio": 0.083,
+    "spike_ratio": 1.84,
+    "peak_at": 16.0,
+    "tail_silent_ratio": 0.0,
+    "sheets": 2,
+    "language_probability": 0.953,
+    "avg_word_prob": 0.569,
+    "energy": 0.377,
+    "review": {
+     "frames": 16,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 6.96,
+     "payoff_start": 13.9,
+     "payoff_peak": 15.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 10.31,
+    "bytes": 19616942,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/954385117",
+    "release": "pkg-RamshackleFlirtyWolfRedCoat-0LIhpdPxfPnvmysS-1798404783",
+    "name": "pkg-RamshackleFlirtyWolfRedCoat-0LIhpdPxfPnvmysS.tar.gz",
+    "sha256": "080a87e840e6b8914ab7808e1be3efd1d172956c3a1c45c3a107cd451c1f458a"
+   },
+   "energy": 0.377,
+   "queued_at": "2026-12-27T20:53:24Z"
+  },
   {
    "slug": "PopularVivaciousDotterelPhilosoraptor-Hbre6nkox8aPMY0j",
    "channel": "auronplay",
