@@ -1,6 +1,53 @@
 {
- "updated_at": "2026-12-27T05:44:21Z",
+ "updated_at": "2026-12-27T05:51:51Z",
  "queue": [
+  {
+   "slug": "GenerousCrypticWerewolfSeemsGood-t4pQeLV2xMi-Pl8b",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/GenerousCrypticWerewolfSeemsGood-t4pQeLV2xMi-Pl8b",
+   "title": "as",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3511,
+   "flags": [],
+   "vod_id": "2932319814",
+   "vod_offset": 94180.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 44,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 12.09,
+    "peak_at": 5.25,
+    "tail_silent_ratio": 0.375,
+    "sheets": 3,
+    "language_probability": 0.969,
+    "avg_word_prob": 0.667,
+    "energy": 0.497,
+    "review": {
+     "frames": 12,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 26.4,
+     "payoff_start": 32.4,
+     "payoff_peak": 32.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 23678797,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/950584241",
+    "release": "pkg-GenerousCrypticWerewolfSeemsGood-t4pQeLV2xMi-Pl8b-1798350705",
+    "name": "pkg-GenerousCrypticWerewolfSeemsGood-t4pQeLV2xMi-Pl8b.tar.gz",
+    "sha256": "5fd7f1c28beecc6abfe1525729ee46e69c22191a954392645e452acb330c7020"
+   },
+   "energy": 0.497,
+   "queued_at": "2026-12-27T05:51:51Z"
+  },
   {
    "slug": "ColdbloodedTangentialFriseeEleGiggle-smftz7OwI_0r2BA4",
    "channel": "yourragegaming",
