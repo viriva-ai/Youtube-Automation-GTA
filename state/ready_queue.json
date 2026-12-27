@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T12:48:17Z",
+ "updated_at": "2026-12-27T12:55:26Z",
  "queue": [
   {
    "slug": "GenerousCrypticWerewolfSeemsGood-t4pQeLV2xMi-Pl8b",
@@ -289,6 +289,55 @@
    },
    "energy": 0.28,
    "queued_at": "2026-12-26T21:55:53Z"
+  },
+  {
+   "slug": "ProductiveAmusedOilPanicVis-9erumhUiFGORIUYa",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/ProductiveAmusedOilPanicVis-9erumhUiFGORIUYa",
+   "title": "Speed gets busted in GTA 6",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1742,
+   "flags": [
+    "music spans 2 (ratio 18%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 5930.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 24,
+    "language": "en",
+    "music_ratio": 0.109,
+    "spike_ratio": 2.12,
+    "peak_at": 29.75,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.987,
+    "avg_word_prob": 0.673,
+    "energy": 0.242,
+    "review": {
+     "frames": 16,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 12.04,
+     "payoff_start": 18.7,
+     "payoff_peak": 19.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 23947808,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/952252992",
+    "release": "pkg-ProductiveAmusedOilPanicVis-9erumhUiFGORIUYa-1798376123",
+    "name": "pkg-ProductiveAmusedOilPanicVis-9erumhUiFGORIUYa.tar.gz",
+    "sha256": "e8aa96ff8226a01ebd3076db8bf92059c68899439b37cd0c80646e660b666089"
+   },
+   "energy": 0.242,
+   "queued_at": "2026-12-27T12:55:26Z"
   },
   {
    "slug": "BrainyRespectfulOysterKappaClaus-QZQYrEjJkujoSdu8",
