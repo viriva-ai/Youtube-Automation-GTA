@@ -1,6 +1,55 @@
 {
- "updated_at": "2026-12-27T04:50:45Z",
+ "updated_at": "2026-12-27T04:58:25Z",
  "queue": [
+  {
+   "slug": "ColdbloodedTangentialFriseeEleGiggle-smftz7OwI_0r2BA4",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/ColdbloodedTangentialFriseeEleGiggle-smftz7OwI_0r2BA4",
+   "title": "w driver",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3183,
+   "flags": [
+    "cutscene-like frames 33%"
+   ],
+   "vod_id": "2941037224",
+   "vod_offset": 26135.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 21,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 9.93,
+    "peak_at": 39.25,
+    "tail_silent_ratio": 0.542,
+    "sheets": 3,
+    "language_probability": 0.56,
+    "avg_word_prob": 0.513,
+    "energy": 0.448,
+    "review": {
+     "frames": 13,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 31.7,
+     "payoff_start": 37.7,
+     "payoff_peak": 39.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 31843659,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/950397110",
+    "release": "pkg-ColdbloodedTangentialFriseeEleGiggle-smftz7OwI_0r2BA4-1798347492",
+    "name": "pkg-ColdbloodedTangentialFriseeEleGiggle-smftz7OwI_0r2BA4.tar.gz",
+    "sha256": "592d1edb1301605477d8beb21d0af6d45374039b0d96ad3cba8d4df0618288b2"
+   },
+   "energy": 0.448,
+   "queued_at": "2026-12-27T04:58:25Z"
+  },
   {
    "slug": "CheerfulConfidentPastaJebaited-g6W1hF6KWUn6HPZH",
    "channel": "rubius",
