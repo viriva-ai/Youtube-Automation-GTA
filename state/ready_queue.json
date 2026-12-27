@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T23:46:58Z",
+ "updated_at": "2026-12-27T23:54:33Z",
  "queue": [
   {
    "slug": "RamshackleFlirtyWolfRedCoat-0LIhpdPxfPnvmysS",
@@ -96,6 +96,55 @@
    },
    "energy": 0.28,
    "queued_at": "2026-12-26T21:55:53Z"
+  },
+  {
+   "slug": "HonestTriumphantOcelotWholeWheat-rTKYzpcMTCt5bo41",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/HonestTriumphantOcelotWholeWheat-rTKYzpcMTCt5bo41",
+   "title": "autisteada",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.1723,
+   "flags": [
+    "cutscene-like frames 53%"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 8852.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 18,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 11.76,
+    "peak_at": 3.75,
+    "tail_silent_ratio": 0.625,
+    "sheets": 3,
+    "language_probability": 0.94,
+    "avg_word_prob": 0.691,
+    "energy": 0.245,
+    "review": {
+     "frames": 15,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 8.9,
+     "payoff_start": 14.9,
+     "payoff_peak": 15.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 34312046,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/955116462",
+    "release": "pkg-HonestTriumphantOcelotWholeWheat-rTKYzpcMTCt5bo41-1798415666",
+    "name": "pkg-HonestTriumphantOcelotWholeWheat-rTKYzpcMTCt5bo41.tar.gz",
+    "sha256": "0207b2a892f524094c281347e7081eaed67ae598b4d9eb889a14501122402476"
+   },
+   "energy": 0.245,
+   "queued_at": "2026-12-27T23:54:33Z"
   },
   {
    "slug": "BrainyRespectfulOysterKappaClaus-QZQYrEjJkujoSdu8",
