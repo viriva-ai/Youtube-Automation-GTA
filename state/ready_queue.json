@@ -1,6 +1,53 @@
 {
- "updated_at": "2026-12-28T15:18:54Z",
+ "updated_at": "2026-12-28T19:47:37Z",
  "queue": [
+  {
+   "slug": "HonorableHumbleSaladAMPTropPunch-7A120v-5y9LJImRd",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/HonorableHumbleSaladAMPTropPunch-7A120v-5y9LJImRd",
+   "title": "ADHD",
+   "duration": 23.85,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3188,
+   "flags": [],
+   "vod_id": "2937998841",
+   "vod_offset": 18289.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 37.82,
+    "preroll_seconds": 13.97,
+    "words": 32,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 8.7,
+    "peak_at": 30.75,
+    "tail_silent_ratio": 0.0,
+    "sheets": 2,
+    "language_probability": 0.995,
+    "avg_word_prob": 0.681,
+    "energy": 0.438,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 23.5,
+     "payoff_start": 29.5,
+     "payoff_peak": 30.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 25820013,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/960536911",
+    "release": "pkg-HonorableHumbleSaladAMPTropPunch-7A120v-5y9LJImRd-1798487254",
+    "name": "pkg-HonorableHumbleSaladAMPTropPunch-7A120v-5y9LJImRd.tar.gz",
+    "sha256": "b97540114644326022154272a7bec8db52da3d936f7328f3f4744576e9f5a94d"
+   },
+   "energy": 0.438,
+   "queued_at": "2026-12-28T19:47:37Z"
+  },
   {
    "slug": "BrainyRespectfulOysterKappaClaus-QZQYrEjJkujoSdu8",
    "channel": "rubius",
