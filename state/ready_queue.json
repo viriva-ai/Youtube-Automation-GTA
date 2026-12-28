@@ -1,6 +1,57 @@
 {
- "updated_at": "2026-12-28T01:11:41Z",
+ "updated_at": "2026-12-28T01:19:03Z",
  "queue": [
+  {
+   "slug": "LittleIcyGarbageUWot-LNzR_uXjd43T1AtC",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/LittleIcyGarbageUWot-LNzR_uXjd43T1AtC",
+   "title": "Jason siendo Jason",
+   "duration": 29.973,
+   "game": "Grand Theft Auto VI",
+   "score": 0.4991,
+   "flags": [
+    "music spans 1 (ratio 5%)",
+    "cutscene-like frames 43%",
+    "possible nudity (exposed 7%, suggestive 0%)"
+   ],
+   "vod_id": "2944524924",
+   "vod_offset": 20800.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.95,
+    "preroll_seconds": 13.97,
+    "words": 78,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.78,
+    "peak_at": 28.5,
+    "tail_silent_ratio": 0.542,
+    "sheets": 3,
+    "language_probability": 0.955,
+    "avg_word_prob": 0.604,
+    "energy": 0.412,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 21.28,
+     "payoff_start": 28.2,
+     "payoff_peak": 28.55
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 24558422,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/955444295",
+    "release": "pkg-LittleIcyGarbageUWot-LNzR_uXjd43T1AtC-1798420728",
+    "name": "pkg-LittleIcyGarbageUWot-LNzR_uXjd43T1AtC.tar.gz",
+    "sha256": "3d65319cf42b97ff40f9a9ec81f3ad306be1916f5fd287cbfef7d2325c6d357d"
+   },
+   "energy": 0.412,
+   "queued_at": "2026-12-28T01:19:03Z"
+  },
   {
    "slug": "RamshackleFlirtyWolfRedCoat-0LIhpdPxfPnvmysS",
    "channel": "ishowspeed_yt",
