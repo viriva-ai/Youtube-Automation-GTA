@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-27T18:35:28Z",
-  "generated_at_ist": "2026-12-28 00:05 IST",
+  "generated_at_utc": "2026-12-28T08:49:56Z",
+  "generated_at_ist": "2026-12-28 14:19 IST",
   "sources": {
     "search_rows": 134,
     "own_channel_ok": false,
@@ -81,39 +81,31 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 64,
-    "sample_fresh_7d": 61,
-    "history_hour_sample": 463,
+    "sample_shorts": 59,
+    "sample_fresh_7d": 55,
+    "history_hour_sample": 480,
     "top_recent_shorts": [
-      {
-        "id": "ecCnK48uq6Y",
-        "title": "IS GTA 6 ALREADY DEAD?",
-        "channel": "Cortes do Davy Jones [OFICIAL]",
-        "views": 63568,
-        "duration_s": 82,
-        "age_hours": 21.0
-      },
       {
         "id": "DFRfPUHvwFE",
         "title": "The Guys Are DESPERATE for a Vanoss Crew Reference in GTA 6",
         "channel": "Nogla Clips",
-        "views": 20944,
+        "views": 21065,
         "duration_s": 82,
         "age_hours": 96.0
       },
       {
-        "id": "JlYkx4TmSiY",
-        "title": "GTA 6 Ocelot Jugular Location Guide (Randy's Wish List) - Bloodless Race Version",
-        "channel": "360GameTV",
-        "views": 32797,
-        "duration_s": 69,
-        "age_hours": 168.0
+        "id": "EvE-Greac2M",
+        "title": "Dad Wouldn't Let Him Go AND Said NO GTA 6! 😭 | Puppet Animation",
+        "channel": "SharpFx",
+        "views": 2876,
+        "duration_s": 70,
+        "age_hours": 24.0
       },
       {
         "id": "MkG_8xcQ_Oo",
         "title": "Rudra's truth is finally out 😱",
         "channel": "Crazy_muzic",
-        "views": 5945,
+        "views": 6540,
         "duration_s": 41,
         "age_hours": 72.0
       },
@@ -121,158 +113,166 @@
         "id": "YddpGkiiDyQ",
         "title": "Dad Caught Him Playing GTA 6 on Christmas and Let Him PLAY ALL NIGHT! | Klasky Csupo Effects",
         "channel": "SharpFx",
-        "views": 3721,
+        "views": 4734,
         "duration_s": 66,
         "age_hours": 72.0
       },
       {
-        "id": "EvE-Greac2M",
-        "title": "Dad Wouldn't Let Him Go AND Said NO GTA 6! 😭 | Puppet Animation",
+        "id": "vcX8P4bB2nc",
+        "title": "He Wanted to Drive Because He Plays GTA 6... Instant Tears! 😭 | Puppet Animation",
         "channel": "SharpFx",
-        "views": 1034,
-        "duration_s": 70,
-        "age_hours": 24.0
+        "views": 1161,
+        "duration_s": 81,
+        "age_hours": 22.0
       },
       {
         "id": "HWI2VC2WYHk",
         "title": "He Finally Got to Play GTA 6... Then the Power Went Out! 😭 | Puppet Animation",
         "channel": "SharpFx",
-        "views": 122,
+        "views": 796,
         "duration_s": 70,
-        "age_hours": 4.0
+        "age_hours": 19.0
       },
       {
-        "id": "tAHfmEuhQ0U",
-        "title": "GTA 6 - NEW Invisible Torso & Arms Glitch For Lucia! (Easy Tutorial)",
-        "channel": "Game Time Live",
-        "views": 1910,
-        "duration_s": 90,
-        "age_hours": 168.0
+        "id": "r04KUu8eEtU",
+        "title": "SPINOSAURUS 🦖🔥 | Epic Dinosaur Fight Green Screen 4K VFX Footage for Creators",
+        "channel": "Green Screen Dinosaurs",
+        "views": 266,
+        "duration_s": 21,
+        "age_hours": 17.0
+      },
+      {
+        "id": "n2nhsa9eqZM",
+        "title": "Rockstar knew we'd try to escape like this...",
+        "channel": "TIMENG",
+        "views": 243,
+        "duration_s": 85,
+        "age_hours": 17.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "finally",
-        "score": 3.42,
-        "videos": 2
+        "keyword": "animation",
+        "score": 5.45,
+        "videos": 3
       },
       {
-        "keyword": "let",
-        "score": 3.37,
-        "videos": 2
+        "keyword": "puppet",
+        "score": 5.45,
+        "videos": 3
       },
       {
         "keyword": "him",
-        "score": 3.37,
+        "score": 3.91,
         "videos": 2
       },
       {
         "keyword": "dad",
-        "score": 3.37,
+        "score": 3.91,
         "videos": 2
       },
       {
-        "keyword": "animation",
-        "score": 3.14,
+        "keyword": "let",
+        "score": 3.91,
         "videos": 2
       },
       {
-        "keyword": "puppet",
-        "score": 3.14,
-        "videos": 2
+        "keyword": "creators",
+        "score": 3.6,
+        "videos": 4
       },
       {
-        "keyword": "night",
-        "score": 1.72,
-        "videos": 2
+        "keyword": "footage",
+        "score": 3.6,
+        "videos": 4
       },
       {
-        "keyword": "glitch",
-        "score": 1.67,
+        "keyword": "screen",
+        "score": 3.6,
         "videos": 5
       },
       {
-        "keyword": "went",
-        "score": 1.52,
-        "videos": 2
+        "keyword": "vfx",
+        "score": 3.6,
+        "videos": 4
       },
       {
-        "keyword": "power",
-        "score": 1.5,
-        "videos": 2
+        "keyword": "green",
+        "score": 3.6,
+        "videos": 4
       }
     ],
     "title_patterns_observed": {
-      "sample": 64,
+      "sample": 59,
       "styles": [
         {
+          "style": "action_then_twist",
+          "share_top": 0.14,
+          "share_all": 0.07,
+          "lift": 2.11,
+          "example": "He Wanted to Drive Because He Plays GTA 6... Instant Tears! 😭 | Puppet Animation"
+        },
+        {
           "style": "how_to",
-          "share_top": 0.22,
-          "share_all": 0.14,
-          "lift": 1.55,
-          "example": "GTA 6 Ocelot Jugular Location Guide (Randy's Wish List) - Bloodless Race Version"
+          "share_top": 0.05,
+          "share_all": 0.05,
+          "lift": 0.94,
+          "example": null
         },
         {
           "style": "question",
-          "share_top": 0.09,
-          "share_all": 0.09,
-          "lift": 0.93,
-          "example": "IS GTA 6 ALREADY DEAD?"
-        },
-        {
-          "style": "first_time",
-          "share_top": 0.04,
-          "share_all": 0.05,
-          "lift": 0.93,
-          "example": "GTA 6 - NEW Invisible Torso & Arms Glitch For Lucia! (Easy Tutorial)"
+          "share_top": 0.05,
+          "share_all": 0.07,
+          "lift": 0.7,
+          "example": "Did You Catch Lucia’s Insult Before Jason Did? | GTA 6"
         },
         {
           "style": "emoji",
-          "share_top": 0.48,
-          "share_all": 0.55,
-          "lift": 0.87,
-          "example": "Rudra's truth is finally out 😱"
+          "share_top": 0.33,
+          "share_all": 0.49,
+          "lift": 0.68,
+          "example": "Dad Wouldn't Let Him Go AND Said NO GTA 6! 😭 | Puppet Animation"
         },
         {
           "style": "all_caps_shout",
-          "share_top": 0.17,
-          "share_all": 0.23,
-          "lift": 0.74,
-          "example": "IS GTA 6 ALREADY DEAD?"
+          "share_top": 0.1,
+          "share_all": 0.2,
+          "lift": 0.47,
+          "example": "LUCIA CALLS OUT JASON | GTAVI"
         }
       ],
       "stats": {
-        "top_median_hook_chars": 49.0,
+        "top_median_hook_chars": 54.0,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.48,
-        "top_n": 23
+        "top_emoji_share": 0.33,
+        "top_n": 21
       }
     },
     "hour_score_ist": {
-      "00": 0.506,
-      "01": 0.571,
+      "00": 0.484,
+      "01": 0.557,
       "02": 0.92,
-      "03": 0.768,
-      "04": 0.463,
-      "05": 0.218,
-      "06": 0.286,
-      "07": 0.325,
-      "08": 0.281,
-      "09": 0.16,
+      "03": 0.765,
+      "04": 0.499,
+      "05": 0.252,
+      "06": 0.313,
+      "07": 0.312,
+      "08": 0.269,
+      "09": 0.138,
       "10": 0.08,
-      "11": 0.177,
-      "12": 0.405,
-      "13": 0.414,
-      "14": 0.467,
-      "15": 0.429,
-      "16": 0.446,
-      "17": 0.49,
-      "18": 0.425,
-      "19": 0.525,
-      "20": 0.597,
-      "21": 0.608,
-      "22": 0.554,
-      "23": 0.42
+      "11": 0.153,
+      "12": 0.423,
+      "13": 0.419,
+      "14": 0.504,
+      "15": 0.54,
+      "16": 0.544,
+      "17": 0.607,
+      "18": 0.463,
+      "19": 0.587,
+      "20": 0.733,
+      "21": 0.784,
+      "22": 0.693,
+      "23": 0.454
     }
   },
   "recommendations": {
@@ -280,20 +280,20 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.844,
+        "score": 0.843,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 20,
         "end_hour": 22,
-        "score": 0.603,
+        "score": 0.759,
         "label": "20:00-22:00 IST"
       },
       {
-        "start_hour": 0,
-        "end_hour": 2,
-        "score": 0.539,
-        "label": "00:00-02:00 IST"
+        "start_hour": 16,
+        "end_hour": 18,
+        "score": 0.575,
+        "label": "16:00-18:00 IST"
       }
     ],
     "best_post_hours_meta": {
@@ -302,29 +302,29 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 463,
+      "market_sample": 480,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
-      "finally",
-      "let",
-      "him",
-      "dad",
       "animation",
       "puppet",
-      "night",
-      "glitch",
-      "went",
-      "power",
-      "invisible",
-      "lucia"
+      "him",
+      "dad",
+      "let",
+      "creators",
+      "footage",
+      "screen",
+      "vfx",
+      "green",
+      "finally",
+      "jason"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
+      "#GTAVI",
       "#gta6clips",
-      "#RockstarGames",
       "#Gaming",
       "#gta"
     ],
@@ -333,8 +333,8 @@
         "name": "streamer_action_twist",
         "template": "<Streamer> <what they did>… <what happened next> <emoji>",
         "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": null,
-        "rule": "front-load the streamer name, hook <= 49 chars"
+        "market_lift": 2.11,
+        "rule": "front-load the streamer name, hook <= 54 chars"
       },
       {
         "name": "streamer_found_discovery",
@@ -354,15 +354,15 @@
         "name": "first_time_moment",
         "template": "<Streamer>'s first <thing> in GTA 6",
         "example": "CaseOh's first motorbike ride in GTA 6",
-        "market_lift": 0.93,
+        "market_lift": null,
         "rule": "only when it truly is a first for the streamer in this stream"
       }
     ],
-    "title_hook_max_chars": 49,
+    "title_hook_max_chars": 54,
     "target_length_s": {
-      "min_s": 30,
+      "min_s": 23,
       "max_s": 60,
-      "median_top_s": 68.0,
+      "median_top_s": 41.0,
       "source": "market top performers"
     },
     "guardrails": [
