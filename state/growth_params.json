@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-28T08:49:56Z",
-  "generated_at_ist": "2026-12-28 14:19 IST",
+  "generated_at_utc": "2026-12-28T23:30:22Z",
+  "generated_at_ist": "2026-12-29 05:00 IST",
   "sources": {
     "search_rows": 134,
     "own_channel_ok": false,
@@ -81,198 +81,191 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 59,
-    "sample_fresh_7d": 55,
-    "history_hour_sample": 480,
+    "sample_shorts": 48,
+    "sample_fresh_7d": 44,
+    "history_hour_sample": 484,
     "top_recent_shorts": [
+      {
+        "id": "C3Md83tjbls",
+        "title": "FASTEST $2M HOTDOG TRUNK MONEY GLITCH IN GTA 6 (SOLO) *NEW*",
+        "channel": "ViceCrave",
+        "views": 2087,
+        "duration_s": 75,
+        "age_hours": 10.0
+      },
       {
         "id": "DFRfPUHvwFE",
         "title": "The Guys Are DESPERATE for a Vanoss Crew Reference in GTA 6",
         "channel": "Nogla Clips",
-        "views": 21065,
+        "views": 21170,
         "duration_s": 82,
-        "age_hours": 96.0
-      },
-      {
-        "id": "EvE-Greac2M",
-        "title": "Dad Wouldn't Let Him Go AND Said NO GTA 6! 😭 | Puppet Animation",
-        "channel": "SharpFx",
-        "views": 2876,
-        "duration_s": 70,
-        "age_hours": 24.0
+        "age_hours": 120.0
       },
       {
         "id": "MkG_8xcQ_Oo",
         "title": "Rudra's truth is finally out 😱",
         "channel": "Crazy_muzic",
-        "views": 6540,
+        "views": 7633,
         "duration_s": 41,
-        "age_hours": 72.0
+        "age_hours": 96.0
       },
       {
-        "id": "YddpGkiiDyQ",
-        "title": "Dad Caught Him Playing GTA 6 on Christmas and Let Him PLAY ALL NIGHT! | Klasky Csupo Effects",
-        "channel": "SharpFx",
-        "views": 4734,
-        "duration_s": 66,
-        "age_hours": 72.0
+        "id": "etQbUtwJeQY",
+        "title": "GTA 6 With RTX 3070 i7 10700F",
+        "channel": "Salmagros",
+        "views": 894,
+        "duration_s": 56,
+        "age_hours": 13.0
       },
       {
-        "id": "vcX8P4bB2nc",
-        "title": "He Wanted to Drive Because He Plays GTA 6... Instant Tears! 😭 | Puppet Animation",
+        "id": "EvE-Greac2M",
+        "title": "Dad Wouldn't Let Him Go AND Said NO GTA 6! 😭 | Puppet Animation",
         "channel": "SharpFx",
-        "views": 1161,
-        "duration_s": 81,
-        "age_hours": 22.0
+        "views": 3167,
+        "duration_s": 70,
+        "age_hours": 48.0
       },
       {
         "id": "HWI2VC2WYHk",
         "title": "He Finally Got to Play GTA 6... Then the Power Went Out! 😭 | Puppet Animation",
         "channel": "SharpFx",
-        "views": 796,
+        "views": 1545,
         "duration_s": 70,
-        "age_hours": 19.0
+        "age_hours": 24.0
       },
       {
-        "id": "r04KUu8eEtU",
-        "title": "SPINOSAURUS 🦖🔥 | Epic Dinosaur Fight Green Screen 4K VFX Footage for Creators",
-        "channel": "Green Screen Dinosaurs",
-        "views": 266,
-        "duration_s": 21,
-        "age_hours": 17.0
+        "id": "YddpGkiiDyQ",
+        "title": "Dad Caught Him Playing GTA 6 on Christmas and Let Him PLAY ALL NIGHT! | Klasky Csupo Effects",
+        "channel": "SharpFx",
+        "views": 5385,
+        "duration_s": 66,
+        "age_hours": 96.0
       },
       {
-        "id": "n2nhsa9eqZM",
-        "title": "Rockstar knew we'd try to escape like this...",
-        "channel": "TIMENG",
-        "views": 243,
-        "duration_s": 85,
-        "age_hours": 17.0
+        "id": "qKoKz4JaeiA",
+        "title": "He Cleaned the House Without Being Told... and Dad Let Him Play GTA 6! 🎉 | Puppet Animation",
+        "channel": "SharpFx",
+        "views": 354,
+        "duration_s": 70,
+        "age_hours": 13.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "animation",
-        "score": 5.45,
+        "keyword": "puppet",
+        "score": 5.09,
         "videos": 3
       },
       {
-        "keyword": "puppet",
-        "score": 5.45,
+        "keyword": "animation",
+        "score": 5.09,
         "videos": 3
       },
       {
         "keyword": "him",
-        "score": 3.91,
-        "videos": 2
-      },
-      {
-        "keyword": "dad",
-        "score": 3.91,
-        "videos": 2
+        "score": 5.06,
+        "videos": 4
       },
       {
         "keyword": "let",
-        "score": 3.91,
+        "score": 5.03,
+        "videos": 3
+      },
+      {
+        "keyword": "dad",
+        "score": 5.03,
+        "videos": 3
+      },
+      {
+        "keyword": "finally",
+        "score": 3.72,
         "videos": 2
       },
       {
-        "keyword": "creators",
-        "score": 3.6,
-        "videos": 4
+        "keyword": "glitch",
+        "score": 2.48,
+        "videos": 2
       },
       {
-        "keyword": "footage",
-        "score": 3.6,
-        "videos": 4
+        "keyword": "power",
+        "score": 1.82,
+        "videos": 2
       },
       {
-        "keyword": "screen",
-        "score": 3.6,
-        "videos": 5
+        "keyword": "jason",
+        "score": 0.56,
+        "videos": 3
       },
       {
-        "keyword": "vfx",
-        "score": 3.6,
-        "videos": 4
-      },
-      {
-        "keyword": "green",
-        "score": 3.6,
-        "videos": 4
+        "keyword": "theft",
+        "score": 0.52,
+        "videos": 3
       }
     ],
     "title_patterns_observed": {
-      "sample": 59,
+      "sample": 48,
       "styles": [
         {
           "style": "action_then_twist",
-          "share_top": 0.14,
-          "share_all": 0.07,
-          "lift": 2.11,
-          "example": "He Wanted to Drive Because He Plays GTA 6... Instant Tears! 😭 | Puppet Animation"
+          "share_top": 0.12,
+          "share_all": 0.08,
+          "lift": 1.41,
+          "example": "He Finally Got to Play GTA 6... Then the Power Went Out! 😭 | Puppet Animation"
         },
         {
           "style": "how_to",
-          "share_top": 0.05,
-          "share_all": 0.05,
-          "lift": 0.94,
-          "example": null
-        },
-        {
-          "style": "question",
-          "share_top": 0.05,
-          "share_all": 0.07,
-          "lift": 0.7,
-          "example": "Did You Catch Lucia’s Insult Before Jason Did? | GTA 6"
-        },
-        {
-          "style": "emoji",
-          "share_top": 0.33,
-          "share_all": 0.49,
-          "lift": 0.68,
-          "example": "Dad Wouldn't Let Him Go AND Said NO GTA 6! 😭 | Puppet Animation"
+          "share_top": 0.12,
+          "share_all": 0.08,
+          "lift": 1.41,
+          "example": "FASTEST $2M HOTDOG TRUNK MONEY GLITCH IN GTA 6 (SOLO) *NEW*"
         },
         {
           "style": "all_caps_shout",
-          "share_top": 0.1,
-          "share_all": 0.2,
-          "lift": 0.47,
+          "share_top": 0.18,
+          "share_all": 0.19,
+          "lift": 0.94,
           "example": "LUCIA CALLS OUT JASON | GTAVI"
+        },
+        {
+          "style": "emoji",
+          "share_top": 0.41,
+          "share_all": 0.5,
+          "lift": 0.82,
+          "example": "Rudra's truth is finally out 😱"
         }
       ],
       "stats": {
-        "top_median_hook_chars": 54.0,
+        "top_median_hook_chars": 59.0,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.33,
-        "top_n": 21
+        "top_emoji_share": 0.41,
+        "top_n": 17
       }
     },
     "hour_score_ist": {
-      "00": 0.484,
-      "01": 0.557,
+      "00": 0.492,
+      "01": 0.573,
       "02": 0.92,
-      "03": 0.765,
-      "04": 0.499,
-      "05": 0.252,
-      "06": 0.313,
-      "07": 0.312,
-      "08": 0.269,
-      "09": 0.138,
+      "03": 0.759,
+      "04": 0.495,
+      "05": 0.258,
+      "06": 0.325,
+      "07": 0.328,
+      "08": 0.288,
+      "09": 0.161,
       "10": 0.08,
-      "11": 0.153,
-      "12": 0.423,
-      "13": 0.419,
-      "14": 0.504,
-      "15": 0.54,
-      "16": 0.544,
-      "17": 0.607,
-      "18": 0.463,
-      "19": 0.587,
-      "20": 0.733,
-      "21": 0.784,
-      "22": 0.693,
-      "23": 0.454
+      "11": 0.141,
+      "12": 0.388,
+      "13": 0.416,
+      "14": 0.507,
+      "15": 0.68,
+      "16": 0.651,
+      "17": 0.675,
+      "18": 0.546,
+      "19": 0.677,
+      "20": 0.795,
+      "21": 0.744,
+      "22": 0.648,
+      "23": 0.452
     }
   },
   "recommendations": {
@@ -280,20 +273,20 @@
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.843,
+        "score": 0.84,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 20,
         "end_hour": 22,
-        "score": 0.759,
+        "score": 0.769,
         "label": "20:00-22:00 IST"
       },
       {
-        "start_hour": 16,
-        "end_hour": 18,
-        "score": 0.575,
-        "label": "16:00-18:00 IST"
+        "start_hour": 15,
+        "end_hour": 17,
+        "score": 0.665,
+        "label": "15:00-17:00 IST"
       }
     ],
     "best_post_hours_meta": {
@@ -302,23 +295,23 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 480,
+      "market_sample": 484,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
-      "animation",
       "puppet",
+      "animation",
       "him",
-      "dad",
       "let",
-      "creators",
-      "footage",
-      "screen",
-      "vfx",
-      "green",
+      "dad",
       "finally",
-      "jason"
+      "glitch",
+      "power",
+      "jason",
+      "theft",
+      "auto",
+      "moments"
     ],
     "recommended_hashtags": [
       "#GTA6",
@@ -333,8 +326,8 @@
         "name": "streamer_action_twist",
         "template": "<Streamer> <what they did>… <what happened next> <emoji>",
         "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": 2.11,
-        "rule": "front-load the streamer name, hook <= 54 chars"
+        "market_lift": 1.41,
+        "rule": "front-load the streamer name, hook <= 59 chars"
       },
       {
         "name": "streamer_found_discovery",
@@ -358,11 +351,11 @@
         "rule": "only when it truly is a first for the streamer in this stream"
       }
     ],
-    "title_hook_max_chars": 54,
+    "title_hook_max_chars": 59,
     "target_length_s": {
-      "min_s": 23,
+      "min_s": 30,
       "max_s": 60,
-      "median_top_s": 41.0,
+      "median_top_s": 66.0,
       "source": "market top performers"
     },
     "guardrails": [
