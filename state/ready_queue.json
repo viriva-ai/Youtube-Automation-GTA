@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T09:31:38Z",
+ "updated_at": "2026-12-29T09:39:04Z",
  "queue": [
   {
    "slug": "HonorableHumbleSaladAMPTropPunch-7A120v-5y9LJImRd",
@@ -47,6 +47,55 @@
    },
    "energy": 0.438,
    "queued_at": "2026-12-28T19:47:37Z"
+  },
+  {
+   "slug": "RoughBelovedDillTwitchRaid-wGm2knyzdsdMGcEU",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/RoughBelovedDillTwitchRaid-wGm2knyzdsdMGcEU",
+   "title": "ishiwspeed play gta6",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3113,
+   "flags": [
+    "music spans 1 (ratio 10%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 2910.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 46,
+    "language": "en",
+    "music_ratio": 0.044,
+    "spike_ratio": 3.37,
+    "peak_at": 20.0,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.929,
+    "avg_word_prob": 0.525,
+    "energy": 0.44,
+    "review": {
+     "frames": 16,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 11.9,
+     "payoff_start": 17.9,
+     "payoff_peak": 19.95
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 20826929,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/964165188",
+    "release": "pkg-RoughBelovedDillTwitchRaid-wGm2knyzdsdMGcEU-1798537130",
+    "name": "pkg-RoughBelovedDillTwitchRaid-wGm2knyzdsdMGcEU.tar.gz",
+    "sha256": "9ff0805d2f26658b63f53a7be83b592abd3b09736c22c065db1ff3c73caeb994"
+   },
+   "energy": 0.44,
+   "queued_at": "2026-12-29T09:39:04Z"
   }
  ]
 }
