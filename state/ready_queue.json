@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T21:02:46Z",
+ "updated_at": "2026-12-29T21:10:10Z",
  "queue": [
   {
    "slug": "HonorableHumbleSaladAMPTropPunch-7A120v-5y9LJImRd",
@@ -96,6 +96,55 @@
    },
    "energy": 0.44,
    "queued_at": "2026-12-29T09:39:04Z"
+  },
+  {
+   "slug": "AttractiveFriendlyCurlewDogFace-tMwcjN99Jk5ipujn",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/AttractiveFriendlyCurlewDogFace-tMwcjN99Jk5ipujn",
+   "title": "entro on no",
+   "duration": 17.088,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2982,
+   "flags": [
+    "cutscene-like frames 47%"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 1878.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 31.07,
+    "preroll_seconds": 13.98,
+    "words": 70,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 1.79,
+    "peak_at": 8.5,
+    "tail_silent_ratio": 0.5,
+    "sheets": 2,
+    "language_probability": 0.94,
+    "avg_word_prob": 0.669,
+    "energy": 0.425,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 13.28,
+     "payoff_start": 16.8,
+     "payoff_peak": 17.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 16828061,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/967507160",
+    "release": "pkg-AttractiveFriendlyCurlewDogFace-tMwcjN99Jk5ipujn-1798578597",
+    "name": "pkg-AttractiveFriendlyCurlewDogFace-tMwcjN99Jk5ipujn.tar.gz",
+    "sha256": "e529b38dc29128bfdf5269502a560f7711ee4ec28e96389399f9965cfcf2f5ee"
+   },
+   "energy": 0.425,
+   "queued_at": "2026-12-29T21:10:10Z"
   }
  ]
 }
