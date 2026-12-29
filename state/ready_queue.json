@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T22:13:33Z",
+ "updated_at": "2026-12-29T22:20:45Z",
  "queue": [
   {
    "slug": "HonorableHumbleSaladAMPTropPunch-7A120v-5y9LJImRd",
@@ -242,6 +242,55 @@
    },
    "energy": 0.422,
    "queued_at": "2026-12-29T22:06:58Z"
+  },
+  {
+   "slug": "ThoughtfulRepleteCoffeeWTRuck-2yEA90TqhCIgnku_",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/ThoughtfulRepleteCoffeeWTRuck-2yEA90TqhCIgnku_",
+   "title": "ELRUBIUS INTENTA CESTA IMPOSIBLE",
+   "duration": 25.237,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2647,
+   "flags": [
+    "cutscene-like frames 56%"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 10940.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 39.21,
+    "preroll_seconds": 13.97,
+    "words": 45,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 6.86,
+    "peak_at": 20.75,
+    "tail_silent_ratio": 0.542,
+    "sheets": 2,
+    "language_probability": 0.978,
+    "avg_word_prob": 0.595,
+    "energy": 0.377,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 17.38,
+     "payoff_start": 20.4,
+     "payoff_peak": 20.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 24125108,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/967835277",
+    "release": "pkg-ThoughtfulRepleteCoffeeWTRuck-2yEA90TqhCIgnku_-1798582842",
+    "name": "pkg-ThoughtfulRepleteCoffeeWTRuck-2yEA90TqhCIgnku_.tar.gz",
+    "sha256": "5f30d94bfdd7e252a5f63468a93ca26b3808a63438f734a94ba1d92c3672f4ab"
+   },
+   "energy": 0.377,
+   "queued_at": "2026-12-29T22:20:45Z"
   },
   {
    "slug": "GenerousSpookyDiscSoonerLater-mD1Qf0WiE0M_WVL6",
