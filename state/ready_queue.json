@@ -1,6 +1,55 @@
 {
- "updated_at": "2026-12-30T15:10:46Z",
+ "updated_at": "2026-12-30T17:42:47Z",
  "queue": [
+  {
+   "slug": "MistyAmusedSmoothieShazBotstix-r883kN4utj5KjiGX",
+   "channel": "yourragegaming",
+   "url": "https://www.twitch.tv/yourragegaming/clip/MistyAmusedSmoothieShazBotstix-r883kN4utj5KjiGX",
+   "title": "gta dog 2",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3631,
+   "flags": [
+    "music spans 1 (ratio 5%)"
+   ],
+   "vod_id": "2939983603",
+   "vod_offset": 20113.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 30,
+    "language": "en",
+    "music_ratio": 0.033,
+    "spike_ratio": 13.3,
+    "peak_at": 28.0,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.994,
+    "avg_word_prob": 0.761,
+    "energy": 0.514,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 21.7,
+     "payoff_start": 27.7,
+     "payoff_peak": 28.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 29342292,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/973124325",
+    "release": "pkg-MistyAmusedSmoothieShazBotstix-r883kN4utj5KjiGX-1798652505",
+    "name": "pkg-MistyAmusedSmoothieShazBotstix-r883kN4utj5KjiGX.tar.gz",
+    "sha256": "7c6f09a981b2521dccbcdd3d3b0c5a31401dc697f1c87f3b154bb74d0fdf8277"
+   },
+   "energy": 0.514,
+   "queued_at": "2026-12-30T17:42:47Z"
+  },
   {
    "slug": "FlaccidAffluentPhonePunchTrees-Uxsoek9sRQs6BJTr",
    "channel": "rubius",
@@ -289,6 +338,55 @@
    },
    "energy": 0.304,
    "queued_at": "2026-12-30T06:49:44Z"
+  },
+  {
+   "slug": "EvilObliqueRaccoonBleedPurple-PWRns8HT50t9FWdc",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/EvilObliqueRaccoonBleedPurple-PWRns8HT50t9FWdc",
+   "title": "🌴CODIGOS CADA 10 MIN🌴60 FPS🌴ROBANDO CARTAS LEGENDARIAS🌴PONIENDO GUAPA A LUCIA🌴MUCHO MUNDO ABIERTO HOY🌴",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2022,
+   "flags": [
+    "cutscene-like frames 37%"
+   ],
+   "vod_id": "2937487056",
+   "vod_offset": 5586.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 98,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.27,
+    "peak_at": 25.75,
+    "tail_silent_ratio": 0.25,
+    "sheets": 3,
+    "language_probability": 0.984,
+    "avg_word_prob": 0.66,
+    "energy": 0.283,
+    "review": {
+     "frames": 11,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 35.02,
+     "payoff_start": 40.5,
+     "payoff_peak": 40.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 28508524,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/973127903",
+    "release": "pkg-EvilObliqueRaccoonBleedPurple-PWRns8HT50t9FWdc-1798652549",
+    "name": "pkg-EvilObliqueRaccoonBleedPurple-PWRns8HT50t9FWdc.tar.gz",
+    "sha256": "cbe969a44dee451f8abfca37cd913c6366ffc9e0f0e0bd58eda7c8f44b37cfd0"
+   },
+   "energy": 0.283,
+   "queued_at": "2026-12-30T17:42:47Z"
   }
  ]
 }
