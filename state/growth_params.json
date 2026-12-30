@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-30T08:36:10Z",
-  "generated_at_ist": "2026-12-30 14:06 IST",
+  "generated_at_utc": "2026-12-30T20:26:15Z",
+  "generated_at_ist": "2026-12-31 01:56 IST",
   "sources": {
     "search_rows": 139,
     "own_channel_ok": false,
@@ -81,191 +81,198 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 60,
-    "sample_fresh_7d": 58,
-    "history_hour_sample": 500,
+    "sample_shorts": 62,
+    "sample_fresh_7d": 60,
+    "history_hour_sample": 517,
     "top_recent_shorts": [
       {
-        "id": "O0UPYq2Ppo4",
-        "title": "*NEW* How to Get RARE GLOVES in GTA 6! (Save Gloves Outfits)",
-        "channel": "Mr Lawrence",
-        "views": 110752,
-        "duration_s": 70,
-        "age_hours": 144.0
+        "id": "C3Md83tjbls",
+        "title": "FASTEST $2M HOTDOG TRUNK MONEY GLITCH IN GTA 6 (SOLO) *NEW*",
+        "channel": "ViceCrave",
+        "views": 20973,
+        "duration_s": 75,
+        "age_hours": 48.0
       },
       {
         "id": "DFRfPUHvwFE",
         "title": "The Guys Are DESPERATE for a Vanoss Crew Reference in GTA 6",
         "channel": "Nogla Clips",
-        "views": 21448,
+        "views": 21567,
         "duration_s": 82,
-        "age_hours": 144.0
-      },
-      {
-        "id": "uGJklOfihbk",
-        "title": "Original vs Edit 🔥✨ | IMITADORA FUNK (Slowed) | Tiktok Dance Edit 😍 Trend",
-        "channel": "Atco Editz",
-        "views": 1603,
-        "duration_s": 33,
-        "age_hours": 19.0
-      },
-      {
-        "id": "MkG_8xcQ_Oo",
-        "title": "Rudra's truth is finally out 😱",
-        "channel": "Crazy_muzic",
-        "views": 8613,
-        "duration_s": 41,
-        "age_hours": 120.0
+        "age_hours": 168.0
       },
       {
         "id": "YddpGkiiDyQ",
         "title": "Dad Caught Him Playing GTA 6 on Christmas and Let Him PLAY ALL NIGHT! | Klasky Csupo Effects",
         "channel": "SharpFx",
-        "views": 7939,
+        "views": 9371,
         "duration_s": 66,
-        "age_hours": 120.0
+        "age_hours": 144.0
+      },
+      {
+        "id": "MkG_8xcQ_Oo",
+        "title": "Rudra's truth is finally out 😱",
+        "channel": "Crazy_muzic",
+        "views": 9105,
+        "duration_s": 41,
+        "age_hours": 144.0
       },
       {
         "id": "HWI2VC2WYHk",
         "title": "He Finally Got to Play GTA 6... Then the Power Went Out! 😭 | Puppet Animation",
         "channel": "SharpFx",
-        "views": 3039,
+        "views": 3305,
         "duration_s": 70,
-        "age_hours": 48.0
+        "age_hours": 72.0
       },
       {
         "id": "EvE-Greac2M",
         "title": "Dad Wouldn't Let Him Go AND Said NO GTA 6! 😭 | Puppet Animation",
         "channel": "SharpFx",
-        "views": 3924,
+        "views": 4226,
         "duration_s": 70,
-        "age_hours": 72.0
+        "age_hours": 96.0
       },
       {
-        "id": "-fB_0WG5RNU",
-        "title": "Original vs Edit 🔥 | IMITADORA FUNK (Slowed) | Tiktok Dance Edit 🤩✨Trend",
-        "channel": "Atco Editz",
-        "views": 600,
-        "duration_s": 33,
-        "age_hours": 16.0
+        "id": "wgFAAhL42Uw",
+        "title": "GTA 6",
+        "channel": "Laplace Kisé",
+        "views": 199,
+        "duration_s": 20,
+        "age_hours": 15.0
+      },
+      {
+        "id": "k3x8FoSk2wE",
+        "title": "🚤🌊 GTA VI SPEEDBOAT! | HIGH-SPEED WATER ADVENTURE IN VICE CITY!",
+        "channel": "Mustugamerz",
+        "views": 29,
+        "duration_s": 61,
+        "age_hours": 3.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "finally",
-        "score": 4.9,
-        "videos": 3
-      },
-      {
-        "keyword": "edit",
-        "score": 4.17,
-        "videos": 3
-      },
-      {
         "keyword": "him",
-        "score": 3.6,
+        "score": 3.5,
         "videos": 3
+      },
+      {
+        "keyword": "finally",
+        "score": 3.48,
+        "videos": 2
       },
       {
         "keyword": "let",
-        "score": 3.57,
+        "score": 3.47,
         "videos": 2
       },
       {
         "keyword": "dad",
-        "score": 3.57,
+        "score": 3.47,
         "videos": 2
       },
       {
         "keyword": "animation",
-        "score": 3.55,
+        "score": 3.32,
         "videos": 2
       },
       {
         "keyword": "puppet",
-        "score": 3.55,
+        "score": 3.32,
         "videos": 2
       },
       {
-        "keyword": "slowed",
-        "score": 3.52,
+        "keyword": "glitch",
+        "score": 2.84,
         "videos": 2
       },
       {
-        "keyword": "funk",
-        "score": 3.52,
+        "keyword": "effects",
+        "score": 1.82,
         "videos": 2
       },
       {
-        "keyword": "trend",
-        "score": 3.52,
-        "videos": 2
+        "keyword": "city",
+        "score": 1.05,
+        "videos": 4
+      },
+      {
+        "keyword": "vice",
+        "score": 1.05,
+        "videos": 4
       }
     ],
     "title_patterns_observed": {
-      "sample": 60,
+      "sample": 62,
       "styles": [
         {
-          "style": "all_caps_shout",
-          "share_top": 0.29,
-          "share_all": 0.22,
-          "lift": 1.32,
-          "example": "LUCIA CALLS OUT JASON | GTAVI"
+          "style": "how_to",
+          "share_top": 0.14,
+          "share_all": 0.05,
+          "lift": 2.82,
+          "example": "FASTEST $2M HOTDOG TRUNK MONEY GLITCH IN GTA 6 (SOLO) *NEW*"
         },
         {
           "style": "action_then_twist",
-          "share_top": 0.1,
-          "share_all": 0.1,
-          "lift": 0.95,
+          "share_top": 0.09,
+          "share_all": 0.08,
+          "lift": 1.13,
           "example": "He Finally Got to Play GTA 6... Then the Power Went Out! 😭 | Puppet Animation"
         },
         {
+          "style": "all_caps_shout",
+          "share_top": 0.23,
+          "share_all": 0.21,
+          "lift": 1.08,
+          "example": "LUCIA CALLS OUT JASON | GTAVI"
+        },
+        {
           "style": "emoji",
-          "share_top": 0.43,
-          "share_all": 0.58,
-          "lift": 0.73,
-          "example": "Original vs Edit 🔥✨ | IMITADORA FUNK (Slowed) | Tiktok Dance Edit 😍 Trend"
+          "share_top": 0.45,
+          "share_all": 0.52,
+          "lift": 0.88,
+          "example": "Rudra's truth is finally out 😱"
         },
         {
           "style": "question",
-          "share_top": 0.0,
-          "share_all": 0.05,
-          "lift": 0.0,
-          "example": null
+          "share_top": 0.05,
+          "share_all": 0.08,
+          "lift": 0.56,
+          "example": "🔥 BEST SOUNDING CAR IN GTA 6?! 🤯🔊"
         }
       ],
       "stats": {
-        "top_median_hook_chars": 59.0,
+        "top_median_hook_chars": 41.0,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.43,
-        "top_n": 21
+        "top_emoji_share": 0.45,
+        "top_n": 22
       }
     },
     "hour_score_ist": {
-      "00": 0.506,
-      "01": 0.53,
-      "02": 0.813,
-      "03": 0.7,
-      "04": 0.432,
-      "05": 0.185,
-      "06": 0.229,
-      "07": 0.245,
-      "08": 0.235,
+      "00": 0.474,
+      "01": 0.528,
+      "02": 0.841,
+      "03": 0.717,
+      "04": 0.434,
+      "05": 0.148,
+      "06": 0.202,
+      "07": 0.218,
+      "08": 0.234,
       "09": 0.08,
-      "10": 0.083,
-      "11": 0.115,
-      "12": 0.291,
-      "13": 0.268,
-      "14": 0.357,
-      "15": 0.508,
-      "16": 0.469,
-      "17": 0.515,
-      "18": 0.528,
-      "19": 0.717,
+      "10": 0.098,
+      "11": 0.129,
+      "12": 0.322,
+      "13": 0.288,
+      "14": 0.375,
+      "15": 0.512,
+      "16": 0.475,
+      "17": 0.512,
+      "18": 0.541,
+      "19": 0.72,
       "20": 0.84,
-      "21": 0.782,
-      "22": 0.666,
-      "23": 0.485
+      "21": 0.799,
+      "22": 0.665,
+      "23": 0.489
     }
   },
   "recommendations": {
@@ -273,19 +280,19 @@
       {
         "start_hour": 20,
         "end_hour": 22,
-        "score": 0.811,
+        "score": 0.819,
         "label": "20:00-22:00 IST"
       },
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.756,
+        "score": 0.779,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 18,
         "end_hour": 20,
-        "score": 0.622,
+        "score": 0.63,
         "label": "18:00-20:00 IST"
       }
     ],
@@ -295,23 +302,23 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 500,
+      "market_sample": 517,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
-      "finally",
-      "edit",
       "him",
+      "finally",
       "let",
       "dad",
       "animation",
       "puppet",
-      "slowed",
-      "funk",
-      "trend",
-      "tiktok",
-      "dance"
+      "glitch",
+      "effects",
+      "city",
+      "vice",
+      "speed",
+      "car"
     ],
     "recommended_hashtags": [
       "#GTA6",
@@ -320,6 +327,13 @@
       "#gta"
     ],
     "title_patterns": [
+      {
+        "name": "streamer_action_twist",
+        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
+        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
+        "market_lift": 1.13,
+        "rule": "front-load the streamer name, hook <= 41 chars"
+      },
       {
         "name": "streamer_found_discovery",
         "template": "<Streamer> found <thing> in GTA 6… <reaction>",
@@ -340,20 +354,13 @@
         "example": "CaseOh's first motorbike ride in GTA 6",
         "market_lift": null,
         "rule": "only when it truly is a first for the streamer in this stream"
-      },
-      {
-        "name": "streamer_action_twist",
-        "template": "<Streamer> <what they did>… <what happened next> <emoji>",
-        "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": 0.95,
-        "rule": "front-load the streamer name, hook <= 59 chars"
       }
     ],
-    "title_hook_max_chars": 59,
+    "title_hook_max_chars": 41,
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 41.0,
+      "median_top_s": 65.5,
       "source": "market top performers"
     },
     "guardrails": [
