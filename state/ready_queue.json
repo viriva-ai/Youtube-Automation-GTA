@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T22:06:17Z",
+ "updated_at": "2026-12-31T22:12:46Z",
  "queue": [
   {
    "slug": "MistyAmusedSmoothieShazBotstix-r883kN4utj5KjiGX",
@@ -347,103 +347,6 @@
    "queued_at": "2026-12-31T19:17:07Z"
   },
   {
-   "slug": "FlaccidAffluentPhonePunchTrees-Uxsoek9sRQs6BJTr",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/FlaccidAffluentPhonePunchTrees-Uxsoek9sRQs6BJTr",
-   "title": "MÚSICA LLANERA EN GTA!!!!",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3101,
-   "flags": [
-    "music spans 2 (ratio 11%)",
-    "cutscene-like frames 33%"
-   ],
-   "vod_id": "2946312362",
-   "vod_offset": 22018.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 44.0,
-    "preroll_seconds": 13.98,
-    "words": 82,
-    "language": "es",
-    "music_ratio": 0.098,
-    "spike_ratio": 3.77,
-    "peak_at": 24.5,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.981,
-    "avg_word_prob": 0.639,
-    "energy": 0.442,
-    "review": {
-     "frames": 8,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 34.17,
-     "payoff_start": 43.0,
-     "payoff_peak": 43.65
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 26015966,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/967768356",
-    "release": "pkg-FlaccidAffluentPhonePunchTrees-Uxsoek9sRQs6BJTr-1798581970",
-    "name": "pkg-FlaccidAffluentPhonePunchTrees-Uxsoek9sRQs6BJTr.tar.gz",
-    "sha256": "5a659aa7875aafd2e49ce940f01f014b982314250d50f91fcce6d7dedba0d1a0"
-   },
-   "energy": 0.442,
-   "queued_at": "2026-12-29T22:06:58Z"
-  },
-  {
-   "slug": "HyperAmazingKathyCmonBruh-0adUvGpyvYug2mHh",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/HyperAmazingKathyCmonBruh-0adUvGpyvYug2mHh",
-   "title": "LAS CARAS JADJASGFHAJASHJA",
-   "duration": 28.373,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2961,
-   "flags": [],
-   "vod_id": "2941531941",
-   "vod_offset": 12701.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 42.35,
-    "preroll_seconds": 13.97,
-    "words": 96,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 6.22,
-    "peak_at": 11.5,
-    "tail_silent_ratio": 0.583,
-    "sheets": 3,
-    "language_probability": 0.977,
-    "avg_word_prob": 0.442,
-    "energy": 0.422,
-    "review": {
-     "frames": 15,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 11.12,
-     "payoff_start": 18.1,
-     "payoff_peak": 18.55
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 20423193,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/967772107",
-    "release": "pkg-HyperAmazingKathyCmonBruh-0adUvGpyvYug2mHh-1798582016",
-    "name": "pkg-HyperAmazingKathyCmonBruh-0adUvGpyvYug2mHh.tar.gz",
-    "sha256": "c403b1641864eab4129f14cda9fb82827afaa4b0b18a99d44efcd24172d5e652"
-   },
-   "energy": 0.422,
-   "queued_at": "2026-12-29T22:06:58Z"
-  },
-  {
    "slug": "HelplessPluckyDillBatChest-IFbKrpysiZfEOTdu",
    "channel": "rubius",
    "url": "https://www.twitch.tv/rubius/clip/HelplessPluckyDillBatChest-IFbKrpysiZfEOTdu",
@@ -590,53 +493,6 @@
    },
    "energy": 0.322,
    "queued_at": "2026-12-31T20:49:43Z"
-  },
-  {
-   "slug": "GenerousSpookyDiscSoonerLater-mD1Qf0WiE0M_WVL6",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/GenerousSpookyDiscSoonerLater-mD1Qf0WiE0M_WVL6",
-   "title": "Llevando a Lucia en el otaku movil",
-   "duration": 14.101,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2471,
-   "flags": [],
-   "vod_id": "2947213976",
-   "vod_offset": 11763.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 28.09,
-    "preroll_seconds": 13.98,
-    "words": 14,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 4.67,
-    "peak_at": 24.5,
-    "tail_silent_ratio": 0.125,
-    "sheets": 2,
-    "language_probability": 0.933,
-    "avg_word_prob": 0.524,
-    "energy": 0.352,
-    "review": {
-     "frames": 12,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 18.2,
-     "payoff_start": 24.2,
-     "payoff_peak": 25.15
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 17616247,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/967765678",
-    "release": "pkg-GenerousSpookyDiscSoonerLater-mD1Qf0WiE0M_WVL6-1798581935",
-    "name": "pkg-GenerousSpookyDiscSoonerLater-mD1Qf0WiE0M_WVL6.tar.gz",
-    "sha256": "6015d74ba54ddc75a5ce57410c58539333c64bf1bf3ffcc1b1e062a534ee5ab1"
-   },
-   "energy": 0.352,
-   "queued_at": "2026-12-29T22:06:58Z"
   },
   {
    "slug": "TiredTameBaconKeepo-RQxlgNG6D48A-5Rl",
