@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T19:09:41Z",
+ "updated_at": "2026-12-31T19:17:07Z",
  "queue": [
   {
    "slug": "MistyAmusedSmoothieShazBotstix-r883kN4utj5KjiGX",
@@ -196,6 +196,56 @@
    },
    "energy": 0.457,
    "queued_at": "2026-12-31T00:49:14Z"
+  },
+  {
+   "slug": "CrazyLazyMangetoutCopyThis-2sTYypyndaYM0809",
+   "channel": "ishowspeed",
+   "url": "https://www.twitch.tv/ishowspeed/clip/CrazyLazyMangetoutCopyThis-2sTYypyndaYM0809",
+   "title": "Speed sold a truck for $15000",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3185,
+   "flags": [
+    "music spans 1 (ratio 14%)",
+    "possible nudity (exposed 13%, suggestive 0%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 44800.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 49,
+    "language": "en",
+    "music_ratio": 0.109,
+    "spike_ratio": 5.87,
+    "peak_at": 25.75,
+    "tail_silent_ratio": 0.542,
+    "sheets": 3,
+    "language_probability": 0.996,
+    "avg_word_prob": 0.754,
+    "energy": 0.451,
+    "review": {
+     "frames": 15,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 14.11,
+     "payoff_start": 25.3,
+     "payoff_peak": 25.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 26122197,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/979785245",
+    "release": "pkg-CrazyLazyMangetoutCopyThis-2sTYypyndaYM0809-1798744624",
+    "name": "pkg-CrazyLazyMangetoutCopyThis-2sTYypyndaYM0809.tar.gz",
+    "sha256": "cec9bca3c442e65b248076d062a9a9d79a116f1b45d87fcc35c112bbe7344007"
+   },
+   "energy": 0.451,
+   "queued_at": "2026-12-31T19:17:07Z"
   },
   {
    "slug": "FlaccidAffluentPhonePunchTrees-Uxsoek9sRQs6BJTr",
