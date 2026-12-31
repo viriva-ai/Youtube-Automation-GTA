@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T03:00:09Z",
+ "updated_at": "2026-12-31T03:07:34Z",
  "queue": [
   {
    "slug": "MistyAmusedSmoothieShazBotstix-r883kN4utj5KjiGX",
@@ -49,6 +49,55 @@
    },
    "energy": 0.514,
    "queued_at": "2026-12-30T17:42:47Z"
+  },
+  {
+   "slug": "MildPlumpLaptopPeteZaroll-sbJMGxYDSY6ydp_k",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/MildPlumpLaptopPeteZaroll-sbJMGxYDSY6ydp_k",
+   "title": "ishowspeed reaction",
+   "duration": 47.45,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3277,
+   "flags": [
+    "music spans 1 (ratio 4%)"
+   ],
+   "vod_id": "2934967396",
+   "vod_offset": 129.0,
+   "preroll_seconds": 12.52,
+   "metrics": {
+    "duration": 59.97,
+    "preroll_seconds": 12.52,
+    "words": 172,
+    "language": "en",
+    "music_ratio": 0.048,
+    "spike_ratio": 2.89,
+    "peak_at": 28.25,
+    "tail_silent_ratio": 0.208,
+    "sheets": 3,
+    "language_probability": 0.997,
+    "avg_word_prob": 0.817,
+    "energy": 0.465,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 17.04,
+     "payoff_start": 27.9,
+     "payoff_peak": 28.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 12.52,
+    "bytes": 20283956,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/975608578",
+    "release": "pkg-MildPlumpLaptopPeteZaroll-sbJMGxYDSY6ydp_k-1798686438",
+    "name": "pkg-MildPlumpLaptopPeteZaroll-sbJMGxYDSY6ydp_k.tar.gz",
+    "sha256": "9091e7c5e6341690e2803a923ca109ad823b03654ef314f38fde4ccedcd17e9b"
+   },
+   "energy": 0.465,
+   "queued_at": "2026-12-31T03:07:34Z"
   },
   {
    "slug": "CreativeRudeToadRedCoat-jyDgPad6bbGG6qFS",
