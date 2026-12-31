@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T21:58:37Z",
+ "updated_at": "2026-12-31T22:06:17Z",
  "queue": [
   {
    "slug": "MistyAmusedSmoothieShazBotstix-r883kN4utj5KjiGX",
@@ -49,6 +49,56 @@
    },
    "energy": 0.514,
    "queued_at": "2026-12-30T17:42:47Z"
+  },
+  {
+   "slug": "PoorKitschyCaterpillarBCWarrior-1LmDPm74cNTWh5BB",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/PoorKitschyCaterpillarBCWarrior-1LmDPm74cNTWh5BB",
+   "title": "la marco perfectamente",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3463,
+   "flags": [
+    "music spans 2 (ratio 13%)",
+    "cutscene-like frames 50%"
+   ],
+   "vod_id": "2947213976",
+   "vod_offset": 12252.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 75,
+    "language": "es",
+    "music_ratio": 0.087,
+    "spike_ratio": 5.9,
+    "peak_at": 7.5,
+    "tail_silent_ratio": 0.5,
+    "sheets": 3,
+    "language_probability": 0.952,
+    "avg_word_prob": 0.46,
+    "energy": 0.451,
+    "review": {
+     "frames": 15,
+     "flags": 3
+    },
+    "narration": {
+     "setup_start": 10.32,
+     "payoff_start": 18.3,
+     "payoff_peak": 18.65
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 14116500,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/980449119",
+    "release": "pkg-PoorKitschyCaterpillarBCWarrior-1LmDPm74cNTWh5BB-1798754774",
+    "name": "pkg-PoorKitschyCaterpillarBCWarrior-1LmDPm74cNTWh5BB.tar.gz",
+    "sha256": "589d0b35ea7fbcc119f1b227b258bb2326a653a0286615d40e079f19aa37bb83"
+   },
+   "energy": 0.451,
+   "queued_at": "2026-12-31T22:06:17Z"
   },
   {
    "slug": "DignifiedHonorableBeanKeyboardCat-eooFGAVUfxrXCm1l",
