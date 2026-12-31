@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T16:05:05Z",
+ "updated_at": "2026-12-31T16:12:07Z",
  "queue": [
   {
    "slug": "MistyAmusedSmoothieShazBotstix-r883kN4utj5KjiGX",
@@ -535,6 +535,55 @@
    },
    "energy": 0.344,
    "queued_at": "2026-12-30T21:15:39Z"
+  },
+  {
+   "slug": "HeartlessSuaveNewtHeyGuys-ZNbsKtp5l9CB17Hy",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/HeartlessSuaveNewtHeyGuys-ZNbsKtp5l9CB17Hy",
+   "title": "komo?",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2296,
+   "flags": [
+    "possible nudity (exposed 0%, suggestive 47%)"
+   ],
+   "vod_id": "2946200240",
+   "vod_offset": 2770.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 102,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.04,
+    "peak_at": 41.25,
+    "tail_silent_ratio": 0.25,
+    "sheets": 3,
+    "language_probability": 0.976,
+    "avg_word_prob": 0.821,
+    "energy": 0.327,
+    "review": {
+     "frames": 11,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 29.21,
+     "payoff_start": 40.1,
+     "payoff_peak": 41.35
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 8282735,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/978975973",
+    "release": "pkg-HeartlessSuaveNewtHeyGuys-ZNbsKtp5l9CB17Hy-1798733525",
+    "name": "pkg-HeartlessSuaveNewtHeyGuys-ZNbsKtp5l9CB17Hy.tar.gz",
+    "sha256": "c237ff1b6ab43301afdace69bc9d4d17f05efcb250bf8345b2b36b38cf6e789c"
+   },
+   "energy": 0.327,
+   "queued_at": "2026-12-31T16:12:07Z"
   },
   {
    "slug": "HilariousCheerfulGiraffeBuddhaBar-wf_bT7KM36qkarVy",
