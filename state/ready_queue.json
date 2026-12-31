@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T21:15:50Z",
+ "updated_at": "2026-12-31T21:23:58Z",
  "queue": [
   {
    "slug": "MistyAmusedSmoothieShazBotstix-r883kN4utj5KjiGX",
@@ -49,6 +49,55 @@
    },
    "energy": 0.514,
    "queued_at": "2026-12-30T17:42:47Z"
+  },
+  {
+   "slug": "DignifiedHonorableBeanKeyboardCat-eooFGAVUfxrXCm1l",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/DignifiedHonorableBeanKeyboardCat-eooFGAVUfxrXCm1l",
+   "title": "Casi triple",
+   "duration": 42.566667,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3457,
+   "flags": [
+    "cutscene-like frames 56%"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 3670.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 56.53,
+    "preroll_seconds": 13.97,
+    "words": 97,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.6,
+    "peak_at": 4.5,
+    "tail_silent_ratio": 0.25,
+    "sheets": 3,
+    "language_probability": 0.973,
+    "avg_word_prob": 0.662,
+    "energy": 0.493,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 34.9,
+     "payoff_start": 40.9,
+     "payoff_peak": 41.35
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 22734608,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/980284023",
+    "release": "pkg-DignifiedHonorableBeanKeyboardCat-eooFGAVUfxrXCm1l-1798752211",
+    "name": "pkg-DignifiedHonorableBeanKeyboardCat-eooFGAVUfxrXCm1l.tar.gz",
+    "sha256": "b42f02d1e88229eb5d1f83b10a803c24072882536a6e2bff0d51b78145828fb8"
+   },
+   "energy": 0.493,
+   "queued_at": "2026-12-31T21:23:58Z"
   },
   {
    "slug": "MildPlumpLaptopPeteZaroll-sbJMGxYDSY6ydp_k",
