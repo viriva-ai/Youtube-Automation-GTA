@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T20:41:57Z",
+ "updated_at": "2026-12-31T20:49:43Z",
  "queue": [
   {
    "slug": "MistyAmusedSmoothieShazBotstix-r883kN4utj5KjiGX",
@@ -491,6 +491,55 @@
    },
    "energy": 0.377,
    "queued_at": "2026-12-29T22:20:45Z"
+  },
+  {
+   "slug": "VainFunnyBorkPastaThat-2SxwZCk_NgFnQ32K",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/VainFunnyBorkPastaThat-2SxwZCk_NgFnQ32K",
+   "title": "⭐GTA VI⭐CODIGOS CADA 10 MIN⭐HOY 6 ESTRELLAS⭐JUGANDO AL GTA COMO SI FUERA UN GTA POR PRIMERA VEZ LMAO⭐RIP DOLORES",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2561,
+   "flags": [
+    "music spans 2 (ratio 18%)"
+   ],
+   "vod_id": "2935100343",
+   "vod_offset": 22047.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 55,
+    "language": "es",
+    "music_ratio": 0.076,
+    "spike_ratio": 2.43,
+    "peak_at": 8.5,
+    "tail_silent_ratio": 0.0,
+    "sheets": 3,
+    "language_probability": 0.941,
+    "avg_word_prob": 0.493,
+    "energy": 0.322,
+    "review": {
+     "frames": 16,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 25.96,
+     "payoff_start": 34.5,
+     "payoff_peak": 36.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 38053732,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/980156243",
+    "release": "pkg-VainFunnyBorkPastaThat-2SxwZCk_NgFnQ32K-1798750174",
+    "name": "pkg-VainFunnyBorkPastaThat-2SxwZCk_NgFnQ32K.tar.gz",
+    "sha256": "25965861435c8000c72684731fe01261c49c67c600e50b5bc192c4cb58d76457"
+   },
+   "energy": 0.322,
+   "queued_at": "2026-12-31T20:49:43Z"
   },
   {
    "slug": "GenerousSpookyDiscSoonerLater-mD1Qf0WiE0M_WVL6",
