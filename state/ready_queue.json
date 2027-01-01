@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T18:35:54Z",
+ "updated_at": "2027-01-01T18:42:27Z",
  "queue": [
   {
    "slug": "AnimatedBlueHippoPJSalt-QeDGNZZrlApCaxh_",
@@ -294,56 +294,6 @@
    },
    "energy": 0.451,
    "queued_at": "2026-12-31T19:17:07Z"
-  },
-  {
-   "slug": "HelplessPluckyDillBatChest-IFbKrpysiZfEOTdu",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/HelplessPluckyDillBatChest-IFbKrpysiZfEOTdu",
-   "title": "el dia que mas hambre tengo",
-   "duration": 28.166667,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2821,
-   "flags": [
-    "music spans 1 (ratio 5%)",
-    "cutscene-like frames 36%"
-   ],
-   "vod_id": "2944524924",
-   "vod_offset": 6572.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 42.15,
-    "preroll_seconds": 13.98,
-    "words": 25,
-    "language": "es",
-    "music_ratio": 0.046,
-    "spike_ratio": 8.45,
-    "peak_at": 16.75,
-    "tail_silent_ratio": 0.75,
-    "sheets": 3,
-    "language_probability": 0.884,
-    "avg_word_prob": 0.642,
-    "energy": 0.402,
-    "review": {
-     "frames": 15,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 10.0,
-     "payoff_start": 16.0,
-     "payoff_peak": 16.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 40043300,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/973399633",
-    "release": "pkg-HelplessPluckyDillBatChest-IFbKrpysiZfEOTdu-1798655779",
-    "name": "pkg-HelplessPluckyDillBatChest-IFbKrpysiZfEOTdu.tar.gz",
-    "sha256": "54501bbc51c0ef0850aefc01040e020dc4d936b7097f6786d69a8aa3fc233eee"
-   },
-   "energy": 0.402,
-   "queued_at": "2026-12-30T18:36:23Z"
   },
   {
    "slug": "VainFunnyBorkPastaThat-2SxwZCk_NgFnQ32K",
