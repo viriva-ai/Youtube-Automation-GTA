@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T17:41:44Z",
+ "updated_at": "2027-01-01T17:48:18Z",
  "queue": [
   {
    "slug": "PoorKitschyCaterpillarBCWarrior-1LmDPm74cNTWh5BB",
@@ -440,55 +440,6 @@
    },
    "energy": 0.292,
    "queued_at": "2026-12-30T23:49:38Z"
-  },
-  {
-   "slug": "EvilObliqueRaccoonBleedPurple-PWRns8HT50t9FWdc",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/EvilObliqueRaccoonBleedPurple-PWRns8HT50t9FWdc",
-   "title": "🌴CODIGOS CADA 10 MIN🌴60 FPS🌴ROBANDO CARTAS LEGENDARIAS🌴PONIENDO GUAPA A LUCIA🌴MUCHO MUNDO ABIERTO HOY🌴",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2022,
-   "flags": [
-    "cutscene-like frames 37%"
-   ],
-   "vod_id": "2937487056",
-   "vod_offset": 5586.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 98,
-    "language": "es",
-    "music_ratio": 0.0,
-    "spike_ratio": 2.27,
-    "peak_at": 25.75,
-    "tail_silent_ratio": 0.25,
-    "sheets": 3,
-    "language_probability": 0.984,
-    "avg_word_prob": 0.66,
-    "energy": 0.283,
-    "review": {
-     "frames": 11,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 35.02,
-     "payoff_start": 40.5,
-     "payoff_peak": 40.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 28508524,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/973127903",
-    "release": "pkg-EvilObliqueRaccoonBleedPurple-PWRns8HT50t9FWdc-1798652549",
-    "name": "pkg-EvilObliqueRaccoonBleedPurple-PWRns8HT50t9FWdc.tar.gz",
-    "sha256": "cbe969a44dee451f8abfca37cd913c6366ffc9e0f0e0bd58eda7c8f44b37cfd0"
-   },
-   "energy": 0.283,
-   "queued_at": "2026-12-30T17:42:47Z"
   }
  ]
 }
