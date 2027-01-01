@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T23:45:58Z",
+ "updated_at": "2027-01-01T23:52:40Z",
  "queue": [
   {
    "slug": "AnimatedBlueHippoPJSalt-QeDGNZZrlApCaxh_",
@@ -392,53 +392,6 @@
    },
    "energy": 0.327,
    "queued_at": "2026-12-31T16:12:07Z"
-  },
-  {
-   "slug": "BombasticTallBulgogiShadyLulu-xJLBOCU6QXoV-znk",
-   "channel": "jasontheween",
-   "url": "https://www.twitch.tv/jasontheween/clip/BombasticTallBulgogiShadyLulu-xJLBOCU6QXoV-znk",
-   "title": ",",
-   "duration": 45.717,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2081,
-   "flags": [],
-   "vod_id": "2933588799",
-   "vod_offset": 46649.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 59.7,
-    "preroll_seconds": 13.98,
-    "words": 63,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 3.68,
-    "peak_at": 8.75,
-    "tail_silent_ratio": 0.083,
-    "sheets": 3,
-    "language_probability": 0.97,
-    "avg_word_prob": 0.511,
-    "energy": 0.292,
-    "review": {
-     "frames": 14,
-     "flags": 1
-    },
-    "narration": {
-     "setup_start": 8.06,
-     "payoff_start": 14.9,
-     "payoff_peak": 14.95
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 24972773,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/974785019",
-    "release": "pkg-BombasticTallBulgogiShadyLulu-xJLBOCU6QXoV-znk-1798674576",
-    "name": "pkg-BombasticTallBulgogiShadyLulu-xJLBOCU6QXoV-znk.tar.gz",
-    "sha256": "1e446a3c83039d95b0d9d629dddf45739885f978496bb2d726ca833ff640fb7e"
-   },
-   "energy": 0.292,
-   "queued_at": "2026-12-30T23:49:38Z"
   }
  ]
 }
