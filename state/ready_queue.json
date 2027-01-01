@@ -1,6 +1,55 @@
 {
- "updated_at": "2027-01-01T17:48:18Z",
+ "updated_at": "2027-01-01T17:55:39Z",
  "queue": [
+  {
+   "slug": "AssiduousSillyOpossumPeteZarollTie-NFitqyqRd2KgIL-N",
+   "channel": "ishowspeed",
+   "url": "https://www.twitch.tv/ishowspeed/clip/AssiduousSillyOpossumPeteZarollTie-NFitqyqRd2KgIL-N",
+   "title": "t",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3833,
+   "flags": [
+    "possible nudity (exposed 0%, suggestive 33%)"
+   ],
+   "vod_id": "2934967396",
+   "vod_offset": 5110.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 173,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 4.55,
+    "peak_at": 11.0,
+    "tail_silent_ratio": 0.083,
+    "sheets": 3,
+    "language_probability": 0.993,
+    "avg_word_prob": 0.805,
+    "energy": 0.535,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 15.85,
+     "payoff_start": 22.5,
+     "payoff_peak": 22.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 15428051,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/985084117",
+    "release": "pkg-AssiduousSillyOpossumPeteZarollTie-NFitqyqRd2KgIL-N-1798826137",
+    "name": "pkg-AssiduousSillyOpossumPeteZarollTie-NFitqyqRd2KgIL-N.tar.gz",
+    "sha256": "fbaaac832ef6216efea2523895e20370ce1ac14ab00135d650970ed2561c9f9b"
+   },
+   "energy": 0.535,
+   "queued_at": "2027-01-01T17:55:39Z"
+  },
   {
    "slug": "PoorKitschyCaterpillarBCWarrior-1LmDPm74cNTWh5BB",
    "channel": "rubius",
