@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T06:43:34Z",
+ "updated_at": "2027-01-01T06:50:06Z",
  "queue": [
   {
    "slug": "MistyAmusedSmoothieShazBotstix-r883kN4utj5KjiGX",
@@ -587,53 +587,6 @@
    },
    "energy": 0.327,
    "queued_at": "2026-12-31T16:12:07Z"
-  },
-  {
-   "slug": "HilariousCheerfulGiraffeBuddhaBar-wf_bT7KM36qkarVy",
-   "channel": "yourragegaming",
-   "url": "https://www.twitch.tv/yourragegaming/clip/HilariousCheerfulGiraffeBuddhaBar-wf_bT7KM36qkarVy",
-   "title": "timing",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.2176,
-   "flags": [],
-   "vod_id": "2954391037",
-   "vod_offset": 11420.0,
-   "preroll_seconds": 13.97,
-   "metrics": {
-    "duration": 43.99,
-    "preroll_seconds": 13.97,
-    "words": 30,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 5.62,
-    "peak_at": 8.5,
-    "tail_silent_ratio": 0.0,
-    "sheets": 3,
-    "language_probability": 0.992,
-    "avg_word_prob": 0.645,
-    "energy": 0.304,
-    "review": {
-     "frames": 14,
-     "flags": 0
-    },
-    "narration": {
-     "setup_start": 7.6,
-     "payoff_start": 19.1,
-     "payoff_peak": 19.55
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.97,
-    "bytes": 26345572,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/969973555",
-    "release": "pkg-HilariousCheerfulGiraffeBuddhaBar-wf_bT7KM36qkarVy-1798613377",
-    "name": "pkg-HilariousCheerfulGiraffeBuddhaBar-wf_bT7KM36qkarVy.tar.gz",
-    "sha256": "0dce7906925d2bbcea79b65863cd19352b498480ee2209b510e374761d5f6333"
-   },
-   "energy": 0.304,
-   "queued_at": "2026-12-30T06:49:44Z"
   },
   {
    "slug": "BombasticTallBulgogiShadyLulu-xJLBOCU6QXoV-znk",
