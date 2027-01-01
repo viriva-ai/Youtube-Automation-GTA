@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-31T20:40:52Z",
-  "generated_at_ist": "2027-01-01 02:10 IST",
+  "generated_at_utc": "2027-01-01T08:53:26Z",
+  "generated_at_ist": "2027-01-01 14:23 IST",
   "sources": {
-    "search_rows": 132,
+    "search_rows": 127,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -81,218 +81,204 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 51,
-    "sample_fresh_7d": 50,
-    "history_hour_sample": 527,
+    "sample_shorts": 57,
+    "sample_fresh_7d": 55,
+    "history_hour_sample": 531,
     "top_recent_shorts": [
-      {
-        "id": "Jvq5Ab-lQvM",
-        "title": "Doctors asked Rockstar to delete GTA 6",
-        "channel": "Fyvlen",
-        "views": 1325,
-        "duration_s": 35,
-        "age_hours": 7.0
-      },
-      {
-        "id": "YddpGkiiDyQ",
-        "title": "Dad Caught Him Playing GTA 6 on Christmas and Let Him PLAY ALL NIGHT! | Klasky Csupo Effects",
-        "channel": "SharpFx",
-        "views": 11910,
-        "duration_s": 66,
-        "age_hours": 168.0
-      },
-      {
-        "id": "MkG_8xcQ_Oo",
-        "title": "Rudra's truth is finally out 😱",
-        "channel": "Crazy_muzic",
-        "views": 9928,
-        "duration_s": 41,
-        "age_hours": 168.0
-      },
       {
         "id": "vcX8P4bB2nc",
         "title": "He Wanted to Drive Because He Plays GTA 6... Instant Tears! 😭 | Puppet Animation",
         "channel": "SharpFx",
-        "views": 5035,
+        "views": 6409,
         "duration_s": 81,
-        "age_hours": 96.0
-      },
-      {
-        "id": "HWI2VC2WYHk",
-        "title": "He Finally Got to Play GTA 6... Then the Power Went Out! 😭 | Puppet Animation",
-        "channel": "SharpFx",
-        "views": 3981,
-        "duration_s": 70,
         "age_hours": 96.0
       },
       {
         "id": "EvE-Greac2M",
         "title": "Dad Wouldn't Let Him Go AND Said NO GTA 6! 😭 | Puppet Animation",
         "channel": "SharpFx",
-        "views": 4919,
+        "views": 5833,
         "duration_s": 70,
         "age_hours": 120.0
+      },
+      {
+        "id": "HWI2VC2WYHk",
+        "title": "He Finally Got to Play GTA 6... Then the Power Went Out! 😭 | Puppet Animation",
+        "channel": "SharpFx",
+        "views": 4641,
+        "duration_s": 70,
+        "age_hours": 96.0
       },
       {
         "id": "3lYvH1AbILY",
         "title": "He Finally Got to Play GTA 6... 99 Hours Left?! 😭 | Puppet Animation",
         "channel": "SharpFx",
-        "views": 2859,
+        "views": 3435,
         "duration_s": 66,
         "age_hours": 72.0
+      },
+      {
+        "id": "nr5ue_mxUQ8",
+        "title": "Foltyn tries to be a good boy 😭 # YT: @FoltynGaming3",
+        "channel": "excel",
+        "views": 740,
+        "duration_s": 76,
+        "age_hours": 48.0
+      },
+      {
+        "id": "C0FTCDjAmNs",
+        "title": "GTA 6 on GTX 1060 6GB — 30 FPS! Low Budget PC Gaming",
+        "channel": "Gamers Hub Pk",
+        "views": 234,
+        "duration_s": 67,
+        "age_hours": 24.0
+      },
+      {
+        "id": "-rG-bMvYdos",
+        "title": "GTA 6 - FAT Jason vs SKINNY Jason Falling From The Sky",
+        "channel": "NextPlayz",
+        "views": 110,
+        "duration_s": 61,
+        "age_hours": 19.0
       }
     ],
     "trending_this_week": [
       {
         "keyword": "animation",
-        "score": 6.59,
+        "score": 6.91,
         "videos": 4
       },
       {
         "keyword": "puppet",
-        "score": 6.59,
+        "score": 6.91,
         "videos": 4
       },
       {
         "keyword": "finally",
-        "score": 5.02,
-        "videos": 3
-      },
-      {
-        "keyword": "him",
-        "score": 3.48,
-        "videos": 3
-      },
-      {
-        "keyword": "dad",
-        "score": 3.48,
+        "score": 3.38,
         "videos": 2
       },
       {
-        "keyword": "let",
-        "score": 3.48,
+        "keyword": "wanted",
+        "score": 2.46,
+        "videos": 2
+      },
+      {
+        "keyword": "drive",
+        "score": 1.83,
         "videos": 2
       },
       {
         "keyword": "jason",
-        "score": 0.71,
-        "videos": 4
+        "score": 1.65,
+        "videos": 7
       },
       {
-        "keyword": "screen",
-        "score": 0.48,
+        "keyword": "try",
+        "score": 1.58,
+        "videos": 3
+      },
+      {
+        "keyword": "knew",
+        "score": 1.45,
         "videos": 2
       },
       {
-        "keyword": "car",
-        "score": 0.35,
+        "keyword": "skinny",
+        "score": 1.4,
         "videos": 2
       },
       {
-        "keyword": "moments",
-        "score": 0.35,
+        "keyword": "fat",
+        "score": 1.4,
         "videos": 2
       }
     ],
     "title_patterns_observed": {
-      "sample": 51,
+      "sample": 57,
       "styles": [
         {
           "style": "action_then_twist",
-          "share_top": 0.22,
-          "share_all": 0.12,
-          "lift": 1.89,
+          "share_top": 0.25,
+          "share_all": 0.14,
+          "lift": 1.78,
           "example": "He Wanted to Drive Because He Plays GTA 6... Instant Tears! 😭 | Puppet Animation"
         },
         {
           "style": "all_caps_shout",
-          "share_top": 0.22,
-          "share_all": 0.16,
-          "lift": 1.42,
+          "share_top": 0.1,
+          "share_all": 0.07,
+          "lift": 1.43,
           "example": "LUCIA CALLS OUT JASON | GTAVI"
         },
         {
           "style": "question",
-          "share_top": 0.11,
-          "share_all": 0.12,
-          "lift": 0.94,
+          "share_top": 0.05,
+          "share_all": 0.05,
+          "lift": 0.95,
           "example": "He Finally Got to Play GTA 6... 99 Hours Left?! 😭 | Puppet Animation"
         },
         {
-          "style": "how_to",
-          "share_top": 0.06,
-          "share_all": 0.06,
-          "lift": 0.94,
-          "example": null
-        },
-        {
           "style": "emoji",
-          "share_top": 0.44,
-          "share_all": 0.57,
-          "lift": 0.78,
-          "example": "Rudra's truth is finally out 😱"
-        },
-        {
-          "style": "first_time",
-          "share_top": 0.06,
-          "share_all": 0.12,
-          "lift": 0.47,
-          "example": "It's Just a Game, Right? 💔| Love Me Not (Slowed)"
+          "share_top": 0.35,
+          "share_all": 0.51,
+          "lift": 0.69,
+          "example": "He Wanted to Drive Because He Plays GTA 6... Instant Tears! 😭 | Puppet Animation"
         }
       ],
       "stats": {
-        "top_median_hook_chars": 52.0,
+        "top_median_hook_chars": 53.0,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.44,
-        "top_n": 18
+        "top_emoji_share": 0.35,
+        "top_n": 20
       }
     },
     "hour_score_ist": {
-      "00": 0.543,
-      "01": 0.534,
-      "02": 0.734,
-      "03": 0.613,
-      "04": 0.373,
-      "05": 0.185,
-      "06": 0.195,
-      "07": 0.197,
-      "08": 0.181,
-      "09": 0.082,
+      "00": 0.547,
+      "01": 0.521,
+      "02": 0.723,
+      "03": 0.587,
+      "04": 0.357,
+      "05": 0.226,
+      "06": 0.227,
+      "07": 0.232,
+      "08": 0.165,
+      "09": 0.086,
       "10": 0.08,
-      "11": 0.113,
-      "12": 0.342,
+      "11": 0.105,
+      "12": 0.327,
       "13": 0.349,
-      "14": 0.411,
-      "15": 0.533,
-      "16": 0.467,
-      "17": 0.506,
-      "18": 0.557,
-      "19": 0.733,
+      "14": 0.423,
+      "15": 0.538,
+      "16": 0.459,
+      "17": 0.507,
+      "18": 0.582,
+      "19": 0.753,
       "20": 0.84,
-      "21": 0.737,
-      "22": 0.643,
-      "23": 0.509
+      "21": 0.716,
+      "22": 0.629,
+      "23": 0.508
     }
   },
   "recommendations": {
     "best_post_hours_ist": [
       {
-        "start_hour": 20,
-        "end_hour": 22,
-        "score": 0.788,
-        "label": "20:00-22:00 IST"
+        "start_hour": 19,
+        "end_hour": 21,
+        "score": 0.797,
+        "label": "19:00-21:00 IST"
+      },
+      {
+        "start_hour": 21,
+        "end_hour": 23,
+        "score": 0.672,
+        "label": "21:00-23:00 IST"
       },
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.673,
+        "score": 0.655,
         "label": "02:00-04:00 IST"
-      },
-      {
-        "start_hour": 18,
-        "end_hour": 20,
-        "score": 0.645,
-        "label": "18:00-20:00 IST"
       }
     ],
     "best_post_hours_meta": {
@@ -301,7 +287,7 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 527,
+      "market_sample": 531,
       "ours_sample": 0,
       "confidence": "medium"
     },
@@ -309,32 +295,29 @@
       "animation",
       "puppet",
       "finally",
-      "him",
-      "dad",
-      "let",
+      "wanted",
+      "drive",
       "jason",
-      "screen",
-      "car",
-      "moments",
-      "insane",
-      "crashes"
+      "try",
+      "knew",
+      "skinny",
+      "fat",
+      "sky",
+      "falling"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
       "#RockstarGames",
-      "#Gaming",
-      "#lucia",
-      "#gta",
-      "#gta6clips"
+      "#GTAVI"
     ],
     "title_patterns": [
       {
         "name": "streamer_action_twist",
         "template": "<Streamer> <what they did>… <what happened next> <emoji>",
         "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": 1.89,
-        "rule": "front-load the streamer name, hook <= 52 chars"
+        "market_lift": 1.78,
+        "rule": "front-load the streamer name, hook <= 53 chars"
       },
       {
         "name": "streamer_found_discovery",
@@ -354,15 +337,15 @@
         "name": "first_time_moment",
         "template": "<Streamer>'s first <thing> in GTA 6",
         "example": "CaseOh's first motorbike ride in GTA 6",
-        "market_lift": 0.47,
+        "market_lift": null,
         "rule": "only when it truly is a first for the streamer in this stream"
       }
     ],
-    "title_hook_max_chars": 52,
+    "title_hook_max_chars": 53,
     "target_length_s": {
-      "min_s": 30,
+      "min_s": 29,
       "max_s": 60,
-      "median_top_s": 66.5,
+      "median_top_s": 59.5,
       "source": "market top performers"
     },
     "guardrails": [
