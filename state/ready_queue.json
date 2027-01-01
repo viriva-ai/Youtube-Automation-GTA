@@ -1,6 +1,53 @@
 {
- "updated_at": "2027-01-01T18:08:52Z",
+ "updated_at": "2027-01-01T18:16:08Z",
  "queue": [
+  {
+   "slug": "AnimatedBlueHippoPJSalt-QeDGNZZrlApCaxh_",
+   "channel": "ishowspeed_yt",
+   "url": "https://www.twitch.tv/ishowspeed/clip/AnimatedBlueHippoPJSalt-QeDGNZZrlApCaxh_",
+   "title": "noc L-driving 13:24",
+   "duration": 14.833333,
+   "game": "Grand Theft Auto VI",
+   "score": 0.388,
+   "flags": [],
+   "vod_id": "2932319814",
+   "vod_offset": 48975.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 28.8,
+    "preroll_seconds": 13.97,
+    "words": 74,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.55,
+    "peak_at": 14.75,
+    "tail_silent_ratio": 0.25,
+    "sheets": 2,
+    "language_probability": 0.996,
+    "avg_word_prob": 0.741,
+    "energy": 0.548,
+    "review": {
+     "frames": 11,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 19.22,
+     "payoff_start": 23.8,
+     "payoff_peak": 24.15
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 17108840,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/985172754",
+    "release": "pkg-AnimatedBlueHippoPJSalt-QeDGNZZrlApCaxh_-1798827365",
+    "name": "pkg-AnimatedBlueHippoPJSalt-QeDGNZZrlApCaxh_.tar.gz",
+    "sha256": "6f0c67ede107a55ca8ad86718a2f9d26423ccc9bee372080596184a3a642f10c"
+   },
+   "energy": 0.548,
+   "queued_at": "2027-01-01T18:16:08Z"
+  },
   {
    "slug": "AssiduousSillyOpossumPeteZarollTie-NFitqyqRd2KgIL-N",
    "channel": "ishowspeed",
