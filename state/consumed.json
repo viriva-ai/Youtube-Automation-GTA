@@ -1,21 +1,6 @@
 {
- "updated_at": "2027-01-01T15:08:55Z",
+ "updated_at": "2027-01-01T15:15:27Z",
  "consumed": [
-  {
-   "slug": "BlazingAbstruseSnailFailFish-kGponSx4AuX3jXZz",
-   "consumed_at": "2026-12-18T15:10:17Z",
-   "by": "queue-pull"
-  },
-  {
-   "slug": "BitterRelatedSalmonOSsloth-uLVEz4_UR9nzpkgO",
-   "consumed_at": "2026-12-18T15:10:17Z",
-   "by": "queue-pull"
-  },
-  {
-   "slug": "RealUninterestedMagpieCorgiDerp-GMOHt0_i034ByTck",
-   "consumed_at": "2026-12-18T15:10:17Z",
-   "by": "queue-pull"
-  },
   {
    "slug": "DependableAgreeableDragonflyCclamChamp-TLL-X1D_aPAUZl6F",
    "consumed_at": "2026-12-18T18:04:49Z",
