@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T00:25:49Z",
+ "updated_at": "2027-01-02T00:33:09Z",
  "queue": [
   {
    "slug": "AnimatedBlueHippoPJSalt-QeDGNZZrlApCaxh_",
@@ -392,6 +392,55 @@
    },
    "energy": 0.327,
    "queued_at": "2026-12-31T16:12:07Z"
+  },
+  {
+   "slug": "ArtsyQuaintMooseDerp-x_uhYlbvBIJ6-Te0",
+   "channel": "rubius",
+   "url": "https://www.twitch.tv/rubius/clip/ArtsyQuaintMooseDerp-x_uhYlbvBIJ6-Te0",
+   "title": "y ese grito",
+   "duration": 20.117,
+   "game": "Grand Theft Auto VI",
+   "score": 0.2255,
+   "flags": [
+    "cutscene-like frames 50%"
+   ],
+   "vod_id": "2952171696",
+   "vod_offset": 4768.0,
+   "preroll_seconds": 13.98,
+   "metrics": {
+    "duration": 34.1,
+    "preroll_seconds": 13.98,
+    "words": 51,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 2.84,
+    "peak_at": 29.75,
+    "tail_silent_ratio": 0.292,
+    "sheets": 2,
+    "language_probability": 0.98,
+    "avg_word_prob": 0.777,
+    "energy": 0.312,
+    "review": {
+     "frames": 14,
+     "flags": 2
+    },
+    "narration": {
+     "setup_start": 22.23,
+     "payoff_start": 28.9,
+     "payoff_peak": 29.75
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.98,
+    "bytes": 20553280,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/986723782",
+    "release": "pkg-ArtsyQuaintMooseDerp-x_uhYlbvBIJ6-Te0-1798849986",
+    "name": "pkg-ArtsyQuaintMooseDerp-x_uhYlbvBIJ6-Te0.tar.gz",
+    "sha256": "5c8d7c78da5786605a5fd10237e410ce6815b53baa48900913dce186ae4b705d"
+   },
+   "energy": 0.312,
+   "queued_at": "2027-01-02T00:33:09Z"
   }
  ]
 }
