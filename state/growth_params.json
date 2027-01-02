@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at_utc": "2027-01-02T08:28:12Z",
-  "generated_at_ist": "2027-01-02 13:58 IST",
+  "generated_at_utc": "2027-01-02T19:06:50Z",
+  "generated_at_ist": "2027-01-03 00:36 IST",
   "sources": {
-    "search_rows": 127,
+    "search_rows": 124,
     "own_channel_ok": false,
     "own_fallbacks": {
       "subscribers": 1
@@ -81,198 +81,198 @@
     "note": "Small sample: views are not age-adjusted (older posts had more time), treat as a weak signal."
   },
   "trends": {
-    "sample_shorts": 59,
-    "sample_fresh_7d": 57,
-    "history_hour_sample": 542,
+    "sample_shorts": 52,
+    "sample_fresh_7d": 50,
+    "history_hour_sample": 543,
     "top_recent_shorts": [
       {
         "id": "EvE-Greac2M",
         "title": "Dad Wouldn't Let Him Go AND Said NO GTA 6! 😭 | Puppet Animation",
         "channel": "SharpFx",
-        "views": 7391,
+        "views": 7897,
         "duration_s": 70,
-        "age_hours": 144.0
+        "age_hours": 168.0
       },
       {
         "id": "HWI2VC2WYHk",
         "title": "He Finally Got to Play GTA 6... Then the Power Went Out! 😭 | Puppet Animation",
         "channel": "SharpFx",
-        "views": 5412,
+        "views": 5600,
         "duration_s": 70,
-        "age_hours": 120.0
+        "age_hours": 144.0
       },
       {
         "id": "3lYvH1AbILY",
         "title": "He Finally Got to Play GTA 6... 99 Hours Left?! 😭 | Puppet Animation",
         "channel": "SharpFx",
-        "views": 4109,
+        "views": 4343,
         "duration_s": 66,
-        "age_hours": 96.0
+        "age_hours": 120.0
       },
       {
-        "id": "C0FTCDjAmNs",
-        "title": "GTA 6 on GTX 1060 6GB — 30 FPS! Low Budget PC Gaming",
-        "channel": "Gamers Hub Pk",
-        "views": 468,
-        "duration_s": 67,
-        "age_hours": 24.0
+        "id": "k0QOYChvbzA",
+        "title": "Protective Custody (Pool) - SINUCA! GTA VI",
+        "channel": "SPRYME ",
+        "views": 208,
+        "duration_s": 60,
+        "age_hours": 6.0
       },
       {
-        "id": "tLFSMVh1QKE",
-        "title": "ARRESTED Over $46 in GTA 6?! 💀 @FoltynGaming3",
-        "channel": "ClipTakesAD",
-        "views": 405,
-        "duration_s": 46,
-        "age_hours": 22.0
+        "id": "kc3SvkYWuuw",
+        "title": "What happens if Jason calls Lucia right in front of her - GTA 6",
+        "channel": "GaMe LoVeRS",
+        "views": 106,
+        "duration_s": 71,
+        "age_hours": 5.0
       },
       {
         "id": "nr5ue_mxUQ8",
         "title": "Foltyn tries to be a good boy 😭 # YT: @FoltynGaming3",
         "channel": "excel",
-        "views": 1316,
+        "views": 1407,
         "duration_s": 76,
         "age_hours": 72.0
       },
       {
-        "id": "-rG-bMvYdos",
-        "title": "GTA 6 - FAT Jason vs SKINNY Jason Falling From The Sky",
-        "channel": "NextPlayz",
-        "views": 285,
-        "duration_s": 61,
-        "age_hours": 24.0
+        "id": "C0FTCDjAmNs",
+        "title": "GTA 6 on GTX 1060 6GB — 30 FPS! Low Budget PC Gaming",
+        "channel": "Gamers Hub Pk",
+        "views": 517,
+        "duration_s": 67,
+        "age_hours": 48.0
       },
       {
-        "id": "mmfRyhbWoEs",
-        "title": "【GTA6】車窃盗犯逃がしたら車盗り放題になった！？【切り抜き】",
-        "channel": "ガブ",
-        "views": 187,
-        "duration_s": 72,
-        "age_hours": 23.0
+        "id": "BTB0jDOhKD4",
+        "title": "I Upgraded My Phone to iPhone 18 Pro in GTA 6",
+        "channel": "GTA 6 GaMe LoVeRS",
+        "views": 115,
+        "duration_s": 52,
+        "age_hours": 14.0
       }
     ],
     "trending_this_week": [
       {
-        "keyword": "animation",
-        "score": 5.02,
-        "videos": 3
-      },
-      {
         "keyword": "puppet",
-        "score": 5.02,
+        "score": 4.85,
         "videos": 3
       },
       {
-        "keyword": "finally",
-        "score": 3.31,
-        "videos": 2
+        "keyword": "animation",
+        "score": 4.85,
+        "videos": 3
       },
       {
         "keyword": "jason",
-        "score": 3.18,
+        "score": 4.16,
         "videos": 8
       },
       {
-        "keyword": "foltyngaming3",
-        "score": 2.57,
-        "videos": 2
-      },
-      {
-        "keyword": "skinny",
-        "score": 1.84,
-        "videos": 2
-      },
-      {
-        "keyword": "fat",
-        "score": 1.84,
-        "videos": 2
-      },
-      {
-        "keyword": "falling",
-        "score": 1.84,
-        "videos": 2
-      },
-      {
-        "keyword": "sky",
-        "score": 1.84,
+        "keyword": "finally",
+        "score": 3.17,
         "videos": 2
       },
       {
         "keyword": "lucia",
-        "score": 1.51,
-        "videos": 8
+        "score": 2.82,
+        "videos": 7
+      },
+      {
+        "keyword": "him",
+        "score": 1.74,
+        "videos": 2
+      },
+      {
+        "keyword": "skinny",
+        "score": 1.49,
+        "videos": 2
+      },
+      {
+        "keyword": "fat",
+        "score": 1.49,
+        "videos": 2
+      },
+      {
+        "keyword": "falling",
+        "score": 1.49,
+        "videos": 2
+      },
+      {
+        "keyword": "sky",
+        "score": 1.49,
+        "videos": 2
       }
     ],
     "title_patterns_observed": {
-      "sample": 59,
+      "sample": 52,
       "styles": [
         {
-          "style": "question",
-          "share_top": 0.14,
-          "share_all": 0.07,
-          "lift": 2.11,
-          "example": "He Finally Got to Play GTA 6... 99 Hours Left?! 😭 | Puppet Animation"
-        },
-        {
           "style": "action_then_twist",
-          "share_top": 0.24,
+          "share_top": 0.26,
           "share_all": 0.12,
-          "lift": 2.01,
+          "lift": 2.28,
           "example": "He Finally Got to Play GTA 6... Then the Power Went Out! 😭 | Puppet Animation"
         },
         {
-          "style": "all_caps_shout",
-          "share_top": 0.14,
-          "share_all": 0.12,
-          "lift": 1.2,
-          "example": "GTA 6 But Jason Turns Into EVERY WORD He Says"
+          "style": "how_to",
+          "share_top": 0.11,
+          "share_all": 0.06,
+          "lift": 1.82,
+          "example": "*NEW* How to Get RARE GLOVES in GTA 6! (Save Gloves Outfits)"
         },
         {
-          "style": "how_to",
+          "style": "all_caps_shout",
+          "share_top": 0.21,
+          "share_all": 0.15,
+          "lift": 1.37,
+          "example": "*NEW* How to Get RARE GLOVES in GTA 6! (Save Gloves Outfits)"
+        },
+        {
+          "style": "question",
           "share_top": 0.05,
-          "share_all": 0.05,
-          "lift": 0.94,
-          "example": "Jason has a panic attack mid police chase | GTA 6 Glitch"
+          "share_all": 0.06,
+          "lift": 0.91,
+          "example": "He Finally Got to Play GTA 6... 99 Hours Left?! 😭 | Puppet Animation"
         },
         {
           "style": "emoji",
-          "share_top": 0.29,
-          "share_all": 0.46,
-          "lift": 0.62,
+          "share_top": 0.26,
+          "share_all": 0.4,
+          "lift": 0.65,
           "example": "Dad Wouldn't Let Him Go AND Said NO GTA 6! 😭 | Puppet Animation"
         }
       ],
       "stats": {
         "top_median_hook_chars": 54.0,
         "top_median_hashtags": 0.0,
-        "top_emoji_share": 0.29,
-        "top_n": 21
+        "top_emoji_share": 0.26,
+        "top_n": 19
       }
     },
     "hour_score_ist": {
-      "00": 0.524,
-      "01": 0.502,
-      "02": 0.691,
-      "03": 0.624,
-      "04": 0.39,
-      "05": 0.261,
-      "06": 0.203,
-      "07": 0.207,
-      "08": 0.173,
-      "09": 0.113,
-      "10": 0.08,
-      "11": 0.104,
-      "12": 0.31,
-      "13": 0.344,
-      "14": 0.481,
-      "15": 0.63,
-      "16": 0.545,
-      "17": 0.504,
-      "18": 0.552,
-      "19": 0.721,
+      "00": 0.425,
+      "01": 0.413,
+      "02": 0.626,
+      "03": 0.579,
+      "04": 0.337,
+      "05": 0.193,
+      "06": 0.1,
+      "07": 0.11,
+      "08": 0.08,
+      "09": 0.118,
+      "10": 0.081,
+      "11": 0.101,
+      "12": 0.233,
+      "13": 0.324,
+      "14": 0.46,
+      "15": 0.616,
+      "16": 0.489,
+      "17": 0.498,
+      "18": 0.594,
+      "19": 0.766,
       "20": 0.84,
-      "21": 0.7,
-      "22": 0.601,
-      "23": 0.471
+      "21": 0.628,
+      "22": 0.503,
+      "23": 0.37
     }
   },
   "recommendations": {
@@ -280,19 +280,19 @@
       {
         "start_hour": 19,
         "end_hour": 21,
-        "score": 0.78,
+        "score": 0.803,
         "label": "19:00-21:00 IST"
       },
       {
         "start_hour": 2,
         "end_hour": 4,
-        "score": 0.658,
+        "score": 0.603,
         "label": "02:00-04:00 IST"
       },
       {
         "start_hour": 21,
         "end_hour": 23,
-        "score": 0.65,
+        "score": 0.566,
         "label": "21:00-23:00 IST"
       }
     ],
@@ -302,28 +302,28 @@
         "ours": 0.0,
         "prior": 0.4
       },
-      "market_sample": 542,
+      "market_sample": 543,
       "ours_sample": 0,
       "confidence": "medium"
     },
     "trending_keywords": [
-      "animation",
       "puppet",
-      "finally",
+      "animation",
       "jason",
-      "foltyngaming3",
+      "finally",
+      "lucia",
+      "him",
       "skinny",
       "fat",
       "falling",
       "sky",
-      "lucia",
       "boy",
       "police"
     ],
     "recommended_hashtags": [
       "#GTA6",
       "#Shorts",
-      "#Gaming",
+      "#gta",
       "#GTAVI"
     ],
     "title_patterns": [
@@ -331,7 +331,7 @@
         "name": "streamer_action_twist",
         "template": "<Streamer> <what they did>… <what happened next> <emoji>",
         "example": "Speed thought a guy was robbing him in GTA 6… so he threw hands 💀",
-        "market_lift": 2.01,
+        "market_lift": 2.28,
         "rule": "front-load the streamer name, hook <= 54 chars"
       },
       {
@@ -360,7 +360,7 @@
     "target_length_s": {
       "min_s": 30,
       "max_s": 60,
-      "median_top_s": 61.0,
+      "median_top_s": 66.0,
       "source": "market top performers"
     },
     "guardrails": [
