@@ -1,21 +1,6 @@
 {
- "updated_at": "2027-01-02T15:00:59Z",
+ "updated_at": "2027-01-02T15:07:29Z",
  "consumed": [
-  {
-   "slug": "QuaintEnchantingManateeChocolateRain-jOB9J577rtZygXWS",
-   "consumed_at": "2026-12-19T15:06:02Z",
-   "by": "queue-pull"
-  },
-  {
-   "slug": "ExcitedHedonisticRavenBrainSlug-u7Z-6RjGiBfLF-qZ",
-   "consumed_at": "2026-12-19T15:06:02Z",
-   "by": "queue-pull"
-  },
-  {
-   "slug": "DeadToughNarwhalHoneyBadger-DJzen6aCy7zR4FUb",
-   "consumed_at": "2026-12-19T15:06:02Z",
-   "by": "queue-pull"
-  },
   {
    "slug": "RichFrigidWoodpeckerWow-T6IZrnPY3-C2-Z55",
    "consumed_at": "2026-12-20T15:03:13Z",
