@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T18:23:51Z",
+ "updated_at": "2027-01-02T18:31:44Z",
  "queue": [
   {
    "slug": "AnimatedBlueHippoPJSalt-QeDGNZZrlApCaxh_",
@@ -292,6 +292,55 @@
    },
    "energy": 0.451,
    "queued_at": "2026-12-31T19:17:07Z"
+  },
+  {
+   "slug": "GracefulAmorphousScorpionWutFace-r7fjVmhx1QTuiuSl",
+   "channel": "ishowspeed",
+   "url": "https://www.twitch.tv/ishowspeed/clip/GracefulAmorphousScorpionWutFace-r7fjVmhx1QTuiuSl",
+   "title": "ishow",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.293,
+   "flags": [
+    "music spans 1 (ratio 5%)"
+   ],
+   "vod_id": "2932319814",
+   "vod_offset": 25970.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 58,
+    "language": "en",
+    "music_ratio": 0.0,
+    "spike_ratio": 3.19,
+    "peak_at": 14.75,
+    "tail_silent_ratio": 0.292,
+    "sheets": 3,
+    "language_probability": 0.991,
+    "avg_word_prob": 0.832,
+    "energy": 0.413,
+    "review": {
+     "frames": 15,
+     "flags": 1
+    },
+    "narration": {
+     "setup_start": 18.68,
+     "payoff_start": 26.0,
+     "payoff_peak": 26.25
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 21261984,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/991301896",
+    "release": "pkg-GracefulAmorphousScorpionWutFace-r7fjVmhx1QTuiuSl-1798914701",
+    "name": "pkg-GracefulAmorphousScorpionWutFace-r7fjVmhx1QTuiuSl.tar.gz",
+    "sha256": "3b6403c575a3bdd0d81819f195ac3c11372cf430fdda56e3088757c221ff1c28"
+   },
+   "energy": 0.413,
+   "queued_at": "2027-01-02T18:31:44Z"
   },
   {
    "slug": "VainFunnyBorkPastaThat-2SxwZCk_NgFnQ32K",
