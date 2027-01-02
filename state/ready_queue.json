@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T00:46:20Z",
+ "updated_at": "2027-01-02T00:52:52Z",
  "queue": [
   {
    "slug": "AnimatedBlueHippoPJSalt-QeDGNZZrlApCaxh_",
@@ -195,55 +195,6 @@
    },
    "energy": 0.493,
    "queued_at": "2026-12-31T21:23:58Z"
-  },
-  {
-   "slug": "CreativeRudeToadRedCoat-jyDgPad6bbGG6qFS",
-   "channel": "rubius",
-   "url": "https://www.twitch.tv/rubius/clip/CreativeRudeToadRedCoat-jyDgPad6bbGG6qFS",
-   "title": "niñi nili",
-   "duration": 30.016,
-   "game": "Grand Theft Auto VI",
-   "score": 0.3205,
-   "flags": [
-    "possible nudity (exposed 0%, suggestive 13%)"
-   ],
-   "vod_id": "2947213976",
-   "vod_offset": 16868.0,
-   "preroll_seconds": 13.98,
-   "metrics": {
-    "duration": 44.0,
-    "preroll_seconds": 13.98,
-    "words": 83,
-    "language": "en",
-    "music_ratio": 0.0,
-    "spike_ratio": 5.83,
-    "peak_at": 34.75,
-    "tail_silent_ratio": 0.708,
-    "sheets": 3,
-    "language_probability": 0.95,
-    "avg_word_prob": 0.707,
-    "energy": 0.457,
-    "review": {
-     "frames": 13,
-     "flags": 2
-    },
-    "narration": {
-     "setup_start": 27.96,
-     "payoff_start": 34.2,
-     "payoff_peak": 34.75
-    }
-   },
-   "package": {
-    "preroll_seconds": 13.98,
-    "bytes": 13009976,
-    "version": 1,
-    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/975052396",
-    "release": "pkg-CreativeRudeToadRedCoat-jyDgPad6bbGG6qFS-1798678151",
-    "name": "pkg-CreativeRudeToadRedCoat-jyDgPad6bbGG6qFS.tar.gz",
-    "sha256": "39806cef19698cf3bffff01d1386a00d9431c7886eaecdbd86219dbe8af46caf"
-   },
-   "energy": 0.457,
-   "queued_at": "2026-12-31T00:49:14Z"
   },
   {
    "slug": "CrazyLazyMangetoutCopyThis-2sTYypyndaYM0809",
