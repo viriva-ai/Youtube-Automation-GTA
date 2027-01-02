@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T01:45:27Z",
+ "updated_at": "2027-01-02T01:53:09Z",
  "queue": [
   {
    "slug": "AnimatedBlueHippoPJSalt-QeDGNZZrlApCaxh_",
@@ -195,6 +195,53 @@
    },
    "energy": 0.493,
    "queued_at": "2026-12-31T21:23:58Z"
+  },
+  {
+   "slug": "TentativeFrailReindeerMau5-ay9A4Opc1_hHroTG",
+   "channel": "auronplay",
+   "url": "https://www.twitch.tv/auronplay/clip/TentativeFrailReindeerMau5-ay9A4Opc1_hHroTG",
+   "title": "verbenero",
+   "duration": 30.016,
+   "game": "Grand Theft Auto VI",
+   "score": 0.3283,
+   "flags": [],
+   "vod_id": "2946200240",
+   "vod_offset": 5718.0,
+   "preroll_seconds": 13.97,
+   "metrics": {
+    "duration": 43.99,
+    "preroll_seconds": 13.97,
+    "words": 60,
+    "language": "es",
+    "music_ratio": 0.0,
+    "spike_ratio": 5.45,
+    "peak_at": 26.75,
+    "tail_silent_ratio": 0.625,
+    "sheets": 3,
+    "language_probability": 0.985,
+    "avg_word_prob": 0.647,
+    "energy": 0.468,
+    "review": {
+     "frames": 15,
+     "flags": 0
+    },
+    "narration": {
+     "setup_start": 14.27,
+     "payoff_start": 26.1,
+     "payoff_peak": 26.85
+    }
+   },
+   "package": {
+    "preroll_seconds": 13.97,
+    "bytes": 30519331,
+    "version": 1,
+    "url": "https://api.github.com/repos/viriva-ai/Youtube-Automation-GTA/releases/assets/987034619",
+    "release": "pkg-TentativeFrailReindeerMau5-ay9A4Opc1_hHroTG-1798854784",
+    "name": "pkg-TentativeFrailReindeerMau5-ay9A4Opc1_hHroTG.tar.gz",
+    "sha256": "89bd706604636d5664489db878c866eccf7c9c65906caf7e7c93dc53c03b40d1"
+   },
+   "energy": 0.468,
+   "queued_at": "2027-01-02T01:53:09Z"
   },
   {
    "slug": "CrazyLazyMangetoutCopyThis-2sTYypyndaYM0809",
